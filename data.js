@@ -2,6 +2,71 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-11-29",
+      "summary": "Today has limited new developments after heavy coverage earlier this week; key secondary updates highlight steady BOI automotive investments, THAI's fleet expansion driving MRO, and regulatory crackdowns protecting compliant steel mills.",
+      "directCount": 0,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มากนักหลังจากมีประเด็นหลักออกไปตลอดสัปดาห์ โดยประเด็นรองที่น่าสนใจได้แก่ ยอดส่งเสริมการลงทุนยานยนต์ของบีโอไอ แผนขยายฝูงบินใหญ่ของการบินไทยที่จะหนุนงาน MRO และการกวาดล้างโรงงานเหล็กด้อยมาตรฐานเพื่อช่วยโรงงานเหล็กคุณภาพ"
+      },
+      "items": [
+        {
+          "id": "20261129-1",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Thaigov",
+          "date": "2026-07-02",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zOHo0X01meExtendzNTNja1RMTUxKa2dWM0hFZ1JrRzJ4dmJPLWhSdHVwb19IU01fVTRVOWtaX2lkMVJUSlRPb3FCNVg5UQ?oc=5",
+          "title": "BOI Reports EV Investments Exceed 130 Billion Baht Across Multi-Tech Platforms",
+          "summary": "Thailand's Board of Investment announced cumulative EV investment pledges exceeding 130 billion baht, covering HEVs, PHEVs, BEVs, and critical automotive components.",
+          "why": "Sustained factory investments ensure healthy production volumes for Tier-1 parts suppliers, driving ongoing demand for metal grinding, deburring, and surface finishing abrasives.",
+          "action": "Map newly approved automotive component projects from BOI records to introduce automated sanding and polishing consumables.",
+          "th": {
+            "title": "บีโอไอเผยยอดลงทุน EV ทะลุ 1.3 แสนล้าน หนุนฐานผลิตยานยนต์ทุกเซกเมนต์",
+            "summary": "บีโอไอเผยยอดขอรับการส่งเสริมการลงทุนกลุ่มยานยนต์ไฟฟ้ารวมทะลุ 1.3 แสนล้านบาท ครอบคลุมทั้งไฮบริด ปลั๊กอินไฮบริด และอีวี รวมถึงการผลิตชิ้นส่วนสำคัญ",
+            "why": "เม็ดเงินลงทุนที่ต่อเนื่องช่วยรักษาเสถียรภาพของซัพพลายเชนชิ้นส่วนยานยนต์ Tier-1 ส่งผลดีต่อความต้องการใช้วัสดุขัดลบครีบและเตรียมผิวโลหะ",
+            "action": "ตรวจสอบรายชื่อโรงงานผลิตชิ้นส่วนที่ได้รับการอนุมัติจากบีโอไอ เพื่อเสนอขายสินค้ากลุ่มจานขัดและสายพานขัดสำหรับไลน์ผลิตอัตโนมัติ"
+          }
+        },
+        {
+          "id": "20261129-2",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "Thansettakij",
+          "date": "2026-08-01",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbG91NDM0Z1ZuZmRPYUc4dlRzSXYwVXRnb1l5dGZyZUJLSDZqUXhOSnVzSXVQeTdRME04Y1c5TVB5SC0wOENDcm9VeDhaT3Fha0ZocE90aEgzNXpNOGVmYklR?oc=5",
+          "title": "Thai Airways Plans 100-Billion-Baht Expansion to Reach 150 Aircraft Fleet",
+          "summary": "Thai Airways is committing over 100 billion baht to expand its commercial fleet to 150 aircraft, laying the foundation for significant domestic maintenance and overhaul volume.",
+          "why": "A fleet expansion of this scale creates substantial recurring demand for certified aerospace abrasives used in aircraft skin repair, paint stripping, and engine part blending.",
+          "action": "Accelerate partnerships with aviation-certified abrasive manufacturers to qualify MK products ahead of upcoming airline MRO procurement cycles.",
+          "th": {
+            "title": "การบินไทยทุ่มแสนล้านขยายฝูงบินแตะ 150 ลำ หนุนดีมานด์ซ่อมบำรุงระยะยาว",
+            "summary": "การบินไทยเดินหน้าแผนลงทุนกว่าหนึ่งแสนล้านบาทเพื่อเพิ่มขนาดฝูงบินเป็น 150 ลำ ซึ่งจะช่วยสร้างปริมาณงานซ่อมบำรุงอากาศยานในประเทศอย่างมีนัยสำคัญ",
+            "why": "การขยายฝูงบินขนาดใหญ่จะผลักดันความต้องการวัสดุขัดเกรดการบินสำหรับงานขัดลอกสีผิวอากาศยานและงานขัดแต่งชิ้นส่วนเครื่องยนต์อย่างต่อเนื่อง",
+            "action": "เร่งสร้างพันธมิตรกับซัพพลายเออร์วัสดุขัดเกรดการบินที่ได้รับการรับรอง เพื่อเตรียมความพร้อมเข้าร่วมประมูลงานจัดซื้อของศูนย์ซ่อมบำรุง"
+          }
+        },
+        {
+          "id": "20261129-3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "LINE TODAY",
+          "date": "2026-05-21",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OTGFnaDNYZzh2Vzd5b1VLNVJkRFhXSTR0S0JnVkVoNHlXRHdKaE93bTVTYXIxWWFwMGd2RjlUOTdfVlpNZC10SHpfbjRKd0toVDhDVHhn?oc=5",
+          "title": "Steel Associations Commend Industry Ministry Crackdown on Non-Compliant Mills",
+          "summary": "Ten domestic steel associations expressed support for the Ministry of Industry's enforcement actions targeting and shutting down substandard metal melting plants.",
+          "why": "Closing illegal and substandard smelters protects compliant domestic steelmakers and fabricators, preserving the core customer base that buys premium grinding and deburring products.",
+          "action": "Strengthen relationships and supply contracts with compliant domestic steel fabricators and foundries benefiting from this regulatory enforcement.",
+          "th": {
+            "title": "10 สมาคมเหล็กหนุนกระทรวงอุตสาหกรรม ลุยปิดโรงงานเหล็กไม่ได้มาตรฐาน",
+            "summary": "10 สมาคมเหล็กในไทยแสดงความขอบคุณและสนับสนุนกระทรวงอุตสาหกรรมที่ดำเนินการสั่งปิดโรงงานผลิตเหล็กผิดกฎหมายและตกมาตรฐานอย่างเด็ดขาด",
+            "why": "การกวาดล้างโรงงานที่ไม่ได้มาตรฐานช่วยปกป้องกำลังผลิตของผู้ผลิตเหล็กมาตรฐาน ซึ่งเป็นกลุ่มลูกค้าหลักที่ให้ความสำคัญกับวัสดุเจียรและขัดคุณภาพสูงของ MK",
+            "action": "กระชับความสัมพันธ์และต่อสัญญาขายวัสดุขัดกับกลุ่มโรงหลอมและผู้แปรรูปเหล็กมาตรฐานที่ได้รับประโยชน์จากการจัดระเบียบตลาดครั้งนี้"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-11-28",
       "summary": "Today has limited fresh news; key highlights include Thailand adjusting EV incentives to favor Japanese hybrid vehicles, EECO guaranteeing EV export resilience against US tariffs, and long-term MRO progress at U-Tapao with Thai Airways.",
       "directCount": 1,
@@ -639,72 +704,7 @@ window.NEWS_ARCHIVE = {
         }
       ],
       "terms": {}
-    },
-    {
-      "date": "2026-11-15",
-      "summary": "Today has limited fresh developments as several major stories continue from earlier reports. Key highlights include Thailand's Cabinet formally approving the 35% EV import tariff effective 2027 to drive local manufacturing, alongside expanding airline partnerships in the U-Tapao MRO hub.",
-      "directCount": 1,
-      "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มากนัก เนื่องจากประเด็นหลักหลายเรื่องยังเป็นความคืบหน้าต่อเนื่องจากช่วงก่อนหน้า ไฮไลต์สำคัญคือ ครม. เคาะภาษีนำเข้า EV 35% เริ่มบังคับใช้ปี 2570 เพื่อเร่งดึงฐานผลิตและการประกอบในประเทศ รวมถึงความร่วมมือขยายศูนย์ซ่อมบำรุงอากาศยาน (MRO) อู่ตะเภา"
-      },
-      "items": [
-        {
-          "id": "20261115-1",
-          "tag": "auto",
-          "rating": "green",
-          "source": "Facebook",
-          "date": "2026-11-02",
-          "url": "https://news.google.com/rss/articles/CBMigAZBVV95cUxQbVluNFhtNF8wbGZVU0F2VWFqMmJqMFp4M081RkFfVzJSb3U3WjFESHVRX3dmMktEa3RnZ0dzcm92QWZ3TU43RVpjeTR6YXI0dDNaZ2JZRUp2b3hfdXpOOE1Za193UzlMYlc1TXlqT2tzUUMzWnFxbXkzakNwX0xWdG1HTnYzUi1ydTdKVXppUmhqN0prZjN1a3N5MVRXa3ZxVTBXTHZPNGo0ZDd0ZEgxelRnSTdfQnRBUWRndnhNNFJZRkZja194Qk5ZNHVFLXNjbGFlVER0b0s5QWJEUExqeEpib240UHRkbU5jczdtR3lRanVFeFdDYzVOZ2VTbEdxZVVsWHRBWnhpZE03T2N3OTJPaGtWNzk5WF9mSUtiYUNEaDdNYVdrUlV4bzNUeDlSSEltQy1oWUNhVmYza2pEUU1qZUhsWnk0SUdNSkIydG9Kclh1Z2NfU1RYT3hUR0hoNFU1c1VwYUJvcnQwQ0g4NlZFT3VGUkhpWlZGU0ptVzE5M0xFNnA4OTBGamZiUHJlWUttc25McHp6bkRhbUF1bXozdTlzYS0wc0h2cVNmRzd4RmJzM2dYdGh4bk1rWUcxQzM0cDRYZlU1bVktUUdsU3NILWdTV25ub3FWczJsYVpnT0NSTGhGazhHTzF4RVhESDk3c082ZDJ6MTBvM2kycGs2Zlp0dDdTVFlwdXZDNy0xU24wb2FoVVBQc3lXTXVaUDJJMWZFc3JrcENWdGpXaUtMSUo0MEZpWTVEWWdfVDItaFVRWTctVTcxUEZoa0xGMTZKaTBpd3hFUFRjazBPWHBWd2hSYTUwYUlwYTg0SmhHSTZzQV9aYTFRY0l4bEVmOWg2M1MwLWhnMnpiRmpreWJMeXd4UGN5WGFBb2pLbEJQVXkycldCNlIxcXg2ZWpiX1RLcndyUmpOOXl5RlBfdGMyTXNyeXJmcHRZODVzYkxMX0l5Wk5iaWlJNmcxN2RMVHRUSU9qQUpHZGw0amNCbzJGUUNTNTFzdVdQZDVweGk?oc=5",
-          "title": "Cabinet Approves 35% EV Import Tariff Hike Starting 2027 to Secure Domestic Assembly",
-          "summary": "The Thai Cabinet has officially approved an excise tax hike on imported EVs from 10% to 35% starting January 1, 2027. The measure is designed to force global automakers to establish local manufacturing lines and build supply chains in Thailand.",
-          "why": "This policy guarantees that EV makers must assemble domestically, directly boosting local stamping, body-in-white grinding, and weld deburring abrasive consumption.",
-          "action": "Map upcoming EV assembly plants slated for 2026-2027 and present MK robotic deburring belts and sanding discs directly to tier-1 body fabricators.",
-          "th": {
-            "title": "ครม. เคาะขึ้นภาษีนำเข้า EV เป็น 35% เริ่ม 1 ม.ค. 2570 บีบตั้งฐานผลิตในประเทศ",
-            "summary": "คณะรัฐมนตรีอนุมัติปรับขึ้นภาษีสรรพสามิตรถยนต์ไฟฟ้า CBU นำเข้าจาก 10% เป็น 35% เริ่ม 1 มกราคม 2570 เพื่อผลักดันให้ค่ายรถยนต์เร่งลงทุนตั้งโรงงานผลิตและประกอบในไทย",
-            "why": "มาตรการนี้จะเร่งให้เกิดการผลิตและประกอบตัวถังรถยนต์ในประเทศมากขึ้น ส่งผลให้ความต้องการใช้วัสดุขัดลบรอยเชื่อม ปรับผิวโลหะ และขัดสีก่อนพ่นเพิ่มขึ้นโดยตรง",
-            "action": "รวบรวมรายชื่อโรงงานประกอบ EV ที่เตรียมเปิดสายการผลิตปี 2569-2570 เพื่อนำเสนอจานขัดและสายพานขัดสำหรับงานตัวถังยานยนต์เชิงรุก"
-          }
-        },
-        {
-          "id": "20261115-2",
-          "tag": "aero",
-          "rating": "amber",
-          "source": "Facebook",
-          "date": "2025-03-24",
-          "url": "https://news.google.com/rss/articles/CBMi1gdBVV95cUxPSGFlQ3QxVzlyQXFqRHd4SzdvekNmcE1aTTRLMWFzZWdlTDNGdU1XZWkxX19QeGNPN1hkZWlJbzd3SHdTbWllUkZRelJwM3d3eDg5a2p6YjFUY2NKb2hkNnNlMFFKcHNhTDJwSWRONzQ3QUkzOEFNWWh3MEFIY21KdExRZjc2aG5ZdkZNX016cWR3ekp1U3pDRXdWSXpTNExPaUx2ZFltME5OQVRiT0hfQk9GdklXSTVDNDFXWm5SS1N3cTNXSjd0MzVpcDZJUDVlYWp4N0VMbDM0a19aeGF3azRRc2tocWlxcnQ5WkVuYzF2di12Mm5oN01aZmVsVlZ0M1VHcEFSVHdjeVV0S1cyQkllZ0wzbnMzTExkeUpWVVJuT1pDWlQ1TkcxRmpOd3FncC1LSHFuVzlQRE5uY1I1d2ZYYXhobkk3UkdFR0h1Q0tRaTlPQ1BRYjlPMEJsMVFCRFN3dGNoTW5LbmxoMHBWVVlhNjVIT0RxWDc3MF92cDQ3NGJtemZWMXY4dEs3d0VFVzZmN1h4QlRGQldnRVBXM19VaFVGQUJlWF9sZVczck9OZkVSUUJWMU91bndoOThXYUo2VnJlaUFLRlJGMm53MWsyRFotb2JNci1HVnBvMklxTE5ReG1IRzFFcnZ5VWdaRmRTbEZaZ3VEV2d5QXloZV9TQ01hY1Z4YkdNdjhJM0FNdmlCZVVCUENOZDc4WllVOW5pR2FRMVRxRXpMcUZReHR1cTFWUUVMOU1RY3ptaDRKcW1QaDJlWm9qc1djRUhudkEwNzVrMl9NZXdyQkdQamgwdHJRX1Z3aVZPeEU2YUxaSEl1bFNad1BmQnZEYzNKZ2dtNU4zQWllV1VYRGpSbkdyX1E0VXJmSnhoa052SHZabHZscUc2RWNVNHlMcHFjNkJWWjdVUWFEaHhhMXlyRzFJTTc4eW5qcGpxdzJ6RW9fQmI0dW1CQnVDNzJtNTRCTVBjWmZEWTMzT2dObURnbnhMMm1PeGR1bTlCVFlMUm5SYVFucEFscFNSbUU4dTc5UWVvV2czaDI1YW00VDAzcEZ1SjY1Z3Z1VjBzN2tuNktyRzAwd01Gc0FHMmMwdWxMdGI3SUdTQVc5Y19rWURaVDhkR2dPWXhIZmpjYjhPMFJyejBBeFZPRURFV2FKY001X2o2RlhuR3V3ZmFrT1V5Yi1lSmNyQ0lTTGlrd2xVQ1l0QTcwejJKRzlTVmFyUU44OWJSTUdRa3pyT2haa2lzUXp1SmFSTFVKSldmS3lKRmJuckVlZWtzSy1MelVWd1VscV9fR2JB?oc=5",
-          "title": "Thai Airways and Bangkok Airways Jointly Pursue 10B Baht U-Tapao MRO Venture",
-          "summary": "Thai Airways and Bangkok Airways are partnering on a 10-billion-baht joint venture to develop aircraft maintenance facilities in the EEC. The project aims to position U-Tapao as a major regional heavy maintenance hub for commercial fleets.",
-          "why": "Heavy aircraft maintenance operations require certified high-precision abrasives for turbine blades, fuselage repainting, and structural alloy finishing.",
-          "action": "Audit MK product portfolio against aerospace MRO surface finishing specifications and initiate contact with engineering procurement teams at Thai Airways and BA.",
-          "th": {
-            "title": "การบินไทยจับมือบางกอกแอร์เวย์ส ลุยร่วมทุนศูนย์ซ่อม MRO อู่ตะเภา 1 หมื่นล้าน",
-            "summary": "การบินไทยและบางกอกแอร์เวย์สเตรียมร่วมทุนโครงการศูนย์ซ่อมบำรุงอากาศยานมูลค่า 1 หมื่นล้านบาทในพื้นที่ EEC หวังดันสนามบินอู่ตะเภาเป็นศูนย์กลางการซ่อมบำรุงอากาศยานในภูมิภาค",
-            "why": "ศูนย์ซ่อมอากาศยานขนาดใหญ่ต้องใช้วัสดุขัดเกรดแม่นยำสูงสำหรับการขัดใบพัดเครื่องยนต์ การลอกสี-ขัดลำตัวเครื่องบิน และเตรียมผิวก่อนเคลือบ",
-            "action": "ตรวจสอบมาตรฐานสินค้าวัสดุขัดของ MK ให้ตรงตามข้อกำหนดงานซ่อมบำรุงอากาศยาน เพื่อเตรียมเจรจากับฝ่ายจัดซื้อของทั้งสองสายการบิน"
-          }
-        },
-        {
-          "id": "20261115-3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "bangkokbiznews",
-          "date": "2026-06-09",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BZE5wSV9tN3JIMkxoeTBjenRHaWFGTThOMkNUWUgwUm4ybm02TTlNLWJ5U1RFdVFRQVBwSldqVWEyUHBIVXhfTnNiSHpzQXhoVDhUYjJoMVAyakhp?oc=5",
-          "title": "Department of Industrial Works Scrutinizes Substandard Foreign Steel Operations",
-          "summary": "The Department of Industrial Works is intensifying inspections into foreign-backed mill facilities like Xin Ke Yuan following industry complaints over substandard production and pollution. Thai manufacturers are urging strict enforcement to safeguard local quality standards.",
-          "why": "Cracking down on substandard melting mills protects certified domestic steel fabricators who invest heavily in standard production processes and high-grade finishing abrasives.",
-          "action": "Prioritize direct sales outreach toward accredited Thai steel and structural fabricators that maintain high QA and abrasive turnover.",
-          "th": {
-            "title": "กรมโรงงานฯ เดินหน้าตรวจเข้มโรงงานเหล็กต่างชาติไร้มาตรฐาน หลังผู้ประกอบการไทยร้องเรียน",
-            "summary": "กรมโรงงานอุตสาหกรรมเพิ่มความเข้มงวดตรวจสอบโรงงานเหล็กทุนต่างชาติ เช่น ซิน เคอ หยวน หลังสมาคมเหล็กไทยร้องเรียนเรื่องคุณภาพที่ไม่ได้มาตรฐานและปัญหาสิ่งแวดล้อม",
-            "why": "การสกัดกั้นโรงงานเหล็กที่ไม่ได้มาตรฐานช่วยปกป้องผู้ผลิตโครงสร้างเหล็กไทยที่ได้มาตรฐาน มอก. ซึ่งเป็นกลุ่มลูกค้าหลักที่ใช้วัสดุขัดเจียรคุณภาพสูง",
-            "action": "มุ่งเน้นการทำตลาดและเสนอขายวัสดุขัดแก่กลุ่มโรงงานแปรรูปโครงสร้างเหล็กคุณภาพมาตรฐาน มอก. ที่มีอัตราการใช้วัสดุขัดสม่ำเสมอ"
-          }
-        }
-      ],
-      "terms": {}
     }
   ],
-  "updated": "2026-11-28"
+  "updated": "2026-11-29"
 };
