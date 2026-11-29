@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "days": [
+    {
+      "date": "2026-11-29",
+      "summary": "Today's briefing focuses on global manufacturing shifts, including metal surface finishing supplier benchmarking, automotive OEM coatings trends, and EV policy impacts.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปข่าวสารประจำวันนี้เน้นการเปลี่ยนแปลงในอุตสาหกรรมการผลิตระดับโลก การจัดอันดับผู้ผลิตงานผิวโลหะ แนวโน้มสีพ่นรถยนต์ OEM และผลกระทบจากนโยบาย EV"
+      },
+      "items": [
+        {
+          "id": "20261129-w1",
+          "tag": "steel",
+          "rating": "green",
+          "source": "The Detroit News",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV2NSZkoweU9KLXZTdElkem9ZNTN5dVlkajVoZ2FTSGNzd0pEalFya0Z3NlBuTUNxUmoxUFB5elI0ZU5iYUtXUDNjbHFLdU4wZHFzLXFmN0hCNlp3VzRkdlNhLVVZbWJUcWFhTjlUZHZ4X0R3SUZOOGxCcmdPS2lZd0lHRk9sRF94YjZNSlktSHhJQ0Vycm5EZ1lzZlRwZ2Z1dGdZc1ItTzRyT0tQSklhV1luRmdvbDdLUkRidGN0a1FVQkRIZ0R2cklmUQ?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "A comprehensive comparison evaluates ten leading global suppliers in the metal surface finishing sector, highlighting competitive advantages and market positioning.",
+          "why": "Understanding how top global surface finishing players are positioned helps us benchmark our own abrasive product offerings against world standards.",
+          "action": "Review competitor capabilities to identify high-value niches where mksanding.com can offer superior local service or pricing.",
+          "th": {
+            "title": "ซัพพลายเออร์งานตกแต่งผิวโลหะ: การเปรียบเทียบอันดับ 10 ผู้เล่นระดับโลก",
+            "summary": "การเปรียบเทียบเชิงลึกประเมิน 10 ซัพพลายเออร์ชั้นนำระดับโลกในด้านการตกแต่งผิวโลหะ พร้อมเน้นย้ำถึงความได้เปรียบทางการแข่งขัน",
+            "why": "การทำความเข้าใจตำแหน่งทางการตลาดของคู่แข่งระดับโลกช่วยให้เราเทียบเคียงผลิตภัณฑ์กระดาษทรายและวัสดุขัดของเรากับมาตรฐานสากลได้",
+            "action": "ตรวจสอบความสามารถของคู่แข่งเพื่อหาช่องว่างทางการตลาดที่ mksanding.com จะสามารถนำเสนอผลิตภัณฑ์หรือบริการที่เหนือกว่าได้"
+          }
+        },
+        {
+          "id": "20261129-w2",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-09",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
+          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
+          "summary": "The global automotive OEM coatings market is expanding steadily, driven by rising vehicle production and strict aesthetic and protective standards.",
+          "why": "Automotive manufacturing and painting require extensive surface preparation, sanding, and polishing before and after coating applications.",
+          "action": "Monitor automotive finishing requirements to anticipate demand for specialized fine-grit abrasives used in auto body prep.",
+          "th": {
+            "title": "ขนาดตลาดสีเคลือบ OEM ยานยนต์ รายงานอุตสาหกรรมถึงปี 2034",
+            "summary": "ตลาดสีเคลือบ OEM ยานยนต์ทั่วโลกเติบโตอย่างต่อเนื่อง ขับเคลื่อนโดยการผลิตรถยนต์ที่เพิ่มขึ้นและมาตรฐานความสวยงามและการปกป้องที่เข้มงวด",
+            "why": "อุตสาหกรรมการผลิตและการพ่นสีรถยนต์ต้องอาศัยการเตรียมพื้นผิว การขัดกระดาษทราย และการขัดเงาทั้งก่อนและหลังการเคลือบสี",
+            "action": "ติดตามข้อกำหนดด้านการตกแต่งผิวรถยนต์เพื่อคาดการณ์ความต้องการวัสดุขัดความละเอียดสูงที่ใช้ในการเตรียมพื้นผิวรถยนต์"
+          }
+        },
+        {
+          "id": "20261129-w3",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-02",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10TVNUVVlScmhhc1JDQ2FXMUJVUnk4Y1l0NEdHQW93bkZpVUhoSC1Ia01lYk5YRjMzanJCTklyak14NkdXSU1BeWZ6ZE5odnRtZ0NXTmUyLWV4VXRzRHd1cEJHSHplc25GV25TVkNXeXV3YW5EWXNiU3BRUQ?oc=5",
+          "title": "Coating Additives Market Size, Share & Growth Report, 2034",
+          "summary": "The coating additives market is growing due to increasing demand for high-performance, durable coatings across industrial sectors.",
+          "why": "Advanced surface coatings often require superior substrate preparation and sanding processes to ensure optimal adhesion and finish longevity.",
+          "action": "Keep an eye on how high-performance coating trends influence the roughness (Ra) specifications required in metal and wood prep.",
+          "th": {
+            "title": "รายงานขนาด ส่วนแบ่ง และการเติบโตของตลาดสารเติมแต่งสารเคลือบ ถึงปี 2034",
+            "summary": "ตลาดสารเติมแต่งสารเคลือบกำลังเติบโตเนื่องจากความต้องการสารเคลือบที่มีประสิทธิภาพสูงและทนทานในภาคอุตสาหกรรมที่เพิ่มขึ้น",
+            "why": "สารเคลือบพื้นผิวขั้นสูงมักต้องอาศัยกระบวนการเตรียมพื้นผิวและการขัดที่ยอดเยี่ยมเพื่อให้การยึดเกาะและการเคลือบมีความคงทนสูงสุด",
+            "action": "จับตาดูว่าแนวโน้มสารเคลือบประสิทธิภาพสูงส่งผลต่อข้อกำหนดความหยาบของพื้นผิว (Ra) ในงานเตรียมผิวโลหะและไม้"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "summary": "Global trends highlight steady growth in the abrasives and metal surface finishing sectors, driven by demand for precision finishing, green steel regulations, and advanced coating technologies.",
@@ -830,70 +894,6 @@ window.WORLD_ARCHIVE = {
             "summary": "การวิเคราะห์การผลิตเหล็กทั่วโลกเน้นย้ำถึงการเปลี่ยนแปลงของศูนย์กลางการผลิตและปริมาณผลผลิตในกลุ่มเศรษฐกิจอุตสาหกรรมหลัก",
             "why": "การเปลี่ยนแปลงทางภูมิศาสตร์ของการผลิตเหล็กส่งผลให้แผนที่ความต้องการวัสดุขัดและอุปกรณ์เจียรในภูมิภาคเปลี่ยนตาม",
             "action": "จับตาดูการย้ายฐานการผลิตเหล็กเพื่อมองหาความต้องการใหม่ๆ ในระดับภูมิภาค"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-15",
-      "summary": "Today's global intelligence highlights market expansion in aluminum oxide abrasive fabrics for automotive refinishing, steel industry adjustments under European CBAM regulations, and EV manufacturing supply chain shifts.",
-      "directCount": 3,
-      "th": {
-        "summary": "ข่าวกรองระดับโลกประจำวันนี้เน้นย้ำถึงการขยายตัวของตลาดผ้าทรายอลูมิเนียมออกไซด์สำหรับงานซ่อมสีรถยนต์ การปรับตัวของอุตสาหกรรมเหล็กภายใต้กฎระเบียบ CBAM ของยุโรป และการเปลี่ยนแปลงในห่วงโซ่อุปทานการผลิตรถยนต์ EV"
-      },
-      "items": [
-        {
-          "id": "20261115-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-11-08",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYWxiTlJSV3E4b05JV2NRYkFPeHJWbEx3Nm9Wb09ZVjNMc2prYkZTdkZsd0NNbHZjRDZhbU1TQ0FIMnp6Y0YwZ2l4dWlGOU84SmlOQVk0R29UdFowWkpiYzRyS051RWRUVHk3NWU5dlA0WWRZNVJHQXBuRDRmZmFVd0YzTWxPTmRzWU5tQl9IVHZWWUlHMDY4OTNpUE15c2xFRHpoRGxWNS1kRU1XN1VPbGZheE1HeVRUTWo3bXA1VTg0d1RIYVgyRW1pQVBXdDNpdU1Va2JfSTJSVVk2bmJIMA?oc=5",
-          "title": "Aluminum Oxide Abrasive Fabrics Market To 2035: Automotive Refinishing and Metal Fabrication Fuel Forward Growth",
-          "summary": "Global demand for aluminum oxide abrasive fabrics is expanding steadily, driven by automotive refinishing and metal fabrication sectors.",
-          "why": "Aluminum oxide coated abrasives are a core product line for MK; tracking this growth helps us forecast product turnover and inventory needs.",
-          "action": "Ensure stable supply chains and competitive stock levels for aluminum oxide roll and sheet products.",
-          "th": {
-            "title": "ตลาดผ้าทรายอลูมิเนียมออกไซด์ถึงปี 2035: การซ่อมสีรถยนต์และการผลิตโลหะขับเคลื่อนการเติบโต",
-            "summary": "ความต้องการระดับโลกสำหรับผ้าทรายอลูมิเนียมออกไซด์กำลังขยายตัวอย่างต่อเนื่อง โดยขับเคลื่อนจากภาคการซ่อมสีรถยนต์และการผลิตโลหะ",
-            "why": "กระดาษทรายและผ้าทรายอลูมิเนียมออกไซด์เป็นผลิตภัณฑ์หลักของ MK การติดตามการเติบโตนี้ช่วยให้เราคาดการณ์การหมุนเวียนสินค้าและความต้องการสินค้าคงคลังได้ดีขึ้น",
-            "action": "รักษาเสถียรภาพห่วงโซ่อุปทานและรักษาระดับสต็อกสินค้าประเภทม้วนและแผ่นอลูมิเนียมออกไซด์ให้สามารถแข่งขันได้"
-          }
-        },
-        {
-          "id": "20261115-w2",
-          "tag": "steel",
-          "rating": "green",
-          "source": "S&P Global",
-          "date": "2026-01-07",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDJTcGFGbUFvRm15ZDhrczNqYkRzbHlXMTJZTHJpUF9CTjRHaTNXak4tdVBkbnBWcnNrRDRneXpBd1Z5SUJGSFZWTzJMNWhfcVl5czkzR0lSSjd4aTJzMTg3N2FWM3pHQ2NxbHg2dEp2ckNiNC16cWdJZ0t3anl3TzlUYldVajhqM05JQVEyWWdZYVdaYkEzZUpvUEJGdHAxXzRKdDRnNG1pQl9LaEN6Q0lpbFpPMTBOeElqT3V2NUdUSlJJNjZWOEpiMWc?oc=5",
-          "title": "Europe's steel industry faces its 2026 reckoning with CBAM",
-          "summary": "Europe's steel producers are facing strict environmental compliance and carbon border adjustment mechanisms, impacting production costs and operational standards.",
-          "why": "European steel mills upgrading processes or facing cost pressures will demand higher precision in surface finishing to reduce waste.",
-          "action": "Monitor how European environmental regulations influence global metal processing standards and surface preparation tool requirements.",
-          "th": {
-            "title": "อุตสาหกรรมเหล็กของยุโรปเผชิญบททดสอบในปี 2026 ด้วยมาตรการ CBAM",
-            "summary": "ผู้ผลิตเหล็กในยุโรปกำลังเผชิญกับการปฏิบัติตามกฎระเบียบด้านสิ่งแวดล้อมที่เข้มงวดและมาตรการปรับคาร์บอนก่อนข้ามพรมแดน ซึ่งส่งผลกระทบต่อต้นทุนการผลิตและมาตรฐานการดำเนินงาน",
-            "why": "โรงงานเหล็กในยุโรปที่กำลังอัปเกรดกระบวนการผลิตหรือเผชิญกับแรงกดดันด้านต้นทุน จะมีความต้องการความแม่นยำสูงขึ้นในการเตรียมพื้นผิวเพื่อลดของเสีย",
-            "action": "ติดตามว่ากฎระเบียบด้านสิ่งแวดล้อมของยุโรปส่งผลต่อมาตรฐานการแปรรูปโลหะทั่วโลกและความต้องการเครื่องมือเตรียมพื้นผิวอย่างไร"
-          }
-        },
-        {
-          "id": "20261115-w3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-11-09",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUEhWWFVvZ013aGRlbWZoTlRpblBlTFZRRC1yX1FzUDhCN2FSTGVuV1lYTS00XzViRGsxREtkb1hKYzN0T2NLd1BySWZzTzdKVG9XLXlhS1RZQXJ2dS1yOFJlWTVwaDFfV2otN29fR2ota1dzcm5aU1dHZTZJcGNYZ2dQQk90MGY1bVd0LWdodXNELUczNUFidXctNjNCUDZBa2c1WnZmZUR0YUVnVnphMnRaUG9JLWNpWXM4R3ZkbE1pNUs3?oc=5",
-          "title": "COP31 electrification shake-up: EV rules meet factory reality",
-          "summary": "Global automotive manufacturing is navigating the intersection of aggressive EV mandates and factory operational realities, leading to adjustments in production lines.",
-          "why": "Automotive factory retooling directly alters deburring, grinding, and metal finishing specifications for new EV components.",
-          "action": "Keep an eye on shifting automotive manufacturing footprints and specialized component finishing requirements.",
-          "th": {
-            "title": "การเปลี่ยนแปลงด้านการใช้พลังงานไฟฟ้าจาก COP31: กฎระเบียบ EV พบกับความจริงในโรงงาน",
-            "summary": "การผลิตยานยนต์ระดับโลกกำลังรับมือกับจุดตัดระหว่างนโยบาย EV ที่เข้มข้นและความเป็นจริงในการดำเนินงานของโรงงาน ซึ่งนำไปสู่การปรับเปลี่ยนสายการผลิต",
-            "why": "การปรับปรุงสายการผลิตในโรงงานยานยนต์ส่งผลโดยตรงต่อข้อกำหนดในการลบครีบ การเจียร และการขัดแต่งผิวโลหะสำหรับชิ้นส่วน EV ใหม่ๆ",
-            "action": "ติดตามการเปลี่ยนแปลงของฐานการผลิตยานยนต์และข้อกำหนดเฉพาะในการขัดแต่งชิ้นส่วน"
           }
         }
       ]
