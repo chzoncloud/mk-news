@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-11-29",
-      "summary": "Today's briefing focuses on global manufacturing shifts, including steel supports market trends, infrastructure demand, and metal market price pressures that directly impact abrasive consumption.",
+      "summary": "Today's briefing focuses on global surface preparation, automotive pre-treatment trends, and shifting steel dynamics, highlighting how advanced coatings and changing metal production impact abrasives demand.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข้อมูลแนวโน้มโลกประจำวันนี้เน้นการเปลี่ยนแปลงด้านการผลิตระดับโลก รวมถึงตลาดโครงสร้างเหล็กและความกดดันด้านราคาโลหะ ซึ่งส่งผลกระทบโดยตรงต่อความต้องการใช้กระดาษทรายและวัสดุขัด"
+        "summary": "สรุปสถานการณ์ประจำวันเน้นเรื่องการเตรียมพื้นผิวระดับโลก แนวโน้มการเคลือบสีรถยนต์ และการเปลี่ยนแปลงในอุตสาหกรรมเหล็ก เพื่อดูผลกระทบต่อความต้องการวัสดุขัดกระดาษทราย"
       },
       "items": [
         {
           "id": "20261129-w1",
-          "tag": "steel",
+          "tag": "coating",
           "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-11-29",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMXpFREtwdDRsWWJLZ3liRklZN3VpbEx5S05BX2FDekdhUU5FRUNrT3M1M2FEOVFBRUh3ZWtES1pPZzhfdHVSYm5PSUQtWW51OEJHTHlDWFB0RWQtWUk5WlFQc1BUbnJ3d1VGQWg5ZWtnRVJzcG9MdWQ3enJkYm1xZEdfMFZGUFZIQnFMN2s3UDgzN2VaaXdscG8tbTloWFEya0VvZGVjNTVrSENnTEJCX0psUTJwUTZxSkdUNEln?oc=5",
-          "title": "Steel Supports Market To 2035: Infrastructure Modernization Drives Forward Growth",
-          "summary": "The global steel supports market is experiencing steady growth driven by infrastructure modernization projects through 2035.",
-          "why": "More steel fabrication and infrastructure manufacturing directly increase the need for heavy grinding, deburring, and surface preparation abrasives.",
-          "action": "Monitor steel fabrication hubs and ensure stable stock of heavy-duty grinding wheels and cut-off discs.",
+          "source": "European Coatings",
+          "date": "2025-06-17",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd21RWG1HSjhUUkpxbnAzbHotdG5VREtScy1uanpIZG9wQUZUc2hhZmROMDdfNnFRZEZ4anNGb2lWaFJTNVZLRGg4T2NFSzhvZk9NVDZPeFRLTEhRNXVveEZxSnAtdHZNYXZiWU5YaGxBMkFJMDZkbTBocDhfVGppVkZBSEtISkUtN19oZ2JldEE1N3JGZVMzMm13SHkyeXRMYS1sRkFTc3RyQUxHenF6SzBIenZ2S1lBeEJSOVJFUFdqb29EMHh1RUxB?oc=5",
+          "title": "Trends in pre-treatment and electrodeposition coating for automotive bodies",
+          "summary": "This report outlines recent advancements in pre-treatment and electrodeposition (ED) coatings for automotive manufacturing, emphasizing improved corrosion resistance and surface preparation.",
+          "why": "Pre-treatment and coating processes require precise surface preparation and sanding before and between layers. Knowing how auto bodies are treated helps us anticipate customer needs for specialized abrasives.",
+          "action": "Monitor changes in automotive primer and coating standards to identify upcoming sanding requirements.",
           "th": {
-            "title": "ตลาดโครงสร้างเหล็กถึงปี 2035: การพัฒนาโครงสร้างพื้นฐานขับเคลื่อนการเติบโต",
-            "summary": "ตลาดโครงสร้างเหล็กทั่วโลกเติบโตอย่างต่อเนื่องจากโครงการปรับปรุงโครงสร้างพื้นฐานจนถึงปี 2035",
-            "why": "งานแปรรูปเหล็กและผลิตโครงสร้างพื้นฐานที่เพิ่มขึ้น จะช่วยเพิ่มความต้องการใช้ใบเจียร ใบตัด และผลิตภัณฑ์ขัดผิวโลหะอย่างโดยตรง",
-            "action": "ติดตามกลุ่มอุตสาหกรรมแปรรูปเหล็กและเตรียมสต็อกสินค้ากลุ่มใบเจียรและใบตัดให้เพียงพอ"
+            "title": "แนวโน้มการเตรียมพื้นผิวและการเคลือบสีด้วยไฟฟ้าสำหรับตัวถังรถยนต์",
+            "summary": "รายงานนี้ระบุถึงความก้าวหน้าล่าสุดในการเตรียมพื้นผิวและการเคลือบด้วยไฟฟ้า (ED) สำหรับการผลิตรถยนต์ โดยเน้นการป้องกันการสนิมและการเตรียมผิวที่ดีขึ้น",
+            "why": "กระบวนการเตรียมผิวและการเคลือบต้องอาศัยการขัดเตรียมพื้นผิวที่แม่นยำ การรู้ว่าตัวถังรถยนต์ถูกจัดการอย่างไรช่วยให้เราคาดการณ์ความต้องการกระดาษทรายเฉพาะทางได้",
+            "action": "ติดตามการเปลี่ยนแปลงของมาตรฐานสีรองพื้นและสารเคลือบรถยนต์เพื่อหาความต้องการกระดาษทรายที่อาจเกิดขึ้น"
           }
         },
         {
           "id": "20261129-w2",
           "tag": "steel",
           "rating": "green",
-          "source": "World Bank Blogs",
-          "date": "2026-06-11",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONzBKVVZhYkZoRERBTm8wSUNzYUY3Y0lZTVhlRXhoMk9qWGUybnc0SFA2dC1KT1ZOV2puSzlLRzhmdDRUVDkwejhFM3JtNm1SY2RpbFoyYWR2Q1J2eHJTME0zd25GSjlaRE1qWG1sQjZsaUpXdjBJd0oyZlBEUklMNkxuNGVWZ3FZVGhZOHJwOWdiZw?oc=5",
-          "title": "Metal prices surge as supply pressures intensify",
-          "summary": "Global metal prices are experiencing upward surges due to intensifying supply chain pressures and market demands.",
-          "why": "Higher metal prices often lead manufacturers to focus on precision recycling, surface reconditioning, and maximizing part lifespans using quality abrasives.",
-          "action": "Highlight cost-efficient, high-performance abrasives that help metalworkers reduce waste and rework time.",
+          "source": "Shanghai Metals Market",
+          "date": "2026-05-19",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMmw1akRRMFZCQ2I5NGhHdE1NOXhoaE1GY0h5UmxlQVNUVGxHTko2U0NBQ0o0Q19ZYmZ1VnBCTTB6a2JJQTFNOUpDSUtpWXdaR3hkeGhlOXF4dF9yUElCd1ZkWTl4MmZGOWhVeUlXc2VCMXFCOHQzZ0ZGZ1RtZ3p6aUNObEczWFhKMkdKQ3JuRWF5SjVNZmpOQVBaSGs4TWJKS1lVa0VTdmoxdDBQTF8zRDlxME1qeEtOUzJzSTBERURobWltWTlVUlpaZ3d2WlFRNEY1b0UwbVVfLXw0cXBZ?oc=5",
+          "title": "[SMM Global Steel Company Special] Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
+          "summary": "An analysis of Nucor's 100% Electric Arc Furnace (EAF) steel production model, highlighting how scrap-based steelmaking is driving efficiency and cost control.",
+          "why": "EAF steel production uses recycled scrap metal, which often has different surface properties, scale, and impurities compared to blast-furnace steel, changing how steel is deburred and finished.",
+          "action": "Keep an eye on EAF steel production growth, as scrap-based steel fabrication may require different grinding and deburring solutions.",
           "th": {
-            "title": "ราคาโลหะพุ่งสูงขึ้นเนื่องจากแรงกดดันด้านอุปทานทวีความรุนแรง",
-            "summary": "ราคาโลหะทั่วโลกปรับตัวสูงขึ้นจากแรงกดดันด้านห่วงโซ่อุปทานและความต้องการของตลาดที่เพิ่มขึ้น",
-            "why": "ราคาโลหะที่สูงขึ้นทำให้ผู้ผลิตหันมาใส่ใจกับการรีไซเคิล การปรับสภาพพื้นผิว และการยืดอายุการใช้งานชิ้นส่วนด้วยวัสดุขัดคุณภาพสูง",
-            "action": "นำเสนอผลิตภัณฑ์กระดาษทรายและใบเจียรที่มีความคุ้มค่าและประสิทธิภาพสูง เพื่อช่วยลูกค้าลดของเสียและต้นทุนการทำงานซ้ำ"
+            "title": "เจาะลึก Nucor: เตาอาร์กไฟฟ้า 100%, กำไรสูง และการรวมกิจการเพื่อลดต้นทุน",
+            "summary": "การวิเคราะห์โมเดลการผลิตเหล็กด้วยเตาอาร์กไฟฟ้า (EAF) 100% ของ Nucor ซึ่งแสดงให้เห็นว่าการผลิตเหล็กจากเศษโลหะช่วยเพิ่มประสิทธิภาพและควบคุมต้นทุนอย่างไร",
+            "why": "การผลิตเหล็กด้วยเตา EAF ใช้เศษโลหะรีไซเคิล ซึ่งมักมีพื้นผิวและสิ่งเจือปนต่างจากเหล็กจากเตาลมเป่า (Blast Furnace) ส่งผลต่อวิธีการขัดลบคมและตกแต่งผิว",
+            "action": "จับตาการเติบโตของการผลิตเหล็ก EAF เนื่องจากงานแปรรูปเหล็กจากเศษโลหะอาจต้องการโซลูชันการเจียรและลบคมที่แตกต่างไป"
           }
         },
         {
           "id": "20261129-w3",
           "tag": "steel",
-          "rating": "green",
-          "source": "White & Case LLP",
-          "date": "2026-04-07",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnRsZWd5QXNYSGNPeUpkRG9sTExzZzFGNlBSU3h5OGxQYVpFOUc1ODdRQklrMFlXOTVMczJseEN2M092NExBUmItUEVRQnFSc3l2QzN2U2tZZFFVWE10UXZQdnNyTE80dFRkbXVIRFRsMDRTUllXbFFMOWdkc1JXc1dlVnhveUxGek9XX2lxVks0NVp3ckRZUzIyLW5jWmE2YkFxU1BqdEtoVjFj?oc=5",
-          "title": "United States modifies steel, aluminum, and copper Section 232 tariffs",
-          "summary": "The United States has implemented updates and modifications to Section 232 tariffs impacting steel, aluminum, and copper imports.",
-          "why": "Tariff shifts alter global metal trade flows, shifting regional manufacturing competitiveness and local metal processing volumes.",
-          "action": "Keep an eye on how regional metal sourcing shifts affect local export-oriented metal parts manufacturers.",
+          "rating": "amber",
+          "source": "Progressive Policy Institute",
+          "date": "2026-09-23",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
+          "title": "American Industry Is Using Less Steel",
+          "summary": "Recent data suggests a structural shift in American manufacturing toward alternative materials and efficiency, resulting in lower overall steel consumption.",
+          "why": "Changes in metal usage directly affect the total volume of industrial abrasives consumed in heavy manufacturing and fabrication.",
+          "action": "Diversify our target segments across different metal types (aluminum, composites) rather than relying solely on traditional steel.",
           "th": {
-            "title": "สหรัฐฯ ปรับเปลี่ยนมาตรการภาษีศุลกากรมาตรา 232 สำหรับเหล็ก อะลูมิเนียม และทองแดง",
-            "summary": "สหรัฐอเมริกาได้ดำเนินการปรับปรุงและแก้ไขภาษีนำเข้าเหล็ก อะลูมิเนียม และทองแดงภายใต้มาตรา 232",
-            "why": "การเปลี่ยนแปลงด้านภาษีส่งผลต่อทิศทางการค้าโลหะทั่วโลก ซึ่งกระทบต่อขีดความสามารถในการแข่งขันและปริมาณการผลิตของโรงงานโลหะในภูมิภาคต่างๆ",
-            "action": "ติดตามการเปลี่ยนแปลงของแหล่งวัตถุดิบโลหะที่มีผลต่อผู้ผลิตชิ้นส่วนโลหะในท้องถิ่นที่ส่งออก"
+            "title": "อุตสาหกรรมอเมริกันใช้เหล็กน้อยลง",
+            "summary": "ข้อมูลล่าสุดบ่งชี้ถึงการเปลี่ยนแปลงเชิงโครงสร้างในภาคการผลิตของอเมริกาไปใช้วัสดุทางเลือกและเน้นความมีประสิทธิภาพ ส่งผลให้การบริโภคเหล็กโดยรวมลดลง",
+            "why": "การเปลี่ยนแปลงการใช้โลหะส่งผลโดยตรงต่อปริมาณการใช้วัสดุขัดในอุตสาหกรรมหนักและการผลิต",
+            "action": "กระจายกลุ่มเป้าหมายไปยังโลหะประเภทอื่น (เช่น อลูมิเนียม วัสดุคอมโพสิต) แทนที่จะพึ่งพาเหล็กแบบเดิมอย่างเดียว"
           }
         }
       ]
