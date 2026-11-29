@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-11-29",
-      "summary": "Today's briefing focuses on global manufacturing shifts, including metal surface finishing supplier benchmarking, automotive OEM coatings trends, and EV policy impacts.",
+      "summary": "Today's briefing focuses on global manufacturing shifts, including steel supports market trends, infrastructure demand, and metal market price pressures that directly impact abrasive consumption.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข่าวสารประจำวันนี้เน้นการเปลี่ยนแปลงในอุตสาหกรรมการผลิตระดับโลก การจัดอันดับผู้ผลิตงานผิวโลหะ แนวโน้มสีพ่นรถยนต์ OEM และผลกระทบจากนโยบาย EV"
+        "summary": "สรุปข้อมูลแนวโน้มโลกประจำวันนี้เน้นการเปลี่ยนแปลงด้านการผลิตระดับโลก รวมถึงตลาดโครงสร้างเหล็กและความกดดันด้านราคาโลหะ ซึ่งส่งผลกระทบโดยตรงต่อความต้องการใช้กระดาษทรายและวัสดุขัด"
       },
       "items": [
         {
           "id": "20261129-w1",
           "tag": "steel",
           "rating": "green",
-          "source": "The Detroit News",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV2NSZkoweU9KLXZTdElkem9ZNTN5dVlkajVoZ2FTSGNzd0pEalFya0Z3NlBuTUNxUmoxUFB5elI0ZU5iYUtXUDNjbHFLdU4wZHFzLXFmN0hCNlp3VzRkdlNhLVVZbWJUcWFhTjlUZHZ4X0R3SUZOOGxCcmdPS2lZd0lHRk9sRF94YjZNSlktSHhJQ0Vycm5EZ1lzZlRwZ2Z1dGdZc1ItTzRyT0tQSklhV1luRmdvbDdLUkRidGN0a1FVQkRIZ0R2cklmUQ?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A comprehensive comparison evaluates ten leading global suppliers in the metal surface finishing sector, highlighting competitive advantages and market positioning.",
-          "why": "Understanding how top global surface finishing players are positioned helps us benchmark our own abrasive product offerings against world standards.",
-          "action": "Review competitor capabilities to identify high-value niches where mksanding.com can offer superior local service or pricing.",
+          "source": "IndexBox",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMXpFREtwdDRsWWJLZ3liRklZN3VpbEx5S05BX2FDekdhUU5FRUNrT3M1M2FEOVFBRUh3ZWtES1pPZzhfdHVSYm5PSUQtWW51OEJHTHlDWFB0RWQtWUk5WlFQc1BUbnJ3d1VGQWg5ZWtnRVJzcG9MdWQ3enJkYm1xZEdfMFZGUFZIQnFMN2s3UDgzN2VaaXdscG8tbTloWFEya0VvZGVjNTVrSENnTEJCX0psUTJwUTZxSkdUNEln?oc=5",
+          "title": "Steel Supports Market To 2035: Infrastructure Modernization Drives Forward Growth",
+          "summary": "The global steel supports market is experiencing steady growth driven by infrastructure modernization projects through 2035.",
+          "why": "More steel fabrication and infrastructure manufacturing directly increase the need for heavy grinding, deburring, and surface preparation abrasives.",
+          "action": "Monitor steel fabrication hubs and ensure stable stock of heavy-duty grinding wheels and cut-off discs.",
           "th": {
-            "title": "ซัพพลายเออร์งานตกแต่งผิวโลหะ: การเปรียบเทียบอันดับ 10 ผู้เล่นระดับโลก",
-            "summary": "การเปรียบเทียบเชิงลึกประเมิน 10 ซัพพลายเออร์ชั้นนำระดับโลกในด้านการตกแต่งผิวโลหะ พร้อมเน้นย้ำถึงความได้เปรียบทางการแข่งขัน",
-            "why": "การทำความเข้าใจตำแหน่งทางการตลาดของคู่แข่งระดับโลกช่วยให้เราเทียบเคียงผลิตภัณฑ์กระดาษทรายและวัสดุขัดของเรากับมาตรฐานสากลได้",
-            "action": "ตรวจสอบความสามารถของคู่แข่งเพื่อหาช่องว่างทางการตลาดที่ mksanding.com จะสามารถนำเสนอผลิตภัณฑ์หรือบริการที่เหนือกว่าได้"
+            "title": "ตลาดโครงสร้างเหล็กถึงปี 2035: การพัฒนาโครงสร้างพื้นฐานขับเคลื่อนการเติบโต",
+            "summary": "ตลาดโครงสร้างเหล็กทั่วโลกเติบโตอย่างต่อเนื่องจากโครงการปรับปรุงโครงสร้างพื้นฐานจนถึงปี 2035",
+            "why": "งานแปรรูปเหล็กและผลิตโครงสร้างพื้นฐานที่เพิ่มขึ้น จะช่วยเพิ่มความต้องการใช้ใบเจียร ใบตัด และผลิตภัณฑ์ขัดผิวโลหะอย่างโดยตรง",
+            "action": "ติดตามกลุ่มอุตสาหกรรมแปรรูปเหล็กและเตรียมสต็อกสินค้ากลุ่มใบเจียรและใบตัดให้เพียงพอ"
           }
         },
         {
           "id": "20261129-w2",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-09",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
-          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
-          "summary": "The global automotive OEM coatings market is expanding steadily, driven by rising vehicle production and strict aesthetic and protective standards.",
-          "why": "Automotive manufacturing and painting require extensive surface preparation, sanding, and polishing before and after coating applications.",
-          "action": "Monitor automotive finishing requirements to anticipate demand for specialized fine-grit abrasives used in auto body prep.",
+          "tag": "steel",
+          "rating": "green",
+          "source": "World Bank Blogs",
+          "date": "2026-06-11",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONzBKVVZhYkZoRERBTm8wSUNzYUY3Y0lZTVhlRXhoMk9qWGUybnc0SFA2dC1KT1ZOV2puSzlLRzhmdDRUVDkwejhFM3JtNm1SY2RpbFoyYWR2Q1J2eHJTME0zd25GSjlaRE1qWG1sQjZsaUpXdjBJd0oyZlBEUklMNkxuNGVWZ3FZVGhZOHJwOWdiZw?oc=5",
+          "title": "Metal prices surge as supply pressures intensify",
+          "summary": "Global metal prices are experiencing upward surges due to intensifying supply chain pressures and market demands.",
+          "why": "Higher metal prices often lead manufacturers to focus on precision recycling, surface reconditioning, and maximizing part lifespans using quality abrasives.",
+          "action": "Highlight cost-efficient, high-performance abrasives that help metalworkers reduce waste and rework time.",
           "th": {
-            "title": "ขนาดตลาดสีเคลือบ OEM ยานยนต์ รายงานอุตสาหกรรมถึงปี 2034",
-            "summary": "ตลาดสีเคลือบ OEM ยานยนต์ทั่วโลกเติบโตอย่างต่อเนื่อง ขับเคลื่อนโดยการผลิตรถยนต์ที่เพิ่มขึ้นและมาตรฐานความสวยงามและการปกป้องที่เข้มงวด",
-            "why": "อุตสาหกรรมการผลิตและการพ่นสีรถยนต์ต้องอาศัยการเตรียมพื้นผิว การขัดกระดาษทราย และการขัดเงาทั้งก่อนและหลังการเคลือบสี",
-            "action": "ติดตามข้อกำหนดด้านการตกแต่งผิวรถยนต์เพื่อคาดการณ์ความต้องการวัสดุขัดความละเอียดสูงที่ใช้ในการเตรียมพื้นผิวรถยนต์"
+            "title": "ราคาโลหะพุ่งสูงขึ้นเนื่องจากแรงกดดันด้านอุปทานทวีความรุนแรง",
+            "summary": "ราคาโลหะทั่วโลกปรับตัวสูงขึ้นจากแรงกดดันด้านห่วงโซ่อุปทานและความต้องการของตลาดที่เพิ่มขึ้น",
+            "why": "ราคาโลหะที่สูงขึ้นทำให้ผู้ผลิตหันมาใส่ใจกับการรีไซเคิล การปรับสภาพพื้นผิว และการยืดอายุการใช้งานชิ้นส่วนด้วยวัสดุขัดคุณภาพสูง",
+            "action": "นำเสนอผลิตภัณฑ์กระดาษทรายและใบเจียรที่มีความคุ้มค่าและประสิทธิภาพสูง เพื่อช่วยลูกค้าลดของเสียและต้นทุนการทำงานซ้ำ"
           }
         },
         {
           "id": "20261129-w3",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-02",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10TVNUVVlScmhhc1JDQ2FXMUJVUnk4Y1l0NEdHQW93bkZpVUhoSC1Ia01lYk5YRjMzanJCTklyak14NkdXSU1BeWZ6ZE5odnRtZ0NXTmUyLWV4VXRzRHd1cEJHSHplc25GV25TVkNXeXV3YW5EWXNiU3BRUQ?oc=5",
-          "title": "Coating Additives Market Size, Share & Growth Report, 2034",
-          "summary": "The coating additives market is growing due to increasing demand for high-performance, durable coatings across industrial sectors.",
-          "why": "Advanced surface coatings often require superior substrate preparation and sanding processes to ensure optimal adhesion and finish longevity.",
-          "action": "Keep an eye on how high-performance coating trends influence the roughness (Ra) specifications required in metal and wood prep.",
+          "tag": "steel",
+          "rating": "green",
+          "source": "White & Case LLP",
+          "date": "2026-04-07",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnRsZWd5QXNYSGNPeUpkRG9sTExzZzFGNlBSU3h5OGxQYVpFOUc1ODdRQklrMFlXOTVMczJseEN2M092NExBUmItUEVRQnFSc3l2QzN2U2tZZFFVWE10UXZQdnNyTE80dFRkbXVIRFRsMDRTUllXbFFMOWdkc1JXc1dlVnhveUxGek9XX2lxVks0NVp3ckRZUzIyLW5jWmE2YkFxU1BqdEtoVjFj?oc=5",
+          "title": "United States modifies steel, aluminum, and copper Section 232 tariffs",
+          "summary": "The United States has implemented updates and modifications to Section 232 tariffs impacting steel, aluminum, and copper imports.",
+          "why": "Tariff shifts alter global metal trade flows, shifting regional manufacturing competitiveness and local metal processing volumes.",
+          "action": "Keep an eye on how regional metal sourcing shifts affect local export-oriented metal parts manufacturers.",
           "th": {
-            "title": "รายงานขนาด ส่วนแบ่ง และการเติบโตของตลาดสารเติมแต่งสารเคลือบ ถึงปี 2034",
-            "summary": "ตลาดสารเติมแต่งสารเคลือบกำลังเติบโตเนื่องจากความต้องการสารเคลือบที่มีประสิทธิภาพสูงและทนทานในภาคอุตสาหกรรมที่เพิ่มขึ้น",
-            "why": "สารเคลือบพื้นผิวขั้นสูงมักต้องอาศัยกระบวนการเตรียมพื้นผิวและการขัดที่ยอดเยี่ยมเพื่อให้การยึดเกาะและการเคลือบมีความคงทนสูงสุด",
-            "action": "จับตาดูว่าแนวโน้มสารเคลือบประสิทธิภาพสูงส่งผลต่อข้อกำหนดความหยาบของพื้นผิว (Ra) ในงานเตรียมผิวโลหะและไม้"
+            "title": "สหรัฐฯ ปรับเปลี่ยนมาตรการภาษีศุลกากรมาตรา 232 สำหรับเหล็ก อะลูมิเนียม และทองแดง",
+            "summary": "สหรัฐอเมริกาได้ดำเนินการปรับปรุงและแก้ไขภาษีนำเข้าเหล็ก อะลูมิเนียม และทองแดงภายใต้มาตรา 232",
+            "why": "การเปลี่ยนแปลงด้านภาษีส่งผลต่อทิศทางการค้าโลหะทั่วโลก ซึ่งกระทบต่อขีดความสามารถในการแข่งขันและปริมาณการผลิตของโรงงานโลหะในภูมิภาคต่างๆ",
+            "action": "ติดตามการเปลี่ยนแปลงของแหล่งวัตถุดิบโลหะที่มีผลต่อผู้ผลิตชิ้นส่วนโลหะในท้องถิ่นที่ส่งออก"
           }
         }
       ]
