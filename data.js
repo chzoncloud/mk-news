@@ -3,64 +3,64 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2026-11-29",
-      "summary": "Today has limited new developments after heavy coverage earlier this week; key secondary updates highlight steady BOI automotive investments, THAI's fleet expansion driving MRO, and regulatory crackdowns protecting compliant steel mills.",
-      "directCount": 0,
+      "summary": "News volume is relatively light today with many repeating themes from recent days. The standout development is the government's aggressive plan to restructure automotive import tariffs to protect 750,000 domestic manufacturing jobs, which safeguards our core abrasive consumption base.",
+      "directCount": 1,
       "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มากนักหลังจากมีประเด็นหลักออกไปตลอดสัปดาห์ โดยประเด็นรองที่น่าสนใจได้แก่ ยอดส่งเสริมการลงทุนยานยนต์ของบีโอไอ แผนขยายฝูงบินใหญ่ของการบินไทยที่จะหนุนงาน MRO และการกวาดล้างโรงงานเหล็กด้อยมาตรฐานเพื่อช่วยโรงงานเหล็กคุณภาพ"
+        "summary": "วันนี้มีข่าวใหม่ไม่มากนักและส่วนใหญ่ซ้ำกับประเด็นในรอบสัปดาห์ ไฮไลต์สำคัญที่สุดคือแผนรื้อโครงสร้างภาษีนำเข้ารถยนต์ของรัฐบาลเพื่อปกป้องฐานแรงงานการผลิต 7.5 แสนคน ซึ่งช่วยรักษาปริมาณการใช้วัสดุขัดในโรงงานผลิตชิ้นส่วนยานยนต์ในประเทศ"
       },
       "items": [
         {
           "id": "20261129-1",
           "tag": "auto",
-          "rating": "amber",
-          "source": "Thaigov",
-          "date": "2026-07-02",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zOHo0X01meExtendzNTNja1RMTUxKa2dWM0hFZ1JrRzJ4dmJPLWhSdHVwb19IU01fVTRVOWtaX2lkMVJUSlRPb3FCNVg5UQ?oc=5",
-          "title": "BOI Reports EV Investments Exceed 130 Billion Baht Across Multi-Tech Platforms",
-          "summary": "Thailand's Board of Investment announced cumulative EV investment pledges exceeding 130 billion baht, covering HEVs, PHEVs, BEVs, and critical automotive components.",
-          "why": "Sustained factory investments ensure healthy production volumes for Tier-1 parts suppliers, driving ongoing demand for metal grinding, deburring, and surface finishing abrasives.",
-          "action": "Map newly approved automotive component projects from BOI records to introduce automated sanding and polishing consumables.",
+          "rating": "green",
+          "source": "bangkokbiznews",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UMUhpR1Vtb1BzTXBEUmNQMnJpT01LQkJjamtDcy1JcFJwMGI3QkhkYUNiM2RfYy0tSTNFdkRpemRkLUtxZGVYcURkcHlNUE1qNmJKT2ZoemhuMUVQ?oc=5",
+          "title": "Government Overhauls Auto Structure with Import Tariffs to Safeguard 750,000 Manufacturing Jobs",
+          "summary": "The government is rolling out aggressive tariff measures to deter fully assembled vehicle imports and enforce local production. This strategy aims to defend Thailand's manufacturing ecosystem and protect over 750,000 automotive workers.",
+          "why": "Forcing automakers to manufacture and assemble locally rather than importing CBU units directly protects domestic stamping, deburring, and metal finishing operations where MK abrasives are heavily used.",
+          "action": "Target Tier-1 and Tier-2 Japanese stamping and chassis component suppliers with specialized grinding disc and flap wheel contracts.",
           "th": {
-            "title": "บีโอไอเผยยอดลงทุน EV ทะลุ 1.3 แสนล้าน หนุนฐานผลิตยานยนต์ทุกเซกเมนต์",
-            "summary": "บีโอไอเผยยอดขอรับการส่งเสริมการลงทุนกลุ่มยานยนต์ไฟฟ้ารวมทะลุ 1.3 แสนล้านบาท ครอบคลุมทั้งไฮบริด ปลั๊กอินไฮบริด และอีวี รวมถึงการผลิตชิ้นส่วนสำคัญ",
-            "why": "เม็ดเงินลงทุนที่ต่อเนื่องช่วยรักษาเสถียรภาพของซัพพลายเชนชิ้นส่วนยานยนต์ Tier-1 ส่งผลดีต่อความต้องการใช้วัสดุขัดลบครีบและเตรียมผิวโลหะ",
-            "action": "ตรวจสอบรายชื่อโรงงานผลิตชิ้นส่วนที่ได้รับการอนุมัติจากบีโอไอ เพื่อเสนอขายสินค้ากลุ่มจานขัดและสายพานขัดสำหรับไลน์ผลิตอัตโนมัติ"
+            "title": "ผ่าแผนรื้อโครงสร้างยานยนต์ยุค 'อนุทิน' งัดภาษีสกัดนำเข้า เดิมพันฐานผลิตแรงงาน 7.5 แสนคน",
+            "summary": "รัฐบาลเดินหน้ามาตรการภาษีเพื่อสกัดการนำเข้ารถยนต์สำเร็จรูปและบีบให้เกิดการประกอบในประเทศ หวังรักษาเสถียรภาพอุตสาหกรรมยานยนต์และปกป้องการจ้างงานกว่า 7.5 แสนคน",
+            "why": "การบีบให้ค่ายรถต้องผลิตและประกอบชิ้นส่วนในประเทศแทนการนำเข้าสำเร็จรูป ช่วยพยุงยอดการใช้งานวัสดุขัดในงานเจียร ลบคม และขัดผิวโลหะของโรงงานซัพพลายเออร์",
+            "action": "เร่งเข้าพบฝ่ายจัดซื้อของโรงงานปั๊มขึ้นรูปและผลิตชิ้นส่วนแชสซีส์ Tier-1 และ Tier-2 ของญี่ปุ่นเพื่อเสนอสัญญาจานขัดและล้อทรายลบคม"
           }
         },
         {
           "id": "20261129-2",
-          "tag": "aero",
+          "tag": "furniture",
           "rating": "amber",
-          "source": "Thansettakij",
-          "date": "2026-08-01",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbG91NDM0Z1ZuZmRPYUc4dlRzSXYwVXRnb1l5dGZyZUJLSDZqUXhOSnVzSXVQeTdRME04Y1c5TVB5SC0wOENDcm9VeDhaT3Fha0ZocE90aEgzNXpNOGVmYklR?oc=5",
-          "title": "Thai Airways Plans 100-Billion-Baht Expansion to Reach 150 Aircraft Fleet",
-          "summary": "Thai Airways is committing over 100 billion baht to expand its commercial fleet to 150 aircraft, laying the foundation for significant domestic maintenance and overhaul volume.",
-          "why": "A fleet expansion of this scale creates substantial recurring demand for certified aerospace abrasives used in aircraft skin repair, paint stripping, and engine part blending.",
-          "action": "Accelerate partnerships with aviation-certified abrasive manufacturers to qualify MK products ahead of upcoming airline MRO procurement cycles.",
+          "source": "kasikornbank.com",
+          "date": "2025-10-09",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0I3LUFaeENxbzdDQVF4UDdVMFlmRWp4Y3BBdFZ6OGFQeUdZZ3Y5dHA5Q2ZxRXJIaTUtLVNVY29QM3RuSk1RMmpaeXhucHEwLWRiMFlsbkJRNEtYY3RWSDZNNXRBUXdfb0hDV0IzR1pkRW5ERC1xSkQtN21WZTVveUNtdURRYmN3QjQxUDRHS2g1dDNkSGdRVVJGU2tBNGJ3WDREcGh1N2VrdnN6MExB?oc=5",
+          "title": "Thai Furniture Exports Forecast to Contract 4.5% Following US Front-Loading Wave",
+          "summary": "Kasikorn Research projects Thai furniture exports will decline by 4.5% after a 9.3% surge driven by temporary US tariff front-loading. Weakening overseas demand and cautious global spending are expected to cool factory throughput.",
+          "why": "Export contractions reduce factory sanding belt and disc consumption among large wood furniture exporters, though local and custom DIY woodworking remains stable.",
+          "action": "Pivot promotional efforts toward B2C woodcrafting abrasives via Shopee/TikTok while offering cost-saving sanding belts to commercial furniture makers.",
           "th": {
-            "title": "การบินไทยทุ่มแสนล้านขยายฝูงบินแตะ 150 ลำ หนุนดีมานด์ซ่อมบำรุงระยะยาว",
-            "summary": "การบินไทยเดินหน้าแผนลงทุนกว่าหนึ่งแสนล้านบาทเพื่อเพิ่มขนาดฝูงบินเป็น 150 ลำ ซึ่งจะช่วยสร้างปริมาณงานซ่อมบำรุงอากาศยานในประเทศอย่างมีนัยสำคัญ",
-            "why": "การขยายฝูงบินขนาดใหญ่จะผลักดันความต้องการวัสดุขัดเกรดการบินสำหรับงานขัดลอกสีผิวอากาศยานและงานขัดแต่งชิ้นส่วนเครื่องยนต์อย่างต่อเนื่อง",
-            "action": "เร่งสร้างพันธมิตรกับซัพพลายเออร์วัสดุขัดเกรดการบินที่ได้รับการรับรอง เพื่อเตรียมความพร้อมเข้าร่วมประมูลงานจัดซื้อของศูนย์ซ่อมบำรุง"
+            "title": "กสิกรฯ คาดส่งออกเฟอร์นิเจอร์ปีหน้าหดตัว 4.5% หลังผ่านช่วงเร่งนำเข้าของสหรัฐฯ",
+            "summary": "ศูนย์วิจัยกสิกรไทยประเมินส่งออกเฟอร์นิเจอร์ไทยจะหดตัว 4.5% หลังเติบโตสูง 9.3% ในปีก่อนหน้าจากการเร่งนำเข้าล่วงหน้าของสหรัฐฯ ท่ามกลางอุปสงค์โลกที่ชะลอตัว",
+            "why": "การชะลอตัวของการส่งออกกระทบยอดสั่งซื้อกระดาษทรายสายพานและจานขัดของโรงงานเฟอร์นิเจอร์ไม้ขนาดใหญ่ แม้งานไม้สั่งทำและ DIY ภายในประเทศยังประคองตัวได้",
+            "action": "กระจายความเสี่ยงด้วยการทำโปรโมชันกระดาษทรายงานไม้เจาะกลุ่ม DIY ทาง Shopee/TikTok ควบคู่กับการนำเสนอสายพานขัดรุ่นประหยัดต้นทุนให้โรงงานเฟอร์นิเจอร์"
           }
         },
         {
           "id": "20261129-3",
           "tag": "steel",
           "rating": "amber",
-          "source": "LINE TODAY",
-          "date": "2026-05-21",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OTGFnaDNYZzh2Vzd5b1VLNVJkRFhXSTR0S0JnVkVoNHlXRHdKaE93bTVTYXIxWWFwMGd2RjlUOTdfVlpNZC10SHpfbjRKd0toVDhDVHhn?oc=5",
-          "title": "Steel Associations Commend Industry Ministry Crackdown on Non-Compliant Mills",
-          "summary": "Ten domestic steel associations expressed support for the Ministry of Industry's enforcement actions targeting and shutting down substandard metal melting plants.",
-          "why": "Closing illegal and substandard smelters protects compliant domestic steelmakers and fabricators, preserving the core customer base that buys premium grinding and deburring products.",
-          "action": "Strengthen relationships and supply contracts with compliant domestic steel fabricators and foundries benefiting from this regulatory enforcement.",
+          "source": "ThaiPublica",
+          "date": "2025-05-11",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeGdXNGRGSzBwQnlaWkY3aGgxNWtJbXpEQjljbXU1elFkZFVwUFZfVFNsMUtHWUY5S3REWnpXOU9zdlNDTFpQU2FneEsyQ1RMRDdncDFYVFpSSFZQdUM0ekQ1ZnBTSlVPMkEtYjhfT1NXdmtXVG9zU2VaRlJIWGlGSThR?oc=5",
+          "title": "SCB EIC Warns of Steel Influx from China, South Korea, and Japan Driven by US Tariffs",
+          "summary": "Analysis from SCB EIC warns that US tariff pressures could divert excess steel supplies from China, South Korea, and Japan into Southeast Asia, heavily squeezing Thai steelmakers. Local producers risk severe margin pressures and output cuts.",
+          "why": "While cheap imported steel benefits general structural fabricators, distressed domestic steel mills often slash maintenance, grinding operations, and tooling budgets.",
+          "action": "Shift sales focus toward downstream steel fabricators and sheet-metal workshops that benefit from lower raw material input costs.",
           "th": {
-            "title": "10 สมาคมเหล็กหนุนกระทรวงอุตสาหกรรม ลุยปิดโรงงานเหล็กไม่ได้มาตรฐาน",
-            "summary": "10 สมาคมเหล็กในไทยแสดงความขอบคุณและสนับสนุนกระทรวงอุตสาหกรรมที่ดำเนินการสั่งปิดโรงงานผลิตเหล็กผิดกฎหมายและตกมาตรฐานอย่างเด็ดขาด",
-            "why": "การกวาดล้างโรงงานที่ไม่ได้มาตรฐานช่วยปกป้องกำลังผลิตของผู้ผลิตเหล็กมาตรฐาน ซึ่งเป็นกลุ่มลูกค้าหลักที่ให้ความสำคัญกับวัสดุเจียรและขัดคุณภาพสูงของ MK",
-            "action": "กระชับความสัมพันธ์และต่อสัญญาขายวัสดุขัดกับกลุ่มโรงหลอมและผู้แปรรูปเหล็กมาตรฐานที่ได้รับประโยชน์จากการจัดระเบียบตลาดครั้งนี้"
+            "title": "SCB EIC เตือนเหล็กทะลักเข้าไทยจากจีน-เกาหลีใต้-ญี่ปุ่น ผลพวงกำแพงภาษีสหรัฐฯ",
+            "summary": "ศูนย์วิจัย SCB EIC วิเคราะห์ว่าการปรับขึ้นภาษีของสหรัฐฯ อาจผลักดันให้เหล็กส่วนเกินจากจีน เกาหลีใต้ และญี่ปุ่น ไหลบ่าเข้ามายังตลาดอาเซียนและกดดันผู้ผลิตเหล็กในไทยอย่างหนัก",
+            "why": "แม้เหล็กนำเข้าราคาถูกจะช่วยลดต้นทุนให้โรงงานแปรรูปโครงสร้างโลหะ แต่โรงหลอมและโรงรีดเหล็กในประเทศอาจต้องลดกำลังการผลิตและตัดงบประมาณการใช้วัสดุขัดเจียรซ่อมบำรุง",
+            "action": "เบนเข็มทีมขายไปยังกลุ่มผู้แปรรูปโลหะแผ่นและโรงงานประกอบโครงสร้างเหล็กปลายน้ำที่ได้ประโยชน์จากต้นทุนวัตถุดิบเหล็กที่ลดลง"
           }
         }
       ],
