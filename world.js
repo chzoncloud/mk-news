@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-11-30",
-      "summary": "Today's briefing focuses on steady growth in high-speed power tool consumables, cut-off wheels, and green steel market mechanisms like carbon border adjustments impacting metal fabrication.",
+      "summary": "Today's briefing focuses on global surface finishing supply chain updates, metal surface supplier rankings, and diamond flap disc applications for hard materials, while excluding recently covered cutting wheels and power tool forecasts.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข่าววันนี้เน้นการเติบโตอย่างต่อเนื่องของกลุ่มวัสดุสิ้นเปลืองสำหรับเครื่องมือไฟฟ้าความเร็วสูง แผ่นตัด และกลไกตลาดเหล็กสีเขียว เช่น มาตรการปรับคาร์บอนก่อนข้ามพรมแดนที่ส่งผลต่ออุตสาหกรรมการแปรรูปโลหะ"
+        "summary": "สรุปรายงานวันนี้เน้นอัปเดตห่วงโซ่อุปทานการตกแต่งผิวโลหะทั่วโลก การจัดอันดับซัพพลายเออร์ และการใช้งานจานทรายซ้อนเพชรสำหรับวัสดุแข็ง โดยละเว้นเรื่องใบตัดและเครื่องมือไฟฟ้าที่นำเสนอไปแล้ว"
       },
       "items": [
         {
           "id": "20261130-w1",
           "tag": "abrasive",
           "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-11-29",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR2NZS0d3UXk5VVdVUWY2ZURSRnV3VDBtdkRkSkFicTJUbWo0djlSWHNfd3pjanY0RlFpTzQxbDVXemxpZXhsWkhMTzV1N1lQcVVkdW1uSTRoLV9oN0xuWDA0MWd5eU5YSnRjbUxGU0FNRFg4R0FHRndfQWR3bkFRYXYzal9ha2Z0Skc4aEd0WGV3YjBzMi1Yakdoalc1MnpLZmNHakRYMERyVUhOWHZONXFUTEI4SVJJN0V2azZwWlE4Y3pNWmt1Qll6Ulp5NXc?oc=5",
-          "title": "High Speed Power Tool Consumables Market Forecast to 2035, Driven by Metalworking and Construction Demand",
-          "summary": "The global market for high-speed power tool consumables is projected to grow steadily through 2035, fueled by robust demand in metalworking and construction sectors.",
-          "why": "Directly highlights long-term demand growth for grinding, sanding, and cutting consumables used with power tools.",
-          "action": "Ensure stable stock and supply chain planning for high-speed power tool consumable lines.",
+          "source": "The Detroit News",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV2NSZkoweU9KLXZTdElkem9ZNTN5dVlkajVoZ2FTSGNzd0pEalFya0Z3NlBuTUNxUmoxUFB5elI0ZU5iYUtXUDNjbHFLdU4wZHFzLXFmN0hCNlp3VzRkdlNhLVVZbWJUcWFhTjlUZHZ4X0R3SUZOOGxCcmdPS2lZd0lHRk9sRF94YjZNSlktSHhJQ0Vycm5EZ1lzZlRwZ2Z1dGdZc1ItTzRyT0tQSklhV1luRmdvbDdLUkRidGN0a1FVQkRIZ0R2cklmUQ?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "A comprehensive comparative ranking of ten major global suppliers specializing in metal surface finishing and treatment solutions.",
+          "why": "Helps us benchmark our competitive positioning against leading global surface treatment and abrasive solution providers.",
+          "action": "Review the ranked capabilities of these global players to identify potential technology gaps in our portfolio.",
           "th": {
-            "title": "ตลาดวัสดุสิ้นเปลืองสำหรับเครื่องมือไฟฟ้าความเร็วสูงคาดว่าจะเติบโตถึงปี 2035 ขับเคลื่อนโดยความต้องการด้านงานโลหะและการก่อสร้าง",
-            "summary": "ตลาดโลกสำหรับวัสดุสิ้นเปลืองเครื่องมือไฟฟ้าความเร็วสูงมีแนวโน้มเติบโตอย่างต่อเนื่องจนถึงปี 2035 หนุนโดยความต้องการที่แข็งแกร่งในภาคอุตสาหกรรมโลหะและการก่อสร้าง",
-            "why": "แสดงให้เห็นถึงการเติบโตของความต้องการระยะยาวสำหรับวัสดุสิ้นเปลืองประเภทเจียร ขัด และตัดที่ใช้กับเครื่องมือไฟฟ้า",
-            "action": "วางแผนสต็อกสินค้าและห่วงโซ่อุปทานสำหรับกลุ่มวัสดุสิ้นเปลืองเครื่องมือไฟฟ้าความเร็วสูงให้มั่นคง"
+            "title": "ซัพพลายเออร์งานตกแต่งผิวโลหะ: การเปรียบเทียบจัดอันดับ 10 ผู้เล่นระดับโลก",
+            "summary": "การจัดอันดับเปรียบเทียบเชิงลึกของผู้ให้บริการหลัก 10 รายทั่วโลกที่เชี่ยวชาญด้านโซลูชันการตกแต่งและปรับสภาพผิวโลหะ",
+            "why": "ช่วยให้เราเปรียบเทียบความสามารถในการแข่งขันกับผู้ให้บริการโซลูชันการขัดและปรับสภาพผิวชั้นนำระดับโลก",
+            "action": "ตรวจสอบความสามารถที่ได้รับการจัดอันดับของผู้เล่นระดับโลกเหล่านี้ เพื่อระบุช่องว่างด้านเทคโนโลยีในพอร์ตของเรา"
           }
         },
         {
           "id": "20261130-w2",
           "tag": "abrasive",
           "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-11-29",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeWl6b2Y2YnZ3X2ExaUd4Z0pmYlZtcmVJTmM1dW1NbDJHNVhFbF9DTGpXTG5TZUVIUmdyR0hncDJuTm8ySDVoT3VCRVFyYjlqdDRrbWRZTmhSYUJCbjhVMk9aT3ZEWUl3NEdjX0RVWVFxVFVsWUh2eHI5cmJaSVFZbjIwbGM4eDFMNy1mSnllWXpQX1FVeXJUaWNON0FTb0lwZnNqcG85cFVnQXlWRUc1T19rTlYwaGNmNmR0NHhOSTFYMVBoMkg5OTdudGNMWWFzd2w4U0tDcw?oc=5",
-          "title": "Cut-Off Wheels Market Forecast to 2035: Replacement Demand in Metal Fabrication and Electronics Drives 5.5% CAGR",
-          "summary": "Cut-off wheels are expanding at a 5.5% CAGR to 2035, driven heavily by replacement needs in metal fabrication and electronics manufacturing.",
-          "why": "Cut-off wheels are a high-turnover consumable item essential for industrial metal fabrication and maintenance.",
-          "action": "Consider strengthening promotion and distributor support for heavy-duty cut-off wheels.",
+          "source": "The Detroit News",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "An industry ranking highlighting the top 10 suppliers of diamond flap discs tailored for demanding hard materials like stone, glass, and ceramics.",
+          "why": "Diamond abrasives represent high-value segments for hard substrate grinding, expanding beyond traditional metal applications.",
+          "action": "Evaluate our readiness to source or supply specialized diamond abrasives for non-metal hard materials.",
           "th": {
-            "title": "คาดการณ์ตลาดแผ่นตัด (Cut-Off Wheels) ถึงปี 2035: ความต้องการเปลี่ยนทดแทนในงานโลหะและอิเล็กทรอนิกส์ขับเคลื่อน CAGR 5.5%",
-            "summary": "ตลาดแผ่นตัดกำลังขยายตัวด้วยอัตรา CAGR 5.5% จนถึงปี 2035 โดยได้รับแรงหนุนหลักจากความต้องการเปลี่ยนทดแทนในการผลิตโลหะและอุตสาหกรรมอิเล็กทรอนิกส์",
-            "why": "แผ่นตัดเป็นสินค้าสิ้นเปลืองที่มีอัตราการหมุนเวียนสูงและจำเป็นมากสำหรับงานอุตสาหกรรมโลหะและการบำรุงรักษา",
-            "action": "พิจารณาเพิ่มการส่งเสริมการขายและการสนับสนุนตัวแทนจำหน่ายสำหรับผลิตภัณฑ์แผ่นตัดงานหนัก"
+            "title": "จัดอันดับ 10 ซัพพลายเออร์จานทรายซ้อนเพชรยอดเยี่ยมสำหรับหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับในอุตสาหกรรมที่เน้นผู้ให้บริการ 10 อันดับแรกของจานทรายซ้อนเพชรสำหรับวัสดุแข็งที่มีความต้องการสูง เช่น หิน กระจก และเซรามิก",
+            "why": "วัสดุขัดเพชรเป็นกลุ่มผลิตภัณฑ์มูลค่าสูงสำหรับการขัดวัสดุฐานแข็ง ซึ่งขยายขอบเขตออกไปนอกเหนือจากงานโลหะแบบดั้งเดิม",
+            "action": "ประเมินความพร้อมในการจัดหาหรือทำตลาดผลิตภัณฑ์วัสดุขัดเพชรเฉพาะทางสำหรับวัสดุแข็งที่ไม่ใช่โลหะ"
           }
         },
         {
           "id": "20261130-w3",
-          "tag": "steel",
+          "tag": "coating",
           "rating": "amber",
-          "source": "Nature",
-          "date": "2025-10-13",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4YldqdkFIbTZfOWpXd25tY0JNUlJvRzA5dmpKUS1lY0lBa1M1MU5rakdKNXJhMGtGWXJGZkpLc0lSbUNMXzlFRE5yc1pKYmpaX1hXa2NWSDJHTDZZNms4?oc=5",
-          "title": "Emerging green steel markets surrounding the EU emissions trading system and carbon border adjustment mechanism",
-          "summary": "The growth of green steel markets driven by EU emissions trading and carbon border adjustment mechanisms is reshaping global metal supply chains.",
-          "why": "Green steel production changes surface requirements and finishing specifications for metal components.",
-          "action": "Monitor how low-carbon steel processing impacts surface preparation standards and customer demands.",
+          "source": "European Coatings",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
+          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
+          "summary": "Industry insights focusing on how digital transformation, sustainability goals, and advanced innovations are driving the next generation of industrial coatings.",
+          "why": "Changes in coating formulations and application standards directly influence surface preparation and pre-treatment abrasive requirements.",
+          "action": "Monitor how new sustainable and smart coatings affect surface preparation roughness and sanding specs.",
           "th": {
-            "title": "ตลาดเหล็กสีเขียวเกิดใหม่รอบระบบซื้อขาย The EU Emissions Trading System และมาตรการปรับคาร์บอนก่อนข้ามพรมแดน",
-            "summary": "การเติบโตของตลาดเหล็กสีเขียวที่ขับเคลื่อนโดยระบบซื้อขายคาร์บอนของ EU และมาตรการปรับคาร์บอนก่อนข้ามพรมแดนกำลังปรับเปลี่ยนห่วงโซ่อุปทานโลหะทั่วโลก",
-            "why": "การผลิตเหล็กสีเขียวส่งผลต่อข้อกำหนดด้านพื้นผิวและมาตรฐานการตกแต่งผิวของชิ้นส่วนโลหะ",
-            "action": "ติดตามว่ากระบวนการผลิตเหล็กคาร์บอนต่ำส่งผลอย่างไรต่อมาตรฐานการเตรียมพื้นผิวและความต้องการของลูกค้า"
+            "title": "กำหนดอนาคตยุคต่อไปของงานเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
+            "summary": "มุมมองในอุตสาหกรรมที่เน้นว่าการเปลี่ยนแปลงทางดิจิทัล เป้าหมายความยั่งยืน และนวัตกรรมขั้นสูงกำลังขับเคลื่อนสีเคลือบอุตสาหกรรมรุ่นใหม่",
+            "why": "การเปลี่ยนแปลงในสูตรสารเคลือบและมาตรฐานการใช้งานส่งผลโดยตรงต่อความต้องการวัสดุขัดในการเตรียมพื้นผิวและการเตรียมความพร้อมก่อนพ่น",
+            "action": "ติดตามว่าสารเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมและสารเคลือบอัจฉริยะรุ่นใหม่ส่งผลต่อความหยาบของการเตรียมพื้นผิวและสเปกการขัดอย่างไร"
           }
         }
       ]
