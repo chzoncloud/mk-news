@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "days": [
+    {
+      "date": "2026-11-30",
+      "summary": "Today's briefing focuses on steady growth in high-speed power tool consumables, cut-off wheels, and green steel market mechanisms like carbon border adjustments impacting metal fabrication.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปข่าววันนี้เน้นการเติบโตอย่างต่อเนื่องของกลุ่มวัสดุสิ้นเปลืองสำหรับเครื่องมือไฟฟ้าความเร็วสูง แผ่นตัด และกลไกตลาดเหล็กสีเขียว เช่น มาตรการปรับคาร์บอนก่อนข้ามพรมแดนที่ส่งผลต่ออุตสาหกรรมการแปรรูปโลหะ"
+      },
+      "items": [
+        {
+          "id": "20261130-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "IndexBox",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR2NZS0d3UXk5VVdVUWY2ZURSRnV3VDBtdkRkSkFicTJUbWo0djlSWHNfd3pjanY0RlFpTzQxbDVXemxpZXhsWkhMTzV1N1lQcVVkdW1uSTRoLV9oN0xuWDA0MWd5eU5YSnRjbUxGU0FNRFg4R0FHRndfQWR3bkFRYXYzal9ha2Z0Skc4aEd0WGV3YjBzMi1Yakdoalc1MnpLZmNHakRYMERyVUhOWHZONXFUTEI4SVJJN0V2azZwWlE4Y3pNWmt1Qll6Ulp5NXc?oc=5",
+          "title": "High Speed Power Tool Consumables Market Forecast to 2035, Driven by Metalworking and Construction Demand",
+          "summary": "The global market for high-speed power tool consumables is projected to grow steadily through 2035, fueled by robust demand in metalworking and construction sectors.",
+          "why": "Directly highlights long-term demand growth for grinding, sanding, and cutting consumables used with power tools.",
+          "action": "Ensure stable stock and supply chain planning for high-speed power tool consumable lines.",
+          "th": {
+            "title": "ตลาดวัสดุสิ้นเปลืองสำหรับเครื่องมือไฟฟ้าความเร็วสูงคาดว่าจะเติบโตถึงปี 2035 ขับเคลื่อนโดยความต้องการด้านงานโลหะและการก่อสร้าง",
+            "summary": "ตลาดโลกสำหรับวัสดุสิ้นเปลืองเครื่องมือไฟฟ้าความเร็วสูงมีแนวโน้มเติบโตอย่างต่อเนื่องจนถึงปี 2035 หนุนโดยความต้องการที่แข็งแกร่งในภาคอุตสาหกรรมโลหะและการก่อสร้าง",
+            "why": "แสดงให้เห็นถึงการเติบโตของความต้องการระยะยาวสำหรับวัสดุสิ้นเปลืองประเภทเจียร ขัด และตัดที่ใช้กับเครื่องมือไฟฟ้า",
+            "action": "วางแผนสต็อกสินค้าและห่วงโซ่อุปทานสำหรับกลุ่มวัสดุสิ้นเปลืองเครื่องมือไฟฟ้าความเร็วสูงให้มั่นคง"
+          }
+        },
+        {
+          "id": "20261130-w2",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "IndexBox",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeWl6b2Y2YnZ3X2ExaUd4Z0pmYlZtcmVJTmM1dW1NbDJHNVhFbF9DTGpXTG5TZUVIUmdyR0hncDJuTm8ySDVoT3VCRVFyYjlqdDRrbWRZTmhSYUJCbjhVMk9aT3ZEWUl3NEdjX0RVWVFxVFVsWUh2eHI5cmJaSVFZbjIwbGM4eDFMNy1mSnllWXpQX1FVeXJUaWNON0FTb0lwZnNqcG85cFVnQXlWRUc1T19rTlYwaGNmNmR0NHhOSTFYMVBoMkg5OTdudGNMWWFzd2w4U0tDcw?oc=5",
+          "title": "Cut-Off Wheels Market Forecast to 2035: Replacement Demand in Metal Fabrication and Electronics Drives 5.5% CAGR",
+          "summary": "Cut-off wheels are expanding at a 5.5% CAGR to 2035, driven heavily by replacement needs in metal fabrication and electronics manufacturing.",
+          "why": "Cut-off wheels are a high-turnover consumable item essential for industrial metal fabrication and maintenance.",
+          "action": "Consider strengthening promotion and distributor support for heavy-duty cut-off wheels.",
+          "th": {
+            "title": "คาดการณ์ตลาดแผ่นตัด (Cut-Off Wheels) ถึงปี 2035: ความต้องการเปลี่ยนทดแทนในงานโลหะและอิเล็กทรอนิกส์ขับเคลื่อน CAGR 5.5%",
+            "summary": "ตลาดแผ่นตัดกำลังขยายตัวด้วยอัตรา CAGR 5.5% จนถึงปี 2035 โดยได้รับแรงหนุนหลักจากความต้องการเปลี่ยนทดแทนในการผลิตโลหะและอุตสาหกรรมอิเล็กทรอนิกส์",
+            "why": "แผ่นตัดเป็นสินค้าสิ้นเปลืองที่มีอัตราการหมุนเวียนสูงและจำเป็นมากสำหรับงานอุตสาหกรรมโลหะและการบำรุงรักษา",
+            "action": "พิจารณาเพิ่มการส่งเสริมการขายและการสนับสนุนตัวแทนจำหน่ายสำหรับผลิตภัณฑ์แผ่นตัดงานหนัก"
+          }
+        },
+        {
+          "id": "20261130-w3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Nature",
+          "date": "2025-10-13",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4YldqdkFIbTZfOWpXd25tY0JNUlJvRzA5dmpKUS1lY0lBa1M1MU5rakdKNXJhMGtGWXJGZkpLc0lSbUNMXzlFRE5yc1pKYmpaX1hXa2NWSDJHTDZZNms4?oc=5",
+          "title": "Emerging green steel markets surrounding the EU emissions trading system and carbon border adjustment mechanism",
+          "summary": "The growth of green steel markets driven by EU emissions trading and carbon border adjustment mechanisms is reshaping global metal supply chains.",
+          "why": "Green steel production changes surface requirements and finishing specifications for metal components.",
+          "action": "Monitor how low-carbon steel processing impacts surface preparation standards and customer demands.",
+          "th": {
+            "title": "ตลาดเหล็กสีเขียวเกิดใหม่รอบระบบซื้อขาย The EU Emissions Trading System และมาตรการปรับคาร์บอนก่อนข้ามพรมแดน",
+            "summary": "การเติบโตของตลาดเหล็กสีเขียวที่ขับเคลื่อนโดยระบบซื้อขายคาร์บอนของ EU และมาตรการปรับคาร์บอนก่อนข้ามพรมแดนกำลังปรับเปลี่ยนห่วงโซ่อุปทานโลหะทั่วโลก",
+            "why": "การผลิตเหล็กสีเขียวส่งผลต่อข้อกำหนดด้านพื้นผิวและมาตรฐานการตกแต่งผิวของชิ้นส่วนโลหะ",
+            "action": "ติดตามว่ากระบวนการผลิตเหล็กคาร์บอนต่ำส่งผลอย่างไรต่อมาตรฐานการเตรียมพื้นผิวและความต้องการของลูกค้า"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "summary": "Today's briefing focuses on global surface preparation, automotive pre-treatment trends, and shifting steel dynamics, highlighting how advanced coatings and changing metal production impact abrasives demand.",
@@ -830,70 +894,6 @@ window.WORLD_ARCHIVE = {
             "summary": "รายงานระบุถึงแนวโน้มการบริโภคเหล็กภายในประเทศที่ลดลงโดยภาคอุตสาหกรรมในสหรัฐอเมริกา",
             "why": "การเปลี่ยนแปลงของการใช้เหล็กบ่งบอกถึงความเปลี่ยนแปลงในกิจกรรมการผลิตหนัก ซึ่งส่งผลต่อความต้องการงานแปรรูปโลหะและลบครีบ",
             "action": "ติดตามแนวโน้มการแปรรูปโลหะปลายน้ำเพื่อมองหาความเปลี่ยนแปลงในความต้องการสินค้ากลุ่มเจียรและขัด"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "summary": "Today's briefing focuses on digital and sustainable coatings innovations alongside global steel sector shifts and regional market reports, highlighting evolving surface finishing standards.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปข่าวประจำวันนี้เน้นเรื่องนวัตกรรมการเคลือบผิวที่เป็นมิตรต่อสิ่งแวดล้อมและดิจิทัล พร้อมกับความเคลื่อนไหวในอุตสาหกรรมเหล็กและรายงานตลาดภูมิภาค ซึ่งสะท้อนถึงมาตรฐานการเตรียมพื้นผิวที่กำลังเปลี่ยนแปลง"
-      },
-      "items": [
-        {
-          "id": "20261116-w1",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "The coatings industry is accelerating its shift toward digital tools and sustainable formulations to meet tighter environmental regulations and performance demands.",
-          "why": "New coating formulations and application methods directly influence how surfaces are prepped, sanded, and finished.",
-          "action": "Monitor how eco-friendly and smart coatings affect surface preparation requirements for our customers.",
-          "th": {
-            "title": "กำหนดอนาคตใหม่แห่งการเคลือบผิว: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
-            "summary": "อุตสาหกรรมสีเคลือบกำลังเร่งเปลี่ยนผ่านไปสู่เครื่องมือดิจิทัลและสูตรที่เป็นมิตรต่อสิ่งแวดล้อม เพื่อตอบสนองกฎระเบียบด้านสิ่งแวดล้อมและข้อกำหนดด้านประสิทธิภาพที่เข้มงวดขึ้น",
-            "why": "สูตรสารเคลือบและวิธีพ่นแบบใหม่ส่งผลโดยตรงต่อวิธีการเตรียมพื้นผิว การขัดกระดาษทราย และการเก็บงาน",
-            "action": "ติดตามว่าสารเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมและสารเคลือบอัจฉริยะส่งผลต่อข้อกำหนดการเตรียมพื้นผิวของลูกค้าอย่างไร"
-          }
-        },
-        {
-          "id": "20261116-w2",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "S&P Global",
-          "date": "2026-01-12",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2dWZXlTOFZfOHJFLXpFNlJrbExESXByZC1xMjZWUmdKWHI2MXdYemRLcVpjc0psLVRDZkVWb3ZkczVSeVBqZTNGYmkyTjZ2V3kzdk85WlNra3ZzVTFTT0JRbmVZNzByVWF2RHpXUHVsNEoycFJfVzRCYXVWYkN4cm1VN3IzcmN2d3RaaHVER1d6dE1BVkx3Q19uSWhFUVdpekZHWWNWV3IzVDNuQVl5RjZHcWhRa1ltLVZvUWk2bHg5S3Z1bkZONVNaR3F4Zw?oc=5",
-          "title": "Global steel industry battles surplus supply, protectionism",
-          "summary": "Steel producers worldwide face persistent overcapacity and rising trade barriers, forcing mills to optimize production costs and operational efficiency.",
-          "why": "Metal fabrication and steel mills are core end-users for heavy-duty grinding belts and deburring products.",
-          "action": "Expect metal fabricators to focus on cost reduction and durable, long-lasting abrasive tools to improve margins.",
-          "th": {
-            "title": "อุตสาหกรรมเหล็กโลกเผชิญศึกภาวะล้นตลาดและลัทธิกีดกันทางการค้า",
-            "summary": "ผู้ผลิตเหล็กทั่วโลกเผชิญกับภาวะกำลังการผลิตส่วนเกินและอุปสรรคทางการค้าที่เพิ่มขึ้น ซึ่งบีบให้โรงงานต้องลดต้นทุนการผลิตและเพิ่มประสิทธิภาพการดำเนินงาน",
-            "why": "อุตสาหกรรมแปรรูปโลหะและโรงงานเหล็กคือลูกค้าหลักของสายพานขัดและผลิตภัณฑ์ลบคมสำหรับงานหนัก",
-            "action": "คาดการณ์ว่ากลุ่มแปรรูปโลหะจะมุ่งเน้นการลดต้นทุนและใช้ผลิตภัณฑ์ขัดที่มีความทนทานสูงเพื่อรักษาอัตรากำไร"
-          }
-        },
-        {
-          "id": "20261116-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Visual Capitalist",
-          "date": "2026-05-22",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPanhIT3JZSXFKdTgwREVjTGVnMnpRNUlTcnJfRUV6c3lJcjBPZWxOcFJ6QnNVYi1iYkxPWms2WWp1ZEZKM2hyLVA2TjVPbXBYeEhEN3d5SXhFemxBNDd0ak1Dd09Ba0hpTW1wV1lyQkxUQnZ1UzFkU09TZldUQWxqQ2dUc2pzUmNXRFE?oc=5",
-          "title": "Ranked: The Countries That Produce the Most Steel",
-          "summary": "An analysis of global steel production highlights shifts in manufacturing hubs and output volumes across major industrial economies.",
-          "why": "Geographic shifts in steel production alter regional demand maps for industrial abrasives and grinding supplies.",
-          "action": "Keep an eye on shifting steel manufacturing hubs to identify emerging regional industrial demand.",
-          "th": {
-            "title": "จัดอันดับ: ประเทศที่ผลิตเหล็กมากที่สุด",
-            "summary": "การวิเคราะห์การผลิตเหล็กทั่วโลกเน้นย้ำถึงการเปลี่ยนแปลงของศูนย์กลางการผลิตและปริมาณผลผลิตในกลุ่มเศรษฐกิจอุตสาหกรรมหลัก",
-            "why": "การเปลี่ยนแปลงทางภูมิศาสตร์ของการผลิตเหล็กส่งผลให้แผนที่ความต้องการวัสดุขัดและอุปกรณ์เจียรในภูมิภาคเปลี่ยนตาม",
-            "action": "จับตาดูการย้ายฐานการผลิตเหล็กเพื่อมองหาความต้องการใหม่ๆ ในระดับภูมิภาค"
           }
         }
       ]
