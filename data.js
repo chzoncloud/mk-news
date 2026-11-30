@@ -2,6 +2,71 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-11-30",
+      "summary": "News volume is light today as many headlines repeat previously reported trade and investment policies; however, confirmed plant expansions from automakers Changan and BYD alongside Thai Airways' long-term fleet growth provide solid tailwinds for industrial surface finishing demand.",
+      "directCount": 2,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มากนักเนื่องจากข่าวส่วนใหญ่เป็นการตอกย้ำนโยบายการค้าและการลงทุนเดิม อย่างไรก็ตาม การยืนยันขยายกำลังการผลิตของโรงงาน Changan และ BYD ประกอบกับแผนขยายฝูงบินระยะยาวของการบินไทย ยังคงเป็นปัจจัยหนุนเชิงบวกต่อความต้องการวัสดุขัดและเตรียมผิวโลหะ"
+      },
+      "items": [
+        {
+          "id": "20261130-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Brand Buffet",
+          "date": "2026-11-21",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmdQRE9SS0hGV05VeS1sNE9sMkhrQV9PV180cVlwT3ZTcUxnUkY1QW56UFhEMDFtSjY5bzd2ZGxtUUloTjY0TXRVMG1HWGZTQ1pXM1AxNnltOHM5SDhTaGhfZVVieERqVTFIMWtwRjQ0MzN2TVFoZmQ3a3BDcGtBclFjaWs3OGdxVkRELWhNSnVqWTE3VFA4NmdKVEI0d1U?oc=5",
+          "title": "Changan Pins Thailand as Global EV Export Hub, Ramping Up Production to 200,000 Units Annually",
+          "summary": "Changan reaffirmed its commitment to Thailand by preparing to expand EV manufacturing capacity to 200,000 units per year for both domestic sales and global exports.",
+          "why": "Scaling vehicle assembly to 200,000 units directly drives large-volume consumption of grinding belts, sanding discs, and paint-prep abrasives across stamping and body shops.",
+          "action": "Target Tier-1 sheet metal stamping and chassis fabrication suppliers feeding Changan's Rayong manufacturing hub with MK heavy-duty grinding discs.",
+          "th": {
+            "title": "CHANGAN ปักหมุดไทยฐานผลิต EV ส่งออกโลก เตรียมเพิ่มกำลังผลิตสู่ 2 แสนคันต่อปี",
+            "summary": "CHANGAN ยืนยันการลงทุนในไทย เตรียมเพิ่มกำลังการผลิตรถยนต์ EV เป็น 200,000 คันต่อปี เพื่อรองรับตลาดในประเทศและการส่งออกไปทั่วโลก",
+            "why": "การขยายกำลังผลิตสู่ระดับ 2 แสนคันช่วยเพิ่มการใช้วัสดุขัดรอยเชื่อม สายพานขัดเจียร และจานขัดเตรียมผิวก่อนพ่นสีในสายการผลิตและโรงงานปั๊มโลหะโดยตรง",
+            "action": "รุกเจาะกลุ่มซัพพลายเออร์ Tier-1 งานขึ้นรูปตัวถังและโครงสร้างโลหะที่ป้อนโรงงาน CHANGAN ในระยอง เพื่อเสนอจานทรายและผ้าทรายขัดงานหนัก"
+          }
+        },
+        {
+          "id": "20261130-2",
+          "tag": "auto",
+          "rating": "green",
+          "source": "ภูมิใจ ไทย",
+          "date": "2026-11-20",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hdjlkQ21VVWpjYWFkLUhzZUw1YklWRWhNX05wZ2J5WkRIRWk4VDNmV01Fb2RnVXZlb2lLdEJRb2Z1SXU0ZGZIZTlRTQ?oc=5",
+          "title": "BYD Prepares Expansion of Thai EV Plant, Prioritizing Local Supply Chains and Worldwide Exports",
+          "summary": "Following high-level talks, BYD confirmed plans to expand its Thai EV manufacturing facilities while aggressively increasing local auto-parts utilization for export units.",
+          "why": "A strong push toward domestic part sourcing forces local machine shops and metal stamping plants to expand deburring, weld blending, and surface finishing operations.",
+          "action": "Promote MK precision deburring abrasives and polishing wheels directly to local parts manufacturers securing component contracts with BYD.",
+          "th": {
+            "title": "นายกฯ เผย BYD เตรียมขยายฐานผลิต EV ในไทย ดันชิ้นส่วนในประเทศและส่งออกทั่วโลก",
+            "summary": "หลังการหารือระดับผู้นำ BYD เตรียมเดินหน้าขยายโรงงาน EV ในไทย พร้อมผลักดันการใช้ชิ้นส่วนที่ผลิตในประเทศมากขึ้นเพื่อประกอบส่งออกสู่ตลาดโลก",
+            "why": "การเร่งใช้วัตถุดิบและชิ้นส่วนในประเทศ (Local Content) ทำให้โรงปั๊มโลหะและโรงกลึงต้องเพิ่มขั้นตอนการลบครีบคม เจียรแนวเชื่อม และขัดผิวชิ้นส่วนจำนวนมาก",
+            "action": "นำเสนอจานขัดลบครีบ (Deburring) และล้อขัดเงาโลหะของ MK ให้แก่โรงงานผลิตชิ้นส่วนยานยนต์ในไทยที่เข้าสู่ห่วงโซ่อุปทานของ BYD"
+          }
+        },
+        {
+          "id": "20261130-3",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "Thansettakij",
+          "date": "2026-08-01",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbG91NDM0Z1ZuZmRPYUc4dlRzSXYwVXRnb1l5dGZyZUJLSDZqUXhOSnVzSXVQeTdRME04Y1c5TVB5SC0wOENDcm9VeDhaT3Fha0ZocE90aEgzNXpNOGVmYklR?oc=5",
+          "title": "Thai Airways Commits to 150-Aircraft Fleet, Strengthening Long-Term Aircraft Maintenance Workload",
+          "summary": "Thai Airways is driving an aggressive fleet expansion toward 150 aircraft to reclaim global market presence, reinforcing future domestic base maintenance demands.",
+          "why": "A drastically larger domestic fleet increases recurring maintenance and overhaul cycles, creating continuous demand for aviation-grade surface conditioning abrasives.",
+          "action": "Begin evaluating and curating aviation-compliant non-woven and surface finishing abrasives to prepare for future vendor registrations with MRO hangars.",
+          "th": {
+            "title": "การบินไทย เดินหน้าขยายฝูงบินแตะ 150 ลำ หนุนปริมาณงานซ่อมบำรุงระยะยาว",
+            "summary": "การบินไทยเดินหน้าขยายฝูงบินขนาดใหญ่สู่ 150 ลำเพื่อฟื้นฟูส่วนแบ่งตลาดระดับโลก ซึ่งจะช่วยสร้างปริมาณงานซ่อมบำรุงอากาศยานภายในประเทศอย่างต่อเนื่องในระยะยาว",
+            "why": "จำนวนฝูงบินที่เพิ่มขึ้นจะช่วยขยายรอบการซ่อมบำรุงใหญ่ (Heavy Maintenance) ซึ่งต้องใช้วัสดุขัดและแผ่นใยขัดมาตรฐานการบินสำหรับเตรียมผิวโลหะและคอมโพสิต",
+            "action": "ศึกษาข้อกำหนดด้านมาตรฐานวัสดุขัดเกรดการบิน (Aerospace-grade abrasives) และเตรียมกลุ่มผลิตภัณฑ์เพื่อขึ้นทะเบียนเป็นซัพพลายเออร์ศูนย์ MRO ในอนาคต"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-11-29",
       "summary": "News volume is relatively light today with many repeating themes from recent days. The standout development is the government's aggressive plan to restructure automotive import tariffs to protect 750,000 domestic manufacturing jobs, which safeguards our core abrasive consumption base.",
       "directCount": 1,
@@ -639,72 +704,7 @@ window.NEWS_ARCHIVE = {
         }
       ],
       "terms": {}
-    },
-    {
-      "date": "2026-11-16",
-      "summary": "Today's news volume is relatively light, focusing on how the 35% EV tariff will drive local parts manufacturers to restructure and retool. This shift creates direct opportunities for metal deburring and finishing abrasives as factories upgrade lines.",
-      "directCount": 1,
-      "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นหลักเน้นไปที่ผลกระทบของภาษีนำเข้า EV 35% ที่ผลักดันให้โรงงานชิ้นส่วนยานยนต์ในประเทศต้องปรับฐานการผลิต ซึ่งการปรับเปลี่ยนไลน์ผลิตจะสร้างโอกาสโดยตรงให้กับวัสดุขัดลบครีบและเจียรแต่งผิวโลหะ"
-      },
-      "items": [
-        {
-          "id": "20261116-1",
-          "tag": "auto",
-          "rating": "green",
-          "source": "Thansettakij",
-          "date": "2026-11-05",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QZTFwWmJEUEdab2tPM0dYcDEtakxtRVVPbWRiMHpPQnN1al9oSUllWHdPV3hDZUgxcjJYVjdsY0JaUXVpc0pXMlFFRGRHTHJPUHlWZWxHS01weVFwODdLdGE3akJTb3NhaUFwZnBR?oc=5",
-          "title": "Thai Auto Parts Suppliers Restructure for EV Wave to Safeguard 750,000 Jobs",
-          "summary": "Domestic auto parts manufacturers are actively retooling stamping and machining lines to supply EV structural and chassis components as assembly bases shift locally.",
-          "why": "Modifying stamping dies and machining new metal EV components generates direct, ongoing demand for heavy deburring belts, grinding discs, and weld-finishing tools.",
-          "action": "Target Tier-1 and Tier-2 Japanese stamping and machining suppliers that are retooling for EV contracts with high-durability deburring abrasives.",
-          "th": {
-            "title": "ชิ้นส่วนรถยนต์ไทยปรับฐานรับคลื่นลงทุน EV อุ้ม 7.5 แสนแรงงานไปต่อ",
-            "summary": "ผู้ผลิตชิ้นส่วนยานยนต์ในประเทศเร่งปรับปรุงไลน์ปั๊มขึ้นรูปและกลึงโลหะเพื่อป้อนชิ้นส่วนโครงสร้างและช่วงล่างสำหรับรถ EV ตามทิศทางค่ายรถยนต์",
-            "why": "การปรับเปลี่ยนไลน์ผลิตชิ้นงานโลหะสำหรับ EV สร้างความต้องการโดยตรงสำหรับสายพานขัดลบครีบ จานเจียร และวัสดุขัดแต่งแนวเชื่อม",
-            "action": "เข้าพบผู้ผลิตชิ้นส่วนยานยนต์ Tier-1 และ Tier-2 ของญี่ปุ่นที่กำลังปรับไลน์ผลิตเพื่อนำเสนอวัสดุขัดลบครีบประสิทธิภาพสูง"
-          }
-        },
-        {
-          "id": "20261116-2",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Matichon Online",
-          "date": "2026-11-14",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zbW01cXlGMXNXYm1aYktaeFN1clBhX1QyZVZmRF8tT0g4cDR5S25oQ0JsR1I1cG42VkdxVWI3WF9YNlBSYll0em0wamhZSDJ6el9BRkZNRklmYU0?oc=5",
-          "title": "TPSO Forecasts 35% Import Tariff Will Compel Automakers to Localize EV Manufacturing",
-          "summary": "The Trade Policy and Strategy Office (TPSO) expects the 35% tariff to push foreign automakers to localize full production within Thailand rather than relying on imported CBU models.",
-          "why": "Accelerated plant construction and higher domestic assembly volume will steadily increase OEM factory demand for body prep sanding discs and polishing compounds.",
-          "action": "Track new OEM assembly plant construction milestones to establish procurement contact before mass production starts.",
-          "th": {
-            "title": "สนค. คาดภาษีนำเข้าใหม่ 35% ดึงฐานผลิต EV ลงทุนในไทย",
-            "summary": "สนค. ประเมินว่ากำแพงภาษี 35% จะบีบให้ค่ายรถยนต์ต่างชาติต้องเข้ามาตั้งฐานการผลิตเต็มรูปแบบในไทยแทนการนำเข้าสำเร็จรูป",
-            "why": "การเร่งสร้างโรงงานและปริมาณการประกอบรถในประเทศที่เพิ่มขึ้นจะช่วยขยายฐานการใช้วัสดุขัดเตรียมผิวตัวถังและงานขัดเงาสีในโรงงาน OEM",
-            "action": "ติดตามความคืบหน้าการก่อสร้างโรงงานประกอบของค่ายรถใหม่ เพื่อเข้าพบจัดซื้อล่วงหน้าก่อนเริ่มเดินสายการผลิตจริง"
-          }
-        },
-        {
-          "id": "20261116-3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Facebook",
-          "date": "2026-11-03",
-          "url": "https://news.google.com/rss/articles/CBMilgdBVV95cUxOSEdaaU5xSkRENVJUVlpYLU43M0NKWnhHZmp2MEtvMDJGZk9GTUFHUjNNNE1MUDduRl9laERKMHZHZUFNV216Nllub0tPaFpjMEZjMlg0Rkw1ZElycnh1RTNvMVRrZGhGQ1FORWw2Z1JGMGZTS01pTm84TG5XbmJiNnoxZjd6UHNQOVI0dnV1U09GNU1nVk15TkRxUUhmWEVYaEZOZnV1V3ZDN0gwQVgtbHA0SEI3dkNLWGhGUkw4QVR5dlR0REZuLWtWUTVLWm5oWEc3SDE2dWZIVmxPZlp3UEFrb0lCQjNJSlFEb2RBZTBlQkFqUHNmQTh0bVdwZ3pUd25kY3FWeVVULUV0RXVGeGhLTnNfMVBRLU55QzRUN0V6RDF1bWtHOG5BLWdlLWZFbEszdjNFUExZU1VqQmpSVC1xQ2VIMnJLV3hOOWVzbzJQLUVaSlYwTnU4VVFzbEJhV2NIbTE3N2RUUkkxZTRoWVBGY2VDUUFKYTZGZGl3eW1aNGZWVzBSWlk4TXllTnVNZnVMUG5yYWJPclVrMmdPd0xhb24zbFNvNjdNMjRETzBOZFlKQnVRMmRraDZFR0R3bzhfV3lVNkk2dTZPS05NRUk4SUhfTzlwMWk5Qy1oeFVZRTk1SVF2LTlMNUV5OUt1REZDSGN2R0xNY3ljMWwxdVp2Zmdhb1NtNi1YSGpuNXMwWUtQQzBBVHNxYTZVNnc2QkxnWko0NVZaUEFGQ2RZdlphbGNmSVZlTk41Tk4xZXZkZTRRcm9hN0UyUVFmMy1wM2Y1UVpSUUZDTHk5Q0lTZmR0M0k5SXhPYjJrV2FxREJTZ0xvOUNNV2F0WGlBaGlBMm1acGFXbGRMaTRobEZveVIxMEkzUTAtWDNpTEhjYmVLWjQxdTdrR1lLLW4tZWdvcTdzTGxhazNfZFN1UGFfeGVSRUJoX3dHMFlNcV9RbmZMZEFQMEhGSXlHUURoQ1Y2UjFiM2pQbG5Sb3BjNXd2WWVpVzMwZ21Qdm82SzB1Y1NkdHhWWFd2T0JrMWN5ZmFvemoySVZzakVsSnItTEhNNmQ1dzNRMDVEMlR6RFQ0WWM0YVpMTHBCMndrcFpBSHM0YzM0MnpoMkJFX3V3Vm5ZZ2N6SXZEaHVFelNTOGpmckNfczdUNllKcTlqT0UzSVFhVlNFWVJ6ODBsWHpkYUZsRFhtU3NjOFhMeGhtdjNkSlVUazg5aGc?oc=5",
-          "title": "EVAT and FTI Call for Broader Industrial Strategy Beyond Assembly to Empower Thai Parts Makers",
-          "summary": "Industry bodies stress that the 35% tariff must be paired with technology transfer and localization support so domestic component suppliers can win subcontracts.",
-          "why": "Successful transition of local fabricators ensures a wider base of operational metalworking and surface preparation shops using industrial abrasives.",
-          "action": "Map domestic sub-tier metal fabrication vendors seeking to enter EV component supply chains for abrasive testing partnerships.",
-          "th": {
-            "title": "EVAT และ ส.อ.ท. ชี้ภาษีนำเข้าเป็นแค่จุดเริ่มต้น แนะเร่งหนุนผู้ผลิตชิ้นส่วนไทยให้โตเกินกว่าแค่ฐานประกอบ",
-            "summary": "สมาคมยานยนต์ไฟฟ้าไทยและ ส.อ.ท. ชี้ว่ากำแพงภาษี 35% ต้องควบคู่กับการถ่ายทอดเทคโนโลยี เพื่อช่วยให้ผู้ผลิตชิ้นส่วนในประเทศสามารถรับงานซับคอนแทรคได้จริง",
-            "why": "หากโรงงานชิ้นส่วนในประเทศปรับตัวได้สำเร็จ จะช่วยรักษาและขยายฐานโรงงานแปรรูปโลหะและเตรียมผิวชิ้นงานที่เป็นลูกค้าวัสดุขัดของเรา",
-            "action": "ค้นหาโรงงานแปรรูปโลหะระดับรองที่กำลังปรับตัวเข้าสู่ห่วงโซ่อุปทาน EV เพื่อส่งตัวอย่างวัสดุขัดเข้าทดสอบในกระบวนการผลิต"
-          }
-        }
-      ],
-      "terms": {}
     }
   ],
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 };
