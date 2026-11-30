@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-11-30",
-      "summary": "Today's briefing focuses on global surface finishing supply chain updates, metal surface supplier rankings, and diamond flap disc applications for hard materials, while excluding recently covered cutting wheels and power tool forecasts.",
+      "summary": "Today's briefing highlights global market forecasts and manufacturing trends in cutting-off wheels, high-speed power tool consumables, and automotive OEM coatings, signaling steady demand for precision surface finishing and fabrication supplies.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปรายงานวันนี้เน้นอัปเดตห่วงโซ่อุปทานการตกแต่งผิวโลหะทั่วโลก การจัดอันดับซัพพลายเออร์ และการใช้งานจานทรายซ้อนเพชรสำหรับวัสดุแข็ง โดยละเว้นเรื่องใบตัดและเครื่องมือไฟฟ้าที่นำเสนอไปแล้ว"
+        "summary": "สรุปทิศทางตลาดโลกและแนวโน้มการผลิตประจำวัน เน้นตลาดแผ่นตัด วัสดุสิ้นเปลืองสำหรับเครื่องมือไฟฟ้าความเร็วสูง และสารเคลือบยานยนต์ ซึ่งบ่งชี้ถึงความต้องการที่มั่นคงในด้านการเตรียมผิวและการผลิตชิ้นงาน"
       },
       "items": [
         {
           "id": "20261130-w1",
           "tag": "abrasive",
           "rating": "green",
-          "source": "The Detroit News",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV2NSZkoweU9KLXZTdElkem9ZNTN5dVlkajVoZ2FTSGNzd0pEalFya0Z3NlBuTUNxUmoxUFB5elI0ZU5iYUtXUDNjbHFLdU4wZHFzLXFmN0hCNlp3VzRkdlNhLVVZbWJUcWFhTjlUZHZ4X0R3SUZOOGxCcmdPS2lZd0lHRk9sRF94YjZNSlktSHhJQ0Vycm5EZ1lzZlRwZ2Z1dGdZc1ItTzRyT0tQSklhV1luRmdvbDdLUkRidGN0a1FVQkRIZ0R2cklmUQ?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A comprehensive comparative ranking of ten major global suppliers specializing in metal surface finishing and treatment solutions.",
-          "why": "Helps us benchmark our competitive positioning against leading global surface treatment and abrasive solution providers.",
-          "action": "Review the ranked capabilities of these global players to identify potential technology gaps in our portfolio.",
+          "source": "IndexBox",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeWl6b2Y2YnZ3X2ExaUd4Z0pmYlZtcmVJTmM1dW1NbDJHNVhFbF9DTGpXTG5TZUVIUmdyR0hncDJuTm8ySDVoT3VCRVFyYjlqdDRrbWRZTmhSYUJCbjhVMk9aT3ZEWUl3NEdjX0RVWVFxVFVsWUh2eHI5cmJaSVFZbjIwbGM4eDFMNy1mSnllWXpQX1FVeXJUaWNON0FTb0lwZnNqcG85cFVnQXlWRUc1T19rTlYwaGNmNmR0NHhOSTFYMVBoMkg5OTdudGNMWWFzd2w4U0tDcw?oc=5",
+          "title": "Cut-Off Wheels Market Forecast to 2035: Replacement Demand in Metal Fabrication and Electronics Drives 5.5% CAGR",
+          "summary": "The cut-off wheels market is projected to grow at a 5.5% CAGR through 2035, heavily driven by replacement demand in metal fabrication and electronics manufacturing.",
+          "why": "Cut-off wheels are a core consumable product line for our business. Strong replacement demand means reliable, recurring sales opportunities in metalworking.",
+          "action": "Ensure stable stock and competitive pricing on high-turnover cutting wheels for metal fabrication clients.",
           "th": {
-            "title": "ซัพพลายเออร์งานตกแต่งผิวโลหะ: การเปรียบเทียบจัดอันดับ 10 ผู้เล่นระดับโลก",
-            "summary": "การจัดอันดับเปรียบเทียบเชิงลึกของผู้ให้บริการหลัก 10 รายทั่วโลกที่เชี่ยวชาญด้านโซลูชันการตกแต่งและปรับสภาพผิวโลหะ",
-            "why": "ช่วยให้เราเปรียบเทียบความสามารถในการแข่งขันกับผู้ให้บริการโซลูชันการขัดและปรับสภาพผิวชั้นนำระดับโลก",
-            "action": "ตรวจสอบความสามารถที่ได้รับการจัดอันดับของผู้เล่นระดับโลกเหล่านี้ เพื่อระบุช่องว่างด้านเทคโนโลยีในพอร์ตของเรา"
+            "title": "คาดการณ์ตลาดแผ่นตัดถึงปี 2035: ความต้องการทดแทนในงานโลหะและอิเล็กทรอนิกส์หนุนการเติบโต 5.5%",
+            "summary": "ตลาดแผ่นตัดคาดว่าจะเติบโต 5.5% ต่อปีจนถึงปี 2035 โดยได้รับแรงหนุนหลักจากความต้องการเปลี่ยนทดแทนในอุตสาหกรรมการผลิตโลหะและอิเล็กทรอนิกส์",
+            "why": "แผ่นตัดเป็นสินค้าสิ้นเปลืองหลักของธุรกิจเรา ความต้องการเปลี่ยนทดแทนที่สูงหมายถึงโอกาสในการขายที่ต่อเนื่องในกลุ่มงานโลหะ",
+            "action": "รักษาสต็อกสินค้าและราคาให้แข่งขันได้สำหรับแผ่นตัดโลหะที่มีอัตราการหมุนเวียนสูง"
           }
         },
         {
           "id": "20261130-w2",
           "tag": "abrasive",
           "rating": "green",
-          "source": "The Detroit News",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
-          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
-          "summary": "An industry ranking highlighting the top 10 suppliers of diamond flap discs tailored for demanding hard materials like stone, glass, and ceramics.",
-          "why": "Diamond abrasives represent high-value segments for hard substrate grinding, expanding beyond traditional metal applications.",
-          "action": "Evaluate our readiness to source or supply specialized diamond abrasives for non-metal hard materials.",
+          "source": "IndexBox",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR2NZS0d3UXk5VVdVUWY2ZURSRnV3VDBtdkRkSkFicTJUbWo0djlSWHNfd3pjanY0RlFpTzQxbDVXemxpZXhsWkhMTzV1N1lQcVVkdW1uSTRoLV9oN0xuWDA0MWd5eU5YSnRjbUxGU0FNRFg4R0FHRndfQWR3bkFRYXYzal9ha2Z0Skc4aEd0WGV3YjBzMi1Yakdoalc1MnpLZmNHakRYMERyVUhOWHZONXFUTEI4SVJJN0V2azZwWlE4Y3pNWmt1Qll6Ulp5NXc?oc=5",
+          "title": "High Speed Power Tool Consumables Market Forecast to 2035, Driven by Metalworking and Construction Demand",
+          "summary": "Growth in metalworking and construction is projected to steadily expand the high-speed power tool consumables market through 2035.",
+          "why": "Sanding discs, grinding pads, and related consumables used with power tools form the backbone of our product offerings.",
+          "action": "Align our product catalog with heavy-duty power tool accessories suited for demanding metalworking environments.",
           "th": {
-            "title": "จัดอันดับ 10 ซัพพลายเออร์จานทรายซ้อนเพชรยอดเยี่ยมสำหรับหิน กระจก และเซรามิก",
-            "summary": "การจัดอันดับในอุตสาหกรรมที่เน้นผู้ให้บริการ 10 อันดับแรกของจานทรายซ้อนเพชรสำหรับวัสดุแข็งที่มีความต้องการสูง เช่น หิน กระจก และเซรามิก",
-            "why": "วัสดุขัดเพชรเป็นกลุ่มผลิตภัณฑ์มูลค่าสูงสำหรับการขัดวัสดุฐานแข็ง ซึ่งขยายขอบเขตออกไปนอกเหนือจากงานโลหะแบบดั้งเดิม",
-            "action": "ประเมินความพร้อมในการจัดหาหรือทำตลาดผลิตภัณฑ์วัสดุขัดเพชรเฉพาะทางสำหรับวัสดุแข็งที่ไม่ใช่โลหะ"
+            "title": "คาดการณ์ตลาดวัสดุสิ้นเปลืองเครื่องมือไฟฟ้าความเร็วสูงถึงปี 2035 หนุนโดยงานโลหะและการก่อสร้าง",
+            "summary": "การเติบโตในอุตสาหกรรมโลหะและการก่อสร้างจะช่วยขยายตลาดวัสดุสิ้นเปลืองสำหรับเครื่องมือไฟฟ้าความเร็วสูงอย่างต่อเนื่องจนถึงปี 2035",
+            "why": "แผ่นขัด กระดาษทราย และอุปกรณ์สิ้นเปลืองที่ใช้กับเครื่องมือไฟฟ้าคือหัวใจสำคัญของสินค้าที่เราจัดจำหน่าย",
+            "action": "ปรับปรุงแคตตาล็อกสินค้าให้ครอบคลุมอุปกรณ์เสริมสำหรับเครื่องมือไฟฟ้างานหนักที่เหมาะกับสภาพแวดล้อมงานโลหะ"
           }
         },
         {
           "id": "20261130-w3",
           "tag": "coating",
           "rating": "amber",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "Industry insights focusing on how digital transformation, sustainability goals, and advanced innovations are driving the next generation of industrial coatings.",
-          "why": "Changes in coating formulations and application standards directly influence surface preparation and pre-treatment abrasive requirements.",
-          "action": "Monitor how new sustainable and smart coatings affect surface preparation roughness and sanding specs.",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-09",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
+          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
+          "summary": "A comprehensive industry report outlines long-term growth trajectories for automotive OEM coatings extending toward 2034.",
+          "why": "Automotive manufacturing and finishing processes directly require surface preparation, sanding, and polishing agents before painting.",
+          "action": "Monitor coating technology shifts to anticipate changes in how automotive surfaces are prepped and finished.",
           "th": {
-            "title": "กำหนดอนาคตยุคต่อไปของงานเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
-            "summary": "มุมมองในอุตสาหกรรมที่เน้นว่าการเปลี่ยนแปลงทางดิจิทัล เป้าหมายความยั่งยืน และนวัตกรรมขั้นสูงกำลังขับเคลื่อนสีเคลือบอุตสาหกรรมรุ่นใหม่",
-            "why": "การเปลี่ยนแปลงในสูตรสารเคลือบและมาตรฐานการใช้งานส่งผลโดยตรงต่อความต้องการวัสดุขัดในการเตรียมพื้นผิวและการเตรียมความพร้อมก่อนพ่น",
-            "action": "ติดตามว่าสารเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมและสารเคลือบอัจฉริยะรุ่นใหม่ส่งผลต่อความหยาบของการเตรียมพื้นผิวและสเปกการขัดอย่างไร"
+            "title": "รายงานขนาดและอุตสาหกรรมตลาดสารเคลือบ OEM ยานยนต์ถึงปี 2034",
+            "summary": "รายงานอุตสาหกรรมฉบับสมบูรณ์ระบุแนวโน้มการเติบโตระยะยาวของตลาดสารเคลือบ OEM สำหรับยานยนต์จนถึงปี 2034",
+            "why": "กระบวนการผลิตและการทำสีรถยนต์มีความเกี่ยวข้องโดยตรงกับการเตรียมพื้นผิว การขัด และการตกแต่งก่อนพ่นสี",
+            "action": "ติดตามการเปลี่ยนแปลงของเทคโนโลยีสารเคลือบเพื่อคาดการณ์รูปแบบการเตรียมและตกแต่งพื้นผิวรถยนต์ที่เปลี่ยนไป"
           }
         }
       ]
