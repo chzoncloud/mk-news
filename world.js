@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "days": [
+    {
+      "date": "2026-12-01",
+      "summary": "Today's briefing highlights global shifts in industrial coatings, automotive EV rules meeting factory realities, and cross-border trade friction impacting metal supply chains. These trends signal evolving surface preparation demands and supply cost shifts for the abrasives sector.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปข่าววันนี้เน้นการเปลี่ยนแปลงระดับโลกในด้านสีเคลือบอุตสาหกรรม กฎระเบียบรถยนต์ EV ที่สอดรับกับความเป็นจริงในโรงงาน และความขัดแย้งทางการค้าระหว่างประเทศที่ส่งผลต่อห่วงโซ่อุปทานโลหะ ซึ่งส่งสัญญาณถึงความต้องการเตรียมพื้นผิวที่เปลี่ยนไปและความผันผวนของต้นทุนในธุรกิจวัสดุขัดกระดาษทราย"
+      },
+      "items": [
+        {
+          "id": "20261201-w1",
+          "tag": "coating",
+          "rating": "green",
+          "source": "European Coatings",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
+          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
+          "summary": "The coatings industry is accelerating its transformation through advanced innovations, stringent environmental sustainability standards, and digital manufacturing integration.",
+          "why": "New coating formulations and smart application techniques directly impact how surfaces are prepped, sanded, and finished before and after coating layers are applied.",
+          "action": "Monitor advanced coating trends to align our sanding smoothness and surface profile specs with next-generation paint systems.",
+          "th": {
+            "title": "กำหนดอนาคตของอุตสาหกรรมสีเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
+            "summary": "อุตสาหกรรมสีเคลือบกำลังเร่งการเปลี่ยนแปลงผ่านนวัตกรรมขั้นสูง มาตรฐานความยั่งยืนด้านสิ่งแวดล้อมที่เข้มงวด และการบูรณาการการผลิตแบบดิจิทัล",
+            "why": "สูตรสีเคลือบใหม่และเทคนิคการพ่นเคลือบอัจฉริยะส่งผลโดยตรงต่อวิธีการเตรียมพื้นผิว ขัดเรียบ และตกแต่งชิ้นงานก่อนและหลังการเคลือบ",
+            "action": "ติดตามแนวโน้มสีเคลือบขั้นสูงเพื่อปรับปรุงความละเอียดในการขัดและสเปกพื้นผิวให้สอดคล้องกับระบบสีรุ่นใหม่"
+          }
+        },
+        {
+          "id": "20261201-w2",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-11-09",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUEhWWFVvZ013aGRlbWZoTlRpblBlTFZRRC1yX1FzUDhCN2FSTGVuV1lYTS00XzViRGsxREtkb1hKYzN0T2NLd1BySWZzTzdKVG9XLXlhS1RZQXJ2dS1yOFJlWTVwaDFfV2otN29fR2ota1dzcm5aU1dHZTZJcGNYZ2dQQk90MGY1bVd0LWdodXNELUczNUFidXctNjNCUDZBa2c1WnZmZUR0YUVnVnphMnRaUG9JLWNpWXM4R3ZkbE1pNUs3?oc=5",
+          "title": "COP31 electrification shake-up: EV rules meet factory reality",
+          "summary": "Automotive manufacturers are adapting plant floors and production strategies as strict global EV mandates collide with practical manufacturing and supply chain constraints.",
+          "why": "EV body structures, lightweight materials, and battery housings require specialized deburring, welding seam blending, and surface finishing solutions.",
+          "action": "Engage automotive tier suppliers on specialized abrasives needed for lightweight EV chassis and battery component finishing.",
+          "th": {
+            "title": "ความสั่นคลอนจากการเปลี่ยนผ่านสู่ไฟฟ้า COP31: กฎระเบียบ EV พบกับความจริงในโรงงาน",
+            "summary": "ผู้ผลิตรถยนต์กำลังปรับเปลี่ยนไลน์ผลิตและกลยุทธ์ในโรงงาน เนื่องจากข้อบังคับด้าน EV ระดับโลกที่เข้มงวดต้องเผชิญกับข้อจำกัดทางปฏิบัติในการผลิตและห่วงโซ่อุปทาน",
+            "why": "โครงสร้างตัวถังรถยนต์ EV วัสดุที่มีน้ำหนักเบา และกล่องแบตเตอรี่ ต้องการโซลูชันการลบคม การขัดรอยเชื่อม และการตกแต่งพื้นผิวที่เฉพาะเจาะจง",
+            "action": "ติดต่อผู้ผลิตชิ้นส่วนยานยนต์ระดับ (Tier) เพื่อเสนอวัสดุขัดที่จำเป็นสำหรับการตกแต่งแชสซี EV น้ำหนักเบาและชิ้นส่วนแบตเตอรี่"
+          }
+        },
+        {
+          "id": "20261201-w3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "S&P Global",
+          "date": "2026-08-26",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
+          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
+          "summary": "Metal industry stakeholders are raising alarms over rising operating costs and market uncertainties driven by ongoing cross-border trade disputes and tariffs.",
+          "why": "Fluctuating metal costs and regional supply bottlenecks directly affect metal fabrication activity and consumable purchasing budgets for abrasive tools.",
+          "action": "Keep a close eye on metal fabrication cost pressures and advise local industrial clients on cost-efficient abrasive options to maintain margins.",
+          "th": {
+            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดาและสหรัฐฯ",
+            "summary": "ผู้มีส่วนเกี่ยวข้องในอุตสาหกรรมโลหะกำลังแสดงความกังวลเกี่ยวกับต้นทุนการดำเนินงานที่สูงขึ้นและความไม่แน่นอนของตลาดจากข้อพิพาททางการค้าข้ามพรมแดนและภาษี",
+            "why": "ต้นทุนโลหะที่ผันผวนและคอขวดของห่วงโซ่อุปทานในภูมิภาคส่งผลโดยตรงต่อกิจกรรมการผลิตโลหะและงบประมาณในการจัดซื้อวัสดุสิ้นเปลืองอย่างกระดาษทราย",
+            "action": "ติดตามแรงกดดันด้านต้นทุนการผลิตโลหะอย่างใกล้ชิด และแนะนำทางเลือกวัสดุขัดที่คุ้มค่าต่อต้นทุนให้แก่ลูกค้าอุตสาหกรรมเพื่อรักษาอัตรากำไร"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "summary": "Today's briefing highlights global market forecasts and manufacturing trends in cutting-off wheels, high-speed power tool consumables, and automotive OEM coatings, signaling steady demand for precision surface finishing and fabrication supplies.",
@@ -830,70 +894,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ผู้ผลิตยานยนต์กำลังเร่งการเปลี่ยนแปลงทางดิจิทัล โดยมุ่งเน้นที่ระบบอัตโนมัติที่มีความยืดหยุ่นและการบูรณาการ AI เพื่อรักษาความสามารถในการแข่งขันระดับโลกท่ามกลางความต้องการของตลาดที่เปลี่ยนไป",
             "why": "การนำโรงงานอัจฉริยะมาใช้เปลี่ยนวิธีการกำหนดสเปกของงานขัดตกแต่งผิว การลบคม และเซลล์ขัดด้วยหุ่นยนต์ในกลุ่มผู้ผลิตชิ้นส่วนยานยนต์สมัยใหม่",
             "action": "สำรวจวิธีการบูรณาการโซลูชันการขัดและเจียรด้วยหุ่นยนต์อัตโนมัติเข้ากับการตั้งค่าการผลิตอัจฉริยะ"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "summary": "Today's briefing focuses on global metal finishing solutions and abrasive grain market expansions, highlighting growth opportunities in surface prep technologies.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปข่าววันนี้เน้นเรื่องโซลูชันการตกแต่งพื้นผิวโลหะระดับโลกและการเติบโตของตลาดเม็ดขัด ชี้ให้เห็นโอกาสในเทคโนโลยีเตรียมพื้นผิว"
-      },
-      "items": [
-        {
-          "id": "20261117-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Detroit Free Press",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMXMtb185Y3VpaHlVWmV0eUFxUDJSWTZCNVVJVnhwbHlLdXZydDB0LXJPanlKRkwyaEprOVZxUDJmOVBaVGNTT2ZPeVpKc0traFU5VVhwcUxlck5KU2NfWUZYdHdFb0ZtMU4tek9xblZpMlRQY0xPV3BkY2lld0ZGcUNCa1QtTktNemRpU25hWGYwRTdrXzNVem1nQVlwTU9FMFpRc3JrNzFLbl9RVVR3UzRwcnZadWJueTMyRWxnX085NFNo?oc=5",
-          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
-          "summary": "A new competitive comparison ranks the top metal surface finishing and abrasive-related suppliers in China.",
-          "why": "Helps us monitor key competitor capabilities and sourcing options for industrial surface finishing in Asia.",
-          "action": "Review how Chinese finishing solutions are competing on price and quality in regional markets.",
-          "th": {
-            "title": "5 อันดับซัพพลายเออร์โซลูชันตกแต่งพื้นผิวโลหะในจีน: การจัดอันดับเปรียบเทียบ",
-            "summary": "การเปรียบเทียบการแข่งขันจัดอันดับซัพพลายเออร์ด้านการตกแต่งพื้นผิวโลหะและวัสดุขัดชั้นนำในประเทศจีน",
-            "why": "ช่วยให้เราติดตามขีดความสามารถของคู่แข่งหลักและทางเลือกในการจัดซื้อสินค้าตกแต่งพื้นผิวในภูมิภาคเอเชีย",
-            "action": "ตรวจสอบว่าโซลูชันการขัดผิวจากจีนแข่งขันกันด้านราคาและคุณภาพในตลาดภูมิภาคอย่างไร"
-          }
-        },
-        {
-          "id": "20261117-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "openPR.com",
-          "date": "2026-10-21",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGFJajFuQ0J1ZGJza1dDNkQ0MFRlaDV4VFNvbWFKUmZBV2JONGRyVGZxT2ZVRGlwVE5FcmtpbDh4cGJOUHYtRW9obUtmVGtueXFyWnRVdDZ2ZUZtemZyTTl0UXhWbHVvOTJIemd1YkJKaHJwVEU1M0FBMnFRb2NnM0wyLVA0NU1IRlgwWmdsbTNiYnNGU0NDbDRXSQ?oc=5",
-          "title": "Abrasive Grains Market is Expected to Reach USD 9.14 Billion",
-          "summary": "Market research projects strong valuation growth for raw abrasive grains, driven by industrial manufacturing demand.",
-          "why": "Raw grain pricing and availability directly impact our manufacturing costs and profit margins for coated abrasives.",
-          "action": "Anticipate potential raw material cost fluctuations when negotiating with global grain suppliers.",
-          "th": {
-            "title": "ตลาดเม็ดขัด (Abrasive Grains) คาดว่าจะเติบโตถึง 9.14 พันล้านดอลลาร์",
-            "summary": "การวิจัยตลาดคาดการณ์การเติบโตของมูลค่าเม็ดขัดดิบ ซึ่งขับเคลื่อนโดยความต้องการจากภาคการผลิตอุตสาหกรรม",
-            "why": "ราคาและความพร้อมของเม็ดขัดดิบส่งผลโดยตรงต่อต้นทุนการผลิตและอัตรากำไรของผลิตภัณฑ์กระดาษทรายและผ้าทราย",
-            "action": "คาดการณ์ความผันผวนของต้นทุนวัตถุดิบเมื่อเจรจากับซัพพลายเออร์เม็ดขัดทั่วโลก"
-          }
-        },
-        {
-          "id": "20261117-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Reports indicate a downward shift in domestic steel consumption by industrial sectors in the United States.",
-          "why": "Changes in steel consumption hint at shifts in heavy manufacturing activity, which influences global metal fabrication and deburring demand.",
-          "action": "Monitor downstream metal fabrication trends to spot shifts in regional grinding product demand.",
-          "th": {
-            "title": "อุตสาหกรรมอเมริกันใช้เหล็กน้อยลง",
-            "summary": "รายงานระบุถึงแนวโน้มการบริโภคเหล็กภายในประเทศที่ลดลงโดยภาคอุตสาหกรรมในสหรัฐอเมริกา",
-            "why": "การเปลี่ยนแปลงของการใช้เหล็กบ่งบอกถึงความเปลี่ยนแปลงในกิจกรรมการผลิตหนัก ซึ่งส่งผลต่อความต้องการงานแปรรูปโลหะและลบครีบ",
-            "action": "ติดตามแนวโน้มการแปรรูปโลหะปลายน้ำเพื่อมองหาความเปลี่ยนแปลงในความต้องการสินค้ากลุ่มเจียรและขัด"
           }
         }
       ]
