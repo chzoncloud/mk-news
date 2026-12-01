@@ -2,6 +2,71 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-01",
+      "summary": "Today has relatively few fresh headlines as major automotive and aviation developments were recently covered, but state-backed fund-raising for U-Tapao MRO and industry crackdowns on substandard steel mills remain key watchpoints for industrial abrasives demand.",
+      "directCount": 0,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก เนื่องจากประเด็นหลักด้านยานยนต์และ MRO ได้รับการรายงานไปแล้ว อย่างไรก็ตาม ความคืบหน้าการระดมทุนศูนย์ซ่อมบำรุงอากาศยาน (MRO) อู่ตะเภา และการจัดระเบียบโรงงานเหล็กไม่ได้มาตรฐาน ยังเป็นจุดสังเกตสำคัญต่อทิศทางความต้องการวัสดุขัดเจียรโลหะ"
+      },
+      "items": [
+        {
+          "id": "20261201-1",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "posttoday",
+          "date": "2026-07-27",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lak5sZXQtNktSd3dqWTVQcmdhN2JJdGVhSEUxUzk5RFI5TUs4T3kzMzBqVDdNUnp4N2k3M2FBalNXd0UwaS1XeUxkczM4Rzg4QnVBQXJR?oc=5",
+          "title": "EECO Mobilizes Funds to Accelerate U-Tapao Regional MRO Hub",
+          "summary": "The EEC Policy Committee is advancing fundraising frameworks to develop U-Tapao into a regional aircraft maintenance, repair, and overhaul (MRO) hub.",
+          "why": "Expansion of commercial aircraft hangar facilities will create sustained demand for specialized aerospace-grade abrasives and surface prep tools.",
+          "action": "Map potential Tier-1 aircraft maintenance subcontractors in Rayong and prepare certified aerospace-grade abrasive product portfolios.",
+          "th": {
+            "title": "อีอีซีเดินหน้าระดมทุน ดันอุตสาหกรรม MRO ปั้นอู่ตะเภาสู่ฮับซ่อมบำรุงการบินภูมิภาค",
+            "summary": "สกพอ. เร่งวางโครงสร้างระดมทุนผลักดันศูนย์ซ่อมบำรุงอากาศยาน (MRO) อู่ตะเภา เพื่อรองรับฝูงบินและการเติบโตด้านการบินในภูมิภาค",
+            "why": "การขยายศูนย์ซ่อมอากาศยานขนาดใหญ่จะสร้างดีมานด์การใช้งานวัสดุขัดเตรียมผิวและลบครีบชิ้นส่วนโลหะเกรดอากาศยานในระยะยาว",
+            "action": "รวบรวมรายชื่อซัพพลายเออร์และผู้รับเหมาช่วงงาน MRO ในพื้นที่ พร้อมจัดเตรียมแคตตาล็อกสินค้าวัสดุขัดเกรดการบิน"
+          }
+        },
+        {
+          "id": "20261201-2",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Thansettakij",
+          "date": "2026-05-20",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYUkQ1OTVxM3QtdnAtcUlCc1JQelZVNU53OUNENkd5QnBfeVUtN29mVlZ6Y251UzBWVW9OQ3VKQVQ4cmtyT2lpc0NuemY3THhrOHlhNG53UHM4bnZSaVBUYnVScjZUTmNlU1VhY3B3?oc=5",
+          "title": "10 Steel Associations Urge Government Ban on Substandard Induction Furnace Plants",
+          "summary": "Ten domestic steel associations are pressing the government to revoke licenses for substandard induction furnace (IF) mills to safeguard legitimate Thai metal fabricators.",
+          "why": "Eliminating illegal low-grade smelters protects standard compliant steel and structural metal factories, which are MK's regular buyers of grinding wheels and sanding belts.",
+          "action": "Strengthen technical support and bulk-pricing relationships with certified Japanese and Thai structural steel fabrication clients.",
+          "th": {
+            "title": "10 สมาคมเหล็กจี้รัฐเร่งสั่งปิดโรงงาน IF ขจัดทุนเทา ปกป้องอุตสาหกรรมเหล็กมาตรฐานไทย",
+            "summary": "กลุ่มผู้ผลิตเหล็กไทย 10 สมาคมผนึกกำลังยื่นเรื่องภาครัฐให้สั่งปิดโรงงานเตาหลอม IF ที่ไม่ได้มาตรฐาน เพื่อสกัดเหล็กคุณภาพต่ำและปกป้องห่วงโซ่การผลิตในประเทศ",
+            "why": "การกวาดล้างโรงงานที่ไม่ได้มาตรฐานช่วยให้โรงงานผลิตโครงสร้างเหล็กและแปรรูปโลหะที่ได้มาตรฐานรักษาเสถียรภาพการผลิต ซึ่งเป็นกลุ่มลูกค้าหลักที่ใช้วัสดุขัดเจียรและสายพานผ้าทราย",
+            "action": "เร่งเข้าพบและนำเสนอข้อเสนอราคาสำหรับลูกค้าโรงงานแปรรูปโครงสร้างเหล็กมาตรฐานเพื่อรักษาฐานยอดสั่งซื้อต่อเนื่อง"
+          }
+        },
+        {
+          "id": "20261201-3",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Autolifethailand.tv",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPczJOZy1xUjBTOXZhaXZBWUNiYThBM2FodDQyVV95a01ldXNmTkFiYUFlak1renNYRE5HME5WdXl5THR0MHN0cEJ3ZDd6c2Flckxqdll4a3c1OGN2ajJheUFaMDB0TXEzRDBqcnZac0wyNXYyNmMzMEhfRFppMTFGXzMwMTJJQXZGUmUwczE0SnQ?oc=5",
+          "title": "FTI Warns of Severe Fallout If Thailand Lags Behind in Next-Wave Automotive Transition",
+          "summary": "The Federation of Thai Industries warned that lagging in policy support for both EV and next-generation ICE platforms could risk broad supply chain displacement.",
+          "why": "Parts manufacturers facing transition stress may cut operational tooling costs or delay production lines, impacting abrasive consumption.",
+          "action": "Introduce cost-reduction abrasive trials and high-durability sanding discs to help automotive tier-1 and tier-2 parts makers optimize factory operating costs.",
+          "th": {
+            "title": "ส.อ.ท. เตือนผลกระทบรุนแรง หากไทยพลาดขบวนการลงทุนอุตสาหกรรมยานยนต์รอบใหม่",
+            "summary": "สภาอุตสาหกรรมฯ ชี้ความล่าช้าในการปรับนโยบายสนับสนุนยานยนต์ยุคใหม่อาจส่งผลกระทบต่อเนื่องต่อห่วงโซ่อุปทานชิ้นส่วนยานยนต์ในประเทศ",
+            "why": "หากโรงงานผลิตชิ้นส่วนต้องชะลอกำลังผลิตหรือลดต้นทุน จะกระทบต่อปริมาณการสั่งซื้อวัสดุขัดแต่งผิวโลหะในสายการผลิตยานยนต์",
+            "action": "นำเสนอการทดสอบวัสดุขัดรุ่นประหยัดต้นทุนและความทนทานสูงแก่โรงงานชิ้นส่วนยานยนต์เพื่อช่วยบริหารงบประมาณโรงงาน"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-11-30",
       "summary": "News volume is light today as many headlines repeat previously reported trade and investment policies; however, confirmed plant expansions from automakers Changan and BYD alongside Thai Airways' long-term fleet growth provide solid tailwinds for industrial surface finishing demand.",
       "directCount": 2,
@@ -639,72 +704,7 @@ window.NEWS_ARCHIVE = {
         }
       ],
       "terms": {}
-    },
-    {
-      "date": "2026-11-17",
-      "summary": "Today's news flow is relatively quiet with few new developments. The main highlight is the finalized agreement between the EEC and Thai Airways for the 10-billion-baht U-Tapao MRO hub, alongside domestic steel associations pressing regulators to curb dumping and eliminate substandard induction furnaces.",
-      "directCount": 1,
-      "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มากนัก ประเด็นเด่นคือการลงนามสัญญาลงทุนศูนย์ซ่อมอากาศยาน MRO อู่ตะเภาระหว่าง EEC กับการบินไทย มูลค่าหมื่นล้านบาท พร้อมการเคลื่อนไหวของกลุ่มสมาคมเหล็กที่ผลักดันให้คุมการทุ่มตลาดและยกเลิกเตาหลอมที่ไม่ได้มาตรฐาน"
-      },
-      "items": [
-        {
-          "id": "20261117-1",
-          "tag": "aero",
-          "rating": "green",
-          "source": "ผู้จัดการออนไลน์",
-          "date": "2026-10-06",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIazdnNjc2TVdpRWNOSTNQS2tlaWFWdl9KbE5OaEdlLWlZX0RaWERWWjhJV1l0MjdTejNaSHVhOEMwSThnWmtFaUJMWVAydHIxVkFKTktiQ0pXb09KVVRLWg?oc=5",
-          "title": "EEC and Thai Airways Sign Agreement for 10-Billion-Baht U-Tapao MRO Project",
-          "summary": "The EEC and Thai Airways officially signed a contract to construct a 10-billion-baht aircraft maintenance, repair, and overhaul (MRO) center at U-Tapao. Construction will begin in 2027 with commercial operations projected for 2030, targeting 4–6 billion baht in annual revenue.",
-          "why": "This formal signing confirms a major long-term pipeline for aerospace-grade abrasives, surface-preparation discs, and deburring tools in Thailand.",
-          "action": "Map out required aerospace-grade abrasive specifications and establish early relationships with Thai Airways' maintenance technical units.",
-          "th": {
-            "title": "อีอีซี เซ็นสัญญาการบินไทย ลุยศูนย์ซ่อม MRO อู่ตะเภา 1 หมื่นล้านบาท",
-            "summary": "อีอีซีและการบินไทยลงนามสัญญาลงทุนศูนย์ซ่อมบำรุงอากาศยาน (MRO) อู่ตะเภา มูลค่า 1 หมื่นล้านบาท เตรียมเริ่มก่อสร้างปี 2570 และเปิดบริการปี 2573 คาดสร้างรายได้ปีละ 4-6 พันล้านบาท",
-            "why": "การเซ็นสัญญาอย่างเป็นทางการเป็นการยืนยันโอกาสระยะยาวในการจัดหาวัสดุขัดผิวและลบครีบเกรดการบินในพื้นที่ EEC",
-            "action": "รวบรวมสเปกวัสดุขัดเกรดการบินและเริ่มสร้างความสัมพันธ์กับทีมเทคนิคซ่อมบำรุงของการบินไทยตั้งแต่เนิ่นๆ"
-          }
-        },
-        {
-          "id": "20261117-2",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "ข่าวสด",
-          "date": "2026-05-21",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15SXhSTE9NZ09fLVZFdGQ0M0JDVXlYWHM4Y1FzbDcxc0VZcFdrX1laUTRTR3VDZkZYcUNENkVUMTA4MnVOcUpGTi1xZk04NVNoUW14Z29vYXRRakEwOVE?oc=5",
-          "title": "10 Steel Associations Petition TISI to Phase Out Induction Furnace Mills Within 3 Years",
-          "summary": "Ten domestic steel associations have petitioned the Thai Industrial Standards Institute (TISI) to phase out induction furnace (IF) steel manufacturing within three years to curb substandard structural metal.",
-          "why": "Phasing out low-quality IF mills benefits compliant EAF producers and standard steel fabricators, which heavily rely on consistent abrasive wheels and flap discs for quality control.",
-          "action": "Target B2B sales outreach toward certified EAF steel makers and structural fabricators that demand higher-grade grinding abrasives.",
-          "th": {
-            "title": "10 สมาคมเหล็กยื่น สมอ. จี้ยกเลิกโรงงานเหล็กเตา IF ภายใน 3 ปี",
-            "summary": "สมาคมผู้ผลิตเหล็ก 10 สมาคมยื่นข้อเรียกร้องต่อ สมอ. ให้ยกเลิกโรงงานเหล็กที่ใช้เตาหลอมเหนี่ยวนำไฟฟ้า (IF) ภายใน 3 ปี เพื่อสกัดเหล็กคุณภาพต่ำในตลาด",
-            "why": "การลดบทบาทเตา IF จะช่วยหนุนโรงงานที่ใช้เตา EAF ที่ได้มาตรฐาน ซึ่งต้องใช้วัสดุเจียร ลบคม และตัดชิ้นงานคุณภาพสูงอย่างต่อเนื่อง",
-            "action": "โฟกัสการขายเชิงรุกไปยังโรงหลอมระบบ EAF และโรงงานแปรรูปโครงสร้างเหล็กมาตรฐานที่ต้องการงานผิวคุณภาพ"
-          }
-        },
-        {
-          "id": "20261117-3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "LINE TODAY",
-          "date": "2025-12-28",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MbDY2SkFDN1VRQXdMaUF1Nmhlb3U0dTZLVzlMUkVDTTJlTy1UMFhMWFctVHJzWEhCd1lZUXZzaGpCMnJoNDBFOXRUclB2TXZ1ZkVlbjZB?oc=5",
-          "title": "Steel Industry Groups Rally to Halt Finished Steel Influx from China",
-          "summary": "Ten steel trade associations have called on the government to curb finished steel imports from China to protect domestic mills struggling with market dumping and reduced capacity utilization.",
-          "why": "Severe dumping pressures the operating margins and factory activity of domestic metal fabricators, indirectly slowing their consumption of heavy grinding and cutting consumables.",
-          "action": "Monitor credit exposure among local steel clients while proposing cost-efficient grinding product lines to help them reduce overheads.",
-          "th": {
-            "title": "10 สมาคมเหล็กจี้รัฐสกัดนำเข้าเหล็กสำเร็จรูปจีนหลังเผชิญวิกฤตทุ่มตลาด",
-            "summary": "กลุ่ม 10 สมาคมเหล็กเรียกร้องให้รัฐบาลควบคุมและสั่งห้ามนำเข้าเหล็กสำเร็จรูปจากจีนอย่างเร่งด่วน หลังเผชิญปัญหาสินค้าราคาถูกทุ่มตลาดในประเทศ",
-            "why": "การทุ่มตลาดเหล็กสำเร็จรูปกระทบกำลังการผลิตของโรงงานโลหะในไทย ซึ่งส่งผลทางอ้อมต่อปริมาณการใช้วัสดุขัดและใบเจียร",
-            "action": "ติดตามความเสี่ยงด้านเครดิตเทอมของลูกค้ากลุ่มเหล็ก พร้อมนำเสนอวัสดุขัดเจียรรุ่นประหยัดต้นทุนเพื่อช่วยลูกค้าบริหารค่าใช้จ่าย"
-          }
-        }
-      ],
-      "terms": {}
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 };
