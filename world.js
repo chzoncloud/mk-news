@@ -4,82 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-01",
-      "summary": "Today's intelligence briefing highlights global market dynamics in metal surface finishing, green steel regulations, and advanced coating technologies impacting industrial supply chains.",
-      "directCount": 4,
+      "summary": "Today's intelligence highlights global shifts in surface finishing, smart factory automation in manufacturing, and EV supply chain trends that influence industrial abrasive demand.",
+      "directCount": 3,
       "th": {
-        "summary": "รายงานข่าวกรองวันนี้เน้นย้ำถึงพลวัตของตลาดโลกในด้านการตกแต่งผิวโลหะ กฎระเบียบเหล็กสีเขียว และเทคโนโลยีการเคลือบขั้นสูงที่ส่งผลกระทบต่อห่วงโซ่อุปทานอุตสาหกรรม"
+        "summary": "สรุปข้อมูลเชิงลึกประจำวันนี้เน้นย้ำการเปลี่ยนแปลงระดับโลกในด้านการตกแต่งพื้นผิว ระบบอัตโนมัติในโรงงานอัจฉริยะ และแนวโน้มห่วงโซ่อุปทาน EV ที่มีผลต่อความต้องการผลิตภัณฑ์ขัดกระดาษทรายในอุตสาหกรรม"
       },
       "items": [
         {
           "id": "20261201-w1",
-          "tag": "steel",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "Nature",
-          "date": "2025-10-13",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4YldqdkFIbTZfOWpXd25tY0JNUlJvRzA5dmpKUS1lY0lBa1M1MU5rakdKNXJhMGtGWXJGZkpLc0lSbUNMXzlFRE5yc1pKYmpaX1hXa2NWSDJHTDZZNms4?oc=5",
-          "title": "Emerging green steel markets surrounding the EU emissions trading system and carbon border adjustment mechanism",
-          "summary": "The implementation of the EU emissions trading system and carbon border adjustment mechanism is driving the emergence of green steel markets.",
-          "why": "Steel mills are upgrading processing methods to meet carbon standards, which changes the surface prep and grinding requirements for structural and sheet metal.",
-          "action": "Monitor green steel production requirements and prepare for changing demands in heavy-duty grinding supplies.",
+          "source": "The Des Moines Register",
+          "date": "2026-11-16",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORDNHNS14d0JBNHpKNWR4UC1mb2ZCZkVEVGVfYV9MT0NqNl90bEgwbzJFRDBmTk1RZlJYQ0xmeDBHX25zFjJnT0JWQkpsNi1xcGFLaVI2bnlJNkh2VE1uUXlhaEVsZDNrWkFvWjJKN3pReFpYTXV2eVRGNGNHSzlGd2p2bXcySEdTOW5aRVhfcFhIclJLaGFVVXhTMV9mTnF2ZVJLUmF5S1gxY2wxeFE3U2VFVlV3QmxEbFpVUHpBb0ZWejJFR2doejktbHdVYW5FVjBZNw?oc=5",
+          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
+          "summary": "A comprehensive comparison evaluates the top metal surface finishing suppliers in China, shedding light on competitive technologies and market positioning.",
+          "why": "Understanding Chinese surface finishing competitors helps MK benchmark global supply chains and material quality for industrial abrasives.",
+          "action": "Monitor Chinese surface finishing standards and supplier capabilities to stay competitive in product sourcing and pricing.",
           "th": {
-            "title": "ตลาดเหล็กสีเขียวใหม่รอบระบบซื้อขายการปล่อยก๊าซเรือนกระจกของสหภาพยุโรปและกลไกการปรับคาร์บอนก่อนข้ามพรมแดน",
-            "summary": "การบังคับใช้ระบบซื้อขายการปล่อยก๊าซเรือนกระจกของ EU และกลไกปรับคาร์บอนก่อนข้ามพรมแดน กำลังขับเคลื่อนการเติบโตของตลาดเหล็กสีเขียว",
-            "why": "โรงงานเหล็กกำลังอัปเกรดกระบวนการผลิตเพื่อให้ผ่านมาตรฐานคาร์บอน ซึ่งจะส่งلถึงความต้องการในการเตรียมพื้นผิวและการเจียรโลหะแผ่นและโครงสร้าง",
-            "action": "ติดตามข้อกำหนดการผลิตเหล็กสีเขียวและเตรียมพร้อมรับมือกับความต้องการที่เปลี่ยนไปในกลุ่มสินค้าวัสดุขัดเจียรงานหนัก"
+            "title": "การเปรียบเทียบจัดอันดับ 5 ซัพพลายเออร์โซลูชันตกแต่งพื้นผิวโลหะชั้นนำในจีน",
+            "summary": "การเปรียบเทียบเชิงลึกประเมินผู้ให้บริการตกแต่งพื้นผิวโลหะชั้นนำในประเทศจีน สะท้อนให้เห็นถึงเทคโนโลยีการแข่งขันและตำแหน่งทางการตลาด",
+            "why": "การทำความเข้าใจคู่แข่งด้านการตกแต่งพื้นผิวจากจีนช่วยให้ MK สามารถเทียบเคียงห่วงโซ่อุปทานระดับโลกและคุณภาพวัสดุกระดาษทรายอุตสาหกรรมได้",
+            "action": "ติดตามมาตรฐานการตกแต่งพื้นผิวและขีดความสามารถของซัพพลายเออร์จีนเพื่อรักษาความสามารถในการแข่งขันด้านการจัดหาและราคา"
           }
         },
         {
           "id": "20261201-w2",
-          "tag": "steel",
-          "rating": "green",
-          "source": "The Detroit News",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV2NSZkoweU9KLXZTdElkem9ZNTN5dVlkajVoZ2FTSGNzd0pEalFya0Z3NlBuTUNxUmoxUFB5elI0ZU5iYUtXUDNjbHFLdU4wZHFzLXFmN0hCNlp3VzRkdlNhLVVZbWJUcWFhTjlUZHZ4X0R3SUZOOGxCcmdPS2lZd0lHRk9sRF94YjZNSlktSHhJQ0Vycm5EZ1lzZlRwZ2Z1dGdZc1ItTzRyT0tQSklhV1luRmdvbDdLUkRidGN0a1FVQkRIZ0R2cklmUQ?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A new comparative analysis ranks ten global metal surface finishing suppliers, highlighting market positions and competitive strengths.",
-          "why": "Benchmarking top global surface finishing suppliers gives us insight into competitor capabilities, coating technologies, and industrial service standards.",
-          "action": "Study the strategies of top global surface finishing players to identify potential product gaps or collaboration opportunities.",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-11-06",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU0NJV1VEcllWeWRPU21VOHlULVpnYWR2ZXVmMk5QSHVZNHFYRC1nN2hlUnJ5VmdXNl9LWmRPTmR2X1lzRlBqcl8tOTZxdE9pNkVTRG14R2NpRHIxNTQ2S2NWcGxQeGF5bWxHdGFxWEN5em12c09Wb1piMnlUejBGc08xemxCQjZUd0llY2k4MmxfVUlkaHlIN21FQ1RPeVl2a3YyZ1BZSE4zeVhHWUVFemF6R3ZyR0lLa0lEMUY1R0k3T0ZlblpKZUFKVEFYV3ZDYlZNQTZYSDRYVjRvSjVLSkE2RTlzdl9tNEctT2JWblVNYndVZnNJeg?oc=5",
+          "title": "Register now: Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
+          "summary": "Automotive and industrial manufacturing sectors are adopting AI and smart factory flexibility to enhance global competitiveness moving into 2027.",
+          "why": "As factories automate grinding and finishing processes, demand for high-consistency, automated-compatible abrasives will increase.",
+          "action": "Prepare to supply precision abrasives designed for robotic and automated CNC surface finishing systems.",
           "th": {
-            "title": "ซัพพลายเออร์บริการตกแต่งผิวโลหะ: การจัดอันดับเปรียบเทียบผู้เล่นระดับโลกสิบราย",
-            "summary": "การวิเคราะห์เปรียบเทียบครั้งใหม่จัดอันดับซัพพลายเออร์การตกแต่งผิวโลหะระดับโลก 10 ราย พร้อมเน้นย้ำตำแหน่งทางการตลาดและความได้เปรียบในการแข่งขัน",
-            "why": "การศึกษาผู้ให้บริการตกแต่งผิวชั้นนำระดับโลกช่วยให้เราเข้าใจขีดความสามารถของคู่แข่ง เทคโนโลยีการเคลือบ และมาตรฐานบริการในอุตสาหกรรม",
-            "action": "ศึกษาดัชนีชี้วัดและกลยุทธ์ของผู้เล่นระดับโลกเพื่อระบุช่องว่างด้านผลิตภัณฑ์หรือโอกาสในการร่วมมือทางธุรกิจ"
+            "title": "ลงทะเบียนด่วน: แนวโน้มโรงงานอัจฉริยะและบทเรียนสำหรับปี 2027 ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
+            "summary": "ภาคการผลิตยานยนต์และอุตสาหกรรมกำลังนำ AI และความยืดหยุ่นของโรงงานอัจฉริยะมาใช้เพื่อเพิ่มขีดความสามารถในการแข่งขันสู่ปี 2027",
+            "why": "ในขณะที่โรงงานนำระบบอัตโนมัติมาใช้ในกระบวนการขัดและตกแต่ง ความต้องการผลิตภัณฑ์ขัดที่สม่ำเสมอและรองรับระบบอัตโนมัติจะเพิ่มสูงขึ้น",
+            "action": "เตรียมพร้อมจัดหาผลิตภัณฑ์ขัดที่มีความแม่นยำสูงซึ่งออกแบบมาสำหรับระบบตกแต่งพื้นผิวอัตโนมัติและหุ่นยนต์ CNC"
           }
         },
         {
           "id": "20261201-w3",
-          "tag": "coating",
-          "rating": "green",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-09",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlPOA?oc=5",
-          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
-          "summary": "The automotive OEM coatings market is expanding steadily through 2034, driven by technological advancements in surface protection.",
-          "why": "Automotive manufacturing requires strict pre-treatment, sanding, and surface finishing before and after coating applications.",
-          "action": "Align our industrial abrasive product lines with the evolving standards of automotive OEM finishing lines.",
-          "th": {
-            "title": "ขนาดตลาดสารเคลือบ OEM ยานยนต์ รายงานอุตสาหกรรมถึงปี 2034",
-            "summary": "ตลาดสารเคลือบ OEM ยานยนต์ขยายตัวอย่างต่อเนื่องจนถึงปี 2034 ขับเคลื่อนโดยความก้าวหน้าทางเทคโนโลยีในการปกป้องพื้นผิว",
-            "why": "อุตสาหกรรมการผลิตยานยนต์ต้องการกระบวนการเตรียมผิว การขัดกระดาษทราย และการตกแต่งผิวที่เข้มงวด ทั้งก่อนและหลังการพ่นเคลือบ",
-            "action": "ปรับกลุ่มผลิตภัณฑ์วัสดุขัดอุตสาหกรรมให้สอดคล้องกับมาตรฐานที่พัฒนาขึ้นของสายการผลิต OEM ยานยนต์"
-          }
-        },
-        {
-          "id": "20261201-w4",
-          "tag": "steel",
+          "tag": "auto",
           "rating": "amber",
-          "source": "Wood Mackenzie",
-          "date": "2026-03-16",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUpBdEFYZlpaOUdabGVaMjJFR1pVcXdlb0JZaUtmTm9JRk8tZFhuWS0xTUdCSnkwRkZQVy1QdTJPRlRfSm1jTGlfZnV1X0lSamU1WGxEZ3UwMEZScTc1dVdBbkhzUnlfMTI3Mi1TX1N4YjhtZXJrQVhVWUpydkFlMG56SFdxMV9xeW9IZGR2TlhwRzRqaEtKd2R3?oc=5",
-          "title": "How the Middle East conflict is affecting metals markets",
-          "summary": "Geopolitical tensions in the Middle East continue to create cost volatility and supply chain uncertainties across global metals markets.",
-          "why": "Raw material cost fluctuations directly affect metal fabrication activity and the operating margins of industrial manufacturing clients.",
-          "action": "Keep a close eye on metal material price trends to manage inventory costs and pricing strategies for abrasives.",
+          "source": "IEA - International Energy Agency",
+          "date": "2026-05-20",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBdlRidlFWTllkZFUwX0tURmp4UmxwenFiRk5tT29WQndpN0xVbU55TV9VRGFJaFBGMm1weTZyczc5MjJ5aDZDVlhqSnh6Mk5EMV84UE0wWk1JWXFjWGpfY0EwN2JXcjZuckx0dVJ1LWFFTjU5bnpSc1lPek1SMWc?oc=5",
+          "title": "Manufacturing and trade - Global EV Outlook 2026",
+          "summary": "The IEA's Global EV Outlook highlights ongoing structural shifts in electric vehicle manufacturing, supply chains, and international trade dynamics.",
+          "why": "Shifts in EV manufacturing volumes directly impact metal stamping, structural casting, and component deburring requirements.",
+          "action": "Align our heavy-duty grinding and deburring stock with shifting automotive supply chain hubs.",
           "th": {
-            "title": "ความขัดแย้งในตะวันออกกลางส่งผลกระทบต่อตลาดโลหะอย่างไร",
-            "summary": "ความตึงเครียดทางภูมิรัฐศาสตร์ในตะวันออกกลางสร้างความผันผวนด้านต้นทุนและความไม่แน่นอนในห่วงโซ่อุปทานของตลาดโลหะทั่วโลก",
-            "why": "ความผันผวนของต้นทุนวัตถุดิบส่งผลโดยตรงต่อกิจกรรมการแปรรูปโลหะและอัตรากำไรของลูกค้าในภาคอุตสาหกรรมการผลิต",
-            "action": "ติดตามแนวโน้มราคาวัตถุดิบโลหะอย่างใกล้ชิดเพื่อบริหารจัดการต้นทุนสินค้าคงคลังและกลยุทธ์ราคาผลิตภัณฑ์วัสดุขัด"
+            "title": "การผลิตและการค้า - รายงานแนวโน้มยานยนต์ไฟฟ้าโลกประจำปี 2026",
+            "summary": "รายงานแนวโน้ม EV โลกจาก IEA เน้นย้ำการเปลี่ยนแปลงโครงสร้างในการผลิตยานยนต์ไฟฟ้า ห่วงโซ่อุปทาน และพลวัตการค้าระหว่างประเทศ",
+            "why": "การเปลี่ยนแปลงปริมาณการผลิต EV ส่งผลโดยตรงต่อความต้องการในการปั๊มโลหะ การหล่อโครงสร้าง และการลบคมชิ้นส่วน",
+            "action": "ปรับสต็อกสินค้ากลุ่มงานเจียรและลบคมหนักให้สอดคล้องกับศูนย์กลางห่วงโซ่อุปทานยานยนต์ที่เปลี่ยนไป"
           }
         }
       ]
