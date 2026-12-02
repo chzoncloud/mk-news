@@ -1,7 +1,107 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "days": [
+    {
+      "date": "2026-12-02",
+      "summary": "Today's global trend briefing highlights new market analyses in industrial coatings, global steel trade policy shifts, and EV manufacturing outlooks, guiding our B2B strategy in surface preparation.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปเทรนด์โลกประจำวันนี้นำเสนอการวิเคราะห์ตลาดใหม่ในกลุ่มสารเคลือบอุตสาหกรรม การเปลี่ยนแปลงนโยบายการค้าเหล็กโลก และแนวโน้มการผลิต EV ซึ่งช่วยกำหนดกลยุทธ์ B2B ในด้านการเตรียมพื้นผิวของเรา"
+      },
+      "items": [
+        {
+          "id": "20261202-w1",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "European Coatings",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
+          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
+          "summary": "The European coatings sector is focusing on digital integration and advanced sustainability metrics to drive the next generation of surface finishes.",
+          "why": "Changes in industrial coatings and surface specs directly impact pre-treatment and finishing standards where our abrasives are applied.",
+          "action": "Monitor how new eco-friendly coatings alter surface hardness and sanding requirements.",
+          "th": {
+            "title": "กำหนดอนาคตยุคใหม่แห่งสารเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
+            "summary": "อุตสาหกรรมสารเคลือบในยุโรปกำลังให้ความสำคัญกับการบูรณาการดิจิทัลและมาตรฐานความยั่งยืนขั้นสูงเพื่อขับเคลื่อนการตกแต่งพื้นผิวรุ่นต่อไป",
+            "why": "การเปลี่ยนแปลงของสารเคลือบอุตสาหกรรมและข้อกำหนดพื้นผิว ส่งผลโดยตรงต่อมาตรฐานการเตรียมผิวและการขัดที่ต้องใช้กระดาษทรายและวัสดุขัดของเรา",
+            "action": "ติดตามว่าสารเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมรุ่นใหม่ส่งผลต่อความแข็งของพื้นผิวและความต้องการในการขัดอย่างไร"
+          }
+        },
+        {
+          "id": "20261202-w2",
+          "tag": "steel",
+          "rating": "green",
+          "source": "S&P Global",
+          "date": "2026-08-26",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
+          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
+          "summary": "Global metal producers and manufacturers are facing cost pressures and market uncertainties due to shifting regional trade tariffs and disputes.",
+          "why": "Metal fabrication costs and steel trade dynamics heavily influence local factory utilization rates and their consumption of grinding consumables.",
+          "action": "Track regional metal processing sentiment to anticipate fluctuations in abrasive tool orders.",
+          "th": {
+            "title": "อุตสาหกรรมโลหะแสดงความกังวลด้านต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดากับสหรัฐฯ",
+            "summary": "ผู้ผลิตโลหะและภาคอุตสาหกรรมทั่วโลกกำลังเผชิญกับแรงกดดันด้านต้นทุนและความไม่แน่นอนของตลาดอันเนื่องมาจากการปรับเปลี่ยนภาษีการการค้าและข้อพิพาทระดับภูมิภาค",
+            "why": "ต้นทุนการผลิตโลหะและพลวัตการค้าเหล็กมีอิทธิพลอย่างมากต่ออัตราการใช้กำลังการผลิตของโรงงานในท้องถิ่นและการใช้วัสดุสิ้นเปลืองสำหรับงานขัด",
+            "action": "ติดตามบรรยากาศการแปรรูปโลหะในภูมิภาคเพื่อคาดการณ์ความผันผวนของคำสั่งซื้อเครื่องมือขัด"
+          }
+        },
+        {
+          "id": "20261202-w3",
+          "tag": "steel",
+          "rating": "green",
+          "source": "World Economic Forum",
+          "date": "2026-04-21",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3hudkhpWE9BVTdWSk5BQWV2SWpBNHZxOUFfY2Rxcy0weW4tc2c2UFE1blAwRjVvYzRFcE9TdW1iVTdfYXBSVGk0UER5ZDVFQkZybG51bEY2QmhYemE3anRJbERYRW9KUkZHcHZ2eHZCMTRSMWlYMklYTDNPdzZGYzZZOFQtblNBMktoS2RNSndvX1dDRlZQSlBUT1pVdE1FN0ozOFZibUxlaHFGT1FjNUpZWEEyZGFrMTJUTXhPNA?oc=5",
+          "title": "How the Iran war is disrupting India's steel production amid fuel shortages and rising costs",
+          "summary": "Geopolitical conflicts in the Middle East have caused fuel shortages and rising input costs, impacting steel manufacturing output in key regions like India.",
+          "why": "Disruptions in major steel-producing hubs affect global metal supply chains and the overall demand for heavy-duty grinding and deburring products.",
+          "action": "Diversify supplier intelligence and watch for shifts in regional steel output that impact abrasive demand.",
+          "th": {
+            "title": "สงครามอิหร่านส่งผลกระทบต่อการผลิตเหล็กของอินเดียท่ามกลางปัญหาขาดแคลนเชื้อเพลิงและต้นทุนที่สูงขึ้น",
+            "summary": "ความขัดแย้งทางภูมิรัฐศาสตร์ในตะวันออกกลางทำให้เกิดการขาดแคลนเชื้อเพลิงและต้นทุนการผลิตที่สูงขึ้น ส่งผลกระทบต่อปริมาณการผลิตเหล็กในภูมิภาคสำคัญอย่างอินเดีย",
+            "why": "ความสะดุดในศูนย์กลางการผลิตเหล็กรายใหญ่ส่งผลกระทบต่อห่วงโซ่อุปทานโลหะทั่วโลกและความต้องการโดยรวมสำหรับผลิตภัณฑ์เจียรและลบคมงานหนัก",
+            "action": "กระจายแหล่งข้อมูลข่าวสารด้านซัพพลายเออร์และคอยสังเกตการเปลี่ยนแปลงของผลผลิตเหล็กในภูมิภาคที่ส่งผลต่อความต้องการสินค้ากลุ่มขัด"
+          }
+        },
+        {
+          "id": "20261202-w4",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-11-09",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUEhWWFVvZ013aGRlbWZoTlRpblBlTFZRRC1yX1FzUDhCN2FSTGVuV1lYTS00XzViRGsxREtkb1hKYzN0T2NLd1BySWZzTzdKVG9XLXlhS1RZQXJ2dS1yOFJlWTVwaDFfV2otN29fR2ota1dzcm5aU1dHZTZJcGNYZ2dQQk90MGY1bVd0LWdodXNELUczNUFidXctNjNCUDZBa2c1WnZmZUR0YUVnVnphMnRaUG9JLWNpWXM4R3ZkbE1pNUs3?oc=5",
+          "title": "COP31 electrification shake-up: EV rules meet factory reality",
+          "summary": "Recent international climate summits and stricter EV regulations are forcing automotive plants to accelerate factory floor adaptations and structural retooling.",
+          "why": "Automotive body manufacturing and EV platform changes require specialized surface prep, welding seam cleanup, and lightweight metal finishing.",
+          "action": "Engage automotive Tier-1 clients on upcoming retooling cycles requiring specialized coated abrasives.",
+          "th": {
+            "title": "ความสั่นคลอนด้านการเปลี่ยนผ่านสู่พลังงานไฟฟ้าจาก COP31: กฎระเบียบ EV พบกับความจริงในโรงงาน",
+            "summary": "การประชุมด้านสภาพภูมิอากาศระหว่างประเทศเมื่อเร็วๆ นี้และกฎระเบียบ EV ที่เข้มงวดขึ้น บังคับให้โรงงานยานยนต์ต้องเร่งปรับปรุงพื้นที่การผลิตและการปรับเปลี่ยนเครื่องมือครั้งใหญ่",
+            "why": "การผลิตตัวถังรถยนต์และการเปลี่ยนแปลงแพลตฟอร์ม EV ต้องอาศัยการเตรียมพื้นผิว การทำความสะอาดแนวเชื่อม และการขัดแต่งโลหะน้ำหนักเบาเป็นพิเศษ",
+            "action": "เข้าหาลูกค้ากลุ่มยานยนต์ระดับ Tier-1 เกี่ยวกับรอบการเปลี่ยนเครื่องมือที่จะเกิดขึ้นซึ่งต้องใช้กระดาษทรายและผ้าทรายเฉพาะทาง"
+          }
+        },
+        {
+          "id": "20261202-w5",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "NPR",
+          "date": "2025-12-29",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlX0FLZlNxaDZjTUx4SHhvTDI5Mlh5cmRKVElpSzNBV1FncU1hSWRWOEFLNzlTTWhkME93SmltUUNzMWtSRWRXMjNOSWRFMVdNWFlPS2kzLU15aTJYVGJPUlpRb2hvNW9oWlNtRTNSZVhwUGkwanc?oc=5",
+          "title": "Electric vehicles had a bumpy road in 2025 — and one pleasant surprise",
+          "summary": "Reviewing the automotive landscape shows EV adoption experienced uneven growth rates globally, prompting manufacturers to balance ICE and EV production lines flexibly.",
+          "why": "Mixed production demands mean metal stamping and fabrication shops must remain versatile, using a wide range of standard and high-performance grinding tools.",
+          "action": "Ensure our abrasive portfolio balances traditional metal fabrication needs with emerging EV component requirements.",
+          "th": {
+            "title": "รถยนต์ไฟฟ้าต้องเผชิญเส้นทางที่ขรุขระในปี 2025 พร้อมกับเซอร์ไพรส์ที่น่ายินดี",
+            "summary": "การทบทวนภูมิทัศน์ยานยนต์แสดงให้เห็นว่าการยอมรับ EV มีอัตราการเติบโตที่ไม่สม่ำเสมอทั่วโลก กระตุ้นให้ผู้ผลิตต้องสร้างความยืดหยุ่นในการบาลานซ์สายการผลิตรถยนต์สันดาปและ EV",
+            "why": "ความต้องการผลิตที่ผสมผสานกันหมายความว่าร้านปั๊มโลหะและแปรรูปต้องมีความยืดหยุ่นสูง และใช้เครื่องมือเจียรทั้งแบบมาตรฐานและประสิทธิภาพสูงหลากหลายประเภท",
+            "action": "ดูแลให้กลุ่มผลิตภัณฑ์วัสดุขัดของเรามีความสมดุลระหว่างความต้องการแปรรูปโลหะแบบดั้งเดิมและข้อกำหนดชิ้นส่วน EV ใหม่ๆ"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "summary": "Today's intelligence highlights global shifts in surface finishing, smart factory automation in manufacturing, and EV supply chain trends that influence industrial abrasive demand.",
@@ -830,70 +930,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ตลาดสารเคลือบผิวในยุโรปกำลังมุ่งเน้นไปที่เทคโนโลยีฟังก์ชันขั้นสูงและโซลูชันพื้นผิวที่มีความคงทนสูง",
             "why": "สูตรสารเคลือบผิวแบบใหม่จำเป็นต้องอาศัยการเตรียมความหยาบและโปรไฟล์ผิวชิ้นงานที่เฉพาะเจาะจง ซึ่งส่งผลโดยตรงต่อการเลือกเบอร์เม็ดทรายขัด",
             "action": "ติดตามมาตรฐานงานเคลือบผิวจากยุโรป เพื่อปรับกลุ่มผลิตภัณฑ์และเบอร์ความหยาบของวัสดุขัดให้ตอบโจทย์การยึดเกาะของสารเคลือบสมัยใหม่"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "summary": "Today's intelligence highlights structural shifts in precision manufacturing demand, steel industry trade pressures tied to CBAM regulations, and the evolution of smart factory automation in automotive production. These trends signal steady demand for high-end abrasive finishing despite broader industrial cost pressures.",
-      "directCount": 4,
-      "th": {
-        "summary": "สรุปข้อมูลเชิงลึกประจำวันนี้เน้นย้ำการเปลี่ยนแปลงเชิงโครงสร้างในความต้องการการผลิตที่มีความแม่นยำ แรงกดดันด้านการค้าในอุตสาหกรรมเหล็กที่เชื่อมโยงกับกฎระเบียบ CBAM และการพัฒนาของระบบอัตโนมัติในโรงงานอัจฉริยะสำหรับการผลิตยานยนต์ แนวโน้มเหล่านี้บ่งชี้ถึงความต้องการที่มั่นคงสำหรับผลิตภัณฑ์ขัดตกแต่งผิวระดับไฮเอนด์ แม้จะเผชิญกับแรงกดดันด้านต้นทุนทางอุตสาหกรรมโดยรวม"
-      },
-      "items": [
-        {
-          "id": "20261118-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-11-11",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdEJFdUVxZ1A4UDJQVEhmQ043cnlQNEExRzgzU3k4Q0dlVHJ2ZGlFYWQ3Vk5RLWZWZ1M2VVIzOHpIX3NCbEI1NE5WVTRkNXFGdlBfb0l4SlN1dEZqMzBoZUxMTGFHQjBUaWdhYk0xY1NNcnBMOU90aXE2Z1Bfa1hLOFVlbDEtNUNGZXM4SGpEV0h6YmZMQzVIMHhoQUMteGNqdnlVRWQ3TGVOMnIwU0VfUGVCMW1tb0JrR2Ixc1M5QQ?oc=5",
-          "title": "Polishing Media Market To 2035: Precision Manufacturing Demand Drives Growth",
-          "summary": "The global polishing media market is experiencing sustained growth propelled by rising demand for high-precision manufacturing across electronics, medical devices, and advanced engineering.",
-          "why": "Directly impacts our core business area of surface preparation and polishing consumables by indicating long-term growth in precision sectors.",
-          "action": "Monitor advanced polishing media trends and ensure our product lineup supports high-precision engineering standards.",
-          "th": {
-            "title": "ตลาดสื่อขัดเงาถึงปี 2035: ความต้องการการผลิตที่มีความแม่นยำขับเคลื่อนการเติบโต",
-            "summary": "ตลาดสื่อขัดเงาทั่วโลกกำลังเติบโตอย่างต่อเนื่อง ขับเคลื่อนโดยความต้องการที่เพิ่มขึ้นสำหรับการผลิตที่มีความแม่นยำสูงในอุตสาหกรรมอิเล็กทรอนิกส์ เครื่องมือแพทย์ และวิศวกรรมขั้นสูง",
-            "why": "ส่งผลโดยตรงต่อธุรกิจหลักของเราในด้านวัสดุสิ้นเปลืองสำหรับการเตรียมพื้นผิวและการขัดเงา โดยบ่งชี้ถึงการเติบโตในระยะยาวในกลุ่มอุตสาหกรรมที่มีความแม่นยำสูง",
-            "action": "ติดตามแนวโน้มของสื่อขัดเงาขั้นสูงและตรวจสอบให้แน่ใจว่าสินค้าของเราสนับสนุนมาตรฐานวิศวกรรมความแม่นยำสูง"
-          }
-        },
-        {
-          "id": "20261118-w2",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "S&P Global",
-          "date": "2026-01-07",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDJTcGFGbUFvRm15ZDhrczNqYkRzbHlXMTJZTHJpUF9CTjRHaTNXak4tdVBkbnBWcnNrRDRneXpBd1Z5SUJGSFZWTzJMNWhfcVl5czkzR0lSSjd4aTJzMTg3N2FWM3pHQ2NxbHg2dEp2ckNiNC16cWdJZ0t3anl3TzlUYldVajhqM05JQVEyWWdZYVdaYkEzZUpvUEJGdHAxXzRKdDRnNG1pQl9LaEN6Q0lpbFpPMTBOeElqT3V2NUdUSlJJNjZWOEpiMWc?oc=5",
-          "title": "Europe's steel industry faces its 2026 reckoning with CBAM",
-          "summary": "European steel producers are confronting strict carbon border adjustment mechanisms (CBAM), forcing operational adjustments and cost pressures throughout the supply chain.",
-          "why": "Steel mill operating costs and export pressures heavily influence metal fabrication output, which directly dictates regional abrasive consumption.",
-          "action": "Keep an eye on European steel trade shifts and how stricter environmental compliance impacts local metal processing volumes.",
-          "th": {
-            "title": "อุตสาหกรรมเหล็กของยุโรปเผชิญหน้ากับการตัดสินใจครั้งสำคัญในปี 2026 ด้วยมาตรการ CBAM",
-            "summary": "ผู้ผลิตเหล็กในยุโรปกำลังเผชิญกับมาตรการปรับคาร์บอนก่อนข้ามพรมแดน (CBAM) ที่เข้มงวด ส่งผลให้ต้องปรับเปลี่ยนการดำเนินงานและเผชิญแรงกดดันด้านต้นทุนทั่วทั้งห่วงโซ่อุปทาน",
-            "why": "ต้นทุนการดำเนินงานของโรงงานเหล็กและแรงกดดันด้านการส่งออกมีอิทธิพลอย่างมากต่อผลผลิตการขึ้นรูปโลหะ ซึ่งเป็นตัวกำหนดปริมาณการใช้ผลิตภัณฑ์ขัดในภูมิภาคโดยตรง",
-            "action": "จับตาดูความเปลี่ยนแปลงทางการค้าเหล็กของยุโรปและผลกระทบของกฎระเบียบด้านสิ่งแวดล้อมที่เข้มงวดขึ้นต่อปริมาณการแปรรูปโลหะในท้องถิ่น"
-          }
-        },
-        {
-          "id": "20261118-w3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-11-06",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU0NJV1VEcllWeWRPU21VOHlULVpnYWR2ZXVmMk5QSHVZNHFYRC1nN2hlUnJ5VmdXNl9LWmRPTmR2X1lzRlBqcl8tOTZxdE9pNkVTRG14R2NpRHIxNTQ2S2NWcGxQeGF5bWxHdGFxWEN5em12c09Wb1piMnlUejBGc08xemxCQjZUd0llY2k4MmxfVUlkaHlIN21FQ1RPeVl2a3YyZ1BZSE4zeVhHWUVFemF6R3ZyR0lLa0lEMUY1R0k3T0ZlblpKZUFKVEFYV3ZDYlZNQTZYSDRYVjRvSjVLSkE2RTlzdl9tNEctT2JWblVNYndVZnNJeg?oc=5",
-          "title": "Register now: Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
-          "summary": "Automotive manufacturers are accelerating digital transformation, focusing on flexible automation and AI integration to stay globally competitive amid shifting market demands.",
-          "why": "Smart factory adoption changes how component finishing, deburring, and robotic sanding cells are specified in modern automotive tier suppliers.",
-          "action": "Explore how automated robotic sanding and grinding solutions are being integrated into smart manufacturing setups.",
-          "th": {
-            "title": "ลงทะเบียนตอนนี้: แนวโน้มโรงงานอัจฉริยะและบทเรียนสำหรับปี 2027: ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
-            "summary": "ผู้ผลิตยานยนต์กำลังเร่งการเปลี่ยนแปลงทางดิจิทัล โดยมุ่งเน้นที่ระบบอัตโนมัติที่มีความยืดหยุ่นและการบูรณาการ AI เพื่อรักษาความสามารถในการแข่งขันระดับโลกท่ามกลางความต้องการของตลาดที่เปลี่ยนไป",
-            "why": "การนำโรงงานอัจฉริยะมาใช้เปลี่ยนวิธีการกำหนดสเปกของงานขัดตกแต่งผิว การลบคม และเซลล์ขัดด้วยหุ่นยนต์ในกลุ่มผู้ผลิตชิ้นส่วนยานยนต์สมัยใหม่",
-            "action": "สำรวจวิธีการบูรณาการโซลูชันการขัดและเจียรด้วยหุ่นยนต์อัตโนมัติเข้ากับการตั้งค่าการผลิตอัจฉริยะ"
           }
         }
       ]
