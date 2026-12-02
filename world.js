@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "days": [
+    {
+      "date": "2026-12-03",
+      "summary": "Today's global intelligence briefing highlights emerging industrial coating innovations, shifts in EV battery manufacturing, and competitive metal surface finishing supplier landscapes. These trends signal continuous evolution in surface preparation demands for automotive and metal fabrication sectors.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปข่าวกรองระดับโลกประจำวันนี้เน้นย้ำถึงนวัตกรรมเคลือบผิวอุตสาหกรรมที่กำลังเกิดขึ้น การเปลี่ยนแปลงในการผลิตแบตเตอรี่ EV และภูมิทัศน์การแข่งขันของผู้ให้บริการตกแต่งพื้นผิวโลหะ ซึ่งแนวโน้มเหล่านี้บ่งชี้ถึงการพัฒนาอย่างต่อเนื่องในด้านความต้องการเตรียมพื้นผิวสำหรับภาคยานยนต์และการผลิตโลหะ"
+      },
+      "items": [
+        {
+          "id": "20261203-w1",
+          "tag": "coating",
+          "rating": "green",
+          "source": "European Coatings",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
+          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
+          "summary": "The industrial coatings sector is rapidly advancing through digital integration, sustainable material formulations, and next-generation application technologies.",
+          "why": "Advanced coatings often require specialized surface preparation, pre-treatment, and precision sanding before and after application, directly affecting abrasive consumption patterns.",
+          "action": "Monitor new coating technologies to anticipate changes in substrate preparation and roughness requirements.",
+          "th": {
+            "title": "กำหนดอนาคตยุคใหม่แห่งการเคลือบผิว: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
+            "summary": "อุตสาหกรรมการเคลือบผิวอุตสาหกรรมกำลังก้าวหน้าอย่างรวดเร็วผ่านการบูรณาการดิจิทัล การคิดค้นสูตรวัสดุที่ยั่งยืน และเทคโนโลยีการพ่นเคลือบรุ่นต่อไป",
+            "why": "การเคลือบผิวขั้นสูงมักต้องอาศัยการเตรียมพื้นผิว การปรับสภาพ และการขัดด้วยความละเอียดสูงทั้งก่อนและหลังการเคลือบ ซึ่งส่งผลโดยตรงต่อรูปแบบการใช้วัสดุขัด",
+            "action": "ติดตามเทคโนโลยีการเคลือบใหม่ๆ เพื่อคาดการณ์การเปลี่ยนแปลงในการเตรียมพื้นผิวและความต้องการความหยาบของชิ้นงาน"
+          }
+        },
+        {
+          "id": "20261203-w2",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "IEA - International Energy Agency",
+          "date": "2026-05-20",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmhMdjBTMHNNQVA3WnI0QWx2dnlrZDVLUklVdE1XNmsxeEVPZ2tUN0pVUkstbzBOYXZsbFVjcVhpWk8wUXlvRGhUcVR4alN2TmQyQ1Y0SnVhMUVoeEtna2V2R0ZSdGVoR2hTQVZBaFdqdG5INHdoVzUzNW93TkxfNVUxVQ?oc=5",
+          "title": "Electric vehicle batteries - Global EV Outlook 2026",
+          "summary": "The IEA's Global EV Outlook highlights ongoing manufacturing scale-ups and material supply chain adjustments for electric vehicle batteries worldwide.",
+          "why": "EV battery production involves extensive precision machining, metal stamping, and component deburring where specialized abrasives and grinding tools are vital.",
+          "action": "Keep track of EV supply chain manufacturing hubs to identify growth areas for industrial consumables.",
+          "th": {
+            "title": "แบตเตอรี่รถยนต์ไฟฟ้า - แนวโน้ม EV โลกปี 2026",
+            "summary": "รายงานแนวโน้ม EV โลกของ IEA เน้นย้ำถึงการขยายขนาดการผลิตและการปรับเปลี่ยนห่วงโซ่อุปทานวัสดุสำหรับแบตเตอรี่รถยนต์ไฟฟ้าทั่วโลก",
+            "why": "การผลิตแบตเตอรี่ EV เกี่ยวข้องกับการตัดเฉือนที่มีความแม่นยำสูง การปั๊มโลหะ และการลบคมชิ้นส่วน ซึ่งวัสดุขัดและเครื่องมือเจียรเฉพาะทางมีความสำคัญอย่างยิ่ง",
+            "action": "ติดตามศูนย์กลางการผลิตในห่วงโซ่อุปทาน EV เพื่อระบุพื้นที่เติบโตสำหรับวัสดุสิ้นเปลืองในภาคอุตสาหกรรม"
+          }
+        },
+        {
+          "id": "20261203-w3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "The Detroit News",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV2NSZkoweU9KLXZTdElkem9ZNTN5dVlkajVoZ2FTSGNzd0pEalFya0Z3NlBuTUNxUmoxUFB5elI0ZU5iYUtXUDNjbHFLdU4wZHFzLXFmN0hCNlp3VzRkdlNhLVVZbWJUcWFhTjlUZHZ4X0R3SUZOOGxCcmdPS2lZd0lHRk9sRF94YjZNSlktSHhJQ0Vycm5EZ1lzZlRwZ2Z1dGdZc1ItTzRyT0tQSklhV1luRmdvbDdLUkRidGN0a1FVQkRIZ0R2cklmUQ?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "A comprehensive comparison outlines the leading global suppliers of metal surface finishing solutions, detailing their technological capabilities and market reach.",
+          "why": "Benchmarking top global metal finishing players helps us understand competitive standards, emerging customer expectations, and potential product benchmarks.",
+          "action": "Review competitor service offerings and technical standards to maintain our competitive edge in surface finishing solutions.",
+          "th": {
+            "title": "ผู้ให้บริการตกแต่งพื้นผิวโลหะ: การเปรียบเทียบอันดับผู้เล่นระดับโลกสิบราย",
+            "summary": "การเปรียบเทียบเชิงลึกแสดงให้เห็นถึงผู้ให้บริการโซลูชันการตกแต่งพื้นผิวโลหะชั้นนำระดับโลก พร้อมรายละเอียดความสามารถทางเทคโนโลยีและการเข้าถึงตลาด",
+            "why": "การเทียบเคียงกับผู้ให้บริการตกแต่งพื้นผิวโลหะระดับโลกช่วยให้เราเข้าใจมาตรฐานการแข่งขัน ความคาดหวังของลูกค้าที่เปลี่ยนไป และเกณฑ์มาตรฐานของผลิตภัณฑ์",
+            "action": "ตรวจสอบการบริการและมาตรฐานทางเทคนิคของคู่แข่งเพื่อรักษาความได้เปรียบในการแข่งขันด้านโซลูชันการตกแต่งพื้นผิว"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "summary": "Today's global briefing highlights ongoing growth in precision abrasives and surface finishing markets, alongside regional shifts in steel production and metal fabrication that impact consumable tool demand.",
@@ -830,70 +894,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ภาคอุตสาหกรรมเหล็กทั่วโลกยังคงประสบปัญหาส่วนเกินด้านอุปทาน ควบคู่ไปกับการเพิ่มขึ้นของมาตรการกีดกันทางการค้าและกฎระเบียบระดับภูมิภาค",
             "why": "เมื่อผู้ผลิตเหล็กเผชิญกับแรงกดดันด้านกำไรและภาวะล้นตลาด พวกเขาจะมองหาเครื่องมือเตรียมผิวที่คุ้มค่าคุ้มราคาเพื่อช่วยเพิ่มประสิทธิภาพสายการผลิต",
             "action": "รักษาความยืดหยุ่นด้านราคาและเน้นย้ำจุดคุ้มค่าให้กับลูกค้ากลุ่มแปรรูปโลหะที่กำลังประสบปัญหาต้นทุน"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "summary": "Today's briefing highlights global market shifts in steel surplus, smart EV production efficiency, and emerging industrial coating innovations that impact surface finishing demands.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปประเด็นสำคัญวันนี้เน้นการเปลี่ยนแปลงของตลาดเหล็กโลก ประสิทธิภาพการผลิต EV อัจฉริยะ และนวัตกรรมการเคลือบผิวอุตสาหกรรมใหม่ๆ ที่ส่งผลต่อความต้องการขัดผิวโลหะ"
-      },
-      "items": [
-        {
-          "id": "20261119-w1",
-          "tag": "steel",
-          "rating": "green",
-          "source": "S&P Global",
-          "date": "2026-01-12",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2dWZXlTOFZfOHJFLXpFNlJrbExESXByZC1xMjZWUmdKWHI2MXdYemRLcVpjc0psLVRDZkVWb3ZkczVSeVBqZTNGYmkyTjZ2V3kzdk85WlNra3ZzVTFTT0JRbmVZNzByVWF2RHpXUHVsNEoycFJfVzRCYXVWYkN4cm1VN3IzcmN2d3RaaHVER1d6dE1BVkx3Q19uSWhFUVdpekZHWWNWV3IzVDNuQVl5RjZHcWhRa1ltLVZvUWk2bHg5S3Z1bkZONVNaR3F4Zw?oc=5",
-          "title": "Global steel industry battles surplus supply, protectionism",
-          "summary": "The global steel market continues to struggle with oversupply and rising trade barriers, creating pricing pressures for metal fabricators worldwide.",
-          "why": "Oversupply affects metal fabrication output and margin pressure on our B2B customers, influencing their spending on consumable abrasives.",
-          "action": "Monitor metal fabricators' capacity utilization and offer cost-effective, high-durability abrasive alternatives.",
-          "th": {
-            "title": "อุตสาหกรรมเหล็กโลกเผชิญศึกหนักภาวะล้นตลาดและมาตรการกีดกันทางการค้า",
-            "summary": "ตลาดเหล็กทั่วโลกยังคงประสบปัญหาส่วนเกินการผลิตและกำแพงการค้าที่สูงขึ้น สร้างแรงกดดันด้านราคาให้กับผู้ผลิตชิ้นงานโลหะทั่วโลก",
-            "why": "ภาวะล้นตลาดส่งผลต่อกำลังการผลิตและสร้างแรงกดดันด้านต้นทุนแก่ลูกค้ากลุ่มแปรรูปโลหะ ซึ่งกระทบต่อการจัดซื้อวัสดุสิ้นเปลืองอย่างกระดาษทรายและใบเจียร",
-            "action": "ติดตามอัตราการใช้กำลังการผลิตของโรงงานโลหะ และเสนอทางเลือกสินค้ากลุ่มงานขัดที่คุ้มค่าและทนทานสูงเพื่อช่วยลูกค้าลดต้นทุน"
-          }
-        },
-        {
-          "id": "20261119-w2",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2025-12-18",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3VqZU9yUXhKVmFVYkZ0OEJHaHZBRllYU3laaUZOXzh2OGZXSVdMVDJyZm5YV2Z0UlVEN0xhdURNOHZsQ2U2U2ZzRjRpcUJ3UUxqcVV3cFNucm9tcVpYQjdTN3ZxNjRZcy1aOVpuMk1FTWFsYU45UWw4V2N2NGgzeVJ6YWNscmk3OUJsRkhXNmFoMmVmdnZ2SGVFSEFiYUFXVzNXSmN0UGYtMEM1S0Y0YmQzeTJlR0VMYmJGUjdqaGdVQ3Zx?oc=5",
-          "title": "How automation and AI are powering Xpeng's EV production",
-          "summary": "Leading EV manufacturers are integrating AI and advanced automation into factory assembly lines to boost speed and precision.",
-          "why": "Automated EV production lines demand higher precision robotic deburring and surface preparation tools rather than manual processes.",
-          "action": "Explore automated sanding and deburring solutions suited for robotic integration in modern EV plants.",
-          "th": {
-            "title": "ระบบอัตโนมัติและ AI ขับเคลื่อนการผลิต EV ของ Xpeng",
-            "summary": "ผู้ผลิตรถยนต์ไฟฟ้ารายใหญ่กำลังผสานรวม AI และระบบอัตโนมัติขั้นสูงเข้ากับสายการผลิตในโรงงาน เพื่อเพิ่มความเร็วและความแม่นยำ",
-            "why": "สายการผลิต EV แบบอัตโนมัติมีความต้องการเครื่องมือลบคมและเตรียมพื้นผิวด้วยหุ่นยนต์ที่มีความแม่นยำสูง แทนที่กระบวนการใช้แรงงานคน",
-            "action": "ศึกษาและมองหาโซลูชันกระดาษทรายและใบเจียรที่รองรับการใช้งานร่วมกับหุ่นยนต์ในโรงงานอุตสาหกรรมยุคใหม่"
-          }
-        },
-        {
-          "id": "20261119-w3",
-          "tag": "coating",
-          "rating": "green",
-          "source": "Coatings World",
-          "date": "2025-12-10",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVDFJcHBGVXhXMm1MR1R0QkJ4VkNDdnZvcjh2bzJkX1hJYUdJQ1pyOFIxRzVPUXZGUDRheEVHaVhweG14Smk5Z3FCbjhadTM4RnIzLXkxMnBWX3p2UU4ya3dxNXFocWJWd1EyUHhjeEFOWGdwWW1LcllXTFdyUVNEMkxmRGdoblpuc2w5V2RNei0xZmM1S1p5bExhX1otTFBMY0RtbA?oc=5",
-          "title": "Innovation and Technology to Drive Future of European Market",
-          "summary": "The European coatings market is pivoting heavily toward advanced functional technologies and high-durability surface solutions.",
-          "why": "New coating formulations require specific surface roughness and profile preparation, directly impacting abrasive grit selection.",
-          "action": "Keep an eye on European finishing specs to align our abrasive grain profiles with modern coating adhesion requirements.",
-          "th": {
-            "title": "นวัตกรรมและเทคโนโลยีขับเคลื่อนอนาคตตลาดเคมีภัณฑ์เคลือบผิวของยุโรป",
-            "summary": "ตลาดสารเคลือบผิวในยุโรปกำลังมุ่งเน้นไปที่เทคโนโลยีฟังก์ชันขั้นสูงและโซลูชันพื้นผิวที่มีความคงทนสูง",
-            "why": "สูตรสารเคลือบผิวแบบใหม่จำเป็นต้องอาศัยการเตรียมความหยาบและโปรไฟล์ผิวชิ้นงานที่เฉพาะเจาะจง ซึ่งส่งผลโดยตรงต่อการเลือกเบอร์เม็ดทรายขัด",
-            "action": "ติดตามมาตรฐานงานเคลือบผิวจากยุโรป เพื่อปรับกลุ่มผลิตภัณฑ์และเบอร์ความหยาบของวัสดุขัดให้ตอบโจทย์การยึดเกาะของสารเคลือบสมัยใหม่"
           }
         }
       ]
