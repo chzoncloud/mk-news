@@ -1,7 +1,107 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "days": [
+    {
+      "date": "2026-12-04",
+      "summary": "Global intelligence for December 2026 highlights advanced abrasive product launches, expanding precision finishing markets, and evolving metal surface treatment solutions.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปข้อมูลเชิงลึกระดับโลกสำหรับวันที่ 4 ธันวาคม 2569 เน้นย้ำการเปิดตัวผลิตภัณฑ์ขัดถูขั้นสูง การขยายตัวของตลาดขัดผิวด้วยความละเอียดสูง และโซลูชันการปรับสภาพพื้นผิวโลหะที่กำลังพัฒนา"
+      },
+      "items": [
+        {
+          "id": "20261204-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "The Maritime Executive",
+          "date": "2026-09-15",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUzY2QWRmTVpKb2RFOHpPaGdrRjgwSWM0UFNwZUlRSUNqdnpXeVE5dHN1ZmxxVVZ6V1VkR0trVTZkRjgzN3NJbkdLLUdJYUlyOVA0Nkp1d2Joa2l0cnBmY1poVjRUVHhQbThNUEpOMU94RXhRRk1iUnh4T3pnNjFYeV95WGRucTRHSjZpZFo4UXJUb1pkRkJ4VXVYUzNmWkFUYUtacTRWYXRaS2RITk13?oc=5",
+          "title": "Klingspor Abrasives New Flap Disc Family with CMT, SMT & TITAN Solutions",
+          "summary": "Klingspor introduced a new flap disc family featuring advanced CMT, SMT, and TITAN solutions targeting high-performance grinding and stock removal.",
+          "why": "Major global competitor moves indicate where flap disc technology and bonding materials are heading, directly impacting our industrial product positioning.",
+          "action": "Analyze these new global flap disc tier specifications to see if Thai industrial clients are requesting similar high-durability backing features.",
+          "th": {
+            "title": "Klingspor Abrasives เปิดตัวผลิตภัณฑ์จานทรายซ้อนรุ่นใหม่ พร้อมโซลูชัน CMT, SMT และ TITAN",
+            "summary": "Klingspor ได้แนะนำตระกูลจานทรายซ้อนรุ่นใหม่ที่มาพร้อมกับโซลูชัน CMT, SMT และ TITAN ขั้นสูง เพื่อมุ่งเน้นการเจียรและกำจัดเนื้อโลหะที่มีประสิทธิภาพสูง",
+            "why": "การเคลื่อนไหวของคู่ค้าระดับโลกรายใหญ่บ่งชี้ทิศทางของเทคโนโลยีจานทรายซ้อนและวัสดุประสาน ซึ่งส่งผลโดยตรงต่อการวางตำแหน่งผลิตภัณฑ์อุตสาหกรรมของเรา",
+            "action": "วิเคราะห์ข้อกำหนดสเปกของจานทรายซ้อนระดับโลกรุ่นใหม่เหล่านี้ เพื่อดูว่าลูกค้ากลุ่มอุตสาหกรรมในไทยกำลังต้องการคุณสมบัติความทนทานสูงที่คล้ายคลึงกันหรือไม่"
+          }
+        },
+        {
+          "id": "20261204-w2",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "EIN News",
+          "date": "2026-10-19",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaXF6OEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg?oc=5",
+          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
+          "summary": "Global abrasives market projections emphasize robust 7.6% CAGR growth through 2030, strongly driven by rising requirements for precision finishing.",
+          "why": "Validates our core B2B business focus: precision finishing and surface preparation are outgrowing basic grinding due to tighter manufacturing tolerances.",
+          "action": "Shift more sales and technical discussions toward high-precision applications rather than competing solely on commodity price.",
+          "th": {
+            "title": "ตลาดผลิตภัณฑ์ขัดถูคาดว่าจะแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 เติบโต 7.6% ต่อปี หนุนโดยความต้องการงานขัดผิวความละเอียดสูง",
+            "summary": "การคาดการณ์ตลาดผลิตภัณฑ์ขัดถูทั่วโลกเน้นย้ำถึงการเติบโตที่แข็งแกร่งด้วยอัตรา CAGR 7.6% จนถึงปี 2030 ซึ่งขับเคลื่อนอย่างมากจากความต้องการงานขัดผิวที่ละเอียดแม่นยำยิ่งขึ้น",
+            "why": "เป็นการยืนยันกลยุทธ์ธุรกิจ B2B หลักของเรา: งานขัดตกแต่งความละเอียดสูงและการเตรียมพื้นผิวมีความต้องการเติบโตเร็วกว่างานเจียรทั่วไป เนื่องจากเกณฑ์ความคลาดเคลื่อนในการผลิตที่แคบลง",
+            "action": "ปรับเปลี่ยนการขายและการพูดคุยทางเทคนิคให้เน้นการใช้งานที่มีความแม่นยำสูง แทนที่จะแข่งขันกันที่ราคาสินค้าโภคภัณฑ์เพียงอย่างเดียว"
+          }
+        },
+        {
+          "id": "20261204-w3",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Fact.MR",
+          "date": "2026-11-02",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VY1RiMmdxQ2Q3Wmp2QjBURVNYdlFEWnBDbnJGUmhGeUl5aVJCZ242WEUyY0Z2d0gtWDBmemZHQ2pKT01jYnBFczdSZzNnNWJmTE0wSmFzY3FWTTZFYzh0QjFuQ1kzcms1WUJ6T2Zn?oc=5",
+          "title": "Abrasive Polishing Fluid Market Size, Share & Forecast 2036",
+          "summary": "A market study evaluates the expanding role of abrasive polishing fluids in achieving ultra-smooth surfaces across optics, electronics, and advanced metal parts.",
+          "why": "Polishing fluids and compounds are complementary products to coated and bonded abrasives, representing potential cross-selling opportunities for complete surface prep solutions.",
+          "action": "Explore whether our key metal and automotive accounts require chemical polishing fluids alongside traditional sanding belts and discs.",
+          "th": {
+            "title": "ขนาด ส่วนแบ่ง และแนวโน้มตลาดน้ำยาขัดเงา (Abrasive Polishing Fluid) ถึงปี 2036",
+            "summary": "การศึกษาตลาดประเมินบทบาทที่ขยายตัวของน้ำยาขัดเงาในการบรรลุพื้นผิวที่เรียบเนียนเป็นพิเศษในอุตสาหกรรมออปติกส์ อิเล็กทรอนิกส์ และชิ้นส่วนโลหะขั้นสูง",
+            "why": "น้ำยาและสารขัดเงาเป็นผลิตภัณฑ์เสริมกันกับกระดาษทรายและหินเจียร ซึ่งแสดงถึงโอกาสในการขายพ่วง (cross-selling) สำหรับโซลูชันการเตรียมพื้นผิวแบบครบวงจร",
+            "action": "สำรวจว่าลูกค้ากลุ่มโลหะและยานยนต์รายสำคัญของเรา ต้องการน้ำยาขัดเงาเคมีควบคู่ไปกับสายพานและแผ่นขัดแบบดั้งเดิมหรือไม่"
+          }
+        },
+        {
+          "id": "20261204-w4",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "European Coatings",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
+          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
+          "summary": "The coatings sector is steering toward digitalized manufacturing, sustainable raw materials, and high-durability performance coatings.",
+          "why": "Surface prep and sanding processes must adapt whenever paint and coating formulations change to ensure proper substrate adhesion.",
+          "action": "Monitor how eco-friendly and high-performance coatings alter surface preparation roughness (Ra) specifications in local manufacturing.",
+          "th": {
+            "title": "กำหนดอนาคตใหม่แห่งวงการเคลือบผิว: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
+            "summary": "อุตสาหกรรมการเคลือบผิวพุ่งเป้าไปสู่การผลิตที่เป็นดิจิทัล วัตถุดิบที่ยั่งยืน และสารเคลือบประสิทธิภาพสูงที่มีความทนทาน",
+            "why": "กระบวนการเตรียมพื้นผิวและการขัดต้องปรับตัวทุกครั้งที่สูตรสีและสารเคลือบเปลี่ยนแปลงไป เพื่อให้มั่นใจได้ถึงการยึดเกาะของพื้นผิวที่เหมาะสม",
+            "action": "ติดตามดูว่าสีเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมและมีประสิทธิภาพสูงส่งผลต่อข้อกำหนดความหยาบของพื้นผิว (Ra) ในการผลิตในประเทศอย่างไรบ้าง"
+          }
+        },
+        {
+          "id": "20261204-w5",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Shanghai Metals Market",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWU1SUWg5SVR1Z2tENlZqejIyLXV6Q213UzI3SnZtdHpHbnVtb1RQazNjYWxKaDZFOE94b3o1U1dXRmFLWjRYeFJ3ZkctSVJvZk93NXM4SG1MNmVkMmg3ZlphVE4wUVhfT0twbVhuVzJhdFAxU21sMjg3RnBZUFRfZFlwMm9aUlphSElGTjV4SHpZeVNBN2lYMG5Wd25wSXJmTHJ0a2lHV3FOT1BRbmg1VFE3Y29pWTJFN0VkTFpfa0Q5RjNFaHRRcUhWY25LcUhGaHlRZU14eFBsTW9jZDFmNDFkd2tFUVR6dHBMdHgtWXVYSWs5ckM4MkJJVElJbWR3d0FrYjAxbw?oc=5",
+          "title": "Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
+          "summary": "Electric Arc Furnace (EAF) steel production continues to gain structural cost advantages and margin resilience through green steel strategies.",
+          "why": "EAF steel mills and regional metal fabricators represent major end-users of heavy grinding wheels, deburring abrasives, and cut-off discs.",
+          "action": "Keep an eye on regional metal fabrication activity tied to EAF steel production as an indicator of heavy abrasive consumable demand.",
+          "th": {
+            "title": "Nucor: เตาหลอมไฟฟ้า 100% (EAF), กำไรสูง และการบูรณาการในแนวดิ่งเพื่อลดต้นทุน",
+            "summary": "การผลิตเหล็กด้วยเตาอาร์กไฟฟ้า (EAF) ยังคงได้เปรียบด้านต้นทุนโครงสร้างและความยืดหยุ่นของกำไรผ่านกลยุทธ์เหล็กสีเขียว",
+            "why": "โรงงานเหล็ก EAF และผู้ผลิตโครงสร้างโลหะระดับภูมิภาคคือกลุ่มผู้ใช้งานหลักของหินเจียรขนาดใหญ่ ผลิตภัณฑ์ขัดลบครีบ และแผ่นตัด",
+            "action": "ติดตามกิจกรรมการแปรรูปโลหะในภูมิภาคที่เชื่อมโยงกับการผลิตเหล็ก EAF เพื่อใช้เป็นดัชนีชี้วัดความต้องการวัสดุสิ้นเปลืองประเภทงานขัด"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "summary": "Today's global intelligence briefing highlights emerging industrial coating innovations, shifts in EV battery manufacturing, and competitive metal surface finishing supplier landscapes. These trends signal continuous evolution in surface preparation demands for automotive and metal fabrication sectors.",
@@ -830,70 +930,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ปัญหาคอขวดในห่วงโซ่อุปทานระดับโลกและความตึงเครียดทางภูมิรัฐศาสตร์กำลังขับเคลื่อนความผันผวนและการพุ่งขึ้นของราคาในกลุ่มสินค้าโภคภัณฑ์โลหะที่จำเป็น",
             "why": "ราคาวัตถุดิบที่ผันผวนส่งผลโดยตรงต่อโครงสร้างต้นทุนของการผลิตโลหะ ซึ่งอาจมีผลต่อการใช้จ่ายของลูกค้าในวัสดุสิ้นเปลืองหน้างาน",
             "action": "แนะนำลูกค้า B2B ภาคอุตสาหกรรมรายใหญ่ให้ล็อกสัญญาราคาล่วงหน้าหากต้นทุนวัตถุดิบโลหะยังคงเพิ่มสูงขึ้น"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "summary": "Global markets show rising demand for precision finishing and surface preparation driven by new manufacturing standards, while steel and automotive sectors continue to navigate overcapacity and digital factory shifts.",
-      "directCount": 3,
-      "th": {
-        "summary": "ตลาดโลกมีความต้องการสูงขึ้นในด้านการขัดตกแต่งผิวความละเอียดสูง ขับเคลื่อนโดยมาตรฐานการผลิตใหม่ๆ ในขณะที่อุตสาหกรรมเหล็กและยานยนต์ยังคงต้องรับมือกับภาวะล้นตลาดและการเปลี่ยนผ่านสู่โรงงานดิจิทัล"
-      },
-      "items": [
-        {
-          "id": "20261120-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "EIN Presswire",
-          "date": "2026-10-19",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSjhkTzJtTDVqMnZzNFpJeU9jZFdkUnBHZE5VM3pwdHdRazM4YnN3Z2UxU0s3amExYWNYYkROT0ZBbko1UkhUZU9lZ2V1MzlnLWY5dlM3VWZuWU83M1dZbXkteEFxT2twejZrN1NUVGp6aHFFc2RkMHpsR3IwOTRlNTFjN1JDS3ZpTkhUUjVDOFpTaVd0S3kyVFZKQXhiLTNGQlNOVjYyaDI1RE9ORmtlR2JOSEpfMEJsakVJbERJSXpzMFNWOGFoSFR1VXpnRG56bnVNeWhKOS1XbXcwNE5yMkg3LS1mNWs?oc=5",
-          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
-          "summary": "The global abrasives market is projected to reach $72.2 billion by 2030, supported by a 7.6% CAGR fueled by strong demand for precision finishing.",
-          "why": "Validates long-term global growth in our exact sector, proving that precision surface finishing remains a core driver in manufacturing.",
-          "action": "Prepare for higher customer expectations on abrasive quality and precision grade consistency.",
-          "th": {
-            "title": "ตลาดวัสดุขัดผิวพุ่งแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 หนุนโดยความต้องการขัดแต่งความแม่นยำสูง",
-            "summary": "ตลาดวัสดุขัดผิวทั่วโลกคาดว่าจะเติบโตถึง 72.2 หมื่นล้านดอลลาร์สหรัฐฯ ภายในปี 2030 ด้วยอัตราการเติบโตเฉลี่ย 7.6% จากความต้องการงานขัดผิวที่มีความแม่นยำสูง",
-            "why": "ยืนยันการเติบโตในระยะยาวของตลาดกลุ่มสินค้าที่เราจำหน่ายโดยตรง และแสดงให้เห็นว่างานขัดผิวละเอียดคือหัวใจสำคัญของการผลิตยุคใหม่",
-            "action": "เตรียมรับมือกับความคาดหวังของลูกค้าที่สูงขึ้นในด้านคุณภาพและความสม่ำเสมอของเกรดวัสดุขัด"
-          }
-        },
-        {
-          "id": "20261120-w2",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-11-06",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU0NJV1VEcllWeWRPU21VOHlULVpnYWR2ZXVmMk5QSHVZNHFYRC1nN2hlUnJ5VmdXNl9LWmRPTmR2X1lzRlBqcl8tOTZxdE9pNkVTRG14R2NpRHIxNTQ2S2NWcGxQeGF5bWxHdGFxWEN5em12c09Wb1piMnlUejBGc08xemxCQjZUd0llY2k4MmxfVUlkaHlIN21FQ1RPeVl2a3YyZ1BZSE4zeVhHWUVFemF6R3ZyR0lLa0lEMUY1R0k3T0ZlblpKZUFKVEFYV3ZDYlZNQTZYSDRYVjRvSjVLSkE2RTlzdl9tNEctT2JWblVNYndVZnNJeg?oc=5",
-          "title": "Register now: Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
-          "summary": "Automotive and advanced manufacturers are shifting toward smart factory setups emphasizing flexibility, AI integration, and agility.",
-          "why": "Smart factories demand automated or high-consistency consumable tools that integrate well into robotic deburring and grinding cells.",
-          "action": "Explore how our product lineup can support automated grinding and robotic surface finishing applications.",
-          "th": {
-            "title": "ลงทะเบียนด่วน: เทรนด์โรงงานอัจฉริยะปี 2027: ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
-            "summary": "อุตสาหกรรมยานยนต์และผู้ผลิตขั้นสูงกำลังเปลี่ยนผ่านไปสู่โรงงานอัจฉริยะที่เน้นความยืดหยุ่น การผสานเทคโนโลยี AI และความรวดเร็วในการปรับตัว",
-            "why": "โรงงานอัจฉริยะต้องการเครื่องมือสิ้นเปลืองที่มีความสม่ำเสมอสูงหรือรองรับระบบอัตโนมัติ ซึ่งสามารถใช้งานร่วมกับแขนกลหุ่นยนต์สำหรับงานขัดและลบคมได้ดี",
-            "action": "ศึกษาแนวทางการนำเสนอสินค้าของเราให้สอดคล้องกับงานขัดอัตโนมัติและระบบหุ่นยนต์ในโรงงาน"
-          }
-        },
-        {
-          "id": "20261120-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "S&P Global",
-          "date": "2026-01-12",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2dWZXlTOFZfOHJFLXpFNlJrbExESXByZC1xMjZWUmdKWHI2MXdYemRLcVpjc0psLVRDZkVWb3ZkczVSeVBqZTNGYmkyTjZ2V3kzdk85WlNra3ZzVTFTT0JRbmVZNzByVWF2RHpXUHVsNEoycFJfVzRCYXVWYkN4cm1VN3IzcmN2d3RaaHVER1d6dE1BVkx3Q19uSWhFUVdpekZHWWNWV3IzVDNuQVl5RjZHcWhRa1ltLVZvUWk2bHg5S3Z1bkZONVNaR3F4Zw?oc=5",
-          "title": "Global steel industry battles surplus supply, protectionism",
-          "summary": "The global steel sector continues to experience oversupply issues alongside rising international trade protectionism and regional regulations.",
-          "why": "When steel makers face margin pressures and oversupply, they look for cost-effective surface prep tools to optimize finishing lines.",
-          "action": "Keep pricing and value propositions sharp for industrial metal fabrication clients facing tight margins.",
-          "th": {
-            "title": "อุตสาหกรรมเหล็กโลกเผชิญภาวะล้นตลาดและมาตรการกีดกันทางการค้า",
-            "summary": "ภาคอุตสาหกรรมเหล็กทั่วโลกยังคงประสบปัญหาส่วนเกินด้านอุปทาน ควบคู่ไปกับการเพิ่มขึ้นของมาตรการกีดกันทางการค้าและกฎระเบียบระดับภูมิภาค",
-            "why": "เมื่อผู้ผลิตเหล็กเผชิญกับแรงกดดันด้านกำไรและภาวะล้นตลาด พวกเขาจะมองหาเครื่องมือเตรียมผิวที่คุ้มค่าคุ้มราคาเพื่อช่วยเพิ่มประสิทธิภาพสายการผลิต",
-            "action": "รักษาความยืดหยุ่นด้านราคาและเน้นย้ำจุดคุ้มค่าให้กับลูกค้ากลุ่มแปรรูปโลหะที่กำลังประสบปัญหาต้นทุน"
           }
         }
       ]
