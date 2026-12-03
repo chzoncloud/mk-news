@@ -4,100 +4,82 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-04",
-      "summary": "Global intelligence for December 2026 highlights advanced abrasive product launches, expanding precision finishing markets, and evolving metal surface treatment solutions.",
+      "summary": "Today's global intelligence briefing highlights metal surface finishing supplier benchmarking in Western and Chinese markets, smart factory flexibility trends for 2027, and evolving EV manufacturing rules shaping industrial demand.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข้อมูลเชิงลึกระดับโลกสำหรับวันที่ 4 ธันวาคม 2569 เน้นย้ำการเปิดตัวผลิตภัณฑ์ขัดถูขั้นสูง การขยายตัวของตลาดขัดผิวด้วยความละเอียดสูง และโซลูชันการปรับสภาพพื้นผิวโลหะที่กำลังพัฒนา"
+        "summary": "สรุปข่าวกรองระดับโลกประจำวันนี้เน้นการเปรียบเทียบผู้ให้บริการตกแต่งพื้นผิวโลหะในตลาดตะวันตกและจีน แนวโน้มโรงงานอัจฉริยะปี 2027 และกฎระเบียบการผลิต EV ที่กำลังกำหนดทิศทางความต้องการของภาคอุตสาหกรรม"
       },
       "items": [
         {
           "id": "20261204-w1",
-          "tag": "abrasive",
+          "tag": "steel",
           "rating": "green",
-          "source": "The Maritime Executive",
-          "date": "2026-09-15",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUzY2QWRmTVpKb2RFOHpPaGdrRjgwSWM0UFNwZUlRSUNqdnpXeVE5dHN1ZmxxVVZ6V1VkR0trVTZkRjgzN3NJbkdLLUdJYUlyOVA0Nkp1d2Joa2l0cnBmY1poVjRUVHhQbThNUEpOMU94RXhRRk1iUnh4T3pnNjFYeV95WGRucTRHSjZpZFo4UXJUb1pkRkJ4VXVYUzNmWkFUYUtacTRWYXRaS2RITk13?oc=5",
-          "title": "Klingspor Abrasives New Flap Disc Family with CMT, SMT & TITAN Solutions",
-          "summary": "Klingspor introduced a new flap disc family featuring advanced CMT, SMT, and TITAN solutions targeting high-performance grinding and stock removal.",
-          "why": "Major global competitor moves indicate where flap disc technology and bonding materials are heading, directly impacting our industrial product positioning.",
-          "action": "Analyze these new global flap disc tier specifications to see if Thai industrial clients are requesting similar high-durability backing features.",
+          "source": "The Detroit News",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV2NSZkoweU9KLXZTdElkem9ZNTN5dVlkajVoZ2FTSGNzd0pEalFya0Z3NlBuTUNxUmoxUFB5elI0ZU5iYUtXUDNjbHFLdU4wZHFzLXFmN0hCNlp3VzRkdlNhLVVZbWJUcWFhTjlUZHZ4X0R3SUZOOGxCcmdPS2lZd0lHRk9sRF94YjZNSlktSHhJQ0Vycm5EZ1lzZlRwZ2Z1dGdZc1ItTzRyT0tQSklhV1luRmdvbDdLUkRidGN0a1FVQkRIZ0R2cklmUQ?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "A comprehensive comparative ranking of ten major global suppliers in the metal surface finishing sector highlights current market leaders and competitive dynamics.",
+          "why": "Understanding top global surface finishing competitors helps us benchmark our abrasive product portfolio and identify potential product gaps or quality standards against world leaders.",
+          "action": "Review how leading global players package and position their surface finishing solutions to refine our B2B value proposition.",
           "th": {
-            "title": "Klingspor Abrasives เปิดตัวผลิตภัณฑ์จานทรายซ้อนรุ่นใหม่ พร้อมโซลูชัน CMT, SMT และ TITAN",
-            "summary": "Klingspor ได้แนะนำตระกูลจานทรายซ้อนรุ่นใหม่ที่มาพร้อมกับโซลูชัน CMT, SMT และ TITAN ขั้นสูง เพื่อมุ่งเน้นการเจียรและกำจัดเนื้อโลหะที่มีประสิทธิภาพสูง",
-            "why": "การเคลื่อนไหวของคู่ค้าระดับโลกรายใหญ่บ่งชี้ทิศทางของเทคโนโลยีจานทรายซ้อนและวัสดุประสาน ซึ่งส่งผลโดยตรงต่อการวางตำแหน่งผลิตภัณฑ์อุตสาหกรรมของเรา",
-            "action": "วิเคราะห์ข้อกำหนดสเปกของจานทรายซ้อนระดับโลกรุ่นใหม่เหล่านี้ เพื่อดูว่าลูกค้ากลุ่มอุตสาหกรรมในไทยกำลังต้องการคุณสมบัติความทนทานสูงที่คล้ายคลึงกันหรือไม่"
+            "title": "ซัพพลายเออร์บริการตกแต่งพื้นผิวโลหะ: การเปรียบเทียบและจัดอันดับ 10 ผู้เล่นระดับโลก",
+            "summary": "การจัดอันดับเปรียบเทียบเชิงลึกของ 10 ซัพพลายเออร์ระดับโลกรายใหญ่ในThe surface finishing sector เพื่อชี้ให้เห็นผู้นำตลาดและพลวัตการแข่งขัน",
+            "why": "การเข้าใจคู่แข่งระดับโลกด้านการตกแต่งพื้นผิวช่วยให้เราเปรียบเทียบกลุ่มผลิตภัณฑ์กระดาษทรายและวัสดุขัด และระบุช่องว่างด้านคุณภาพเทียบกับผู้นำระดับโลก",
+            "action": "ศึกษาว่าผู้เล่นระดับโลกจัดแพ็กเกจและนำเสนอโซลูชันการตกแต่งพื้นผิวอย่างไร เพื่อนำมาปรับปรุงจุดขาย B2B ของเรา"
           }
         },
         {
           "id": "20261204-w2",
-          "tag": "abrasive",
+          "tag": "steel",
           "rating": "green",
-          "source": "EIN News",
-          "date": "2026-10-19",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaXF6OEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg?oc=5",
-          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
-          "summary": "Global abrasives market projections emphasize robust 7.6% CAGR growth through 2030, strongly driven by rising requirements for precision finishing.",
-          "why": "Validates our core B2B business focus: precision finishing and surface preparation are outgrowing basic grinding due to tighter manufacturing tolerances.",
-          "action": "Shift more sales and technical discussions toward high-precision applications rather than competing solely on commodity price.",
+          "source": "The Des Moines Register",
+          "date": "2026-11-16",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORDNHNS14d0JBNHpKNWR4UC1mb2ZCZkVEVGVfYV9MT0NqNl90bEgwbzJFRDBmTk1RZlJYQ0xmeDBHX25zRjJnT0JWQkpsNi1xcGFLaVI2bnlJNkh2VE1uUXlhaEVsZDNrWkFvWjJKN3pReFpYTXV2eVRGNGNHSzlGd2p2bXcySEdTOW5aRVhfcFhIclJLaGFVVXhTMV9mTnF2ZVJLUmF5S1gxY2wxeFE3U2VFVlV3QmxEbFpVUHpBb0ZWejJFR2doejktbHdVYW5FVjBZNw?oc=5",
+          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
+          "summary": "An analysis and ranked comparison highlighting the top 5 metal surface finishing solution providers in the Chinese industrial market.",
+          "why": "China remains a dominant manufacturing and abrasive-sourcing hub; monitoring key players there gives insight into cost trends and competitive material pricing.",
+          "action": "Keep a close eye on Chinese manufacturing capabilities and pricing pressures to stay competitive in industrial abrasive distribution.",
           "th": {
-            "title": "ตลาดผลิตภัณฑ์ขัดถูคาดว่าจะแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 เติบโต 7.6% ต่อปี หนุนโดยความต้องการงานขัดผิวความละเอียดสูง",
-            "summary": "การคาดการณ์ตลาดผลิตภัณฑ์ขัดถูทั่วโลกเน้นย้ำถึงการเติบโตที่แข็งแกร่งด้วยอัตรา CAGR 7.6% จนถึงปี 2030 ซึ่งขับเคลื่อนอย่างมากจากความต้องการงานขัดผิวที่ละเอียดแม่นยำยิ่งขึ้น",
-            "why": "เป็นการยืนยันกลยุทธ์ธุรกิจ B2B หลักของเรา: งานขัดตกแต่งความละเอียดสูงและการเตรียมพื้นผิวมีความต้องการเติบโตเร็วกว่างานเจียรทั่วไป เนื่องจากเกณฑ์ความคลาดเคลื่อนในการผลิตที่แคบลง",
-            "action": "ปรับเปลี่ยนการขายและการพูดคุยทางเทคนิคให้เน้นการใช้งานที่มีความแม่นยำสูง แทนที่จะแข่งขันกันที่ราคาสินค้าโภคภัณฑ์เพียงอย่างเดียว"
+            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งพื้นผิวโลหะในจีน: การเปรียบเทียบจัดอันดับ",
+            "summary": "การวิเคราะห์และการจัดอันดับเปรียบเทียบ 5 ผู้ให้บริการโซลูชันการตกแต่งพื้นผิวโลหะชั้นนำในตลาดอุตสาหกรรมจีน",
+            "why": "ประเทศจีนยังคงเป็นศูนย์กลางการผลิตและการจัดหาวัสดุขัดที่สำคัญ การติดตามผู้เล่นหลักที่นั่นจะให้ข้อมูลเชิงลึกเกี่ยวกับแนวโน้มต้นทุนและราคาสินค้า",
+            "action": "จับตาดูความสามารถในการผลิตและแรงกดดันด้านราคาของจีนอย่างใกล้ชิด เพื่อรักษาความสามารถในการแข่งขันในธุรกิจจัดจำหน่ายวัสดุขัดอุตสาหกรรม"
           }
         },
         {
           "id": "20261204-w3",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Fact.MR",
-          "date": "2026-11-02",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VY1RiMmdxQ2Q3Wmp2QjBURVNYdlFEWnBDbnJGUmhGeUl5aVJCZ242WEUyY0Z2d0gtWDBmemZHQ2pKT01jYnBFczdSZzNnNWJmTE0wSmFzY3FWTTZFYzh0QjFuQ1kzcms1WUJ6T2Zn?oc=5",
-          "title": "Abrasive Polishing Fluid Market Size, Share & Forecast 2036",
-          "summary": "A market study evaluates the expanding role of abrasive polishing fluids in achieving ultra-smooth surfaces across optics, electronics, and advanced metal parts.",
-          "why": "Polishing fluids and compounds are complementary products to coated and bonded abrasives, representing potential cross-selling opportunities for complete surface prep solutions.",
-          "action": "Explore whether our key metal and automotive accounts require chemical polishing fluids alongside traditional sanding belts and discs.",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-11-06",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU0NJV1VEcllWeWRPU21VOHlULVpnYWR2ZXVmMk5QSHVZNHFYRC1nN2hlUnJ5VmdXNl9LWmRPTmR2X1lzRlBqcl8tOTZxdE9pNkVTRG14R2NpRHIxNTQ2S2NWcGxQeGF5bWxHdGFxWEN5em12c09Wb1piMnlUejBGc08xemxCQjZUd0llY2k4MmxfVUlkaHlIN21FQ1RPeVl2a3YyZ1BZSE4zeVhHWUVFemF6R3ZyR0lLa0lEMUY1R0k3T0ZlblpKZUFKVEFYV3ZDYlZNQTZYSDRYVjRvSjVLSkE2RTlzdl9tNEctT2JWblVNYndVZnNJeg?oc=5",
+          "title": "Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
+          "summary": "Industry experts discuss smart factory transformations focusing on manufacturing flexibility, artificial intelligence integration, and adapting to global competitive pressures for 2027.",
+          "why": "As industrial customers adopt smart manufacturing and automation, their demand for consistent, high-precision, and automated-compatible abrasives will increase.",
+          "action": "Prepare to address customer inquiries regarding automation-friendly abrasive solutions and consistent robotic sanding performance.",
           "th": {
-            "title": "ขนาด ส่วนแบ่ง และแนวโน้มตลาดน้ำยาขัดเงา (Abrasive Polishing Fluid) ถึงปี 2036",
-            "summary": "การศึกษาตลาดประเมินบทบาทที่ขยายตัวของน้ำยาขัดเงาในการบรรลุพื้นผิวที่เรียบเนียนเป็นพิเศษในอุตสาหกรรมออปติกส์ อิเล็กทรอนิกส์ และชิ้นส่วนโลหะขั้นสูง",
-            "why": "น้ำยาและสารขัดเงาเป็นผลิตภัณฑ์เสริมกันกับกระดาษทรายและหินเจียร ซึ่งแสดงถึงโอกาสในการขายพ่วง (cross-selling) สำหรับโซลูชันการเตรียมพื้นผิวแบบครบวงจร",
-            "action": "สำรวจว่าลูกค้ากลุ่มโลหะและยานยนต์รายสำคัญของเรา ต้องการน้ำยาขัดเงาเคมีควบคู่ไปกับสายพานและแผ่นขัดแบบดั้งเดิมหรือไม่"
+            "title": "เทรนด์โรงงานอัจฉริยะและบทเรียนสำหรับปี 2027: ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
+            "summary": "ผู้เชี่ยวชาญในอุตสาหกรรมอภิปรายเกี่ยวกับการเปลี่ยนผ่านสู่โรงงานอัจฉริยะ โดยเน้นความยืดหยุ่นในการผลิต การบูรณาการปัญญาประดิษฐ์ และการปรับตัวต่อแรงกดดันการแข่งขันในปี 2027",
+            "why": "เมื่อลูกค้าในภาคอุตสาหกรรมนำระบบอัตโนมัติและโรงงานอัจฉริยะมาใช้ ความต้องการกระดาษทรายและวัสดุขัดที่แม่นยำสูงและรองรับระบบอัตโนมัติจะเพิ่มขึ้น",
+            "action": "เตรียมความพร้อมในการตอบสนองความต้องการของลูกค้าเกี่ยวกับโซลูชันวัสดุขัดที่รองรับระบบอัตโนมัติและให้ประสิทธิภาพการขัดด้วยหุ่นยนต์ที่สม่ำเสมอ"
           }
         },
         {
           "id": "20261204-w4",
-          "tag": "coating",
+          "tag": "auto",
           "rating": "amber",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "The coatings sector is steering toward digitalized manufacturing, sustainable raw materials, and high-durability performance coatings.",
-          "why": "Surface prep and sanding processes must adapt whenever paint and coating formulations change to ensure proper substrate adhesion.",
-          "action": "Monitor how eco-friendly and high-performance coatings alter surface preparation roughness (Ra) specifications in local manufacturing.",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-11-09",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUEhWWFVvZ013aGRlbWZoTlRpblBlTFZRRC1yX1FzUDhCN2FSTGVuV1lYTS00XzViRGsxREtkb1hKYzN0T2NLd1BySWZzTzdKVG9XLXlhS1RZQXJ2dS1yOFJlWTVwaDFfV2otN29fR2ota1dzcm5aU1dHZTZJcGNYZ2dQQk90MGY1bVd0LWdodXNELUczNUFidXctNjNCUDZBa2c1WnZmZUR0YUVnVnphMnRaUG9JLWNpWXM4R3ZkbE1pNUs3?oc=5",
+          "title": "COP31 electrification shake-up: EV rules meet factory reality",
+          "summary": "Recent discussions highlight the friction between aggressive global electrification mandates and practical automotive factory production realities.",
+          "why": "Shifts in EV production timelines directly influence metal fabrication, body-shop surface prep, and component finishing demands across the automotive supply chain.",
+          "action": "Monitor automotive client schedules closely to balance inventory levels for stamping and body-in-white prep abrasives.",
           "th": {
-            "title": "กำหนดอนาคตใหม่แห่งวงการเคลือบผิว: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
-            "summary": "อุตสาหกรรมการเคลือบผิวพุ่งเป้าไปสู่การผลิตที่เป็นดิจิทัล วัตถุดิบที่ยั่งยืน และสารเคลือบประสิทธิภาพสูงที่มีความทนทาน",
-            "why": "กระบวนการเตรียมพื้นผิวและการขัดต้องปรับตัวทุกครั้งที่สูตรสีและสารเคลือบเปลี่ยนแปลงไป เพื่อให้มั่นใจได้ถึงการยึดเกาะของพื้นผิวที่เหมาะสม",
-            "action": "ติดตามดูว่าสีเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมและมีประสิทธิภาพสูงส่งผลต่อข้อกำหนดความหยาบของพื้นผิว (Ra) ในการผลิตในประเทศอย่างไรบ้าง"
-          }
-        },
-        {
-          "id": "20261204-w5",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Shanghai Metals Market",
-          "date": "2026-11-27",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWU1SUWg5SVR1Z2tENlZqejIyLXV6Q213UzI3SnZtdHpHbnVtb1RQazNjYWxKaDZFOE94b3o1U1dXRmFLWjRYeFJ3ZkctSVJvZk93NXM4SG1MNmVkMmg3ZlphVE4wUVhfT0twbVhuVzJhdFAxU21sMjg3RnBZUFRfZFlwMm9aUlphSElGTjV4SHpZeVNBN2lYMG5Wd25wSXJmTHJ0a2lHV3FOT1BRbmg1VFE3Y29pWTJFN0VkTFpfa0Q5RjNFaHRRcUhWY25LcUhGaHlRZU14eFBsTW9jZDFmNDFkd2tFUVR6dHBMdHgtWXVYSWs5ckM4MkJJVElJbWR3d0FrYjAxbw?oc=5",
-          "title": "Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
-          "summary": "Electric Arc Furnace (EAF) steel production continues to gain structural cost advantages and margin resilience through green steel strategies.",
-          "why": "EAF steel mills and regional metal fabricators represent major end-users of heavy grinding wheels, deburring abrasives, and cut-off discs.",
-          "action": "Keep an eye on regional metal fabrication activity tied to EAF steel production as an indicator of heavy abrasive consumable demand.",
-          "th": {
-            "title": "Nucor: เตาหลอมไฟฟ้า 100% (EAF), กำไรสูง และการบูรณาการในแนวดิ่งเพื่อลดต้นทุน",
-            "summary": "การผลิตเหล็กด้วยเตาอาร์กไฟฟ้า (EAF) ยังคงได้เปรียบด้านต้นทุนโครงสร้างและความยืดหยุ่นของกำไรผ่านกลยุทธ์เหล็กสีเขียว",
-            "why": "โรงงานเหล็ก EAF และผู้ผลิตโครงสร้างโลหะระดับภูมิภาคคือกลุ่มผู้ใช้งานหลักของหินเจียรขนาดใหญ่ ผลิตภัณฑ์ขัดลบครีบ และแผ่นตัด",
-            "action": "ติดตามกิจกรรมการแปรรูปโลหะในภูมิภาคที่เชื่อมโยงกับการผลิตเหล็ก EAF เพื่อใช้เป็นดัชนีชี้วัดความต้องการวัสดุสิ้นเปลืองประเภทงานขัด"
+            "title": "ความสั่นคลอนด้านการเปลี่ยนผ่านสู่ยานยนต์ไฟฟ้า COP31: กฎระเบียบ EV พบกับความจริงในโรงงาน",
+            "summary": "การหารือล่าสุดเน้นย้ำถึงความขัดแย้งระหว่างนโยบายยานยนต์ไฟฟ้าทั่วโลกกับความเป็นจริงในการผลิตจริงของโรงงานยานยนต์",
+            "why": "การเปลี่ยนแปลงของกรอบเวลาการผลิต EV ส่งผลโดยตรงต่อความต้องการในการขึ้นรูปโลหะ การเตรียมพื้นผิวตัวถัง และการขัดแต่งชิ้นส่วนในห่วงโซ่อุปทานยานยนต์",
+            "action": "ติดตามกำหนดการของลูกค้ากลุ่มยานยนต์อย่างใกล้ชิด เพื่อบริหารระดับสต็อกสินค้าวัสดุขัดสำหรับการเตรียมพื้นผิวตัวถังรถยนต์ให้เหมาะสม"
           }
         }
       ]
