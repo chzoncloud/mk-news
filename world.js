@@ -4,82 +4,100 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-04",
-      "summary": "Today's global intelligence briefing highlights metal surface finishing supplier benchmarking in Western and Chinese markets, smart factory flexibility trends for 2027, and evolving EV manufacturing rules shaping industrial demand.",
+      "summary": "Today's intelligence highlights regional abrasives market growth forecasts in Spain and South Korea, alongside ongoing trade policy shifts and cost pressures impacting global steel and metal processing industries.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข่าวกรองระดับโลกประจำวันนี้เน้นการเปรียบเทียบผู้ให้บริการตกแต่งพื้นผิวโลหะในตลาดตะวันตกและจีน แนวโน้มโรงงานอัจฉริยะปี 2027 และกฎระเบียบการผลิต EV ที่กำลังกำหนดทิศทางความต้องการของภาคอุตสาหกรรม"
+        "summary": "สรุปข้อมูลเชิงลึกประจำวันนี้เน้นไปที่การคาดการณ์การเติบโตของตลาดวัสดุกัดกร่อนในสเปนและเกาหลีใต้ ควบคู่กับการเปลี่ยนแปลงนโยบายการค้าและแรงกดดันด้านต้นทุนที่ส่งผลต่ออุตสาหกรรมเหล็กและโลหะทั่วโลก"
       },
       "items": [
         {
           "id": "20261204-w1",
-          "tag": "steel",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "The Detroit News",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV2NSZkoweU9KLXZTdElkem9ZNTN5dVlkajVoZ2FTSGNzd0pEalFya0Z3NlBuTUNxUmoxUFB5elI0ZU5iYUtXUDNjbHFLdU4wZHFzLXFmN0hCNlp3VzRkdlNhLVVZbWJUcWFhTjlUZHZ4X0R3SUZOOGxCcmdPS2lZd0lHRk9sRF94YjZNSlktSHhJQ0Vycm5EZ1lzZlRwZ2Z1dGdZc1ItTzRyT0tQSklhV1luRmdvbDdLUkRidGN0a1FVQkRIZ0R2cklmUQ?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A comprehensive comparative ranking of ten major global suppliers in the metal surface finishing sector highlights current market leaders and competitive dynamics.",
-          "why": "Understanding top global surface finishing competitors helps us benchmark our abrasive product portfolio and identify potential product gaps or quality standards against world leaders.",
-          "action": "Review how leading global players package and position their surface finishing solutions to refine our B2B value proposition.",
+          "source": "IndexBox",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWGlJWVFyS1pnSDkzTUx0RXFUeVJJM3ZraFBqUWFydUpBeVVmNEE3RmRiTl94a0pDQkxnSWhuNGZza2F3d3NoU3ZkdldzY3N3bkhSNzRpUDhsaFdxOVQzYmY5dlNBanFqZVR3REJwa3BXeEFJQ0YwbFZsdkdTcV9uNDl3cU54RzFfNmJqY0RxZWJBbTU1MkcwOFZfWXE5QnJUTUx6NWpn?oc=5",
+          "title": "Abrasives Market in Spain: Size, Trends and Forecast to 2035",
+          "summary": "A comprehensive analysis of the Spanish abrasives market highlights growth patterns, size dynamics, and long-term forecasts extending to 2035.",
+          "why": "Provides regional benchmark data on demand drivers for coated and bonded abrasives in European manufacturing hubs.",
+          "action": "Monitor European market forecasts to anticipate shifting material standards and export-import trends.",
           "th": {
-            "title": "ซัพพลายเออร์บริการตกแต่งพื้นผิวโลหะ: การเปรียบเทียบและจัดอันดับ 10 ผู้เล่นระดับโลก",
-            "summary": "การจัดอันดับเปรียบเทียบเชิงลึกของ 10 ซัพพลายเออร์ระดับโลกรายใหญ่ในThe surface finishing sector เพื่อชี้ให้เห็นผู้นำตลาดและพลวัตการแข่งขัน",
-            "why": "การเข้าใจคู่แข่งระดับโลกด้านการตกแต่งพื้นผิวช่วยให้เราเปรียบเทียบกลุ่มผลิตภัณฑ์กระดาษทรายและวัสดุขัด และระบุช่องว่างด้านคุณภาพเทียบกับผู้นำระดับโลก",
-            "action": "ศึกษาว่าผู้เล่นระดับโลกจัดแพ็กเกจและนำเสนอโซลูชันการตกแต่งพื้นผิวอย่างไร เพื่อนำมาปรับปรุงจุดขาย B2B ของเรา"
+            "title": "ตลาดวัสดุกัดกร่อนในสเปน: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
+            "summary": "การวิเคราะห์ตลาดวัสดุกัดกร่อนในสเปนครอบคลุมรูปแบบการเติบโต ขนาด และการคาดการณ์ระยะยาวถึงปี 2035",
+            "why": "ให้ข้อมูลอ้างอิงระดับภูมิภาคเกี่ยวกับปัจจัยขับเคลื่อนอุปสงค์สำหรับผลิตภัณฑ์กระดาษทรายและหินเจียรในฐานการผลิตของยุโรป",
+            "action": "ติดตามการคาดการณ์ตลาดในยุโรปเพื่อคาดการณ์การเปลี่ยนแปลงของมาตรฐานวัสดุและแนวโน้มการนำเข้าส่งออก"
           }
         },
         {
           "id": "20261204-w2",
-          "tag": "steel",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "The Des Moines Register",
-          "date": "2026-11-16",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORDNHNS14d0JBNHpKNWR4UC1mb2ZCZkVEVGVfYV9MT0NqNl90bEgwbzJFRDBmTk1RZlJYQ0xmeDBHX25zRjJnT0JWQkpsNi1xcGFLaVI2bnlJNkh2VE1uUXlhaEVsZDNrWkFvWjJKN3pReFpYTXV2eVRGNGNHSzlGd2p2bXcySEdTOW5aRVhfcFhIclJLaGFVVXhTMV9mTnF2ZVJLUmF5S1gxY2wxeFE3U2VFVlV3QmxEbFpVUHpBb0ZWejJFR2doejktbHdVYW5FVjBZNw?oc=5",
-          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
-          "summary": "An analysis and ranked comparison highlighting the top 5 metal surface finishing solution providers in the Chinese industrial market.",
-          "why": "China remains a dominant manufacturing and abrasive-sourcing hub; monitoring key players there gives insight into cost trends and competitive material pricing.",
-          "action": "Keep a close eye on Chinese manufacturing capabilities and pricing pressures to stay competitive in industrial abrasive distribution.",
+          "source": "IndexBox",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnI1bUd3RTZfMzE4TGJFcXdrQkRvS3A3RVRvNTF3N1N4LVJLSUk0a29fNGo1M0dWTVd1cjVOeDRYZGYwNFg2cDF2bUJOSE1vWUxvTk42bi1qSmo0bEFwZ1BxVGxqUVNKX1FPeDR3VHRoQmVwZlhqTjdzb3JkZlAyT2VReHVZNzUwRjB3SjlwbW9UdVhqN2FuRTQ1eHFFWGhDYXdvVmtoMGY4bDVOakE?oc=5",
+          "title": "Abrasives Market in South Korea: Size, Trends and Forecast to 2035",
+          "summary": "Market insights into South Korea's abrasives sector outlining key growth trajectories and industrial demand metrics through 2035.",
+          "why": "South Korea is a major advanced manufacturing and automotive hub; its abrasives consumption patterns reflect high-tech surface finishing needs.",
+          "action": "Observe South Korean material preferences and precision automation trends in metal and automotive finishing.",
           "th": {
-            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งพื้นผิวโลหะในจีน: การเปรียบเทียบจัดอันดับ",
-            "summary": "การวิเคราะห์และการจัดอันดับเปรียบเทียบ 5 ผู้ให้บริการโซลูชันการตกแต่งพื้นผิวโลหะชั้นนำในตลาดอุตสาหกรรมจีน",
-            "why": "ประเทศจีนยังคงเป็นศูนย์กลางการผลิตและการจัดหาวัสดุขัดที่สำคัญ การติดตามผู้เล่นหลักที่นั่นจะให้ข้อมูลเชิงลึกเกี่ยวกับแนวโน้มต้นทุนและราคาสินค้า",
-            "action": "จับตาดูความสามารถในการผลิตและแรงกดดันด้านราคาของจีนอย่างใกล้ชิด เพื่อรักษาความสามารถในการแข่งขันในธุรกิจจัดจำหน่ายวัสดุขัดอุตสาหกรรม"
+            "title": "ตลาดวัสดุกัดกร่อนในเกาหลีใต้: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
+            "summary": "ข้อมูลเชิงลึกของตลาดวัสดุกัดกร่อนในเกาหลีใต้ เผยแพร่แนวโน้มการเติบโตและตัวชี้วัดอุปสงค์ทางอุตสาหกรรมจนถึงปี 2035",
+            "why": "เกาหลีใต้เป็นศูนย์กลางการผลิตและยานยนต์ขั้นสูง รูปแบบการบริโภควัสดุกัดกร่อนสะท้อนความต้องการงานขัดผิวความแม่นยำสูง",
+            "action": "สังเกตความต้องการวัสดุและแนวโน้มระบบอัตโนมัติที่มีความแม่นยำในเกาหลีใต้สำหรับการตกแต่งผิวโลหะและยานยนต์"
           }
         },
         {
           "id": "20261204-w3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-11-06",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU0NJV1VEcllWeWRPU21VOHlULVpnYWR2ZXVmMk5QSHVZNHFYRC1nN2hlUnJ5VmdXNl9LWmRPTmR2X1lzRlBqcl8tOTZxdE9pNkVTRG14R2NpRHIxNTQ2S2NWcGxQeGF5bWxHdGFxWEN5em12c09Wb1piMnlUejBGc08xemxCQjZUd0llY2k4MmxfVUlkaHlIN21FQ1RPeVl2a3YyZ1BZSE4zeVhHWUVFemF6R3ZyR0lLa0lEMUY1R0k3T0ZlblpKZUFKVEFYV3ZDYlZNQTZYSDRYVjRvSjVLSkE2RTlzdl9tNEctT2JWblVNYndVZnNJeg?oc=5",
-          "title": "Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
-          "summary": "Industry experts discuss smart factory transformations focusing on manufacturing flexibility, artificial intelligence integration, and adapting to global competitive pressures for 2027.",
-          "why": "As industrial customers adopt smart manufacturing and automation, their demand for consistent, high-precision, and automated-compatible abrasives will increase.",
-          "action": "Prepare to address customer inquiries regarding automation-friendly abrasive solutions and consistent robotic sanding performance.",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Shanghai Metals Market",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWU1SUWg5SVR1Z2tENlZqejIyLXV6Q213UzI3SnZtdHpHbnVtb1RQazNjYWxKaDZFOE94b3o1U1dXRmFLWjRYeFJ3ZkctSVJvZk93NXM4SG1MNmVkMmg3ZlphVE4wUVhfT0twbVhuVzJhdFAxU21sMjg3RnBZUFRfZFlwMm9aUlphSElGTjV4SHpZeVNBN2lYMG5Wd25wSXJmTHJ0a2lHV3FOT1BRbmg1VFE3Y29pWTJFN0VkTFpfa0Q5RjNFaHRRcUhWY25LcUhGaHlRZU14eFBsTW9jZDFmNDFkd2tFUVR6dHBMdHgtWXVYSWs5ckM4MkJJVElJbWR3d0FrYjAxbw?oc=5",
+          "title": "[SMM Global Steel Company Special] Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
+          "summary": "An industry report examining Nucor's electric arc furnace (EAF) model and vertical integration strategy for cost control and high profitability in the steel sector.",
+          "why": "EAF steel production and structural cost management directly influence steel output quality and availability for metal fabrication.",
+          "action": "Keep track of green steel and EAF processing trends as they dictate workpiece hardness and surface prep requirements.",
           "th": {
-            "title": "เทรนด์โรงงานอัจฉริยะและบทเรียนสำหรับปี 2027: ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
-            "summary": "ผู้เชี่ยวชาญในอุตสาหกรรมอภิปรายเกี่ยวกับการเปลี่ยนผ่านสู่โรงงานอัจฉริยะ โดยเน้นความยืดหยุ่นในการผลิต การบูรณาการปัญญาประดิษฐ์ และการปรับตัวต่อแรงกดดันการแข่งขันในปี 2027",
-            "why": "เมื่อลูกค้าในภาคอุตสาหกรรมนำระบบอัตโนมัติและโรงงานอัจฉริยะมาใช้ ความต้องการกระดาษทรายและวัสดุขัดที่แม่นยำสูงและรองรับระบบอัตโนมัติจะเพิ่มขึ้น",
-            "action": "เตรียมความพร้อมในการตอบสนองความต้องการของลูกค้าเกี่ยวกับโซลูชันวัสดุขัดที่รองรับระบบอัตโนมัติและให้ประสิทธิภาพการขัดด้วยหุ่นยนต์ที่สม่ำเสมอ"
+            "title": "[พิเศษบริษัทเหล็กโลก SMM] Nucor: เตาอาร์คไฟฟ้า 100%, กำไรสูง และการบูรณาการในแนวดิ่งเพื่อลดต้นทุน",
+            "summary": "รายงานอุตสาหกรรมที่ตรวจสอบรูปแบบเตาอาร์คไฟฟ้า (EAF) และกลยุทธ์การบูรณาการแนวดิ่งของ Nucor เพื่อควบคุมต้นทุนและทำกำไรสูงในภาคส่วนเหล็ก",
+            "why": "การผลิตเหล็กด้วยเตา EAF และการจัดการต้นทุนมีผลโดยตรงต่อคุณภาพและความพร้อมของชิ้นงานเหล็กในงานแปรรูปโลหะ",
+            "action": "ติดตามแนวโน้มเหล็กเขียวและกระบวนการผลิตด้วย EAF เนื่องจากส่งผลต่อความแข็งของชิ้นงานและความต้องการในการเตรียมผิว"
           }
         },
         {
           "id": "20261204-w4",
-          "tag": "auto",
+          "tag": "steel",
           "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-11-09",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUEhWWFVvZ013aGRlbWZoTlRpblBlTFZRRC1yX1FzUDhCN2FSTGVuV1lYTS00XzViRGsxREtkb1hKYzN0T2NLd1BySWZzTzdKVG9XLXlhS1RZQXJ2dS1yOFJlWTVwaDFfV2otN29fR2ota1dzcm5aU1dHZTZJcGNYZ2dQQk90MGY1bVd0LWdodXNELUczNUFidXctNjNCUDZBa2c1WnZmZUR0YUVnVnphMnRaUG9JLWNpWXM4R3ZkbE1pNUs3?oc=5",
-          "title": "COP31 electrification shake-up: EV rules meet factory reality",
-          "summary": "Recent discussions highlight the friction between aggressive global electrification mandates and practical automotive factory production realities.",
-          "why": "Shifts in EV production timelines directly influence metal fabrication, body-shop surface prep, and component finishing demands across the automotive supply chain.",
-          "action": "Monitor automotive client schedules closely to balance inventory levels for stamping and body-in-white prep abrasives.",
+          "source": "S&P Global",
+          "date": "2026-08-26",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
+          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
+          "summary": "Metal industry stakeholders raise concerns over rising operational costs and market volatility driven by regional trade tensions.",
+          "why": "Trade frictions and tariff disputes alter metal supply chains, impacting raw material pricing for metalworking industries.",
+          "action": "Anticipate cost volatility in imported metals and adjust inventory strategies for abrasive consumables accordingly.",
           "th": {
-            "title": "ความสั่นคลอนด้านการเปลี่ยนผ่านสู่ยานยนต์ไฟฟ้า COP31: กฎระเบียบ EV พบกับความจริงในโรงงาน",
-            "summary": "การหารือล่าสุดเน้นย้ำถึงความขัดแย้งระหว่างนโยบายยานยนต์ไฟฟ้าทั่วโลกกับความเป็นจริงในการผลิตจริงของโรงงานยานยนต์",
-            "why": "การเปลี่ยนแปลงของกรอบเวลาการผลิต EV ส่งผลโดยตรงต่อความต้องการในการขึ้นรูปโลหะ การเตรียมพื้นผิวตัวถัง และการขัดแต่งชิ้นส่วนในห่วงโซ่อุปทานยานยนต์",
-            "action": "ติดตามกำหนดการของลูกค้ากลุ่มยานยนต์อย่างใกล้ชิด เพื่อบริหารระดับสต็อกสินค้าวัสดุขัดสำหรับการเตรียมพื้นผิวตัวถังรถยนต์ให้เหมาะสม"
+            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดาและสหรัฐฯ",
+            "summary": "ผู้มีส่วนได้ส่วนเสียในอุตสาหกรรมโลหะแสดงความกังวลเกี่ยวกับต้นทุนการดำเนินงานที่สูงขึ้นและความผันผวนของตลาดจากความตึงเครียดทางการค้า",
+            "why": "ความขัดแย้งทางการค้าและข้อพิพาทภาษีส่งผลเปลี่ยนแปลงห่วงโซ่อุปทานโลหะ ส่งผลต่อราคาวัตถุดิบสำหรับอุตสาหกรรมแปรรูปโลหะ",
+            "action": "คาดการณ์ความผันผวนของต้นทุนโลหะนำเข้าและปรับกลยุทธ์สินค้าคงคลังสำหรับวัสดุกัดกร่อนให้สอดคล้องกัน"
+          }
+        },
+        {
+          "id": "20261204-w5",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Reuters",
+          "date": "2026-04-02",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzdNYWRYM3hzTlpYRzJnQTBxYXBwbXlJdUthcER3X0pHWFBiTW5FQjVoS3lmWWZia19tZ2V0TzJ1SG5sZEdvejlMTnBDX0R1eUNpdHhma1ZtdlJWWFpJcWR1aTFsNUdETUo1UDZfR0R6RHpjX2pMOVRXNkJ3SHdIdG1xdWlnYktSWDZ1VDJvR1htTmlnczgyZlRONjBzQkhXY0tzSndnTUNXLTN4VEoxNA?oc=5",
+          "title": "Trump cuts US duty rates on steel, aluminum and copper derivative products",
+          "summary": "Recent trade adjustments show lowered US duty rates on certain steel, aluminum, and copper derivative goods.",
+          "why": "Tariff modifications directly influence international metal pricing dynamics and downstream manufacturing competitiveness.",
+          "action": "Watch how reduced derivative import duties affect local metal manufacturing output and abrasives demand.",
+          "th": {
+            "title": "ทรัมป์ปรับลดอัตราภาษีศุลกากรของสหรัฐฯ สำหรับผลิตภัณฑ์แปรรูปเหล็ก อลูมิเนียม และทองแดง",
+            "summary": "การปรับเปลี่ยนนโยบายการค้าล่าสุดแสดงให้เห็นถึงอัตราภาษีศุลกากรของสหรัฐฯ ที่ลดลงสำหรับสินค้าแปรรูปจากเหล็ก อลูมิเนียม และทองแดงบางรายการ",
+            "why": "การปรับเปลี่ยนภาษีส่งผลโดยตรงต่อความเคลื่อนไหวของราคาระหว่างประเทศและความสามารถในการแข่งขันของการผลิตปลายน้ำ",
+            "action": "จับตาดูว่าการลดภาษีนำเข้าผลิตภัณฑ์แปรรูปส่งผลอย่างไรต่อปริมาณการผลิตโลหะในท้องถิ่นและความต้องการวัสดุกัดกร่อน"
           }
         }
       ]
