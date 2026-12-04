@@ -4,100 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-04",
-      "summary": "Today's intelligence highlights regional abrasives market growth forecasts in Spain and South Korea, alongside ongoing trade policy shifts and cost pressures impacting global steel and metal processing industries.",
+      "summary": "Today's briefing highlights global product innovations in flap discs for specialized substrates, new trends in automotive pre-treatment and electrodeposition, and regional metal finishing market dynamics.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข้อมูลเชิงลึกประจำวันนี้เน้นไปที่การคาดการณ์การเติบโตของตลาดวัสดุกัดกร่อนในสเปนและเกาหลีใต้ ควบคู่กับการเปลี่ยนแปลงนโยบายการค้าและแรงกดดันด้านต้นทุนที่ส่งผลต่ออุตสาหกรรมเหล็กและโลหะทั่วโลก"
+        "summary": "สรุปรายงานวันนี้เน้นนวัตกรรมแผ่นเจียรและใบตัดสำหรับวัสดุพิเศษ แนวโน้มการเตรียมพื้นผิวและชุบสีในอุตสาหกรรมยานยนต์ รวมถึงทิศทางตลาดการตกแต่งผิวโลหะระดับโลก"
       },
       "items": [
         {
           "id": "20261204-w1",
           "tag": "abrasive",
           "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWGlJWVFyS1pnSDkzTUx0RXFUeVJJM3ZraFBqUWFydUpBeVVmNEE3RmRiTl94a0pDQkxnSWhuNGZza2F3d3NoU3ZkdldzY3N3bkhSNzRpUDhsaFdxOVQzYmY5dlNBanFqZVR3REJwa3BXeEFJQ0YwbFZsdkdTcV9uNDl3cU54RzFfNmJqY0RxZWJBbTU1MkcwOFZfWXE5QnJUTUx6NWpn?oc=5",
-          "title": "Abrasives Market in Spain: Size, Trends and Forecast to 2035",
-          "summary": "A comprehensive analysis of the Spanish abrasives market highlights growth patterns, size dynamics, and long-term forecasts extending to 2035.",
-          "why": "Provides regional benchmark data on demand drivers for coated and bonded abrasives in European manufacturing hubs.",
-          "action": "Monitor European market forecasts to anticipate shifting material standards and export-import trends.",
+          "source": "The Detroit News",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "A new industry ranking highlights leading suppliers of diamond flap discs tailored for hard materials such as stone, glass, and ceramics.",
+          "why": "Shows the rising demand for specialty diamond abrasives beyond standard metals, pointing to high-margin niches in hard-substrate finishing.",
+          "action": "Evaluate sourcing or promoting diamond-based abrasives for specialized non-metal applications.",
           "th": {
-            "title": "ตลาดวัสดุกัดกร่อนในสเปน: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
-            "summary": "การวิเคราะห์ตลาดวัสดุกัดกร่อนในสเปนครอบคลุมรูปแบบการเติบโต ขนาด และการคาดการณ์ระยะยาวถึงปี 2035",
-            "why": "ให้ข้อมูลอ้างอิงระดับภูมิภาคเกี่ยวกับปัจจัยขับเคลื่อนอุปสงค์สำหรับผลิตภัณฑ์กระดาษทรายและหินเจียรในฐานการผลิตของยุโรป",
-            "action": "ติดตามการคาดการณ์ตลาดในยุโรปเพื่อคาดการณ์การเปลี่ยนแปลงของมาตรฐานวัสดุและแนวโน้มการนำเข้าส่งออก"
+            "title": "จัดอันดับ 10 ซัพพลายเออร์แผ่นเจียรเพชร (Diamond Flap Disc) ชั้นนำสำหรับงานหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับอุตสาหกรรมล่าสุดเน้นย้ำผู้ผลิตแผ่นเจียรเพชรที่ออกแบบมาเป็นพิเศษสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
+            "why": "สะท้อนถึงความต้องการที่เพิ่มขึ้นสำหรับวัสดุขัดเพชรเฉพาะทางนอกเหนือจากโลหะทั่วไป ซึ่งเป็นช่องว่างตลาดราคาสูงสำหรับงานตกแต่งพื้นผิววัสดุแข็ง",
+            "action": "ประเมินโอกาสในการจัดหาหรือทำตลาดผลิตภัณฑ์กลุ่มแผ่นเจียรเพชรสำหรับงานวัสดุพิเศษที่ไม่ใช่โลหะ"
           }
         },
         {
           "id": "20261204-w2",
-          "tag": "abrasive",
+          "tag": "coating",
           "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnI1bUd3RTZfMzE4TGJFcXdrQkRvS3A3RVRvNTF3N1N4LVJLSUk0a29fNGo1M0dWTVd1cjVOeDRYZGYwNFg2cDF2bUJOSE1vWUxvTk42bi1qSmo0bEFwZ1BxVGxqUVNKX1FPeDR3VHRoQmVwZlhqTjdzb3JkZlAyT2VReHVZNzUwRjB3SjlwbW9UdVhqN2FuRTQ1eHFFWGhDYXdvVmtoMGY4bDVOakE?oc=5",
-          "title": "Abrasives Market in South Korea: Size, Trends and Forecast to 2035",
-          "summary": "Market insights into South Korea's abrasives sector outlining key growth trajectories and industrial demand metrics through 2035.",
-          "why": "South Korea is a major advanced manufacturing and automotive hub; its abrasives consumption patterns reflect high-tech surface finishing needs.",
-          "action": "Observe South Korean material preferences and precision automation trends in metal and automotive finishing.",
+          "source": "European Coatings",
+          "date": "2025-06-17",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd21RWG1HSjhUUkpxbnAzbHotdG5VREtScy1uanpIZG9wQUZUc2hhZmROMDdfNnFRZEZ4anNGb2lWaFJTNVZLRGg4T2NFSzhvZk9NVDZPeFRLTEhRNXVveEZxSnAtdHZNYXZiWU5YaGxBMkFJMDZkbTBocDhfVGppVkZBSEtISkUtN19oZ2JldEE1N3JGZVMzMm13SHkyeXRMYS1sRkFTc3RyQUxHenF6SzBIenZ2S1lBeEJSOVJFUFdqb29EMHh1RUxB?oc=5",
+          "title": "Trends in pre-treatment and electrodeposition coating for automotive bodies",
+          "summary": "Automotive manufacturers are refining pre-treatment and electrodeposition (e-coat) processes to improve corrosion resistance and surface finish quality.",
+          "why": "Surface prep and pre-treatment standards directly dictate the quality of mechanical sanding and abrasive preparation needed before painting.",
+          "action": "Monitor how stricter automotive body pre-treatments affect surface prep specifications for metal components.",
           "th": {
-            "title": "ตลาดวัสดุกัดกร่อนในเกาหลีใต้: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
-            "summary": "ข้อมูลเชิงลึกของตลาดวัสดุกัดกร่อนในเกาหลีใต้ เผยแพร่แนวโน้มการเติบโตและตัวชี้วัดอุปสงค์ทางอุตสาหกรรมจนถึงปี 2035",
-            "why": "เกาหลีใต้เป็นศูนย์กลางการผลิตและยานยนต์ขั้นสูง รูปแบบการบริโภควัสดุกัดกร่อนสะท้อนความต้องการงานขัดผิวความแม่นยำสูง",
-            "action": "สังเกตความต้องการวัสดุและแนวโน้มระบบอัตโนมัติที่มีความแม่นยำในเกาหลีใต้สำหรับการตกแต่งผิวโลหะและยานยนต์"
+            "title": "แนวโน้มการเตรียมพื้นผิวและการชุบสีด้วยไฟฟ้า (Electrodeposition) สำหรับตัวถังรถยนต์",
+            "summary": "ผู้ผลิตรถยนต์กำลังปรับปรุงกระบวนการเตรียมพื้นผิวและชุบสีอีโค้ท เพื่อเพิ่มความทนทานต่อการกัดกร่อนและคุณภาพงานผิวเคลือบ",
+            "why": "มาตรฐานการเตรียมพื้นผิวส่งผลโดยตรงต่อข้อกำหนดงานขัดและเตรียมผิวด้วยกระดาษทรายก่อนพ่นสี",
+            "action": "ติดตามว่ามาตรฐานการเตรียมผิวรถยนต์ที่เข้มงวดขึ้น จะส่งผลอย่างไรต่อสเปกงานขัดชิ้นส่วนโลหะ"
           }
         },
         {
           "id": "20261204-w3",
-          "tag": "steel",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "Shanghai Metals Market",
-          "date": "2026-11-27",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWU1SUWg5SVR1Z2tENlZqejIyLXV6Q213UzI3SnZtdHpHbnVtb1RQazNjYWxKaDZFOE94b3o1U1dXRmFLWjRYeFJ3ZkctSVJvZk93NXM4SG1MNmVkMmg3ZlphVE4wUVhfT0twbVhuVzJhdFAxU21sMjg3RnBZUFRfZFlwMm9aUlphSElGTjV4SHpZeVNBN2lYMG5Wd25wSXJmTHJ0a2lHV3FOT1BRbmg1VFE3Y29pWTJFN0VkTFpfa0Q5RjNFaHRRcUhWY25LcUhGaHlRZU14eFBsTW9jZDFmNDFkd2tFUVR6dHBMdHgtWXVYSWs5ckM4MkJJVElJbWR3d0FrYjAxbw?oc=5",
-          "title": "[SMM Global Steel Company Special] Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
-          "summary": "An industry report examining Nucor's electric arc furnace (EAF) model and vertical integration strategy for cost control and high profitability in the steel sector.",
-          "why": "EAF steel production and structural cost management directly influence steel output quality and availability for metal fabrication.",
-          "action": "Keep track of green steel and EAF processing trends as they dictate workpiece hardness and surface prep requirements.",
+          "source": "The Maritime Executive",
+          "date": "2026-09-15",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUzY2QWRmTVpKb2RFOHpPaGdrRjgwSWM0UFNwZUlRSUNqdnpXeVE5dHN1ZmxxVVZ6V1VkR0trVTZkRjgzN3NJbkdLLUdJYUlyOVA0Nkp1d2Joa2l0cnBmY1poVjRUVHhQbThNUEpOMU94RXhRRk1iUnh4T3pnNjFYeV95WGRucTRHSjZpZFo4UXJUb1pkRkJ4VXVYUzNmWkFUYUtacTRWYXRaS2RITk13?oc=5",
+          "title": "Klingspor Abrasives New Flap Disc Family with CMT, SMT & TITAN Solutions",
+          "summary": "Klingspor has launched a new portfolio of flap discs featuring CMT, SMT, and TITAN technologies aimed at demanding industrial grinding applications.",
+          "why": "Competitor moves by major brands like Klingspor show the ongoing push toward high-performance, long-life abrasives for heavy metal fabrication.",
+          "action": "Benchmark our heavy-duty grinding discs against global tier-1 offerings to ensure competitive performance.",
           "th": {
-            "title": "[พิเศษบริษัทเหล็กโลก SMM] Nucor: เตาอาร์คไฟฟ้า 100%, กำไรสูง และการบูรณาการในแนวดิ่งเพื่อลดต้นทุน",
-            "summary": "รายงานอุตสาหกรรมที่ตรวจสอบรูปแบบเตาอาร์คไฟฟ้า (EAF) และกลยุทธ์การบูรณาการแนวดิ่งของ Nucor เพื่อควบคุมต้นทุนและทำกำไรสูงในภาคส่วนเหล็ก",
-            "why": "การผลิตเหล็กด้วยเตา EAF และการจัดการต้นทุนมีผลโดยตรงต่อคุณภาพและความพร้อมของชิ้นงานเหล็กในงานแปรรูปโลหะ",
-            "action": "ติดตามแนวโน้มเหล็กเขียวและกระบวนการผลิตด้วย EAF เนื่องจากส่งผลต่อความแข็งของชิ้นงานและความต้องการในการเตรียมผิว"
-          }
-        },
-        {
-          "id": "20261204-w4",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "S&P Global",
-          "date": "2026-08-26",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
-          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
-          "summary": "Metal industry stakeholders raise concerns over rising operational costs and market volatility driven by regional trade tensions.",
-          "why": "Trade frictions and tariff disputes alter metal supply chains, impacting raw material pricing for metalworking industries.",
-          "action": "Anticipate cost volatility in imported metals and adjust inventory strategies for abrasive consumables accordingly.",
-          "th": {
-            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดาและสหรัฐฯ",
-            "summary": "ผู้มีส่วนได้ส่วนเสียในอุตสาหกรรมโลหะแสดงความกังวลเกี่ยวกับต้นทุนการดำเนินงานที่สูงขึ้นและความผันผวนของตลาดจากความตึงเครียดทางการค้า",
-            "why": "ความขัดแย้งทางการค้าและข้อพิพาทภาษีส่งผลเปลี่ยนแปลงห่วงโซ่อุปทานโลหะ ส่งผลต่อราคาวัตถุดิบสำหรับอุตสาหกรรมแปรรูปโลหะ",
-            "action": "คาดการณ์ความผันผวนของต้นทุนโลหะนำเข้าและปรับกลยุทธ์สินค้าคงคลังสำหรับวัสดุกัดกร่อนให้สอดคล้องกัน"
-          }
-        },
-        {
-          "id": "20261204-w5",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Reuters",
-          "date": "2026-04-02",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzdNYWRYM3hzTlpYRzJnQTBxYXBwbXlJdUthcER3X0pHWFBiTW5FQjVoS3lmWWZia19tZ2V0TzJ1SG5sZEdvejlMTnBDX0R1eUNpdHhma1ZtdlJWWFpJcWR1aTFsNUdETUo1UDZfR0R6RHpjX2pMOVRXNkJ3SHdIdG1xdWlnYktSWDZ1VDJvR1htTmlnczgyZlRONjBzQkhXY0tzSndnTUNXLTN4VEoxNA?oc=5",
-          "title": "Trump cuts US duty rates on steel, aluminum and copper derivative products",
-          "summary": "Recent trade adjustments show lowered US duty rates on certain steel, aluminum, and copper derivative goods.",
-          "why": "Tariff modifications directly influence international metal pricing dynamics and downstream manufacturing competitiveness.",
-          "action": "Watch how reduced derivative import duties affect local metal manufacturing output and abrasives demand.",
-          "th": {
-            "title": "ทรัมป์ปรับลดอัตราภาษีศุลกากรของสหรัฐฯ สำหรับผลิตภัณฑ์แปรรูปเหล็ก อลูมิเนียม และทองแดง",
-            "summary": "การปรับเปลี่ยนนโยบายการค้าล่าสุดแสดงให้เห็นถึงอัตราภาษีศุลกากรของสหรัฐฯ ที่ลดลงสำหรับสินค้าแปรรูปจากเหล็ก อลูมิเนียม และทองแดงบางรายการ",
-            "why": "การปรับเปลี่ยนภาษีส่งผลโดยตรงต่อความเคลื่อนไหวของราคาระหว่างประเทศและความสามารถในการแข่งขันของการผลิตปลายน้ำ",
-            "action": "จับตาดูว่าการลดภาษีนำเข้าผลิตภัณฑ์แปรรูปส่งผลอย่างไรต่อปริมาณการผลิตโลหะในท้องถิ่นและความต้องการวัสดุกัดกร่อน"
+            "title": "Klingspor Abrasives เปิดตัวผลิตภัณฑ์แผ่นเจียรตระกูลใหม่พร้อมโซลูชัน CMT, SMT และ TITAN",
+            "summary": "Klingspor เปิดตัวกลุ่มผลิตภัณฑ์แผ่นเจียรใหม่ที่ใช้เทคโนโลยี CMT, SMT และ TITAN มุ่งเจาะตลาดงานขัดโลหะอุตสาหกรรมหนัก",
+            "why": "ความเคลื่อนไหวของคู่แข่งระดับโลกสะท้อนถึงการแข่งขันพัฒนาแผ่นเจียรสมรรถนะสูงและใช้งานได้ยาวนานสำหรับงาน fabricating โลหะหนัก",
+            "action": "นำแผ่นเจียรงานหนักของเราไปเปรียบเทียบกับแบรนด์ชั้นนำระดับโลก เพื่อรักษาความสามารถในการแข่งขันด้านคุณภาพ"
           }
         }
       ]
