@@ -4,64 +4,82 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-04",
-      "summary": "Today's briefing highlights global product innovations in flap discs for specialized substrates, new trends in automotive pre-treatment and electrodeposition, and regional metal finishing market dynamics.",
+      "summary": "Today's global briefing highlights key developments in pyrometallurgical furnaces, green steel trade regulations, and international market forecasts for abrasives, signaling shifting demands in metalworking and heavy manufacturing.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปรายงานวันนี้เน้นนวัตกรรมแผ่นเจียรและใบตัดสำหรับวัสดุพิเศษ แนวโน้มการเตรียมพื้นผิวและชุบสีในอุตสาหกรรมยานยนต์ รวมถึงทิศทางตลาดการตกแต่งผิวโลหะระดับโลก"
+        "summary": "สรุปข่าวประจำวันนี้เน้นการพัฒนาเตาถลุงโลหะด้วยความร้อน กฎระเบียบการค้าเหล็กสีเขียว และการคาดการณ์ตลาดวัสดุขัดถูระดับโลก ซึ่งบ่งชี้ถึงความต้องการที่เปลี่ยนไปในอุตสาหกรรมโลหะและการผลิต"
       },
       "items": [
         {
           "id": "20261204-w1",
-          "tag": "abrasive",
+          "tag": "steel",
           "rating": "green",
-          "source": "The Detroit News",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
-          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
-          "summary": "A new industry ranking highlights leading suppliers of diamond flap discs tailored for hard materials such as stone, glass, and ceramics.",
-          "why": "Shows the rising demand for specialty diamond abrasives beyond standard metals, pointing to high-margin niches in hard-substrate finishing.",
-          "action": "Evaluate sourcing or promoting diamond-based abrasives for specialized non-metal applications.",
+          "source": "IndexBox",
+          "date": "2026-12-04",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQl9paGxMenI4RHNvTmRhcXM2aUNHTEhkMWljRlBraWdDRW9NS0Y1dU9fU1ZlTHVQS1U5Y1dCM1NKTlNqY1Vic1NrNWlpTG1MWTZsdWh3bHlQSWVPdXhOcWZiTUJINnh4YkNFak1Bb1ZCVkhvR2VmUF96SGg1eVhYVTlrSVlGYlZYNXJPS2dpenpRWkE2UlBzQ19fdVJMVTRGa2pPMVNXdGVpQ01jLVk4RkROeVRDa2Z4SVdOR2tQcjNxcXdwcFlFdHpjbUdoc1oxSnpTdERYX1Y0YThUaVNaMQ?oc=5",
+          "title": "Pyrometallurgical Furnaces Market To 2035: Electrification and Recycling Drive Demand",
+          "summary": "The pyrometallurgical furnaces market is expanding through 2035, significantly driven by industry-wide electrification and metal recycling demands.",
+          "why": "Furnace upgrades and metal recycling require heavy surface preparation, weld cleanup, and finishing, directly impacting the consumption of grinding and cutting tools in heavy industry.",
+          "action": "Monitor growth in metal recycling and foundry sectors for new opportunities in heavy-duty grinding consumables.",
           "th": {
-            "title": "จัดอันดับ 10 ซัพพลายเออร์แผ่นเจียรเพชร (Diamond Flap Disc) ชั้นนำสำหรับงานหิน กระจก และเซรามิก",
-            "summary": "การจัดอันดับอุตสาหกรรมล่าสุดเน้นย้ำผู้ผลิตแผ่นเจียรเพชรที่ออกแบบมาเป็นพิเศษสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
-            "why": "สะท้อนถึงความต้องการที่เพิ่มขึ้นสำหรับวัสดุขัดเพชรเฉพาะทางนอกเหนือจากโลหะทั่วไป ซึ่งเป็นช่องว่างตลาดราคาสูงสำหรับงานตกแต่งพื้นผิววัสดุแข็ง",
-            "action": "ประเมินโอกาสในการจัดหาหรือทำตลาดผลิตภัณฑ์กลุ่มแผ่นเจียรเพชรสำหรับงานวัสดุพิเศษที่ไม่ใช่โลหะ"
+            "title": "ตลาดเตาถลุงโลหะ (Pyrometallurgical Furnaces) ถึงปี 2035: การใช้ไฟฟ้าและการรีไซเคิลขับเคลื่อนความต้องการ",
+            "summary": "ตลาดเตาถลุงโลหะกำลังขยายตัวจนถึงปี 2035 โดยได้รับแรงหนุนสำคัญจากการเปลี่ยนผ่านสู่ระบบไฟฟ้าและการรีไซเคิลโลหะทั่วอุตสาหกรรม",
+            "why": "การอัปเกรดเตาหลอมและการรีไซเคิลโลหะจำเป็นต้องมีการเตรียมผิว การทำความสะอาดรอยเชื่อม และการตกแต่งผิว ซึ่งส่งผลโดยตรงต่อการใช้อุปกรณ์เจียรและตัดในอุตสาหกรรมหนัก",
+            "action": "ติดตามการเติบโตของภาคส่วนการรีไซเคิลโลหะและโรงหล่อ เพื่อหาโอกาสใหม่ๆ ในกลุ่มผลิตภัณฑ์สิ้นเปลืองสำหรับงานเจียรหนัก"
           }
         },
         {
           "id": "20261204-w2",
-          "tag": "coating",
-          "rating": "green",
-          "source": "European Coatings",
-          "date": "2025-06-17",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd21RWG1HSjhUUkpxbnAzbHotdG5VREtScy1uanpIZG9wQUZUc2hhZmROMDdfNnFRZEZ4anNGb2lWaFJTNVZLRGg4T2NFSzhvZk9NVDZPeFRLTEhRNXVveEZxSnAtdHZNYXZiWU5YaGxBMkFJMDZkbTBocDhfVGppVkZBSEtISkUtN19oZ2JldEE1N3JGZVMzMm13SHkyeXRMYS1sRkFTc3RyQUxHenF6SzBIenZ2S1lBeEJSOVJFUFdqb29EMHh1RUxB?oc=5",
-          "title": "Trends in pre-treatment and electrodeposition coating for automotive bodies",
-          "summary": "Automotive manufacturers are refining pre-treatment and electrodeposition (e-coat) processes to improve corrosion resistance and surface finish quality.",
-          "why": "Surface prep and pre-treatment standards directly dictate the quality of mechanical sanding and abrasive preparation needed before painting.",
-          "action": "Monitor how stricter automotive body pre-treatments affect surface prep specifications for metal components.",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Nature",
+          "date": "2025-10-13",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4YldqdkFIbTZfOWpXd25tY0JNUlJvRzA5dmpKUS1lY0lBa1M1MU5rakdKNXJhMGtGWXJGZkpLc0lSbUNMXzlFRE5yc1pKYmpaX1hXa2NWSDJHTDZZNms4?oc=5",
+          "title": "Emerging green steel markets surrounding the EU emissions trading system and carbon border adjustment mechanism",
+          "summary": "Green steel markets are emerging around the EU emissions trading system and the Carbon Border Adjustment Mechanism (CBAM), transforming production standards.",
+          "why": "Stricter carbon and environmental standards affect how steel mills process, treat, and finish metal, pushing them to adopt advanced finishing and energy-efficient surface prep methods.",
+          "action": "Keep informed on green steel regulations as export-oriented metal fabricators adapt their finishing specifications to meet European standards.",
           "th": {
-            "title": "แนวโน้มการเตรียมพื้นผิวและการชุบสีด้วยไฟฟ้า (Electrodeposition) สำหรับตัวถังรถยนต์",
-            "summary": "ผู้ผลิตรถยนต์กำลังปรับปรุงกระบวนการเตรียมพื้นผิวและชุบสีอีโค้ท เพื่อเพิ่มความทนทานต่อการกัดกร่อนและคุณภาพงานผิวเคลือบ",
-            "why": "มาตรฐานการเตรียมพื้นผิวส่งผลโดยตรงต่อข้อกำหนดงานขัดและเตรียมผิวด้วยกระดาษทรายก่อนพ่นสี",
-            "action": "ติดตามว่ามาตรฐานการเตรียมผิวรถยนต์ที่เข้มงวดขึ้น จะส่งผลอย่างไรต่อสเปกงานขัดชิ้นส่วนโลหะ"
+            "title": "ตลาดเหล็กสีเขียวเกิดใหม่รอบระบบซื้อขายสิทธิ์การปล่อยC02ของสหภาพยุโรปและกลไกการปรับคาร์บอนก่อนข้ามพรมแดน",
+            "summary": "ตลาดเหล็กสีเขียวเกิดขึ้นรอบระบบการซื้อขายการปล่อยก๊าซเรือนกระจกของ EU และกลไก CBAM ซึ่งกำลังพลิกโฉมมาตรฐานการผลิต",
+            "why": "มาตรฐานคาร์บอนและสิ่งแวดล้อมที่เข้มงวดขึ้น ส่งผลต่อวิธีที่โรงงานเหล็กแปรรูปและตกแต่งโลหะ ผลักดันให้พวกเขาต้องนำวิธีเตรียมผิวที่มีประสิทธิภาพสูงมาใช้",
+            "action": "ติดตามกฎระเบียบเหล็กสีเขียวอย่างใกล้ชิด เนื่องจากผู้ผลิตโลหะส่งออกต้องปรับข้อกำหนดการตกแต่งผิวให้สอดคล้องกับมาตรฐานยุโรป"
           }
         },
         {
           "id": "20261204-w3",
           "tag": "abrasive",
           "rating": "green",
-          "source": "The Maritime Executive",
-          "date": "2026-09-15",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUzY2QWRmTVpKb2RFOHpPaGdrRjgwSWM0UFNwZUlRSUNqdnpXeVE5dHN1ZmxxVVZ6V1VkR0trVTZkRjgzN3NJbkdLLUdJYUlyOVA0Nkp1d2Joa2l0cnBmY1poVjRUVHhQbThNUEpOMU94RXhRRk1iUnh4T3pnNjFYeV95WGRucTRHSjZpZFo4UXJUb1pkRkJ4VXVYUzNmWkFUYUtacTRWYXRaS2RITk13?oc=5",
-          "title": "Klingspor Abrasives New Flap Disc Family with CMT, SMT & TITAN Solutions",
-          "summary": "Klingspor has launched a new portfolio of flap discs featuring CMT, SMT, and TITAN technologies aimed at demanding industrial grinding applications.",
-          "why": "Competitor moves by major brands like Klingspor show the ongoing push toward high-performance, long-life abrasives for heavy metal fabrication.",
-          "action": "Benchmark our heavy-duty grinding discs against global tier-1 offerings to ensure competitive performance.",
+          "source": "IndexBox",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWGlJWVFyS1pnSDkzTUx0RXFUeVJJM3ZraFBqUWFydUpBeVVmNEE3RmRiTl94a0pDQkxnSWhuNGZza2F3d3NoU3ZkdldzY3N3bkhSNzRpUDhsaFdxOVQzYmY5dlNBanFqZVR3REJwa3BXeEFJQ0YwbFZsdkdTcV9uNDl3cU54RzFfNmJqY0RxZWJBbTU1MkcwOFZfWXE5QnJUTUx6NWpn?oc=5",
+          "title": "Abrasives Market in Spain: Size, Trends and Forecast to 2035",
+          "summary": "A new industry report outlines the size, trends, and long-term forecast for the abrasives market in Spain through 2035.",
+          "why": "Regional market forecasts provide global benchmarks for industrial consumption, pricing trends, and technological adoption rates across European manufacturing hubs.",
+          "action": "Use European regional demand patterns as a reference point for premium abrasive grade adoption in international markets.",
           "th": {
-            "title": "Klingspor Abrasives เปิดตัวผลิตภัณฑ์แผ่นเจียรตระกูลใหม่พร้อมโซลูชัน CMT, SMT และ TITAN",
-            "summary": "Klingspor เปิดตัวกลุ่มผลิตภัณฑ์แผ่นเจียรใหม่ที่ใช้เทคโนโลยี CMT, SMT และ TITAN มุ่งเจาะตลาดงานขัดโลหะอุตสาหกรรมหนัก",
-            "why": "ความเคลื่อนไหวของคู่แข่งระดับโลกสะท้อนถึงการแข่งขันพัฒนาแผ่นเจียรสมรรถนะสูงและใช้งานได้ยาวนานสำหรับงาน fabricating โลหะหนัก",
-            "action": "นำแผ่นเจียรงานหนักของเราไปเปรียบเทียบกับแบรนด์ชั้นนำระดับโลก เพื่อรักษาความสามารถในการแข่งขันด้านคุณภาพ"
+            "title": "ตลาดวัสดุขัดถูในสเปน: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
+            "summary": "รายงานอุตสาหกรรมฉบับใหม่สรุปขนาด แนวโน้ม และการคาดการณ์ระยะยาวสำหรับตลาดวัสดุขัดถูในประเทศสเปนจนถึงปี 2035",
+            "why": "การคาดการณ์ตลาดระดับภูมิภาคช่วยให้เห็นภาพอ้างอิงระดับโลกสำหรับการบริโภคในภาคอุตสาหกรรม แนวโน้มราคา และอัตราการยอมรับเทคโนโลยีในฐานการผลิตของยุโรป",
+            "action": "ใช้รูปแบบความต้องการในภูมิภาคยุโรปเป็นจุดอ้างอิงสำหรับการนำเกรดวัสดุขัดถูพรีเมียมมาใช้ในตลาดต่างประเทศ"
+          }
+        },
+        {
+          "id": "20261204-w4",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "IndexBox",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnI1bUd3RTZfMzE4TGJFcXdrQkRvS3A3RVRvNTF3N1N4LVJLSUk0a29fNGo1M0dWTVd1cjVOeDRYZGYwNFg2cDF2bUJOSE1vWUxvTk42bi1qSmo0bEFwZ1BxVGxqUVNKX1FPeDR3VHRoQmVwZlhqTjdzb3JkZlAyT2VReHVZNzUwRjB3SjlwbW9UdVhqN2FuRTQ1eHFFWGhDYXdvVmtoMGY4bDVOakE?oc=5",
+          "title": "Abrasives Market in South Korea: Size, Trends and Forecast to 2035",
+          "summary": "Analysis of South Korea's abrasives market highlights projected growth and structural demand shifts up to 2035.",
+          "why": "South Korea is a major hub for advanced automotive, electronics, and heavy shipbuilding, representing key high-end demand for precision abrasives.",
+          "action": "Observe South Korean manufacturing requirements for high-precision finishing, especially in electronics and auto-components, to guide future product stocking.",
+          "th": {
+            "title": "ตลาดวัสดุขัดถูในเกาหลีใต้: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
+            "summary": "การวิเคราะห์ตลาดวัสดุขัดถูของเกาหลีใต้เน้นย้ำถึงการเติบโตที่คาดการณ์ไว้และการเปลี่ยนแปลงความต้องการเชิงโครงสร้างจนถึงปี 2035",
+            "why": "เกาหลีใต้เป็นศูนย์กลางสำคัญสำหรับอุตสาหกรรมยานยนต์ขั้นสูง อิเล็กทรอนิกส์ และการต่อเรือขนาดใหญ่ ซึ่งสะท้อนถึงความต้องการวัสดุขัดถูที่มีความแม่นยำสูง",
+            "action": "สังเกตข้อกำหนดการผลิตของเกาหลีใต้สำหรับการขัดผิวความแม่นยำสูง โดยเฉพาะในอุตสาหกรรมอิเล็กทรอนิกส์และชิ้นส่วนยานยนต์ เพื่อเป็นแนวทางในการสต็อกสินค้าในอนาคต"
           }
         }
       ]
