@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "days": [
+    {
+      "date": "2026-12-05",
+      "summary": "Today's global briefing highlights precision finishing demand reaching USD 72.2B by 2030, alongside regional shifts in steel production and automotive manufacturing. These trends signal strong growth opportunities in high-performance abrasives and specialized surface treatments.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปสถานการณ์โลกวันนี้เน้นย้ำความต้องการการขัดแต่งความละเอียดสูงที่คาดว่าจะแตะ 7.22 หมื่นล้านดอลลาร์สหรัฐภายในปี 2030 ควบคู่กับการเปลี่ยนแปลงการผลิตเหล็กและยานยนต์ในระดับภูมิภาค แนวโน้มเหล่านี้บ่งชี้ถึงโอกาสการเติบโตที่แข็งแกร่งสำหรับผลิตภัณฑ์วัสดุขัดและงานเตรียมผิวเฉพาะทาง"
+      },
+      "items": [
+        {
+          "id": "20261205-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "EIN News",
+          "date": "2026-10-19",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaXF6OEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg?oc=5",
+          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
+          "summary": "The global abrasives market is projected to reach $72.2 billion by 2030, expanding at a 7.6% CAGR, propelled by an increasing industrial focus on precision finishing.",
+          "why": "Validates long-term global demand growth for sanding, grinding, and surface prep consumables across manufacturing sectors.",
+          "action": "Align our B2B inventory and technical support with high-precision finishing applications to capture premium market segments.",
+          "th": {
+            "title": "ตลาดวัสดุขัดจะแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 เติบโต 7.6% ต่อปี หนุนโดยความต้องการงานขัดผิวความละเอียดสูง",
+            "summary": "ตลาดวัสดุขัดทั่วโลกคาดว่าจะเติบโตถึง 7.22 หมื่นล้านดอลลาร์สหรัฐภายในปี 2030 ด้วยอัตราการเติบโตเฉลี่ย 7.6% ต่อปี ขับเคลื่อนโดยความต้องการที่เพิ่มขึ้นในอุตสาหกรรมสำหรับงานขัดแต่งความละเอียดสูง",
+            "why": "ยืนยันการเติบโตของความต้องการใช้วัสดุขัด กระดาษทราย และอุปกรณ์เตรียมผิวในระยะยาวทั่วภาคการผลิต",
+            "action": "ปรับสต็อกสินค้า B2B และการสนับสนุนทางเทคนิคให้สอดคล้องกับงานขัดความละเอียดสูงเพื่อเจาะกลุ่มตลาดพรีเมียม"
+          }
+        },
+        {
+          "id": "20261205-w2",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "The American Action Forum",
+          "date": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWJGdlVBWU54VE1ZdVlmTTFTRkV5SEl5YXhVSTI3UmdLMkxZYVZKTGZMcEtnaF95Slh2OVZEcXkyQUtYVnFCSVlVTTBya1dfWktUOWNDeVJ0Y1ZiLXlYMXBZVngwZm5PUjlseG9rQTljakd2bVM3QUswbHNLWC1Hb1lWd1R4X24yZnVYTjR4bjJmQXc4Y25MVkJ0Q2ZjcnZx?oc=5",
+          "title": "President Trump’s Steel and Aluminum Tariffs: 1.0 vs. 2.0",
+          "summary": "Recent policy discussions analyze the ongoing impact and structural changes resulting from U.S. steel and aluminum tariffs, altering global metal trade flows.",
+          "why": "Tariffs and trade shifts directly impact regional steel manufacturing costs, local fabrication volumes, and demand for metal-grinding abrasives.",
+          "action": "Monitor how steel import costs affect local Thai metal fabricators and adjust product pricing or promotional bundling accordingly.",
+          "th": {
+            "title": "มาตรการภาษีเหล็กและอลูมิเนียมของประธานาธิบดีทรัมป์: 1.0 เทียบกับ 2.0",
+            "summary": "การอภิปรายนโยบายล่าสุดวิเคราะห์ผลกระทบต่อเนื่องและการเปลี่ยนแปลงโครงสร้างจากภาษีเหล็กและอลูมิเนียมของสหรัฐฯ ซึ่งส่งเปลี่ยนทิศทางการค้าโลหะทั่วโลก",
+            "why": "มาตรการภาษีและการค้าที่เปลี่ยนไปส่งผลกระทบโดยตรงต่อต้นทุนการผลิตเหล็กในภูมิภาค ปริมาณงานขึ้นรูปโลหะ และความต้องการใช้วัสดุขัดโลหะ",
+            "action": "ติดตามว่าต้นทุนการนำเข้าเหล็กส่งผลกระทบต่อผู้ประกอบการแปรรูปโลหะในไทยอย่างไร และปรับราคาสินค้าหรือชุดส่งเสริมการขายให้สอดคล้องกัน"
+          }
+        },
+        {
+          "id": "20261205-w3",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive News",
+          "date": "2026-10-27",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUJfVkZHR05MSjFfSVpWeWRYbTJydDU4dW85TFNpWENDc1hOVk9MY1RzZzk1Q2lOTk9Vd1pZa2lLZmtsMEdxSFpBbnNIdk4wcFNfUHlpaUU3Q25UUUdqOG91Y3RTeW5Pc2hIdDluQW40SEUtbnZ1MmJyZ3VJOVVsbDNHRldrQQ?oc=5",
+          "title": "How the U.S. is becoming an outlier in the global EV race",
+          "summary": "The U.S. automotive market exhibits unique adoption patterns and production trajectories compared to Europe and China in the global electric vehicle transition.",
+          "why": "Shifts in EV manufacturing regions and adoption rates directly influence automotive component finishing requirements, such as lightweight body parts and battery casings.",
+          "action": "Keep track of EV component manufacturing trends to identify emerging surface preparation needs for aluminum and composite materials.",
+          "th": {
+            "title": "สหรัฐฯ กลายเป็นประเทศนอกกลุ่มได้อย่างไรในการแข่งขัน EV โลก",
+            "summary": "ตลาดรถยนต์สหรัฐฯ แสดงรูปแบบการใช้งานและแนวโน้มการผลิตที่มีเอกลักษณ์เฉพาะตัวเมื่อเทียบกับยุโรปและจีนในการเปลี่ยนผ่านสู่ยานยนต์ไฟฟ้าโลก",
+            "why": "การเปลี่ยนแปลงของภูมิภาคการผลิต EV และอัตราการใช้งานส่งผลโดยตรงต่อความต้องการงานขัดแต่งชิ้นส่วนยานยนต์ เช่น ชิ้นส่วนตัวถังน้ำหนักเบาและตัว ฯลฯ",
+            "action": "ติดตามแนวโน้มการผลิตชิ้นส่วน EV เพื่อระบุความต้องการเตรียมผิวใหม่ๆ สำหรับวัสดุอลูมิเนียมและวัสดุผสม"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "summary": "Today's global briefing highlights key developments in pyrometallurgical furnaces, green steel trade regulations, and international market forecasts for abrasives, signaling shifting demands in metalworking and heavy manufacturing.",
@@ -830,88 +894,6 @@ window.WORLD_ARCHIVE = {
             "summary": "นโยบายสภาพภูมิอากาศโลกและข้อกำหนด EV ใหม่ที่หารือในการประชุมสุดยอดกำลังบังคับให้โรงงานยานยนต์เร่งเปลี่ยนผ่านสายการผลิต",
             "why": "การเปลี่ยนแปลงในการผลิตยานยนต์ส่งผลต่อข้อกำหนดในการเตรียมพื้นผิวตัวถัง การขัดรอยเชื่อม และวัสดุคอมโพสิต",
             "action": "คาดการณ์การเปลี่ยนแปลงในข้อกำหนดการขัดตกแต่งผิว เมื่อผู้ผลิตยานยนต์ไฟฟ้าหันมาใช้วัสดุน้ำหนักเบาใหม่ๆ"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "summary": "Today's briefing focuses on global industrial coatings evolution, regional steel manufacturing shifts, and long-term abrasive market drivers. We highlight sustainable manufacturing initiatives and market growth patterns to guide strategic inventory and product positioning.",
-      "directCount": 4,
-      "th": {
-        "summary": "สรุปรายงานวันนี้เน้นพัฒนาการของสารเคลือบอุตสาหกรรมระดับโลก การเปลี่ยนแปลงการผลิตเหล็กระดับภูมิภาค และปัจจัยขับเคลื่อนตลาดวัสดุขัดถูระยะยาว เพื่อเป็นแนวทางในการวางแผนสินค้าคงคลังและตำแหน่งผลิตภัณฑ์"
-      },
-      "items": [
-        {
-          "id": "20261121-w1",
-          "tag": "coating",
-          "rating": "green",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "European industry leaders discuss how digital transformation, strict environmental standards, and advanced formulations are redefining the coatings sector.",
-          "why": "New coating formulations and surface treatments change how parts are prepared and finished, directly influencing customer requirements for our abrasives.",
-          "action": "Monitor upcoming coating technologies to ensure our sanding and surface prep media match modern material specs.",
-          "th": {
-            "title": "กำหนดอนาคตใหม่แห่งสารเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
-            "summary": "ผู้นำอุตสาหกรรมยุโรปหารือเกี่ยวกับการที่การแปลงโฉมดิจิทัล มาตรฐานสิ่งแวดล้อมที่เข้มงวด และสูตรขั้นสูงกำลังนิยามภาคส่วนสารเคลือบใหม่",
-            "why": "สูตรสารเคลือบและการเตรียมพื้นผิวแบบใหม่เปลี่ยนวิธีเตรียมและขัดแต่งชิ้นงาน ซึ่งส่งผลโดยตรงต่อความต้องการของลูกค้าสำหรับวัสดุขัดถูของเรา",
-            "action": "ติดตามเทคโนโลยีสารเคลือบใหม่ๆ เพื่อให้มั่นใจว่าวัสดุกระดาษทรายและเตรียมพื้นผิวของเราตรงตามสเปกวัสดุสมัยใหม่"
-          }
-        },
-        {
-          "id": "20261121-w2",
-          "tag": "steel",
-          "rating": "green",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Data indicates shifting manufacturing demands and lightweighting trends are leading to reduced steel consumption across traditional American industrial sectors.",
-          "why": "A decline in traditional steel usage can reduce heavy grinding and deburring demand, pushing machine shops toward alternative materials like aluminum and composites.",
-          "action": "Diversify our abrasive product portfolio toward finishing solutions suitable for lighter metals and composite materials.",
-          "th": {
-            "title": "อุตสาหกรรมอเมริกันใช้เหล็กลดลง",
-            "summary": "ข้อมูลบ่งชี้ว่าความต้องการด้านการผลิตที่เปลี่ยนไปและเทรนด์การลดน้ำหนักวัสดุ ส่งผลให้การบริโภคเหล็กลดลงในภาคอุตสาหกรรมดั้งเดิมของสหรัฐฯ",
-            "why": "การใช้เหล็กแบบดั้งเดิมที่ลดลงอาจทำให้ความต้องการงานเจียรหนักและลบคมลดลง ผลักดันให้โรงงานหันไปใช้วัสดุทางเลือกเช่นอลูมิเนียมและคอมโพสิต",
-            "action": "กระจายความหลากหลายของกลุ่มผลิตภัณฑ์วัสดุขัดถูไปยังโซลูชันการขัดแต่งที่เหมาะสำหรับโลหะที่มีน้ำหนักเบาและวัสดุคอมโพสิต"
-          }
-        },
-        {
-          "id": "20261121-w3",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Vocal",
-          "date": "2025-10-15",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMEswYmdPeklIbjNIS0g2dlR0ZDc5d3lWRi1VRlFiczNncVY2OGk5U3I5ajJCLW5hMHlDM3o5NzZacWp5Rm0xa2RWZnd1QnZRM0h0UUZTekRacmpwNUpaZGwycjBva3JyS3pIYWE2RDZqM24tSV9JQVFHUmFTeXJESEdPN3VtYXZ2TTZEZ1VQbVlNZEJiNlhEejY1b0NzV0NUYXhGVA?oc=5",
-          "title": "Abrasives Market: Rising Manufacturing Demand and Global Growth Trends 2033",
-          "summary": "Long-term projections highlight steady expansion in global abrasives consumption, powered by automation and high-precision manufacturing sectors.",
-          "why": "Validates long-term demand growth for industrial consumables, reinforcing the importance of stocking high-performance coated and bonded abrasives.",
-          "action": "Maintain strong supplier relationships with top-tier global makers to secure stable pricing and consistent inventory.",
-          "th": {
-            "title": "ตลาดวัสดุขัดถู: ความต้องการด้านการผลิตที่เพิ่มขึ้นและแนวโน้มการเติบโตทั่วโลกถึงปี 2033",
-            "summary": "การคาดการณ์ระยะยาวเน้นย้ำถึงการขยายตัวอย่างต่อเนื่องของการบริโภควัสดุขัดถูทั่วโลก ขับเคลื่อนโดยระบบอัตโนมัติและภาคการผลิตความแม่นยำสูง",
-            "why": "ยืนยันการเติบโตของความต้องการวัสดุสิ้นเปลืองในอุตสาหกรรมระยะยาว ตอกย้ำความสำคัญของการสต็อกวัสดุขัดถูแบบเคลือบและแบบอัดก้อนที่มีประสิทธิภาพสูง",
-            "action": "รักษาสายสัมพันธ์อันดีกับผู้ผลิตระดับโลกรายใหญ่เพื่อรักษาเสถียรภาพด้านราคาและสินค้าคงคลังที่สม่ำเสมอ"
-          }
-        },
-        {
-          "id": "20261121-w4",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "World Bank Blogs",
-          "date": "2026-06-11",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONzBKVVZhYkZoRERBTm8wSUNzYUY3Y0lZTVhlRXhoMk9qWGUybnc0SFA2dC1KT1ZOV2puSzlLRzhmdDRUVDkwejhFM3JtNm1SY2RpbFoyYWR2Q1J2eHJTME0zd25GSjlaRE1qWG1sQjZsaUpXdjBJd0oyZlBEUklMNkxuNGVWZ3FZVGhZOHJwOWdiZw?oc=5",
-          "title": "Metal prices surge as supply pressures intensify",
-          "summary": "Global supply chain bottlenecks and geopolitical tensions are driving volatility and price surges across essential metal commodities.",
-          "why": "Fluctuating raw material prices directly impact the cost structure of metal fabrication, which can influence customer spending on shop floor consumables.",
-          "action": "Advise key industrial B2B clients to lock in pricing contracts early if metal input costs continue to escalate.",
-          "th": {
-            "title": "ราคาโลหะพุ่งสูงขึ้นเมื่อแรงกดดันด้านอุปทานทวีความรุนแรงขึ้น",
-            "summary": "ปัญหาคอขวดในห่วงโซ่อุปทานระดับโลกและความตึงเครียดทางภูมิรัฐศาสตร์กำลังขับเคลื่อนความผันผวนและการพุ่งขึ้นของราคาในกลุ่มสินค้าโภคภัณฑ์โลหะที่จำเป็น",
-            "why": "ราคาวัตถุดิบที่ผันผวนส่งผลโดยตรงต่อโครงสร้างต้นทุนของการผลิตโลหะ ซึ่งอาจมีผลต่อการใช้จ่ายของลูกค้าในวัสดุสิ้นเปลืองหน้างาน",
-            "action": "แนะนำลูกค้า B2B ภาคอุตสาหกรรมรายใหญ่ให้ล็อกสัญญาราคาล่วงหน้าหากต้นทุนวัตถุดิบโลหะยังคงเพิ่มสูงขึ้น"
           }
         }
       ]
