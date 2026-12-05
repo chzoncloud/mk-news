@@ -4,46 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-05",
-      "summary": "Today's briefing focuses on global manufacturing updates, specifically looking at high-precision diamond flap discs and specialized surface finishing for hard materials, alongside developments in steel production dynamics.",
-      "directCount": 2,
+      "summary": "Today's briefing focuses on global manufacturing shifts, including automotive OEM coating evolutions, steel market volatility driven by regional tariffs, and precision finishing demands propelling the $72B+ abrasives market.",
+      "directCount": 3,
       "th": {
-        "summary": "สรุปรายงานวันนี้เน้นไปที่การอัปเดตภาคการผลิตระดับโลก โดยเฉพาะแผ่นเจียรขัดแบบซ้อนเพชร (diamond flap discs) และการขัดแต่งพื้นผิววัสดุแข็ง รวมถึงความเคลื่อนไหวในภาคการผลิตเหล็ก"
+        "summary": "สรุปข่าววันนี้เน้นการเปลี่ยนแปลงด้านการผลิตระดับโลก ทั้งวิวัฒนาการเคลือบสีรถยนต์ OEM, ความผันผวนของตลาดเหล็กจากภาษีการค้า และความต้องการงานขัดผิวที่แม่นยำซึ่งผลักดันตลาดวัสดุขัดถูให้เติบโตเกิน 7.2 หมื่นล้านดอลลาร์"
       },
       "items": [
         {
           "id": "20261205-w1",
-          "tag": "abrasive",
+          "tag": "coating",
           "rating": "green",
-          "source": "The Detroit News",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
-          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
-          "summary": "A new industry ranking highlights top suppliers of diamond flap discs tailored for demanding hard surfaces like stone, glass, and ceramic.",
-          "why": "Shows the rising demand for superabrasives and diamond-based tools used beyond standard metals, opening potential product expansion lines.",
-          "action": "Evaluate our capability to source or supply specialized diamond-based consumables for non-metal hard materials.",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-16",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
+          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
+          "summary": "The automotive OEM coatings sector continues to expand, driven by requirements for advanced exterior finishes and sustainable application techniques.",
+          "why": "Changes in automotive OEM paint and coating formulations directly influence the masking, sanding, and surface preparation processes required before and after coating application.",
+          "action": "Monitor how new automotive coating thicknesses and chemistries affect our sanding and surface prep product lines.",
           "th": {
-            "title": "จัดอันดับ 10 ซัพพลายเออร์แผ่นเจียรขัดแบบซ้อนเพชรชั้นนำสำหรับหิน กระจก และเซรามิก",
-            "summary": "การจัดอันดับอุตสาหกรรมล่าสุดเน้นย้ำถึงซัพพลายเออร์ชั้นนำของแผ่นขัดเพชรที่ออกแบบมาสำหรับพื้นผิวแข็งที่มีความต้องการสูง เช่น หิน กระจก และเซรามิก",
-            "why": "แสดงให้เห็นถึงความต้องการที่เพิ่มขึ้นสำหรับวัสดุขัดความแข็งสูงและเครื่องมือเพชรที่ใช้นอกเหนือจากโลหะทั่วไป ซึ่งเปิดโอกาสในการขยายไลน์ผลิตภัณฑ์",
-            "action": "ประเมินความสามารถในการจัดหาหรือเพิ่มสินค้ากลุ่มวัสดุสิ้นเปลืองเคลือบเพชรสำหรับวัสดุแข็งที่ไม่ใช่โลหะ"
+            "title": "ขนาดตลาดเคลือบสีรถยนต์ OEM และรายงานอุตสาหกรรมถึงปี 2034",
+            "summary": "ภาคธุรกิจเคลือบสีรถยนต์ OEM ยังคงขยายตัว ขับเคลื่อนด้วยความต้องการสีภายนอกรถยนต์ขั้นสูงและเทคนิคการพ่นที่เป็นมิตรต่อสิ่งแวดล้อม",
+            "why": "การเปลี่ยนแปลงของสูตรสีและสารเคลือบในรถยนต์ OEM ส่งผลโดยตรงต่อกระบวนการพ่นกลบ กระดาษทราย และการเตรียมพื้นผิวก่อนและหลังการเคลือบ",
+            "action": "ติดตามว่าความหนาและส่วน 1 ของสารเคลือบรถยนต์แบบใหม่ส่งผลอย่างไรต่อกลุ่มผลิตภัณฑ์กระดาษทรายและการเตรียมพื้นผิวของเรา"
           }
         },
         {
           "id": "20261205-w2",
           "tag": "steel",
           "rating": "amber",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Data indicates that American manufacturing sectors are utilizing reduced total volumes of steel, reflecting material efficiency and shifting industrial outputs.",
-          "why": "Changes in total steel consumption directly impact the baseline volume of metal finishing and grinding consumables demanded by local factories.",
-          "action": "Monitor raw material consumption trends among industrial clients to anticipate shifts in abrasive consumable re-order rates.",
+          "source": "S&P Global",
+          "date": "2026-08-26",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
+          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
+          "summary": "Global metal producers face rising cost uncertainties and market disruptions due to regional trade tensions and tariff changes.",
+          "why": "Metal production costs and regional trade restrictions impact raw material prices for heavy industries that consume industrial grinding and deburring products.",
+          "action": "Keep an eye on metal manufacturing cost trends to anticipate potential shifts in our industrial customers' purchasing power.",
           "th": {
-            "title": "อุตสาหกรรมอเมริกันมีการใช้เหล็กกล้าน้อยลง",
-            "summary": "ข้อมูลบ่งชี้ว่าภาคการผลิตของอเมริกาใช้ปริมาณเหล็กกล้ารวมลดลง ซึ่งสะท้อนถึงประสิทธิภาพในการใช้วัสดุและการเปลี่ยนแปลงของผลผลิตภาคอุตสาหกรรม",
-            "why": "การเปลี่ยนแปลงของการบริโภคเหล็กรวมส่งผลโดยตรงต่อปริมาณพื้นฐานของวัสดุสิ้นเปลืองสำหรับขัดและแต่งผิวโลหะที่โรงงานในท้องถิ่นต้องการ",
-            "action": "ติดตามแนวโน้มการบริโภควัตถุดิบของลูกค้าอุตสาหกรรม เพื่อคาดการณ์ความเปลี่ยนแปลงในอัตราการสั่งซื้อวัสดุขัดซ้ำ"
+            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดาและสหรัฐฯ",
+            "summary": "ผู้ผลิตโลหะทั่วโลกเผชิญกับความไม่แน่นอนด้านต้นทุนและปัญหาในตลาดเนื่องจากความตึงเครียดทางการค้าและมาตรการภาษี",
+            "why": "ต้นทุนการผลิตโลหะและข้อจำกัดทางการค้าส่งผลกระทบต่อราคาวัตถุดิบสำหรับอุตสาหกรรมหนักที่ใช้ผลิตภัณฑ์เจียรและลบคม",
+            "action": "จับตาดูแนวโน้มต้นทุนการผลิตโลหะ เพื่อคาดการณ์การเปลี่ยนแปลงกำลังซื้อของลูกค้าภาคอุตสาหกรรมของเรา"
+          }
+        },
+        {
+          "id": "20261205-w3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Shanghai Metals Market",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWU1SUWg5SVR1Z2tENlZqejIyLXV6Q213UzI3SnZtdHpHbnVtb1RQazNjYWxKaDZFOE94b3o1U1dXRmFLWjRYeFJ3ZkctSVJvZk93NXM4SG1MNmVkMmg3ZlphVE4wUVhfT0twbVhuVzJhdFAxU21sMjg3RnBZUFRfZFlwMm9aUlphSElGTjV4SHpZeVNBN2lYMG5Wd25wSXJmTHJ0a2lHV3FOT1BRbmg1VFE3Y29pWTJFN0VkTFpfa0Q5RjNFaHRRcUhWY25LcUhGaHlRZU14eFBsTW9jZDFmNDFkd2tFUVR6dHBMdHgtWXVYSWs5ckM4MkJJVElJbWR3d0FrYjAxbw?oc=5",
+          "title": "Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
+          "summary": "Electric Arc Furnace (EAF) steelmaking continues to prove its cost-efficiency and profitability through vertical integration strategies.",
+          "why": "EAF steel mills produce specific types of structural and sheet metals that require heavy weld grinding, cutting discs, and deburring solutions.",
+          "action": "Target marketing efforts toward local fabricators and mills utilizing EAF-produced steel for structural applications.",
+          "th": {
+            "title": "Nucor: เตาหลอมไฟฟ้า EAF 100%, กำไรสูง และการบูรณาการแนวตั้งช่วยลดต้นทุน",
+            "summary": "การผลิตเหล็กด้วยเตาหลอมไฟฟ้า (EAF) พิสูจน์ให้เห็นถึงความคุ้มค่าด้านต้นทุนและความสามารถในการทำกำไรผ่านกลยุทธ์การบูรณาการธุรกิจ",
+            "why": "โรงงานเหล็ก EAF ผลิตเหล็กรูปพรรณและแผ่นโลหะที่ต้องใช้แผ่นเจียร รอยเชื่อม ใบตัด และผลิตภัณฑ์ลบคมจำนวนมาก",
+            "action": "มุ่งเน้นการตลาดไปที่ผู้แปรรูปโลหะและโรงงานในท้องถิ่นที่ใช้เหล็กจากเตา EAF สำหรับงานโครงสร้าง"
           }
         }
       ]
