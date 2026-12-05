@@ -3,64 +3,64 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-05",
-      "summary": "Today has limited new developments, but Toyota's reaffirmation of Thailand's 300+ Tier-1 supplier base and government-backed EV part transitions offer solid medium-term support for industrial abrasive demand.",
-      "directCount": 2,
+      "summary": "Fresh industry news is limited today as major auto policy and MRO headlines were reported earlier. Toyota's explicit backing of local content rules provides immediate operational stability for our core Japanese auto-parts manufacturing clientele.",
+      "directCount": 1,
       "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มาก แต่การที่โตโยตายืนยันปักหลักฐานผลิตในไทยที่มีซัพพลายเออร์ Tier 1 กว่า 300 ราย และการที่ภาครัฐเร่งผลักดันผู้ผลิตชิ้นส่วนเข้าสู่ห่วงโซ่ EV ยังคงช่วยรักษาเสถียรภาพความต้องการวัสดุขัดในโรงงานโลหะระยะกลาง"
+        "summary": "วันนี้มีข่าวใหม่ไม่มากเนื่องจากประเด็นโครงสร้างยานยนต์และศูนย์ซ่อม MRO สำคัญได้รายงานไปแล้ว การที่โตโยต้าออกโรงหนุนการใช้ชิ้นส่วนในประเทศช่วยตอกย้ำความมั่นคงของยอดใช้วัสดุขัดในโรงงานผลิตชิ้นส่วนยานยนต์ญี่ปุ่นซึ่งเป็นลูกค้าหลักของเรา"
       },
       "items": [
         {
           "id": "20261205-1",
           "tag": "auto",
           "rating": "green",
-          "source": "มติชนออนไลน์",
-          "date": "2026-12-04",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9panc0c0kxSENfVGt3YTdLcUhfUHVSTGlOa0hPbG5PSUhwcW1zOTRlcGRZVDRSTHdPSjFLLUFHQkxremhvb0FGS1U1LXZBb0J5TnJiMms2R0JiRms?oc=5",
-          "title": "Ministry of Industry Unlocks Domestic Auto Parts Supply Chain for EV Expansion",
-          "summary": "The Ministry of Industry is accelerating support for domestic auto parts manufacturers, which account for 80% of local content, to transition into the EV supply chain and upskill technical workers.",
-          "why": "Auto parts plants transitioning to new EV and hybrid components will generate fresh demand for precision grinding, surface deburring, and metal polishing consumables.",
-          "action": "Approach Tier-2 and Tier-3 precision stamping suppliers enrolled in ministry upskilling programs to present high-efficiency abrasive belts and finishing discs.",
+          "source": "thairath.co.th",
+          "date": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzdGFTX1dOMUx1M3hKTjYwVFhUSXZjdDJKTm51NUtxWVBRSlJ4Vkdqdy1CZjkwQzBPaXJxT1R3cWdUSldGZjc5T1BkX2RfRVJYX1ZfU1hSWGx0SlpLT3c?oc=5",
+          "title": "Toyota Backs Government Restrictions on EV Imports, Pledging Strong Local Sourcing",
+          "summary": "Toyota publicly commended government policies controlling completely built-up (CBU) EV imports, reaffirming its commitment to produce in Thailand and support local component manufacturers.",
+          "why": "Directly protects production volume among Japanese Tier-1 and Tier-2 stamping and machining plants, securing steady demand for our abrasive belts, flap discs, and deburring tools.",
+          "action": "Engage procurement engineers at Japanese auto parts suppliers to pitch cost-saving abrasive bundles for their ongoing stamping and weld-finishing lines.",
           "th": {
-            "title": "กระทรวงอุตสาหกรรมปลดล็อกศักยภาพชิ้นส่วนยานยนต์ไทย 80% ป้อนห่วงโซ่ EV เร่งปั้นแรงงานทักษะสูง",
-            "summary": "กระทรวงอุตสาหกรรมเร่งผลักดันผู้ผลิตชิ้นส่วนยานยนต์ในประเทศซึ่งมีสัดส่วนโลคัลคอนเทนต์ 80% ให้เปลี่ยนผ่านเข้าสู่ห่วงโซ่อุปทาน EV พร้อมจับมือ 'ดีพร้อม' พัฒนาทักษะแรงงาน",
-            "why": "โรงงานชิ้นส่วนที่ปรับสายการผลิตไปทำชิ้นส่วนยานยนต์ไฟฟ้าและไฮบริดจะมีความต้องการใช้วัสดุขัดเจียร ลบคม และขัดแต่งผิวโลหะความแม่นยำสูงเพิ่มขึ้น",
-            "action": "เข้าพบผู้ผลิตชิ้นส่วนยานยนต์ Tier 2-3 ที่อยู่ในโครงการสนับสนุนของดีพร้อม เพื่อนำเสนอสายพานขัดและจานขัดประสิทธิภาพสูงสำหรับงานชิ้นส่วนใหม่"
+            "title": "Toyota ขอบคุณรัฐบาลคุม EV นำเข้า ย้ำปักหลักผลิตในไทยและหนุนใช้ชิ้นส่วนในประเทศ",
+            "summary": "โตโยต้าแสดงความขอบคุณรัฐบาลที่คุมเข้มการนำเข้ารถยนต์ EV สำเร็จรูป พร้อมย้ำจุดยืนการเป็นฐานผลิตหลักในไทยและผลักดันการใช้ซัพพลายเออร์ชิ้นส่วนในประเทศ",
+            "why": "ช่วยรักษาปริมาณการผลิตในกลุ่มโรงงานปั๊มขึ้นรูปและกลึงตัดโลหะของซัพพลายเออร์ญี่ปุ่น Tier-1/Tier-2 ส่งผลให้อุปสงค์สายพานขัดและจานขัดของ MK มั่นคงต่อเนื่อง",
+            "action": "เข้าพบฝ่ายจัดซื้อของโรงงานผลิตชิ้นส่วนยานยนต์ญี่ปุ่นเพื่อนำเสนอแพ็กเกจวัสดุขัดลดต้นทุนสำหรับไลน์งานปั๊มและขัดรอยเชื่อมโลหะ"
           }
         },
         {
           "id": "20261205-2",
           "tag": "auto",
-          "rating": "green",
-          "source": "Brand Inside",
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOFBQV1BTajJldF83N1ZURWFUZWR0d1FralRvU0w5QjBrR0ZDOUNTMzBSWjdKT244RENIcFdpMDRBLVBIcmQtQk9HX0dUODFDNTV5dnpQbmgyR3JiMW1FUkVLaTBicF9LQlNJU0VCaGtEVjZqZG9GbE04N1Mxc2FzQjdLTm9nNGx0ZGFERGhCdS0xZlZhX1NRY0V3?oc=5",
-          "title": "Toyota Reaffirms Thailand as Core Hub Over Indonesia, Citing 300+ Tier-1 Suppliers",
-          "summary": "Toyota confirmed it will maintain Thailand as its 4th largest global manufacturing base rather than shifting to Indonesia, emphasizing Thailand's established network of over 300 Tier-1 suppliers.",
-          "why": "Toyota's sustained local production protects steady monthly abrasive usage across Japanese Tier-1 and Tier-2 stamping and assembly plants.",
-          "action": "Lock in long-term abrasive supply contracts and inventory planning with Japanese metal stamping and chassis suppliers within Toyota's immediate network.",
+          "rating": "amber",
+          "source": "Thai PBS",
+          "date": "2026-11-22",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UYnRiY0FyMWtsaHVMLUFKRnRBcmhyWVlKQXVqa0NRS3B4eGZVYTN0T0J0aDdoRGxQV0FmeFZHMXM4Q2psV1l2VmhfV2ZIRC10clg2eHBFNm4?oc=5",
+          "title": "Japanese and Chinese Automakers Affirm Continued Investments in Thailand, Urge Rapid EV Infrastructure",
+          "summary": "Both Japanese legacy OEMs and emerging Chinese EV manufacturers reaffirmed sustained manufacturing operations in Thailand, requesting accelerated deployment of national charging networks.",
+          "why": "Dual commitment from both blocs stabilizes factory utilization across body assembly and structural bracket fabrication workshops.",
+          "action": "Prepare bilingual Thai-Chinese technical spec sheets for deburring and grinding consumables to approach newly expanding Chinese assembly sub-contractors.",
           "th": {
-            "title": "โตโยตาย้ำเลือกไทยไม่ไปอินโดนีเซีย ชูฐานผลิตอันดับ 4 ของโลก มี Tier 1 กว่า 300 ราย",
-            "summary": "โตโยตายืนยันปักหลักเลือกไทยเป็นฐานการผลิตยานยนต์อันดับ 4 ของโลกต่อไป ไม่ย้ายไปอินโดนีเซีย โดยชูจุดแข็งเครือข่ายซัพพลายเออร์ Tier 1 ที่แข็งแกร่งกว่า 300 บริษัท",
-            "why": "การคงฐานผลิตของโตโยต้าช่วยรักษาปริมาณการใช้วัสดุขัดเจียรและขัดเงาโลหะในกลุ่มโรงงานปั๊มขึ้นรูปและชิ้นส่วนยานยนต์ญี่ปุ่นในไทยอย่างต่อเนื่อง",
-            "action": "เร่งกระชับความสัมพันธ์และเจรจาสัญญาซัพพลายวัสดุขัดระยะยาวกับโรงงาน Tier 1-2 สัญชาติญี่ปุ่นในห่วงโซ่ของโตโยต้า"
+            "title": "ค่ายรถญี่ปุ่น-จีน ยืนยันลงทุนไทยต่อเนื่อง พร้อมขอรัฐเร่งสถานีชาร์จ EV",
+            "summary": "กลุ่มผู้ผลิตยานยนต์ญี่ปุ่นและจีนยืนยันการเดินหน้าแผนผลิตในไทยอย่างต่อเนื่อง พร้อมเร่งให้ภาครัฐขยายเครือข่ายสถานีชาร์จให้ครอบคลุม",
+            "why": "การคงอยู่ของทั้งสองค่ายช่วยรักษาอัตราการเดินเครื่องจักรในโรงงานประกอบตัวถังและโครงสร้างโลหะ ไม่ให้เกิดภาวะปิดตัวกะทันหัน",
+            "action": "จัดทำเอกสารสเปกสินค้าวัสดุขัดเจียรและลบครีบสองภาษา (ไทย-จีน) เพื่อเจาะกลุ่มซับคอนแทรคเตอร์ของค่ายรถยนต์จีนที่กำลังขยายไลน์ผลิต"
           }
         },
         {
           "id": "20261205-3",
-          "tag": "aero",
+          "tag": "steel",
           "rating": "amber",
-          "source": "Thansettakij",
-          "date": "2026-06-16",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pbFFnQlhiSG5UMVBfTjVmMUZtNXc4ZkYyOFljMVFtQlQwalZ5WUpidFlzX3prejlBWGoydDYzUUZXMlY4bE56VFUwZnZrLVJfWlRtV2t0Wi0xOWkzeVFLTUFJOVIwUQ?oc=5",
-          "title": "EECO Progresses U-Tapao MRO Hub as Regional Airlines Review Investment Plans",
-          "summary": "The Eastern Economic Corridor Office (EECO) is moving forward with the U-Tapao aircraft maintenance hub, opening participation to regional carriers including Vietjet alongside legacy operators.",
-          "why": "Expanding aircraft maintenance capacity in the EEC creates specialized long-term demand for aviation-grade surface preparation and paint-stripping abrasives.",
-          "action": "Audit current abrasive product lines against aerospace MRO compliance standards to prepare sample kits for future aviation maintenance contractors.",
+          "source": "เดลินิวส์",
+          "date": "2026-09-25",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4a1pPNWdwN2tnQnhGMnNoaUpZYnJJbzhLaHNWWkJQNFF6YllrakFyWDlXOC1KTFRtU01OWmdxRmRQOXVoQUNCaXNDQjF3VERtMXdr?oc=5",
+          "title": "10 Steel Associations Urge Ministry of Industry to Enforce TISI Standards on Rebar to Curb Import Surge",
+          "summary": "Ten Thai steel associations petitioned the Ministry of Industry to enforce mandatory industrial product standards (TISI) on imported steel rebar to prevent severe domestic market undercutting.",
+          "why": "A rebound in domestic steel rolling and structural fabrication directly preserves demand for MK's heavy-duty cutting wheels and grinding discs.",
+          "action": "Monitor downstream structural steel workshops and offer trial packs of heavy-duty cut-off and grinding wheels to price-sensitive metal fabricators.",
           "th": {
-            "title": "อีอีซีเดินหน้าศูนย์ซ่อมอากาศยานอู่ตะเภา รอแอร์ไลน์ภูมิภาคร่วมศึกษาแผนลงทุน",
-            "summary": "สำนักงานอีอีซีเดินหน้าแผนพัฒนาศูนย์ซ่อมบำรุงอากาศยาน (MRO) อู่ตะเภา สู่ศูนย์กลางการบินภูมิภาค โดยเปิดรับสายการบินต่างชาติและภูมิภาคร่วมศึกษาการลงทุน",
-            "why": "การขยายศูนย์ซ่อมอากาศยานในพื้นที่อีอีซีจะสร้างอุปสงค์ระยะยาวสำหรับวัสดุขัดเกรดการบิน ทั้งงานเตรียมผิวก่อนพ่นสีและงานขัดลอกสีเครื่องบิน",
-            "action": "ตรวจสอบมาตรฐานและใบรับรองผลิตภัณฑ์วัสดุขัดเกรดการบินของ MK เพื่อเตรียมชุดทดลองนำเสนอผู้รับเหมางานซ่อมบำรุงอากาศยานในอนาคต"
+            "title": "10 สมาคมเหล็กพบ ก.อุตฯ จี้ออก มอก. เหล็กเส้น ห่วงนำเข้าพุ่งกระทบโรงงานในประเทศ",
+            "summary": "10 สมาคมผู้ผลิตเหล็กไทยเข้าพบกระทรวงอุตสาหกรรม เรียกร้องให้ออกและบังคับใช้มาตรฐาน มอก. เหล็กเส้นนำเข้าอย่างเข้มงวดเพื่อสกัดสินค้าราคาถูกทุ่มตลาด",
+            "why": "หากโรงงานรีดเหล็กและขึ้นรูปโครงสร้างเหล็กในประเทศฟื้นตัว จะช่วยรักษายอดการใช้วัสดุสิ้นเปลืองกลุ่มใบตัดและใบเจียรเหล็กของ MK ไม่ให้หดตัว",
+            "action": "ติดตามโรงงานแปรรูปเหล็กโครงสร้างในประเทศ และส่งตัวอย่างใบตัด-ใบเจียรเกรดงานหนักให้ช่างโรงงานทดสอบเพื่อสร้างฐานลูกค้าระยะยาว"
           }
         }
       ],
