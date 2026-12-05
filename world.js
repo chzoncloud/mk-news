@@ -4,64 +4,46 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-05",
-      "summary": "Today's global briefing highlights precision finishing demand reaching USD 72.2B by 2030, alongside regional shifts in steel production and automotive manufacturing. These trends signal strong growth opportunities in high-performance abrasives and specialized surface treatments.",
-      "directCount": 3,
+      "summary": "Today's briefing focuses on global manufacturing updates, specifically looking at high-precision diamond flap discs and specialized surface finishing for hard materials, alongside developments in steel production dynamics.",
+      "directCount": 2,
       "th": {
-        "summary": "สรุปสถานการณ์โลกวันนี้เน้นย้ำความต้องการการขัดแต่งความละเอียดสูงที่คาดว่าจะแตะ 7.22 หมื่นล้านดอลลาร์สหรัฐภายในปี 2030 ควบคู่กับการเปลี่ยนแปลงการผลิตเหล็กและยานยนต์ในระดับภูมิภาค แนวโน้มเหล่านี้บ่งชี้ถึงโอกาสการเติบโตที่แข็งแกร่งสำหรับผลิตภัณฑ์วัสดุขัดและงานเตรียมผิวเฉพาะทาง"
+        "summary": "สรุปรายงานวันนี้เน้นไปที่การอัปเดตภาคการผลิตระดับโลก โดยเฉพาะแผ่นเจียรขัดแบบซ้อนเพชร (diamond flap discs) และการขัดแต่งพื้นผิววัสดุแข็ง รวมถึงความเคลื่อนไหวในภาคการผลิตเหล็ก"
       },
       "items": [
         {
           "id": "20261205-w1",
           "tag": "abrasive",
           "rating": "green",
-          "source": "EIN News",
-          "date": "2026-10-19",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaXF6OEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg?oc=5",
-          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
-          "summary": "The global abrasives market is projected to reach $72.2 billion by 2030, expanding at a 7.6% CAGR, propelled by an increasing industrial focus on precision finishing.",
-          "why": "Validates long-term global demand growth for sanding, grinding, and surface prep consumables across manufacturing sectors.",
-          "action": "Align our B2B inventory and technical support with high-precision finishing applications to capture premium market segments.",
+          "source": "The Detroit News",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "A new industry ranking highlights top suppliers of diamond flap discs tailored for demanding hard surfaces like stone, glass, and ceramic.",
+          "why": "Shows the rising demand for superabrasives and diamond-based tools used beyond standard metals, opening potential product expansion lines.",
+          "action": "Evaluate our capability to source or supply specialized diamond-based consumables for non-metal hard materials.",
           "th": {
-            "title": "ตลาดวัสดุขัดจะแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 เติบโต 7.6% ต่อปี หนุนโดยความต้องการงานขัดผิวความละเอียดสูง",
-            "summary": "ตลาดวัสดุขัดทั่วโลกคาดว่าจะเติบโตถึง 7.22 หมื่นล้านดอลลาร์สหรัฐภายในปี 2030 ด้วยอัตราการเติบโตเฉลี่ย 7.6% ต่อปี ขับเคลื่อนโดยความต้องการที่เพิ่มขึ้นในอุตสาหกรรมสำหรับงานขัดแต่งความละเอียดสูง",
-            "why": "ยืนยันการเติบโตของความต้องการใช้วัสดุขัด กระดาษทราย และอุปกรณ์เตรียมผิวในระยะยาวทั่วภาคการผลิต",
-            "action": "ปรับสต็อกสินค้า B2B และการสนับสนุนทางเทคนิคให้สอดคล้องกับงานขัดความละเอียดสูงเพื่อเจาะกลุ่มตลาดพรีเมียม"
+            "title": "จัดอันดับ 10 ซัพพลายเออร์แผ่นเจียรขัดแบบซ้อนเพชรชั้นนำสำหรับหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับอุตสาหกรรมล่าสุดเน้นย้ำถึงซัพพลายเออร์ชั้นนำของแผ่นขัดเพชรที่ออกแบบมาสำหรับพื้นผิวแข็งที่มีความต้องการสูง เช่น หิน กระจก และเซรามิก",
+            "why": "แสดงให้เห็นถึงความต้องการที่เพิ่มขึ้นสำหรับวัสดุขัดความแข็งสูงและเครื่องมือเพชรที่ใช้นอกเหนือจากโลหะทั่วไป ซึ่งเปิดโอกาสในการขยายไลน์ผลิตภัณฑ์",
+            "action": "ประเมินความสามารถในการจัดหาหรือเพิ่มสินค้ากลุ่มวัสดุสิ้นเปลืองเคลือบเพชรสำหรับวัสดุแข็งที่ไม่ใช่โลหะ"
           }
         },
         {
           "id": "20261205-w2",
           "tag": "steel",
           "rating": "amber",
-          "source": "The American Action Forum",
-          "date": "2026-10-28",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWJGdlVBWU54VE1ZdVlmTTFTRkV5SEl5YXhVSTI3UmdLMkxZYVZKTGZMcEtnaF95Slh2OVZEcXkyQUtYVnFCSVlVTTBya1dfWktUOWNDeVJ0Y1ZiLXlYMXBZVngwZm5PUjlseG9rQTljakd2bVM3QUswbHNLWC1Hb1lWd1R4X24yZnVYTjR4bjJmQXc4Y25MVkJ0Q2ZjcnZx?oc=5",
-          "title": "President Trump’s Steel and Aluminum Tariffs: 1.0 vs. 2.0",
-          "summary": "Recent policy discussions analyze the ongoing impact and structural changes resulting from U.S. steel and aluminum tariffs, altering global metal trade flows.",
-          "why": "Tariffs and trade shifts directly impact regional steel manufacturing costs, local fabrication volumes, and demand for metal-grinding abrasives.",
-          "action": "Monitor how steel import costs affect local Thai metal fabricators and adjust product pricing or promotional bundling accordingly.",
+          "source": "Progressive Policy Institute",
+          "date": "2026-09-23",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
+          "title": "American Industry Is Using Less Steel",
+          "summary": "Data indicates that American manufacturing sectors are utilizing reduced total volumes of steel, reflecting material efficiency and shifting industrial outputs.",
+          "why": "Changes in total steel consumption directly impact the baseline volume of metal finishing and grinding consumables demanded by local factories.",
+          "action": "Monitor raw material consumption trends among industrial clients to anticipate shifts in abrasive consumable re-order rates.",
           "th": {
-            "title": "มาตรการภาษีเหล็กและอลูมิเนียมของประธานาธิบดีทรัมป์: 1.0 เทียบกับ 2.0",
-            "summary": "การอภิปรายนโยบายล่าสุดวิเคราะห์ผลกระทบต่อเนื่องและการเปลี่ยนแปลงโครงสร้างจากภาษีเหล็กและอลูมิเนียมของสหรัฐฯ ซึ่งส่งเปลี่ยนทิศทางการค้าโลหะทั่วโลก",
-            "why": "มาตรการภาษีและการค้าที่เปลี่ยนไปส่งผลกระทบโดยตรงต่อต้นทุนการผลิตเหล็กในภูมิภาค ปริมาณงานขึ้นรูปโลหะ และความต้องการใช้วัสดุขัดโลหะ",
-            "action": "ติดตามว่าต้นทุนการนำเข้าเหล็กส่งผลกระทบต่อผู้ประกอบการแปรรูปโลหะในไทยอย่างไร และปรับราคาสินค้าหรือชุดส่งเสริมการขายให้สอดคล้องกัน"
-          }
-        },
-        {
-          "id": "20261205-w3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive News",
-          "date": "2026-10-27",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUJfVkZHR05MSjFfSVpWeWRYbTJydDU4dW85TFNpWENDc1hOVk9MY1RzZzk1Q2lOTk9Vd1pZa2lLZmtsMEdxSFpBbnNIdk4wcFNfUHlpaUU3Q25UUUdqOG91Y3RTeW5Pc2hIdDluQW40SEUtbnZ1MmJyZ3VJOVVsbDNHRldrQQ?oc=5",
-          "title": "How the U.S. is becoming an outlier in the global EV race",
-          "summary": "The U.S. automotive market exhibits unique adoption patterns and production trajectories compared to Europe and China in the global electric vehicle transition.",
-          "why": "Shifts in EV manufacturing regions and adoption rates directly influence automotive component finishing requirements, such as lightweight body parts and battery casings.",
-          "action": "Keep track of EV component manufacturing trends to identify emerging surface preparation needs for aluminum and composite materials.",
-          "th": {
-            "title": "สหรัฐฯ กลายเป็นประเทศนอกกลุ่มได้อย่างไรในการแข่งขัน EV โลก",
-            "summary": "ตลาดรถยนต์สหรัฐฯ แสดงรูปแบบการใช้งานและแนวโน้มการผลิตที่มีเอกลักษณ์เฉพาะตัวเมื่อเทียบกับยุโรปและจีนในการเปลี่ยนผ่านสู่ยานยนต์ไฟฟ้าโลก",
-            "why": "การเปลี่ยนแปลงของภูมิภาคการผลิต EV และอัตราการใช้งานส่งผลโดยตรงต่อความต้องการงานขัดแต่งชิ้นส่วนยานยนต์ เช่น ชิ้นส่วนตัวถังน้ำหนักเบาและตัว ฯลฯ",
-            "action": "ติดตามแนวโน้มการผลิตชิ้นส่วน EV เพื่อระบุความต้องการเตรียมผิวใหม่ๆ สำหรับวัสดุอลูมิเนียมและวัสดุผสม"
+            "title": "อุตสาหกรรมอเมริกันมีการใช้เหล็กกล้าน้อยลง",
+            "summary": "ข้อมูลบ่งชี้ว่าภาคการผลิตของอเมริกาใช้ปริมาณเหล็กกล้ารวมลดลง ซึ่งสะท้อนถึงประสิทธิภาพในการใช้วัสดุและการเปลี่ยนแปลงของผลผลิตภาคอุตสาหกรรม",
+            "why": "การเปลี่ยนแปลงของการบริโภคเหล็กรวมส่งผลโดยตรงต่อปริมาณพื้นฐานของวัสดุสิ้นเปลืองสำหรับขัดและแต่งผิวโลหะที่โรงงานในท้องถิ่นต้องการ",
+            "action": "ติดตามแนวโน้มการบริโภควัตถุดิบของลูกค้าอุตสาหกรรม เพื่อคาดการณ์ความเปลี่ยนแปลงในอัตราการสั่งซื้อวัสดุขัดซ้ำ"
           }
         }
       ]
