@@ -2,6 +2,107 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-06",
+      "summary": "New developments are relatively limited today; the standout highlight is the government pushing a 50% local content requirement for automakers, which directly boosts domestic metal component machining and abrasive consumption.",
+      "directCount": 1,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นเด่นที่สุดคือรัฐบาลผลักดันเงื่อนไขการใช้ชิ้นส่วนในประเทศเกิน 50% สำหรับค่ายรถยนต์ ซึ่งจะช่วยกระตุ้นงานแปรรูปชิ้นงานโลหะและความต้องการใช้วัสดุขัดเจียรในประเทศโดยตรง"
+      },
+      "items": [
+        {
+          "id": "20261206-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Facebook",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMihwhBVV95cUxOZm45dnI4RFowR25VM05fRkplN0tHUW43bjFBQ0g3cWFqVWJLWklsV2tGUDI4eldGSkZTQzVBaE5GTFYxZTc5eWtVQTF5OVc3UU1IZEk0TFJiN1ZMaEw1OGdwWFAyTElycWJjTV8tODE5SE10S0pBWHVMTkE2VWpBdlhJQnh1dnVFQXBYQ2FGZEJIR2tqN2hQckRUNjNPcVhhY3RYZV9GdzRSRHI3MS1zMEQ0SUpseVRQWndxaS1IU2U4NFZmU1NuT0VZaURsTkl4S2g1aFFGTU5RSHN1R3Vfdk9FTGQ0RF9UMnBRZW82X2RyYld5ajVxYjZlaDBYNUpMZEEyUS1nLXdMaUZtaVFXTnJmQS1CNVNfUS1PM3F6d21LNHItS09WRDZ3TXR4UEI1NmdlWVNJbkZJNUVPWnZsWnJLYVNlXzRaaXZfVmhNb1lUejBGNS1IT1J0dUNycnhWVDJkZGJ0QVBoSVp0UE9rd09iSWdWZm5yZ0pKMU5POUhab0JWYncyNjlFT0I4X0FWMW5yMEp2X3BPWGFaeElZTUhvS0MyTnEyZDZjR1paUE5VM0lqNGpvWUZUS0Z1TmNHTkJKSnVrTlhiRzRaZDFKM00wSzZRTFZOVVI1akNlQnRwbGZlaEZybXZKdXhRQU82N0w1dkU5VU4yeThTQVdjYmI0bTZEaGtJd2xQSmJXOWwzVFZ5NE44YlEtY3AzQzhDeDVPMUpRTlFRT0tiV3MxS19sRlNCZVladVhndXA3QlpEV245ZkM4aW05blU2V1M4UVZSTjR1bUlyN2A1dnlxbDV3OXVwZ1V5WUhOT3RXMHEydmFya1hzZzltd2U4aUFZSThIQWFXRUl4VDNPNWtaaVdFTmNNTm9VNTJwT3pmRGlva3pHWDFfQ0VRTlFRNE5BOWtEbjF6NlNpcDVuVkF6Vm9WSFQ3QTdDeHNBSElXS0E1Z0R4VDZCTFVaMVQ0RlFoNlJnSXlNQkN1Tnp5T0w5aXNhVXFWN1hvT3Nhazk1dGZnYTN4UmtVZDdKaVN3aFJyQlNRZ1Q0amxJRFVEWGhaYnAxajFrcGJENGNUVkNUdVFJQXdVQnFYc3hpaXhwZk50M2hYUUxrdXpaZzJETlRMN3RJSkFuT05CNmFsNl8xcElOSWVxZ1BvbXhtR0NqX1ZEYTZPVmtrbkFHaFI1QnBZRFllM0RTczlxcGpHN2ZEa1l3dVRZWEgwU2tuT1hhTXl0QlpfcGxpc3FpSTZaeFM2NkJKN3JqNjBvLTg5ZkF2eTBDNE9QVXBCNXc2WXhrSjJOMXZJT2dwWWk1ZjkwOFA2UFVlMWhaMmF3bVNySmp4Q3FGRk5DU2swY2kyeE9Ld3VTZmM5em5oNA?oc=5",
+          "title": "Government Guarantees Automakers Staying in Thailand, Pushing 50% Local Content Requirement",
+          "summary": "Deputy PM Anutin reassures that global carmakers are not relocating and plan further investments in EV and battery supply chains. The government is reinforcing domestic value creation by pushing local content requirements past 50%.",
+          "why": "A mandatory 50% local parts threshold forces OEMs to source stamped, cast, and machined metal parts locally, directly lifting factory deburring, grinding, and polishing volumes.",
+          "action": "Target Tier-1 and Tier-2 automotive metal stamping and machining suppliers gearing up for expanded domestic production with MK grinding discs and sanding belts.",
+          "th": {
+            "title": "รัฐบาลการันตีค่ายรถไม่ย้ายฐาน พร้อมดันเกณฑ์ใช้ชิ้นส่วนในประเทศเกิน 50%",
+            "summary": "รองนายกฯ อนุทิน ยืนยันค่ายรถยนต์ระดับโลกไม่ย้ายฐานและเตรียมลงทุนเพิ่มด้าน EV และแบตเตอรี่ โดยรัฐบาลเร่งผลักดันสัดส่วนการใช้ชิ้นส่วนในประเทศให้เกิน 50% เพื่อเสริมแกร่งซัพพลายเชน",
+            "why": "เกณฑ์บังคับใช้ชิ้นส่วนในประเทศ 50% บังคับให้เกิดการขึ้นรูป ปั๊ม และตัดแต่งชิ้นงานโลหะในไทยมากขึ้น ซึ่งเพิ่มปริมาณการใช้วัสดุขัด ลบครีบ และเจียรผิวในโรงงาน Tier 1 และ 2 โดยตรง",
+            "action": "เร่งเจาะกลุ่มโรงงานปั๊มขึ้นรูปโลหะและชิ้นส่วนยานยนต์ Tier 1/2 ที่ต้องขยายกำลังผลิตในประเทศด้วยจานขัดและสายพานผ้าทรายของ MK"
+          }
+        },
+        {
+          "id": "20261206-2",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Thai PBS",
+          "date": "2026-11-22",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UYnRiY0FyMWtsaHVMLUFKRnRBcmhyWVlKQXVqa0NRS3B4eGZVYTN0T0J0aDdoRGxQV0FmeFZHMXM4Q2psV1l2VmhfV2ZIRC10clg2eHBFNm4?oc=5",
+          "title": "Japanese and Chinese Automakers Reaffirm Continuing Investments, Calling for Faster EV Charging Rollout",
+          "summary": "Both Japanese and Chinese automotive manufacturers reaffirmed their commitment to ongoing factory operations and investments in Thailand, while asking the government to accelerate EV charging network expansion.",
+          "why": "Dual investment commitments from legacy Japanese makers and emerging Chinese EV brands secure baseline production runs across auto plants, maintaining stable abrasive consumable turnover.",
+          "action": "Maintain close supply relationships with Japanese Tier-1 partners while qualifying abrasive consumables for newly operational Chinese assembly facilities.",
+          "th": {
+            "title": "ค่ายรถญี่ปุ่น-จีน ยืนยันลงทุนไทยต่อเนื่อง วอนรัฐเร่งโครงสร้างพื้นฐานชาร์จ EV",
+            "summary": "ค่ายรถยนต์ทั้งฝั่งญี่ปุ่นและจีนยืนยันความต่อเนื่องในการลงทุนฐานผลิตในไทย พร้อมเสนอให้ภาครัฐเร่งขยายเครือข่ายสถานีชาร์จ EV เพื่อรองรับการเติบโตของตลาด",
+            "why": "ความต่อเนื่องของเม็ดเงินลงทุนจากทั้งค่ายญี่ปุ่นเดิมและค่ายจีนใหม่ช่วยรักษาเสถียรภาพการผลิตของโรงงานประกอบยานยนต์ ทำให้เกิดอุปสงค์การใช้วัสดุสิ้นเปลืองงานขัดเจียรอย่างสม่ำเสมอ",
+            "action": "รักษาฐานลูกค้าโรงงานผลิตชิ้นส่วนค่ายญี่ปุ่นเดิม พร้อมขยายการนำเสนอวัสดุขัดเข้าสู่โรงงานประกอบและผลิตชิ้นส่วนของค่ายจีนแห่งใหม่"
+          }
+        },
+        {
+          "id": "20261206-3",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "Thansettakij",
+          "date": "2026-06-16",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pbFFnQlhiSG5UMVBfTjVmMUZtNXc4ZkYyOFljMVFtQlQwalZ5WUpidFlzX3prejlBWGoydDYzUUZXMlY4bE56VFUwZnZrLVJfWlRtV2t0Wi0xOWkzeVFLTUFJOVIwUQ?oc=5",
+          "title": "EECO Eyes U-Tapao Aviation Hub, Awaiting VietJet Investment Plan for MRO Center",
+          "summary": "EECO continues advancing the U-Tapao regional aviation maintenance hub, awaiting an investment study from VietJet to establish additional MRO hangars and technical facilities.",
+          "why": "Involving regional low-cost carriers alongside Thai Airways broadens Thailand's aircraft fleet servicing, opening long-term recurring demand for aerospace-grade surface finishing consumables.",
+          "action": "Review abrasive compliance certificates and aerospace finishing product specifications required by regional aircraft maintenance operators.",
+          "th": {
+            "title": "อีอีซี ปักหมุดศูนย์ซ่อมฯ อู่ตะเภา รอผลศึกษาแผนลงทุน MRO จากเวียตเจ็ท",
+            "summary": "สกพอ. เดินหน้าพัฒนาศูนย์ซ่อมบำรุงอากาศยานอู่ตะเภา โดยอยู่ระหว่างรอผลการศึกษาแผนการลงทุนจัดตั้งศูนย์ซ่อมฯ จากสายการบินเวียตเจ็ทเพื่อขยายการรองรับระดับภูมิภาค",
+            "why": "การมีสายการบินระดับภูมิภาคอย่างเวียตเจ็ทเข้ามาเสริมจะช่วยขยายระบบนิเวศศูนย์ซ่อมอากาศยาน และเพิ่มความต้องการวัสดุขัดแต่งผิวเกรดการบินในระยะยาว",
+            "action": "ศึกษาข้อกำหนดด้านมาตรฐานการบินและเตรียมความพร้อมด้านเอกสารรับรองสำหรับผลิตภัณฑ์วัสดุขัดผิวเกรด MRO"
+          }
+        },
+        {
+          "id": "20261206-4",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "เดลินิวส์",
+          "date": "2026-09-25",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4a1pPNWdwN2tnQnhGMnNoaUpZYnJJbzhLaHNWWkJQNFF6YllrakFyWDlXOC1KTFRtU01OWmdxRmRQOXVoQUNCaXNDQjF3VERtMXdr?oc=5",
+          "title": "10 Steel Associations Petition Ministry for Mandatory Rebar Standards to Combat Import Influx",
+          "summary": "Ten Thai steel associations submitted a petition urging the Ministry of Industry to enforce strict mandatory TISI standards on steel rebar, citing concerns over a wave of cheap imported finished steel.",
+          "why": "Stronger quality standards safeguard local steel fabricators and rolling mills, stabilizing plant operations for key structural steel customers who rely on industrial cutting and grinding wheels.",
+          "action": "Promote cost-efficient MK cutting wheels and heavy-duty grinding discs directly to compliant structural steel fabrication and processing plants.",
+          "th": {
+            "title": "10 สมาคมเหล็กยื่นก.อุตฯ เร่งออก มอก. เหล็กเส้น สกัดการนำเข้าเหล็กราคาถูก",
+            "summary": "10 สมาคมเหล็กไทยเข้าพบกระทรวงอุตสาหกรรม เรียกร้องให้ออกมาตรฐาน มอก. ภาคบังคับสำหรับเหล็กเส้น หลังกังวลปัญหาสินค้าเหล็กนำเข้าราคาถูกทะลักเข้ามากระทบผู้ผลิตในประเทศ",
+            "why": "การบังคับใช้มาตรฐานอุตสาหกรรมช่วยปกป้องโรงงานแปรรูปเหล็กในประเทศที่ได้มาตรฐาน ซึ่งเป็นกลุ่มลูกค้าหลักที่ใช้งานใบตัดและใบเจียรเหล็กสำหรับงานโครงสร้าง",
+            "action": "นำเสนอใบตัดและใบเจียรสมรรถนะสูงของ MK ให้แก่โรงงานแปรรูปโครงสร้างเหล็กเพื่อช่วยเพิ่มประสิทธิภาพและลดต้นทุนต่อการตัดเจียร"
+          }
+        },
+        {
+          "id": "20261206-5",
+          "tag": "furniture",
+          "rating": "white",
+          "source": "posttoday",
+          "date": "2026-02-20",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxXzVZOHRNaDlMYzJBM2F6S1FPc0Vkcy1Sc2JWRnl1VklJY2ZCSEpsOUJ0RG13b0I1cHBiXzBUOUhlSHdpdV9uV1cyZGJHT2pNaF83cw?oc=5",
+          "title": "ASEAN Furniture Sector Expands as Four Nations Control 90% of Regional Exports",
+          "summary": "The ASEAN furniture industry demonstrates steady growth, with four major producing countries—including Thailand and Vietnam—accounting for over 90% of total regional furniture exports.",
+          "why": "Export growth across regional wood and metal furniture producers supports recurring demand for wide sanding belts, orbital sanding discs, and wood finishing paper.",
+          "action": "Expand marketing of MK wood sanding paper and finishing discs across local furniture makers and online DIY channels (Shopee/TikTok).",
+          "th": {
+            "title": "อุตสาหกรรมเฟอร์นิเจอร์อาเซียนขยายตัว 4 ชาติครองส่วนแบ่งส่งออกกว่า 90%",
+            "summary": "อุตสาหกรรมเฟอร์นิเจอร์ในอาเซียนขยายตัวต่อเนื่อง โดย 4 ประเทศผู้ผลิตหลักรวมถึงไทยและเวียดนามครองสัดส่วนการส่งออกรวมกันกว่า 90% ของภูมิภาค",
+            "why": "การส่งออกเฟอร์นิเจอร์ไม้และโลหะที่เติบโตช่วยหนุนอุปสงค์การใช้งานกระดาษทรายสายพานกว้าง กระดาษทรายกลม และอุปกรณ์ขัดแต่งผิวไม้",
+            "action": "เร่งทำตลาดกระดาษทรายขัดไม้และจานขัดของ MK ไปยังโรงงานผลิตเฟอร์นิเจอร์ส่งออก พร้อมกระตุ้นยอดขายกลุ่มงานช่างผ่าน Shopee และ TikTok"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-05",
       "summary": "Fresh news is limited today; key updates focus on the resilience of Thailand's automotive supply chain, highlighted by Toyota reaffirming its 300+ Tier-1 supplier network and state initiatives to transition parts makers into EV supply chains. These developments ensure sustained abrasive and metal-finishing demand across our core Japanese automotive accounts.",
       "directCount": 2,
@@ -509,72 +610,7 @@ window.NEWS_ARCHIVE = {
         }
       ],
       "terms": {}
-    },
-    {
-      "date": "2026-11-22",
-      "summary": "Few new stories today as major automotive EV updates were already covered. Current news highlights continued momentum in U-Tapao aerospace MRO expansion and regulatory tightening in standard steel manufacturing, presenting steady opportunities for specialized abrasives.",
-      "directCount": 1,
-      "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มากเนื่องจากข่าวยานยนต์หลักถูกรายงานไปแล้ว ข่าวเด่นอยู่ที่การเดินหน้าโครงการศูนย์ซ่อมอากาศยาน MRO อู่ตะเภา และการคุมเข้มโรงงานเหล็กมาตรฐาน ซึ่งช่วยเปิดทางสำหรับสินค้าวัสดุขัดเกรดเฉพาะทางของ MK"
-      },
-      "items": [
-        {
-          "id": "20261122-1",
-          "tag": "aero",
-          "rating": "green",
-          "source": "posttoday",
-          "date": "2026-07-27",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lak5sZXQtNktSd3dqWTVQcmdhN2JJdGVhSEUxUzk5RFI5TUs4T3kzMzBqVDdNUnp4N2k3M2FBalNXd0UwaS1XeUxkczM4Rzg4QnVBQXJR?oc=5",
-          "title": "EECO Drives Funding to Establish U-Tapao as Regional Aviation MRO Hub",
-          "summary": "EECO is actively mobilizing investments to develop the U-Tapao aircraft maintenance center into a primary regional hub. The project will generate long-term demand for high-precision surface finishing and airframe maintenance consumables.",
-          "why": "Aviation maintenance requires certified, precision abrasives for turbine blades and airframe finishing, directly matching MK's target expansion into aerospace MRO.",
-          "action": "Map out aviation-grade abrasive product lines and audit vendor qualification standards required by aerospace MRO contractors.",
-          "th": {
-            "title": "EECO ระดมทุน ดันอุตสาหกรรม MRO ปั้นอู่ตะเภาสู่ศูนย์กลางซ่อมอากาศยานภูมิภาค",
-            "summary": "สกพอ. เร่งระดมทุนผลักดันศูนย์ซ่อมอากาศยานอู่ตะเภาเป็นฮับของภูมิภาค หนุนความต้องการงานซ่อมบำรุงและเตรียมผิวโลหะขั้นสูงในระยะยาว",
-            "why": "งาน MRO อากาศยานต้องใช้วัสดุขัดความแม่นยำสูงและมีมาตรฐานรับรอง ซึ่งตรงกับเป้าหมายการขยายตลาดเกรดการบินของ MK โดยตรง",
-            "action": "รวบรวมแคตตาล็อกวัสดุขัดเกรดการบินและศึกษาเกณฑ์การขึ้นทะเบียนเป็นคู่ค้าของกลุ่มผู้รับเหมาซ่อมอากาศยาน"
-          }
-        },
-        {
-          "id": "20261122-2",
-          "tag": "aero",
-          "rating": "amber",
-          "source": "LINE TODAY",
-          "date": "2025-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGRUZSdllROFR5LVMtQ1plTjJMNkFvRmNOeEtsWTJCNGxBbHFYNndUcWc0VVc4c05RVjdrdEIzVlZ3MXZWMGN0TWZ2RzFycWFyODBCYVdR?oc=5",
-          "title": "THAI and Bangkok Airways Partner to Develop 10-Billion-Baht U-Tapao MRO Facilities",
-          "summary": "Thai Airways and Bangkok Airways have agreed to allocate and manage maintenance areas at U-Tapao in a joint 10-billion-baht development. This dual-airline commitment accelerates hangar readiness and maintenance supply chain operations.",
-          "why": "Partnership between two major local carriers speeds up hangar construction and broadens procurement channels for heavy maintenance abrasives.",
-          "action": "Identify maintenance procurement contacts across both Bangkok Airways and THAI Technical departments to present specialized grinding solutions.",
-          "th": {
-            "title": "THAI-BA จับมือลุยศูนย์ซ่อมอากาศยานอู่ตะเภาหมื่นล้าน ร่วมแบ่งพื้นที่บริหาร",
-            "summary": "การบินไทยและบางกอกแอร์เวย์สจับมือแบ่งพื้นที่บริหารศูนย์ซ่อมอากาศยานอู่ตะเภามูลค่าหมื่นล้านบาท เร่งเตรียมความพร้อมโรงซ่อมและห่วงโซ่อุปทาน",
-            "why": "การร่วมมือของสองสายการบินใหญ่ช่วยให้โครงการเดินหน้าเร็วขึ้น เพิ่มโอกาสขายวัสดุขัดสำหรับงานซ่อมบำรุงอากาศยาน",
-            "action": "ทำแผนเข้าพบฝ่ายจัดซื้อแผนกช่างและวิศวกรรมของทั้งสองสายการบินเพื่อนำเสนอโซลูชันวัสดุขัดงานซ่อมบำรุง"
-          }
-        },
-        {
-          "id": "20261122-3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "bangkokbiznews",
-          "date": "2026-06-09",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BZE5wSV9tN3JIMkxoeTBjenRHaWFGTThOMkNUWUgwUm4ybm02TTlNLWJ5U1RFdVFRQVBwSldqVWEyUHBIVXhfTnNiSHpzQXhoVDhUYjJoMVAyakhp?oc=5",
-          "title": "Domestic Steel Producers Urge Action Against Substandard Induction Smelters",
-          "summary": "Thai steel associations are petitioning authorities to strictly inspect and regulate substandard induction furnace mills like Xin Ke Yuan to protect industry safety. Stricter oversight helps protect certified domestic manufacturers from substandard market dumping.",
-          "why": "Certified standard steelmakers and metal fabricators who prioritize process quality are MK's core customers for heavy-duty grinding discs and belts.",
-          "action": "Direct sales efforts toward compliant, standard-certified steel and fabrication plants that value consumable durability over low-end price wars.",
-          "th": {
-            "title": "ผู้ผลิตเหล็กไทยร้องกรมโรงงานสกัดโรงงานเหล็กไม่ได้มาตรฐาน",
-            "summary": "กลุ่มผู้ผลิตเหล็กไทยเรียกร้องให้กรมโรงงานอุตสาหกรรมเข้มงวดการตรวจสอบโรงงานที่ไม่ได้มาตรฐาน เพื่อปกป้องความปลอดภัยและลดการทุ่มตลาดที่บิดเบือนราคา",
-            "why": "โรงงานเหล็กและแปรรูปโลหะที่ได้มาตรฐานเป็นลูกค้าหลักของ MK ซึ่งเน้นสินค้าคุณภาพและอายุการใช้งานที่ทนทาน",
-            "action": "มุ่งเน้นการขยายฐานลูกค้าในกลุ่มโรงงานเหล็กและงานโครงสร้างโลหะที่ได้มาตรฐาน มอก. เพื่อหลีกเลี่ยงสงครามราคาตัดเกรดต่ำ"
-          }
-        }
-      ],
-      "terms": {}
     }
   ],
-  "updated": "2026-12-05"
+  "updated": "2026-12-06"
 };
