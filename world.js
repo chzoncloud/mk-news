@@ -4,82 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-06",
-      "summary": "Today's global intelligence briefing highlights key shifts in metal surface finishing, automotive paint evolution, and regional supply chain dynamics impacting industrial abrasives demand.",
-      "directCount": 4,
+      "summary": "Today's briefing focuses on global abrasive market expansions, advanced surface finishing technologies for niche materials, and manufacturing shifts in steel and EV sectors.",
+      "directCount": 3,
       "th": {
-        "summary": "สรุปข่าวกรองแนวโน้มโลกประจำวันนี้ เน้นการเปลี่ยนแปลงสำคัญในการขัดแต่งผิวโลหะ วิวัฒนาการสีรถยนต์ และพลวัตห่วงโซ่อุปทานระดับภูมิภาคที่ส่งผลต่อความต้องการสินค้ากลุ่มวัสดุขัด"
+        "summary": "สรุปประเด็นสำคัญวันนี้เน้นการขยายตัวของตลาดวัสดุขัดทั่วโลก เทคโนโลยีการตกแต่งพื้นผิวขั้นสูงสำหรับวัสดุเฉพาะกลุ่ม และการเปลี่ยนแปลงการผลิตในภาคส่วนเหล็กและยานยนต์ไฟฟ้า"
       },
       "items": [
         {
           "id": "20261206-w1",
-          "tag": "steel",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "Springfield News-Leader",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYkc4X0U1b3FHeWR1R19FNS1xcjdDYnB0a0hBMDBhMnVPWVVqOTk3VFBMUEtFZHVNaGYzeTVteGJFT3dmem1uNVNORVBFa0xyaDlKbklDOEpoNzlTemdUZFFxVFFxd2lpbnlnbkk4czB6S0NNVnhNajl6eUhXaXEtRERrYkN5SEJQVXdrbmhTb05TMlVhRzlReVoyUlpWRExEa3N4WUV2LTFzYkQ2WXI2eHlYdzdQRGRrNUZBWWMxSE9zN0tFOXBHeXBab1c?oc=5",
-          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
-          "summary": "A comprehensive ranking and comparison of the top five metal surface finishing solutions suppliers in China, highlighting competitive capabilities in the manufacturing sector.",
-          "why": "China remains a dominant manufacturing and supply hub; monitoring their surface finishing suppliers gives us visibility into competing technologies and cost benchmarks.",
-          "action": "Analyze Chinese finishing solutions to benchmark our product offerings and identify emerging surface treatment technologies.",
+          "source": "Montgomery Advertiser",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlY5ejk0V1ZpcnJZRWVCNVV0UDdLVEdiR0duNFBzcklEYzhMb0dLdzJsSGVodTN2ZGNJa3J5N09oVjBBRF91bk5hbEMxTUJXc0tEa0tRZXFMLWNZSGhQcXZ1UXk1WmlsdHQtSVhLcUg3QTlUaUllZzJJeXpnbEx5em1qeTJGbm82RGNZZDkyTlQzZUgtUnBCRVh4WWlLeXIxLWFMcWhWbWxBdmtldkk0WGc3VThqWktrMzlMWkFkSHNwWXVmMTcxSmZLSE50aXM?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "A new industry ranking highlights leading suppliers of diamond flap discs tailored for hard materials like stone, glass, and ceramic.",
+          "why": "Highlights growing demand and supplier benchmarks for high-performance diamond abrasives used in hard-surface processing.",
+          "action": "Evaluate our current product lineup for diamond flap discs and explore sourcing high-durability options for hard materials.",
           "th": {
-            "title": "การเปรียบเทียบและจัดอันดับ 5 ผู้ให้บริการโซลูชันตกแต่งผิวโลหะชั้นนำในจีน",
-            "summary": "รายงานจัดอันดับและเปรียบเทียบผู้ให้บริการโซลูชันตกแต่งผิวโลหะรายใหญ่ 5 อันดับแรกในประเทศจีน พร้อมเน้นย้ำขีดความสามารถในการแข่งขันในภาคการผลิต",
-            "why": "จีนยังคงเป็นศูนย์กลางการผลิตและการจัดหาที่สำคัญ การติดตามผู้ให้บริการตกแต่งผิวช่วยให้เรามองเห็นเทคโนโลยีคู่แข่งและเกณฑ์มาตรฐานด้านต้นทุน",
-            "action": "วิเคราะห์โซลูชันการขัดแต่งผิวจากจีนเพื่อใช้เป็นเกณฑ์มาตรฐานสำหรับผลิตภัณฑ์ของเราและระบุเทคโนโลยีใหม่ๆ"
+            "title": "การจัดอันดับ 10 ผู้จำหน่ายแผ่นขัดเพชร (Diamond Flap Disc) ชั้นนำสำหรับหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับอุตสาหกรรมใหม่เน้นย้ำถึงผู้ผลิตชั้นนำของแผ่นขัดเพชรที่ออกแบบมาสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
+            "why": "เน้นย้ำถึงความต้องการที่เพิ่มขึ้นและเกณฑ์มาตรฐานของผู้จัดจำหน่ายสำหรับวัสดุขัดเพชรประสิทธิภาพสูงที่ใช้ในการแปรรูปพื้นผิวแข็ง",
+            "action": "ประเมินกลุ่มผลิตภัณฑ์แผ่นขัดเพชรปัจจุบันของเราและสำรวจการจัดหาทางเลือกที่มีความทนทานสูงสำหรับวัสดุแข็ง"
           }
         },
         {
           "id": "20261206-w2",
-          "tag": "coating",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "Car Design News",
-          "date": "2025-08-19",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GNVZ2TXZPTHhGSXdBU2p0djdkS0xTT0V3YjhkeFk5Nmp1b25kVXVOZlhvdHVHa0JBbmE3bWlacHZtYTFBTlVwZ1JsaG0wS1ZUNm5RTS1ZVEFDN1RXU08zX0tacmJUX3dDM2poMVlIX0dRbFBCZW4tQXNFSzZrdlU?oc=5",
-          "title": "The evolution of paint technology",
-          "summary": "An in-depth look at how automotive paint and coating technologies are evolving to meet modern aesthetic, durability, and environmental standards.",
-          "why": "Changes in automotive paint formulations directly impact the sanding, prep, and polishing abrasives required by OEM and body shops.",
-          "action": "Keep track of new paint hardness and coating types to ensure our sanding discs match future automotive finishing needs.",
+          "source": "IndexBox",
+          "date": "2026-10-26",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUVpR3RLNWM2TnM5ZXduSlBMalQ5bERWaUVKdUZ1MjBpeU4xTl95bFhJZ3diblhIeHRLem9FMkxNVGRHckVLaEZZZ1ZqcURJdUxxbEdhQkhnR3NmTkZKT0JBTV9mU05Sb1JhMTNGekdheHdzcktwTTZGbWVvSDBqRFNGR3ZOQWRoOE8yd1BRQ3dOd0EydUZtOHptMTBIZkVSbk1ZUXNTNFhRN1pRNndpNjhEYw?oc=5",
+          "title": "Sandpaper Abrasive Sheet Market in Germany: Size, Trends and Forecast to 2035",
+          "summary": "Market analysis projects steady growth for sandpaper and abrasive sheets in Germany through 2035, driven by industrial and manufacturing sectors.",
+          "why": "Provides a reliable baseline of mature European market demand and forecasting for standard coated abrasive sheets.",
+          "action": "Use European demand stability as a benchmark to secure long-term stock for standard sandpaper sheets.",
           "th": {
-            "title": "วิวัฒนาการของเทคโนโลยีสีพ่นรถยนต์",
-            "summary": "เจาะลึกถึงการพัฒนาของเทคโนโลยีสีและสารเคลือบยานยนต์ เพื่อตอบสนองมาตรฐานด้านความสวยงาม ความทนทาน และสิ่งแวดล้อมที่ทันสมัย",
-            "why": "การเปลี่ยนแปลงส่วนผสมของสีรถยนต์ส่งผลโดยตรงต่อกระบวนการขัด เตรียมผิว และขัดเงาที่อู่ซ่อมรถและโรงงานประกอบรถยนต์ต้องการ",
-            "action": "ติดตามความแข็งของสีและประเภทสารเคลือบใหม่ๆ เพื่อให้มั่นใจว่ากระดาษทรายของเราตอบโจทย์การทำผิวรถยนต์ในอนาคต"
+            "title": "ตลาดแผ่นกระดาษทรายในเยอรมนี: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
+            "summary": "การวิเคราะห์ตลาดคาดการณ์การเติบโตอย่างต่อเนื่องสำหรับกระดาษทรายและแผ่นขัดในเยอรมนีจนถึงปี 2035 ขับเคลื่อนโดยภาคอุตสาหกรรมการผลิต",
+            "why": "ให้ข้อมูลพื้นฐานที่เชื่อถือได้เกี่ยวกับอุปสงค์ในตลาดผู้ใหญ่ของยุโรปและการคาดการณ์สำหรับแผ่นกระดาษทรายเคลือบมาตรฐาน",
+            "action": "ใช้เสถียรภาพอุปสงค์ของยุโรปเป็นเกณฑ์มาตรฐานในการรักษาความปลอดภัยของสต็อกระยะยาวสำหรับกระดาษทรายแผ่นมาตรฐาน"
           }
         },
         {
           "id": "20261206-w3",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "Collision Repair Mag",
-          "date": "2026-09-18",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdGp4YmlRVE5rTGFJNXBvR2diVkowbmswS2tHWWpRSUpER2NGMWUycUg1VDdwRU5zeHN6cXRiLWU2bGUxcmNCMnpCTDRVU0FJLW9fLVRrSUdNc0FtVGluV25GZUIwRnlubVJ3UHZWRHdNZWVzcVRvUThVNzdpbTJyYzgtbVVDTUFvcDR5TUZSb1N5eGRqZWpXcXU3WGM0ZFlNQWVVSmVlZG1veHVNaFBfZFZzZTkydnFSSVRkMzlyT0ZSaXVxNm5MUFNudllYa0JmS0JZ?oc=5",
-          "title": "Robert Roop Honored: Coatings Industry Achievement",
-          "summary": "Industry veteran Robert Roop receives major recognition for career-long achievements and advancements in the coatings sector.",
-          "why": "Recognizing key technical leaders helps us understand who is driving chemical innovations in surface protection and coatings.",
-          "action": "Note industry leadership shifts and research directions in chemical coatings for potential partnership or product alignment.",
-          "th": {
-            "title": "รอเบิร์ต รูพ ได้รับรางวัลเกียรติยศ: ความสำเร็จในอุตสาหกรรมสีและสารเคลือบ",
-            "summary": "รอเบิร์ต รูพ ผู้ครหวีดในวงการอุตสาหกรรม ได้รับการยกย่องครั้งใหญ่สำหรับความสำเร็จตลอดอายุการทำงานและความก้าวหน้าในภาคส่วนสีและสารเคลือบ",
-            "why": "การรู้จักผู้นำทางเทคนิคช่วยให้เราเข้าใจว่าใครเป็นผู้ขับเคลื่อนนวัตกรรมเคมีในการป้องกันพื้นผิวและสารเคลือบ",
-            "action": "สังเกตทิศทางความเป็นผู้นำในอุตสาหกรรมและงานวิจัยด้านสารเคลือบเคมีเพื่อโอกาสในการร่วมมือหรือปรับผลิตภัณฑ์ให้สอดคล้องกัน"
-          }
-        },
-        {
-          "id": "20261206-w4",
           "tag": "steel",
           "rating": "amber",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-16",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYlp3TXBwdU5JVl9Gc0pFd3lJSFpjSUhLeEFGOVZVS19BbHBoTFNGb1BFOC1UNEN4c1o0c2xjdTFZYXhVdGRVb0dIeXZqakt1bTJkQy10SC0wRlh0RVVBZHZaWDFYbDk3cHdUbXBsYnRyYTlFVEE?oc=5",
-          "title": "Metal Casting Market Growth Analysis & Industry Forecast, 2034",
-          "summary": "A market forecast analyzing the global metal casting industry growth up to 2034, detailing key drivers in manufacturing and industrial applications.",
-          "why": "Metal casting production creates significant demand for heavy-duty grinding, deburring, and surface cleaning abrasives.",
-          "action": "Monitor metal casting trends to forecast industrial demand for heavy stock removal and foundry grinding wheels.",
+          "source": "Progressive Policy Institute",
+          "date": "2026-09-23",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
+          "title": "American Industry Is Using Less Steel",
+          "summary": "Recent data indicates a structural shift in American manufacturing resulting in lower overall steel consumption.",
+          "why": "Shifts in metal usage volume directly impact the aggregate demand for metal deburring and surface conditioning abrasives.",
+          "action": "Monitor lightweighting and alternative material adoption trends among local metal fabricators.",
           "th": {
-            "title": "วิเคราะห์การเติบโตและแนวโน้มตลาดการหล่อโลหะถึงปี 2034",
-            "summary": "การคาดการณ์ตลาดที่วิเคราะห์การเติบโตของอุตสาหกรรมการหล่อโลหะทั่วโลกจนถึงปี 2034 พร้อมรายละเอียดปัจจัยขับเคลื่อนในภาคการผลิตและการใช้งานอุตสาหกรรม",
-            "why": "กระบวนการหล่อโลหะสร้างความต้องการใช้วัสดุขัดสำหรับการเจียร การลบคม และการทำความสะอาดผิวงานปริมาณมาก",
-            "action": "ติดตามแนวโน้มการหล่อโลหะเพื่อคาดการณ์ความต้องการของอุตสาหกรรมสำหรับงานขัดหยาบและลบคมในโรงหล่อ"
+            "title": "อุตสาหกรรมอเมริกันใช้เหล็กน้อยลง",
+            "summary": "ข้อมูลล่าสุดบ่งชี้ถึงการเปลี่ยนแปลงเชิงโครงสร้างในการผลิตของออเมริกัน ส่งผลให้การบริโภคเหล็กโดยรวมลดลง",
+            "why": "การเปลี่ยนแปลงปริมาณการใช้โลหะส่งผลโดยตรงต่อความต้องการรวมสำหรับวัสดุขัดลบคมและเตรียมพื้นผิวโลหะ",
+            "action": "ติดตามแนวโน้มการใช้วัสดุน้ำหนักเบาและวัสดุทางเลือกในกลุ่มผู้ผลิตโลหะในท้องถิ่น"
           }
         }
       ]
