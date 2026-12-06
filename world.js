@@ -1,7 +1,89 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "days": [
+    {
+      "date": "2026-12-06",
+      "summary": "Today's briefing highlights precision finishing market expansion to $72.2B by 2030, specialized diamond flap disc applications, and EV/automotive manufacturing evolution affecting global steel and metal processing demand.",
+      "directCount": 4,
+      "th": {
+        "summary": "สรุปข้อมูลแนวโน้มวันนี้เน้นการเติบโตของตลาดการตกแต่งผิวแม่นยำมูลค่า 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 การใช้งานใบเจียรเพชรแบบพับที่เฉพาะเจาะจง และวิวัฒนาการการผลิตยานยนต์/EV ที่ส่งผลต่อความต้องการแปรรูปเหล็กและโลหะทั่วโลก"
+      },
+      "items": [
+        {
+          "id": "20261206-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "EIN News",
+          "date": "2026-10-19",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaXF6OEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg?oc=5",
+          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
+          "summary": "The global abrasives market is projected to hit $72.2 billion by 2030, driven by a 7.6% CAGR fueled by rising demand for high-precision surface finishing across industrial sectors.",
+          "why": "Direct market validation: strong global growth in precision finishing signals increasing long-term demand for high-performance sanding and grinding products.",
+          "action": "Prioritize stocking and promoting high-precision abrasive grades to capture expanding high-end manufacturing segments.",
+          "th": {
+            "title": "ตลาดวัสดุขัดถูแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 ขับเคลื่อนโดยความต้องการตกแต่งผิวที่มีความแม่นยำสูง",
+            "summary": "ตลาดวัสดุขัดถูทั่วโลกคาดว่าจะสูงถึง 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 เติบโตด้วยอัตรา CAGR 7.6% จากความต้องการขัดตกแต่งผิวความแม่นยำสูงในภาคอุตสาหกรรม",
+            "why": "เป็นการยืนยันตลาดโดยตรง: การเติบโตทั่วโลกของการขัดตกแต่งผิวความแม่นยำสูงบ่งบอกถึงความต้องการสินค้าประเภทกระดาษทรายและหินเจียรคุณภาพสูงในระยะยาว",
+            "action": "ให้ความสำคัญกับการสต็อกและทำตลาดกลุ่มวัสดุขัดถูความแม่นยำสูงเพื่อรองรับภาคการผลิตระดับบนที่กำลังขยายตัว"
+          }
+        },
+        {
+          "id": "20261206-w2",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Montgomery Advertiser",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlY5ejk0V1ZpcnJZRWVCNVV0UDdLVEdiR0duNFBzcklEYzhMb0dLdzJsSGVodTN2ZGNJa3J5N09oVjBBRF91bk5hbEMxTUJXc0tEa0tRZXFMLWNZSGhQcXZ1UXk1WmlsdHQtSVhLcUg3QTlUaUllZzJJeXpnbEx5em1qeTJGbm82RGNZZDkyTlQzZUgtUnBCRVh4WWlLeXIxLWFMcWhWbWxBdmtldkk0WGc3VThqWktrMzlMWkFkSHNwWXVmMTcxSmZLSE50aXM?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "A newly published ranking highlights leading global suppliers of diamond flap discs tailored for demanding hard materials like stone, glass, and ceramic.",
+          "why": "Diamond and superabrasive tools represent high-margin product lines used in heavy-duty grinding applications.",
+          "action": "Monitor specifications of top-tier diamond flap discs to evaluate potential expansion into specialized hard-material grinding.",
+          "th": {
+            "title": "จัดอันดับ 10 ผู้จำหน่ายใบเจียรเพชรแบบพับยอดเยี่ยมสำหรับหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับล่าสุดเผยรายชื่อผู้ผลิตใบเจียรเพชรแบบพับระดับโลก สำหรับใช้งานกับวัสดุแข็งที่มีความต้องการสูง เช่น หิน กระจก และเซรามิก",
+            "why": "เครื่องมือเพชรและวัสดุขัดถูพิเศษ (Superabrasives) ถือเป็นกลุ่มสินค้าที่มีอัตรากำไรสูงในการใช้งานเจียรหนัก",
+            "action": "ศึกษาคุณ Spec ของใบเจียรเพชรชั้นนำเพื่อประเมินโอกาสในการขยายตลาดสู่งานเจียรวัสดุแข็งเฉพาะทาง"
+          }
+        },
+        {
+          "id": "20261206-w3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Progressive Policy Institute",
+          "date": "2026-09-23",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
+          "title": "American Industry Is Using Less Steel",
+          "summary": "Recent economic policy and industrial trends indicate a structural decline in total steel intensity across American manufacturing sectors.",
+          "why": "Shifts in steel consumption directly impact industrial grinding, deburring, and surface preparation volume in metal fabrication.",
+          "action": "Keep track of metal substitution trends (e.g., lightweight alloys and composites) that require different surface finishing techniques.",
+          "th": {
+            "title": "อุตสาหกรรมอเมริกันใช้เหล็กน้อยลง",
+            "summary": "นโยบายเศรษฐกิจและแนวโน้มอุตสาหกรรมล่าสุดบ่งชี้ถึงการลดลงเชิงโครงสร้างของปริมาณการใช้เหล็กในภาคการผลิตของสหรัฐฯ",
+            "why": "การเปลี่ยนแปลงปริมาณการใช้เหล็กส่งผลโดยตรงต่อปริมาณงานขัด ลบคม และเตรียมพื้นผิวในอุตสาหกรรมแปรรูปโลหะ",
+            "action": "ติดตามแนวโน้มการใช้วัสดุททดแทนเหล็ก (เช่น โลหะผสมน้ำหนักเบาและคอมโพสิต) ซึ่งต้องใช้กระบวนการตกแต่งผิวที่แตกต่างกัน"
+          }
+        },
+        {
+          "id": "20261206-w4",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-11-06",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU0NJV1VEcllWeWRPU21VOHlULVpnYWR2ZXVmMk5QSHVZNHFYRC1nN2hlUnJ5VmdXNl9LWmRPTmR2X1lzRlBqcl8tOTZxdE9pNkVTRG14R2NpRHIxNTQ2S2NWcGxQeGF5bWxHdGFxWEN5em12c09Wb1piMnlUejBGc08xemxCQjZUd0llY2k4MmxfVUlkaHlIN21FQ1RPeVl2a3YyZ1BZSE4zeVhHWUVFemF6R3ZyR0lLa0lEMUY1R0k3T0ZlblpKZUFKVEFYV3ZDYlZNQTZYSDRYVjRvSjVLSkE2RTlzdl9tNEctT2JWblVNYndVZnNJeg?oc=5",
+          "title": "Register now: Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
+          "summary": "Manufacturing leaders are adopting AI and advanced flexibility metrics to prepare smart factories for 2027, focusing on automated production and efficiency.",
+          "why": "Automated factories demand higher consistency, robotic-compatible abrasives, and precision automated deburring consumables.",
+          "action": "Explore automated grinding and robotic surface finishing compatibility for industrial clients upgrading to smart factories.",
+          "th": {
+            "title": "ลงทะเบียนด่วน: เทรนด์โรงงานอัจฉริยะและบทเรียนสำหรับปี 2027: ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
+            "summary": "ผู้นำภาคการผลิตกำลังนำ AI และความยืดหยุ่นขั้นสูงมาปรับใช้เพื่อเตรียมโรงงานอัจฉริยะสำหรับปี 2027 โดยเน้นการผลิตอัตโนมัติและประสิทธิภาพ",
+            "why": "โรงงานอัตโนมัติเรียกร้องความสม่ำเสมอของสินค้า วัสดุขัดที่รองรับระบบหุ่นยนต์ และวัสดุสิ้นเปลืองสำหรับงานลบคมอัตโนมัติที่มีความแม่นยำ",
+            "action": "ศึกษาความเข้ากันได้ของระบบขัดอัตโนมัติและหุ่นยนต์ตกแต่งผิว เพื่อรองรับลูกค้าอุตสาหกรรมที่กำลังอัปเกรดสู่โรงงานอัจฉริยะ"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "summary": "Today's briefing focuses on global manufacturing shifts, including automotive OEM coating evolutions, steel market volatility driven by regional tariffs, and precision finishing demands propelling the $72B+ abrasives market.",
@@ -830,70 +912,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ด้วยแรงหนุนจากนโยบายการค้าและความต้องการทางอุตสาหกรรมจากบูมโครงสร้างพื้นฐาน AI การผลิตเหล็กของสหรัฐฯ ได้ขยับขึ้นสู่อันดับ 3 ของโลกแซงหน้าญี่ปุ่น",
             "why": "การเปลี่ยนแปลงของศูนย์กลางการผลิตเหล็กโลกส่งผลต่อการกระจายตัวทางภูมิศาสตร์ของความต้องการวัสดุแปรรูปโลหะ เครื่องมือ และวัสดุสิ้นเปลืองสำหรับเตรียมพื้นผิว",
             "action": "ติดตามปริมาณการผลิตโลหะในอเมริกาเหนือที่เปลี่ยนแปลงไปและแนวโน้มการส่งออก-นำเข้าที่เกี่ยวข้องกับวัสดุขัด"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "summary": "Today's briefing highlights critical developments in global metal fabrication, industrial grinding mats, and automotive manufacturing shifts, offering insights into upcoming material demand and factory automation.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปข่าววันนี้เน้นการพัฒนาที่สำคัญในการแปรรูปโลหะระดับโลก ตลาดแผ่นเจียร และการเปลี่ยนแปลงการผลิตยานยนต์ ซึ่งช่วยให้เห็นแนวโน้มความต้องการวัสดุและการอัตโนมัติในโรงงาน"
-      },
-      "items": [
-        {
-          "id": "20261122-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-11-19",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWmctRXVSYWJHdVFjN01Va1ZYMjA3OHRxSTN2a19GaHEwNEJHRGlTaVRqaHdGbG1MZE5BUUtxU09EUmkzblc1TmJFMDhCNU1XV2pnRjZBSHk0RExzMlBkVTFoVnhfajBVdE1INklpZ09xRnRYTm55dXpYcFNvMmd1WVVSNnQ1cl9Kb3ZzZWNqQXVfbzlDY1lmNklTXzVCWVJsM3VwWUY0cmwyXzgydk5pQ0NYWnlnUk9iMENMNFkta0NSaE1GelJGMlZiOVNmZEw3?oc=5",
-          "title": "Grinding Mats Market To 2035: Growth Driven by Metal Fabrication and Infrastructure Demand",
-          "summary": "The global grinding mats market is projected for steady growth up to 2035, fueled heavily by expanding metal fabrication and infrastructure projects.",
-          "why": "Grinding mats are direct complementary products to coated and bonded abrasives; strong demand in metal fabrication signals high consumption of surface preparation tools.",
-          "action": "Monitor inventory levels for heavy-duty metal grinding and cutting accessories to capture rising fabrication demand.",
-          "th": {
-            "title": "ตลาดแผ่นเจียรถึงปี 2035: การเติบโตขับเคลื่อนโดยความต้องการงานแปรรูปโลหะและโครงสร้างพื้นฐาน",
-            "summary": "ตลาดแผ่นเจียรทั่วโลกคาดว่าจะเติบโตอย่างต่อเนื่องจนถึงปี 2035 โดยได้รับแรงหนุนหลักจากการขยายตัวของงานแปรรูปโลหะและโครงการโครงสร้างพื้นฐาน",
-            "why": "แผ่นเจียรเป็นผลิตภัณฑ์ที่ใช้คู่กับกระดาษทรายและหินเจียร ความต้องการที่สูงในงานแปรรูปโลหะบ่งบอกถึงการใช้เครื่องมือเตรียมพื้นผิวในปริมาณมาก",
-            "action": "ติดตามระดับสินค้าคงคลังสำหรับอุปกรณ์ตัดและเจียรโลหะงานหนักเพื่อรองรับความต้องการแปรรูปที่สูงขึ้น"
-          }
-        },
-        {
-          "id": "20261122-w2",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "World Economic Forum",
-          "date": "2026-04-21",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3hudkhpWE9BVTdWSk5BQWV2SWpBNHZxOUFfY2Rxcy0weW4tc2c2UFE1blAwFjVvYzRFcE9TdW1iVTdfYXBSVGk0UER5ZDVFQkZybG51bEY2QmhYemE3anRJbERYRW9KUkZHcHZ2eHZCMTRSMWlYMklYTDNPdzZGYzZZOFQtblNBMktoS2RNSndvX1dDRlZQSlBUT1pVdE1FN0ozOFZibUxlaHFGT1FjNUpZWEEyZGFrMTJUTXhPNA?oc=5",
-          "title": "How the Iran war is disrupting India's steel production amid fuel shortages and rising costs",
-          "summary": "Geopolitical conflicts in the Middle East are causing fuel shortages and surging production costs, severely impacting steel output in major hubs like India.",
-          "why": "Fluctuations in steel production volumes directly impact local machining and metalworking activity, altering abrasive consumption patterns.",
-          "action": "Keep an eye on regional raw material costs and adjust sourcing strategies for metal-industry abrasive lines.",
-          "th": {
-            "title": "สงครามอิหร่านส่งผลกระทบต่อการผลิตเหล็กของอินเดียท่ามกลางปัญหาขาดแคลนเชื้อเพลิงและต้นทุนที่สูงขึ้น",
-            "summary": "ความขัดแย้งทางภูมิรัฐศาสตร์ในตะวันออกกลางกำลังทำให้เกิดการขาดแคลนเชื้อเพลิงและต้นทุนการผลิตที่พุ่งสูงขึ้น ส่งผลกระทบอย่างรุนแรงต่อผลผลิตเหล็กในศูนย์กลางสำคัญอย่างอินเดีย",
-            "why": "ความผันผวนของปริมาณการผลิตเหล็กส่งผลโดยตรงต่อกิจกรรมการตัดเฉือนและการแปรรูปโลหะในท้องถิ่น ซึ่งเปลี่ยนรูปแบบการบริโภคผลิตภัณฑ์ขัด",
-            "action": "จับตาดูต้นทุนวัตถุดิบในภูมิภาคและปรับกลยุทธ์การจัดซื้อสำหรับกลุ่มผลิตภัณฑ์กระดาษทรายสำหรับอุตสาหกรรมโลหะ"
-          }
-        },
-        {
-          "id": "20261122-w3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-11-09",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUEhWWFVvZ013aGRlbWZoTlRpblBlTFZRRC1yX1FzUDhCN2FSTGVuV1lYTS00XzViRGsxREtkb1hKYzN0T2NLd1BySWZzTzdKVG9XLXlhS1RZQXJ2dS1yOFJlWTVwaDFfV2otN29fR2ota1dzcm5aU1dHZTZJcGNYZ2dQQk90MGY1bVd0LWdodXNELUczNUFidXctNjNCUDZBa2c1WnZmZUR0YUVnVnphMnRaUG9JLWNpWXM4R3ZkbE1pNUs3?oc=5",
-          "title": "COP31 electrification shake-up: EV rules meet factory reality",
-          "summary": "New global climate policies and EV mandates discussed at recent summits are forcing automotive factories to accelerate assembly line transformations.",
-          "why": "Automotive manufacturing shifts change body-in-white prep, weld seam smoothing, and composite sanding requirements.",
-          "action": "Anticipate changes in surface finishing specs as EV manufacturers adopt new lightweight materials.",
-          "th": {
-            "title": "การเปลี่ยนแปลงด้านการขับเคลื่อนด้วยไฟฟ้าของ COP31: กฎระเบียบ EV พบกับความจริงในโรงงาน",
-            "summary": "นโยบายสภาพภูมิอากาศโลกและข้อกำหนด EV ใหม่ที่หารือในการประชุมสุดยอดกำลังบังคับให้โรงงานยานยนต์เร่งเปลี่ยนผ่านสายการผลิต",
-            "why": "การเปลี่ยนแปลงในการผลิตยานยนต์ส่งผลต่อข้อกำหนดในการเตรียมพื้นผิวตัวถัง การขัดรอยเชื่อม และวัสดุคอมโพสิต",
-            "action": "คาดการณ์การเปลี่ยนแปลงในข้อกำหนดการขัดตกแต่งผิว เมื่อผู้ผลิตยานยนต์ไฟฟ้าหันมาใช้วัสดุน้ำหนักเบาใหม่ๆ"
           }
         }
       ]
