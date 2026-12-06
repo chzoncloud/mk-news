@@ -4,82 +4,82 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-06",
-      "summary": "Today's briefing highlights precision finishing market expansion to $72.2B by 2030, specialized diamond flap disc applications, and EV/automotive manufacturing evolution affecting global steel and metal processing demand.",
+      "summary": "Today's global intelligence briefing highlights key shifts in metal surface finishing, automotive paint evolution, and regional supply chain dynamics impacting industrial abrasives demand.",
       "directCount": 4,
       "th": {
-        "summary": "สรุปข้อมูลแนวโน้มวันนี้เน้นการเติบโตของตลาดการตกแต่งผิวแม่นยำมูลค่า 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 การใช้งานใบเจียรเพชรแบบพับที่เฉพาะเจาะจง และวิวัฒนาการการผลิตยานยนต์/EV ที่ส่งผลต่อความต้องการแปรรูปเหล็กและโลหะทั่วโลก"
+        "summary": "สรุปข่าวกรองแนวโน้มโลกประจำวันนี้ เน้นการเปลี่ยนแปลงสำคัญในการขัดแต่งผิวโลหะ วิวัฒนาการสีรถยนต์ และพลวัตห่วงโซ่อุปทานระดับภูมิภาคที่ส่งผลต่อความต้องการสินค้ากลุ่มวัสดุขัด"
       },
       "items": [
         {
           "id": "20261206-w1",
-          "tag": "abrasive",
+          "tag": "steel",
           "rating": "green",
-          "source": "EIN News",
-          "date": "2026-10-19",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaXF6OEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg?oc=5",
-          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
-          "summary": "The global abrasives market is projected to hit $72.2 billion by 2030, driven by a 7.6% CAGR fueled by rising demand for high-precision surface finishing across industrial sectors.",
-          "why": "Direct market validation: strong global growth in precision finishing signals increasing long-term demand for high-performance sanding and grinding products.",
-          "action": "Prioritize stocking and promoting high-precision abrasive grades to capture expanding high-end manufacturing segments.",
+          "source": "Springfield News-Leader",
+          "date": "2026-11-17",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYkc4X0U1b3FHeWR1R19FNS1xcjdDYnB0a0hBMDBhMnVPWVVqOTk3VFBMUEtFZHVNaGYzeTVteGJFT3dmem1uNVNORVBFa0xyaDlKbklDOEpoNzlTemdUZFFxVFFxd2lpbnlnbkk4czB6S0NNVnhNajl6eUhXaXEtRERrYkN5SEJQVXdrbmhTb05TMlVhRzlReVoyUlpWRExEa3N4WUV2LTFzYkQ2WXI2eHlYdzdQRGRrNUZBWWMxSE9zN0tFOXBHeXBab1c?oc=5",
+          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
+          "summary": "A comprehensive ranking and comparison of the top five metal surface finishing solutions suppliers in China, highlighting competitive capabilities in the manufacturing sector.",
+          "why": "China remains a dominant manufacturing and supply hub; monitoring their surface finishing suppliers gives us visibility into competing technologies and cost benchmarks.",
+          "action": "Analyze Chinese finishing solutions to benchmark our product offerings and identify emerging surface treatment technologies.",
           "th": {
-            "title": "ตลาดวัสดุขัดถูแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 ขับเคลื่อนโดยความต้องการตกแต่งผิวที่มีความแม่นยำสูง",
-            "summary": "ตลาดวัสดุขัดถูทั่วโลกคาดว่าจะสูงถึง 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 เติบโตด้วยอัตรา CAGR 7.6% จากความต้องการขัดตกแต่งผิวความแม่นยำสูงในภาคอุตสาหกรรม",
-            "why": "เป็นการยืนยันตลาดโดยตรง: การเติบโตทั่วโลกของการขัดตกแต่งผิวความแม่นยำสูงบ่งบอกถึงความต้องการสินค้าประเภทกระดาษทรายและหินเจียรคุณภาพสูงในระยะยาว",
-            "action": "ให้ความสำคัญกับการสต็อกและทำตลาดกลุ่มวัสดุขัดถูความแม่นยำสูงเพื่อรองรับภาคการผลิตระดับบนที่กำลังขยายตัว"
+            "title": "การเปรียบเทียบและจัดอันดับ 5 ผู้ให้บริการโซลูชันตกแต่งผิวโลหะชั้นนำในจีน",
+            "summary": "รายงานจัดอันดับและเปรียบเทียบผู้ให้บริการโซลูชันตกแต่งผิวโลหะรายใหญ่ 5 อันดับแรกในประเทศจีน พร้อมเน้นย้ำขีดความสามารถในการแข่งขันในภาคการผลิต",
+            "why": "จีนยังคงเป็นศูนย์กลางการผลิตและการจัดหาที่สำคัญ การติดตามผู้ให้บริการตกแต่งผิวช่วยให้เรามองเห็นเทคโนโลยีคู่แข่งและเกณฑ์มาตรฐานด้านต้นทุน",
+            "action": "วิเคราะห์โซลูชันการขัดแต่งผิวจากจีนเพื่อใช้เป็นเกณฑ์มาตรฐานสำหรับผลิตภัณฑ์ของเราและระบุเทคโนโลยีใหม่ๆ"
           }
         },
         {
           "id": "20261206-w2",
-          "tag": "abrasive",
+          "tag": "coating",
           "rating": "green",
-          "source": "Montgomery Advertiser",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlY5ejk0V1ZpcnJZRWVCNVV0UDdLVEdiR0duNFBzcklEYzhMb0dLdzJsSGVodTN2ZGNJa3J5N09oVjBBRF91bk5hbEMxTUJXc0tEa0tRZXFMLWNZSGhQcXZ1UXk1WmlsdHQtSVhLcUg3QTlUaUllZzJJeXpnbEx5em1qeTJGbm82RGNZZDkyTlQzZUgtUnBCRVh4WWlLeXIxLWFMcWhWbWxBdmtldkk0WGc3VThqWktrMzlMWkFkSHNwWXVmMTcxSmZLSE50aXM?oc=5",
-          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
-          "summary": "A newly published ranking highlights leading global suppliers of diamond flap discs tailored for demanding hard materials like stone, glass, and ceramic.",
-          "why": "Diamond and superabrasive tools represent high-margin product lines used in heavy-duty grinding applications.",
-          "action": "Monitor specifications of top-tier diamond flap discs to evaluate potential expansion into specialized hard-material grinding.",
+          "source": "Car Design News",
+          "date": "2025-08-19",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GNVZ2TXZPTHhGSXdBU2p0djdkS0xTT0V3YjhkeFk5Nmp1b25kVXVOZlhvdHVHa0JBbmE3bWlacHZtYTFBTlVwZ1JsaG0wS1ZUNm5RTS1ZVEFDN1RXU08zX0tacmJUX3dDM2poMVlIX0dRbFBCZW4tQXNFSzZrdlU?oc=5",
+          "title": "The evolution of paint technology",
+          "summary": "An in-depth look at how automotive paint and coating technologies are evolving to meet modern aesthetic, durability, and environmental standards.",
+          "why": "Changes in automotive paint formulations directly impact the sanding, prep, and polishing abrasives required by OEM and body shops.",
+          "action": "Keep track of new paint hardness and coating types to ensure our sanding discs match future automotive finishing needs.",
           "th": {
-            "title": "จัดอันดับ 10 ผู้จำหน่ายใบเจียรเพชรแบบพับยอดเยี่ยมสำหรับหิน กระจก และเซรามิก",
-            "summary": "การจัดอันดับล่าสุดเผยรายชื่อผู้ผลิตใบเจียรเพชรแบบพับระดับโลก สำหรับใช้งานกับวัสดุแข็งที่มีความต้องการสูง เช่น หิน กระจก และเซรามิก",
-            "why": "เครื่องมือเพชรและวัสดุขัดถูพิเศษ (Superabrasives) ถือเป็นกลุ่มสินค้าที่มีอัตรากำไรสูงในการใช้งานเจียรหนัก",
-            "action": "ศึกษาคุณ Spec ของใบเจียรเพชรชั้นนำเพื่อประเมินโอกาสในการขยายตลาดสู่งานเจียรวัสดุแข็งเฉพาะทาง"
+            "title": "วิวัฒนาการของเทคโนโลยีสีพ่นรถยนต์",
+            "summary": "เจาะลึกถึงการพัฒนาของเทคโนโลยีสีและสารเคลือบยานยนต์ เพื่อตอบสนองมาตรฐานด้านความสวยงาม ความทนทาน และสิ่งแวดล้อมที่ทันสมัย",
+            "why": "การเปลี่ยนแปลงส่วนผสมของสีรถยนต์ส่งผลโดยตรงต่อกระบวนการขัด เตรียมผิว และขัดเงาที่อู่ซ่อมรถและโรงงานประกอบรถยนต์ต้องการ",
+            "action": "ติดตามความแข็งของสีและประเภทสารเคลือบใหม่ๆ เพื่อให้มั่นใจว่ากระดาษทรายของเราตอบโจทย์การทำผิวรถยนต์ในอนาคต"
           }
         },
         {
           "id": "20261206-w3",
-          "tag": "steel",
+          "tag": "coating",
           "rating": "amber",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Recent economic policy and industrial trends indicate a structural decline in total steel intensity across American manufacturing sectors.",
-          "why": "Shifts in steel consumption directly impact industrial grinding, deburring, and surface preparation volume in metal fabrication.",
-          "action": "Keep track of metal substitution trends (e.g., lightweight alloys and composites) that require different surface finishing techniques.",
+          "source": "Collision Repair Mag",
+          "date": "2026-09-18",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdGp4YmlRVE5rTGFJNXBvR2diVkowbmswS2tHWWpRSUpER2NGMWUycUg1VDdwRU5zeHN6cXRiLWU2bGUxcmNCMnpCTDRVU0FJLW9fLVRrSUdNc0FtVGluV25GZUIwRnlubVJ3UHZWRHdNZWVzcVRvUThVNzdpbTJyYzgtbVVDTUFvcDR5TUZSb1N5eGRqZWpXcXU3WGM0ZFlNQWVVSmVlZG1veHVNaFBfZFZzZTkydnFSSVRkMzlyT0ZSaXVxNm5MUFNudllYa0JmS0JZ?oc=5",
+          "title": "Robert Roop Honored: Coatings Industry Achievement",
+          "summary": "Industry veteran Robert Roop receives major recognition for career-long achievements and advancements in the coatings sector.",
+          "why": "Recognizing key technical leaders helps us understand who is driving chemical innovations in surface protection and coatings.",
+          "action": "Note industry leadership shifts and research directions in chemical coatings for potential partnership or product alignment.",
           "th": {
-            "title": "อุตสาหกรรมอเมริกันใช้เหล็กน้อยลง",
-            "summary": "นโยบายเศรษฐกิจและแนวโน้มอุตสาหกรรมล่าสุดบ่งชี้ถึงการลดลงเชิงโครงสร้างของปริมาณการใช้เหล็กในภาคการผลิตของสหรัฐฯ",
-            "why": "การเปลี่ยนแปลงปริมาณการใช้เหล็กส่งผลโดยตรงต่อปริมาณงานขัด ลบคม และเตรียมพื้นผิวในอุตสาหกรรมแปรรูปโลหะ",
-            "action": "ติดตามแนวโน้มการใช้วัสดุททดแทนเหล็ก (เช่น โลหะผสมน้ำหนักเบาและคอมโพสิต) ซึ่งต้องใช้กระบวนการตกแต่งผิวที่แตกต่างกัน"
+            "title": "รอเบิร์ต รูพ ได้รับรางวัลเกียรติยศ: ความสำเร็จในอุตสาหกรรมสีและสารเคลือบ",
+            "summary": "รอเบิร์ต รูพ ผู้ครหวีดในวงการอุตสาหกรรม ได้รับการยกย่องครั้งใหญ่สำหรับความสำเร็จตลอดอายุการทำงานและความก้าวหน้าในภาคส่วนสีและสารเคลือบ",
+            "why": "การรู้จักผู้นำทางเทคนิคช่วยให้เราเข้าใจว่าใครเป็นผู้ขับเคลื่อนนวัตกรรมเคมีในการป้องกันพื้นผิวและสารเคลือบ",
+            "action": "สังเกตทิศทางความเป็นผู้นำในอุตสาหกรรมและงานวิจัยด้านสารเคลือบเคมีเพื่อโอกาสในการร่วมมือหรือปรับผลิตภัณฑ์ให้สอดคล้องกัน"
           }
         },
         {
           "id": "20261206-w4",
-          "tag": "auto",
+          "tag": "steel",
           "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-11-06",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU0NJV1VEcllWeWRPU21VOHlULVpnYWR2ZXVmMk5QSHVZNHFYRC1nN2hlUnJ5VmdXNl9LWmRPTmR2X1lzRlBqcl8tOTZxdE9pNkVTRG14R2NpRHIxNTQ2S2NWcGxQeGF5bWxHdGFxWEN5em12c09Wb1piMnlUejBGc08xemxCQjZUd0llY2k4MmxfVUlkaHlIN21FQ1RPeVl2a3YyZ1BZSE4zeVhHWUVFemF6R3ZyR0lLa0lEMUY1R0k3T0ZlblpKZUFKVEFYV3ZDYlZNQTZYSDRYVjRvSjVLSkE2RTlzdl9tNEctT2JWblVNYndVZnNJeg?oc=5",
-          "title": "Register now: Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
-          "summary": "Manufacturing leaders are adopting AI and advanced flexibility metrics to prepare smart factories for 2027, focusing on automated production and efficiency.",
-          "why": "Automated factories demand higher consistency, robotic-compatible abrasives, and precision automated deburring consumables.",
-          "action": "Explore automated grinding and robotic surface finishing compatibility for industrial clients upgrading to smart factories.",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-16",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYlp3TXBwdU5JVl9Gc0pFd3lJSFpjSUhLeEFGOVZVS19BbHBoTFNGb1BFOC1UNEN4c1o0c2xjdTFZYXhVdGRVb0dIeXZqakt1bTJkQy10SC0wRlh0RVVBZHZaWDFYbDk3cHdUbXBsYnRyYTlFVEE?oc=5",
+          "title": "Metal Casting Market Growth Analysis & Industry Forecast, 2034",
+          "summary": "A market forecast analyzing the global metal casting industry growth up to 2034, detailing key drivers in manufacturing and industrial applications.",
+          "why": "Metal casting production creates significant demand for heavy-duty grinding, deburring, and surface cleaning abrasives.",
+          "action": "Monitor metal casting trends to forecast industrial demand for heavy stock removal and foundry grinding wheels.",
           "th": {
-            "title": "ลงทะเบียนด่วน: เทรนด์โรงงานอัจฉริยะและบทเรียนสำหรับปี 2027: ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
-            "summary": "ผู้นำภาคการผลิตกำลังนำ AI และความยืดหยุ่นขั้นสูงมาปรับใช้เพื่อเตรียมโรงงานอัจฉริยะสำหรับปี 2027 โดยเน้นการผลิตอัตโนมัติและประสิทธิภาพ",
-            "why": "โรงงานอัตโนมัติเรียกร้องความสม่ำเสมอของสินค้า วัสดุขัดที่รองรับระบบหุ่นยนต์ และวัสดุสิ้นเปลืองสำหรับงานลบคมอัตโนมัติที่มีความแม่นยำ",
-            "action": "ศึกษาความเข้ากันได้ของระบบขัดอัตโนมัติและหุ่นยนต์ตกแต่งผิว เพื่อรองรับลูกค้าอุตสาหกรรมที่กำลังอัปเกรดสู่โรงงานอัจฉริยะ"
+            "title": "วิเคราะห์การเติบโตและแนวโน้มตลาดการหล่อโลหะถึงปี 2034",
+            "summary": "การคาดการณ์ตลาดที่วิเคราะห์การเติบโตของอุตสาหกรรมการหล่อโลหะทั่วโลกจนถึงปี 2034 พร้อมรายละเอียดปัจจัยขับเคลื่อนในภาคการผลิตและการใช้งานอุตสาหกรรม",
+            "why": "กระบวนการหล่อโลหะสร้างความต้องการใช้วัสดุขัดสำหรับการเจียร การลบคม และการทำความสะอาดผิวงานปริมาณมาก",
+            "action": "ติดตามแนวโน้มการหล่อโลหะเพื่อคาดการณ์ความต้องการของอุตสาหกรรมสำหรับงานขัดหยาบและลบคมในโรงหล่อ"
           }
         }
       ]
