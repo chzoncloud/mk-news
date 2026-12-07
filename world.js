@@ -4,64 +4,82 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-07",
-      "summary": "Today's briefing highlights steady growth in the global abrasives market driven by precision finishing, along with emerging trends in metal surface finishing solutions and paint technology evolution.",
+      "summary": "Today's global briefing covers key updates in the abrasives sector, specialized diamond tooling markets, and shifting steel and manufacturing dynamics. We focus on emerging precision demands and regional supply chain evolutions that impact industrial surface finishing.",
       "directCount": 4,
       "th": {
-        "summary": "สรุปทิศทางโลกประจำวันเน้นการเติบโตของตลาดวัสดุขัดถูทั่วโลกที่ขับเคลื่อนด้วยความต้องการงานขัดตกแต่งความแม่นยำสูง พร้อมกับแนวโน้มใหม่ในโซลูชันการปรับผิวโลหะและวิวัฒนาการเทคโนโลยีสีพ่น"
+        "summary": "รายงานแนวโน้มโลกประจำวันนี้ครอบคลุมการพัฒนาสำคัญในตลาดวัสดุขัด ทูลเพชรเฉพาะทาง และการเปลี่ยนแปลงในอุตสาหกรรมเหล็กและภาคการผลิต ซึ่งส่งผลต่อความต้องการงานขัดตกแต่งผิวอุตสาหกรรม"
       },
       "items": [
         {
           "id": "20261207-w1",
           "tag": "abrasive",
           "rating": "green",
-          "source": "EIN News",
-          "date": "2026-10-19",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaFExOEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg",
-          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
-          "summary": "The global abrasives market is projected to reach $72.2 billion by 2030, fueled by high demand for precision finishing in manufacturing sectors.",
-          "why": "Confirms strong long-term global demand for industrial abrasives and sanding products across our target sectors.",
-          "action": "Ensure our product portfolio aligns with high-precision finishing and advanced abrasive grades.",
+          "source": "EIN Presswire",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSjBZUWFXZm1WVUtVQ0phVnpRaGRvWFhiUElicXRfajBxQzgwSVFxR19SY2dvOU1kYi1BLXpIeU1uRjBiQkUybVlTQmc2S1R5THZzTHNiY1JscWdiT1BoTm1lb3UxRXRhMEQtRlc4QUFiRW8yeURHZENDYlBXX0lFdHMxS05XQ0ZKNllNNmhNdGFNVWc1Slc1VFNTNTNmMnpRWnFIR0FDdVNJTlRCRTBJTWZfdFo5cWs?oc=5",
+          "title": "Top 10 Diamond Sanding Belt Manufacturers: Ranked on Verified Evidence",
+          "summary": "A new verified market ranking highlights leading producers of diamond sanding belts, emphasizing high-durability solutions for hard materials.",
+          "why": "Diamond belts are critical premium items for precision grinding of advanced composites, glass, and hard metals, signaling where high-end industrial demand is moving.",
+          "action": "Review our high-performance diamond and super-abrasive belt portfolio to capture specialized high-margin fabrication sectors.",
           "th": {
-            "title": "ตลาดวัสดุขัดถูคาดแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 เติบโต 7.6% ต่อปี",
-            "summary": "ตลาดวัสดุขัดถบทั่วโลกมีแนวโน้มเติบโตต่อเนื่อง ขับเคลื่อนโดยความต้องการงานขัดตกแต่งที่มีความแม่นยำสูงในภาคการผลิต",
-            "why": "ยืนยันถึงความต้องการสินค้าประเภทวัสดุขัดถูและกระดาษทรายในระดับมหภาคที่มีแนวโน้มเติบโตระยะยาว",
-            "action": "เตรียมปรับสินค้าในสต็อกให้สอดคล้องกับความต้องการงานขัดผิวความละเอียดสูงและเกรดพรีเมียม"
+            "title": "10 อันดับผู้ผลิตสายพานขัดเพชร (Diamond Sanding Belt) ชั้นนำตามข้อมูลที่ตรวจสอบแล้ว",
+            "summary": "การจัดอันดับตลาดล่าสุดระบุผู้ผลิตสายพานขัดเพชรชั้นนำ โดยเน้นโซลูชันความทนทานสูงสำหรับวัสดุแข็ง",
+            "why": "สายพานเพชรเป็นสินค้าพรีเมียมสำคัญสำหรับการเจียรความเที่ยงตรงสูงในวัสดุคอมโพสิตขั้นสูง กระจก และโลหะแข็ง ซึ่งบ่งชี้ทิศทางความต้องการในภาคอุตสาหกรรมระดับบน",
+            "action": "ทบทวนกลุ่มผลิตภัณฑ์สายพานเพชรและวัสดุขัดพิเศษประสิทธิภาพสูงของเราเพื่อเจาะตลาดกลุ่มแปรรูปราคาสูงที่มีอัตรากำไรดี"
           }
         },
         {
           "id": "20261207-w2",
           "tag": "abrasive",
           "rating": "green",
-          "source": "Reno Gazette Journal",
-          "date": "2026-11-16",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcm40eG5FUzIyaHFfVHBTRk45dGk0NmNGdVlWNjgtYzFSQXcxMzl1WFVJbnZWeUxOLUpaS01KOEtteWQ5V2dBZ2FpYVBJbFltRzFhcllfS1ZNVGxtakVlNkh3cWNxeEI4ckVydDhZaXgycVNZV2ZqTG5kNUpuY09rVTJ4X0swQ28wMVRRMjVHR1B1dkdYemk5VUdmb3B5VzJlNW5DSzkyZ0dycC1KU1pubGxTSkR0Tk8teWJ0RW1tRUNZUQ",
-          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
-          "summary": "An analysis of top metal surface finishing solution providers highlights competitive dynamics and technological approaches in the region.",
-          "why": "Keeps us informed about competitive manufacturing and finishing trends from major international suppliers.",
-          "action": "Monitor competitor offerings in surface finishing to maintain our competitive edge in B2B distribution.",
+          "source": "Kitsap Sun",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ3NjMHBVQ3dQSkk0ZnVmbHlaM0NyaUZxUGYzVjhMNFNrbnB1eUpybkFqSmgtbk9Cc0pQRF9Ba2xDTk1zTWh0Z2NGV1F6eGlBS0V1YWt5YThWeXNnV3FKVTd0MVR2ak9lVzBoV2Z5X1I0S2dwRjBrZ0x4LVlwbUFYZGhPT2JfS2pjRnlZbF9vXzNGTTJWQnJpY2pJbEJKdVdKb3FpVWFqRE1FcV9RRGlLOFpvbVBCWmcyMTdrRUltLVY?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "A comprehensive ranking of diamond flap disc suppliers sheds light on top-tier performance standards for stone, glass, and ceramic finishing.",
+          "why": "Diamond flap discs represent high-value consumable tools used heavily in architectural and industrial stone/glass fabrication.",
+          "action": "Assess local demand for diamond flap discs among stone and glass fabricators to identify potential upsell opportunities.",
           "th": {
-            "title": "จัดอันดับ 5 ซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะชั้นนำในจีน",
-            "summary": "การวิเคราะห์ผู้ให้บริการโซลูชันงานผิวโลหะชั้นนำ ช่วยสะท้อนให้เห็นถึงการแข่งขันและแนวทางเทคโนโลยีในตลาดต่างประเทศ",
-            "why": "ช่วยให้เราติดตามความเคลื่อนไหวของคู่แข่งและเทคโนโลยีงานผิวโลหะจากผู้ผลิตรายใหญ่ระดับโลก",
-            "action": "ศึกษาและเปรียบเทียบกลุ่มสินค้างานผิวโลหะเพื่อรักษาความสามารถในการแข่งขันในตลาด B2B ไทย"
+            "title": "10 อันดับซัพพลายเออร์จานทรายซ้อนเพชร (Diamond Flap Disc) สำหรับหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับซัพพลายเออร์จานทรายซ้อนเพชรเผยให้เห็นมาตรฐานประสิทธิภาพระดับสูงสำหรับงานตกแต่งผิวหิน กระจก และเซรามิก",
+            "why": "จานทรายซ้อนเพชรคือเครื่องมือสิ้นเปลืองมูลค่าสูงที่ใช้กันมากในงานแปรรูปหินและกระจกทั้งในภาคสถาปัตยกรรมและอุตสาหกรรม",
+            "action": "ประเมินความต้องการภายในประเทศสำหรับจานทรายซ้อนเพชรในกลุ่มผู้แปรรูปหินและกระจก เพื่อระบุโอกาสในการเสนอขายสินค้ามูลค่าสูงเพิ่มขึ้น"
           }
         },
         {
           "id": "20261207-w3",
-          "tag": "coating",
+          "tag": "steel",
           "rating": "amber",
-          "source": "Car Design News",
-          "date": "2025-08-19",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GNVZ2TXZPTHhGSXdBU2p0djdkS0xTT0V3YjhkeFk5Nmp1b25kVXVOZlhvdHVHa0JBbmE3bWlacHZtYTFBTlVwZ1JsaG0wS1ZUNm5RTS1ZVEFDN1RXU08zX0tacmJUX3dDM2poMVlIX0dRbFBCZW4tQXNFSzZrdlU",
-          "title": "The evolution of paint technology",
-          "summary": "Recent industry insights outline how automotive and industrial paint technologies are evolving to meet tougher performance and environmental standards.",
-          "why": "Paint and coating developments directly affect how automotive and metal surfaces are prepped, sanded, and finished.",
-          "action": "Look into specialized abrasives suited for modern, high-durability coatings and automotive paints.",
+          "source": "The American Action Forum",
+          "date": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWJGdlVBWU54VE1ZdVlmTTFTRkV5SEl5YXhVSTI3UmdLMkxZYVZKTGZMcEtnaF95Slh2OVZEcXkyQUtYVnFCSVlVTTBya1dfWktUOWNDeVJ0Y1ZiLXlYMXBZVngwZm5PUjlseG9rQTljakd2bVM3QUswbHNLWC1Hb1lWd1R4X24yZnVYTjR4bjJmQXc4Y25MVkJ0Q2ZjcnZx?oc=5",
+          "title": "President Trump’s Steel and Aluminum Tariffs: 1.0 vs. 2.0",
+          "summary": "An economic policy analysis reviews the structural differences and impacts of ongoing steel and aluminum tariff frameworks.",
+          "why": "Metal tariffs directly influence local steel pricing, fabrication activity, and the cost structures of our industrial metal-working customers.",
+          "action": "Keep close ties with metal-fabrication clients to monitor how raw material cost shifts affect their abrasive consumption rates.",
           "th": {
-            "title": "วิวัฒนาการของเทคโนโลยีสีเคลือบ",
-            "summary": "บทวิเคราะห์อุตสาหกรรมเผยถึงการพัฒนาเทคโนโลยีสีพ่นและเคลือบผิวให้สอดคล้องกับมาตรฐานด้านสิ่งแวดล้อมและความทนทานที่สูงขึ้น",
-            "why": "การเปลี่ยนแปลงของเทคโนโลยีสีและสารเคลือบมีผลโดยตรงต่อกระบวนการเตรียมผิว ขัดกระดาษทราย และการขัดเงา",
-            "action": "มองหาผลิตภัณฑ์วัสดุขัดถูที่ออกแบบมาเฉพาะสำหรับรองรับสีเคลือบและอุตสาหกรรมยานยนต์ยุคใหม่"
+            "title": "ภาษีนำเข้าเหล็กและอลูมิเนียมของประธานาธิบดีทรัมป์: 1.0 เทียบกับ 2.0",
+            "summary": "การวิเคราะห์นโยบายเศรษฐกิจทบทวนความแตกต่างเชิงโครงสร้างและผลกระทบของกรอบภาษีเหล็กและอลูมิเนียมที่กำลังดำเนินอยู่",
+            "why": "ภาษีโลหะส่งผลโดยตรงต่อราคาสเหล็กในท้องตลาด กิจกรรมการแปรรูป และโครงสร้างต้นทุนของลูกค้ากลุ่มงานโลหะอุตสาหกรรมของเรา",
+            "action": "รักษาความสัมพันธ์ใกล้ชิดกับลูกค้ากลุ่มแปรรูปโลหะเพื่อติดตามว่าการเปลี่ยนแปลงของต้นทุนวัตถุดิบส่งผลต่ออัตราการใช้วัสดุขัดอย่างไร"
+          }
+        },
+        {
+          "id": "20261207-w4",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "World Economic Forum",
+          "date": "2026-04-21",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3hudkhpWE9BVTdWSk5BQWV2SWpBNHZxOUFfY2Rxcy0weW4tc2c2UFE1blAwRjVvYzRFcE9TdW1iVTdfYXBSVGk0UER5ZDVFQkZybG51bEY2QmhYemE3anRJbERYRW9KUkZHcHZ2eHZCMTRSMWlYMklYTDNPdzZGYzZZOFQtblNBMktoS2RNSndvX1dDRlZQSlBUT1pVdE1FN0ozOFZibUxlaHFGT1FjNUpZWEEyZGFrMTJUTXhPNA?oc=5",
+          "title": "How the Iran war is disrupting India's steel production amid fuel shortages and rising costs",
+          "summary": "Geopolitical conflicts have severely impacted energy supplies, driving up production costs and slowing down steel manufacturing in key export hubs like India.",
+          "why": "Disruptions in global steel output ripple through the supply chain, altering metal availability and finishing requirements for regional manufacturers.",
+          "action": "Diversify supplier relationships and monitor alternative sourcing corridors for base metals and industrial inputs.",
+          "th": {
+            "title": "สงครามอิหร่านส่งผลกระทบต่อการผลิตเหล็กของอินเดียท่ามกลางปัญหาขาดแคลนเชื้อเพลิงและต้นทุนที่พุ่งสูงขึ้นอย่างไร",
+            "summary": "ความขัดแย้งทางภูมิรัฐศาสตร์ส่งผลกระทบอย่างรุนแรงต่ออุปทานพลังงาน ผลักดันต้นทุนการผลิตให้สูงขึ้น และชะลอการผลิตเหล็กในศูนย์กลางการส่งออกสำคัญอย่างอินเดีย",
+            "why": "ความปั่นป่วนในผลผลิตเหล็กโลกส่งผลกระทบเป็นลูกโซ่ต่อห่วงโซ่อุปทาน เปลี่ยนแปลงความพร้อมของโลหะและข้อกำหนดงานขัดผิวของผู้ผลิตในภูมิภาค",
+            "action": "กระจายความเสี่ยงด้านความสัมพันธ์กับซัพพลายเออร์และติดตามช่องทางการจัดหาทางเลือกสำหรับโลหะพื้นฐานและวัตถุดิบอุตสาหกรรม"
           }
         }
       ]
