@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "days": [
+    {
+      "date": "2026-12-07",
+      "summary": "Today's briefing highlights steady growth in the global abrasives market driven by precision finishing, along with emerging trends in metal surface finishing solutions and paint technology evolution.",
+      "directCount": 4,
+      "th": {
+        "summary": "สรุปทิศทางโลกประจำวันเน้นการเติบโตของตลาดวัสดุขัดถูทั่วโลกที่ขับเคลื่อนด้วยความต้องการงานขัดตกแต่งความแม่นยำสูง พร้อมกับแนวโน้มใหม่ในโซลูชันการปรับผิวโลหะและวิวัฒนาการเทคโนโลยีสีพ่น"
+      },
+      "items": [
+        {
+          "id": "20261207-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "EIN News",
+          "date": "2026-10-19",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaFExOEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg",
+          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
+          "summary": "The global abrasives market is projected to reach $72.2 billion by 2030, fueled by high demand for precision finishing in manufacturing sectors.",
+          "why": "Confirms strong long-term global demand for industrial abrasives and sanding products across our target sectors.",
+          "action": "Ensure our product portfolio aligns with high-precision finishing and advanced abrasive grades.",
+          "th": {
+            "title": "ตลาดวัสดุขัดถูคาดแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 เติบโต 7.6% ต่อปี",
+            "summary": "ตลาดวัสดุขัดถบทั่วโลกมีแนวโน้มเติบโตต่อเนื่อง ขับเคลื่อนโดยความต้องการงานขัดตกแต่งที่มีความแม่นยำสูงในภาคการผลิต",
+            "why": "ยืนยันถึงความต้องการสินค้าประเภทวัสดุขัดถูและกระดาษทรายในระดับมหภาคที่มีแนวโน้มเติบโตระยะยาว",
+            "action": "เตรียมปรับสินค้าในสต็อกให้สอดคล้องกับความต้องการงานขัดผิวความละเอียดสูงและเกรดพรีเมียม"
+          }
+        },
+        {
+          "id": "20261207-w2",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Reno Gazette Journal",
+          "date": "2026-11-16",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcm40eG5FUzIyaHFfVHBTRk45dGk0NmNGdVlWNjgtYzFSQXcxMzl1WFVJbnZWeUxOLUpaS01KOEtteWQ5V2dBZ2FpYVBJbFltRzFhcllfS1ZNVGxtakVlNkh3cWNxeEI4ckVydDhZaXgycVNZV2ZqTG5kNUpuY09rVTJ4X0swQ28wMVRRMjVHR1B1dkdYemk5VUdmb3B5VzJlNW5DSzkyZ0dycC1KU1pubGxTSkR0Tk8teWJ0RW1tRUNZUQ",
+          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
+          "summary": "An analysis of top metal surface finishing solution providers highlights competitive dynamics and technological approaches in the region.",
+          "why": "Keeps us informed about competitive manufacturing and finishing trends from major international suppliers.",
+          "action": "Monitor competitor offerings in surface finishing to maintain our competitive edge in B2B distribution.",
+          "th": {
+            "title": "จัดอันดับ 5 ซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะชั้นนำในจีน",
+            "summary": "การวิเคราะห์ผู้ให้บริการโซลูชันงานผิวโลหะชั้นนำ ช่วยสะท้อนให้เห็นถึงการแข่งขันและแนวทางเทคโนโลยีในตลาดต่างประเทศ",
+            "why": "ช่วยให้เราติดตามความเคลื่อนไหวของคู่แข่งและเทคโนโลยีงานผิวโลหะจากผู้ผลิตรายใหญ่ระดับโลก",
+            "action": "ศึกษาและเปรียบเทียบกลุ่มสินค้างานผิวโลหะเพื่อรักษาความสามารถในการแข่งขันในตลาด B2B ไทย"
+          }
+        },
+        {
+          "id": "20261207-w3",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "Car Design News",
+          "date": "2025-08-19",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GNVZ2TXZPTHhGSXdBU2p0djdkS0xTT0V3YjhkeFk5Nmp1b25kVXVOZlhvdHVHa0JBbmE3bWlacHZtYTFBTlVwZ1JsaG0wS1ZUNm5RTS1ZVEFDN1RXU08zX0tacmJUX3dDM2poMVlIX0dRbFBCZW4tQXNFSzZrdlU",
+          "title": "The evolution of paint technology",
+          "summary": "Recent industry insights outline how automotive and industrial paint technologies are evolving to meet tougher performance and environmental standards.",
+          "why": "Paint and coating developments directly affect how automotive and metal surfaces are prepped, sanded, and finished.",
+          "action": "Look into specialized abrasives suited for modern, high-durability coatings and automotive paints.",
+          "th": {
+            "title": "วิวัฒนาการของเทคโนโลยีสีเคลือบ",
+            "summary": "บทวิเคราะห์อุตสาหกรรมเผยถึงการพัฒนาเทคโนโลยีสีพ่นและเคลือบผิวให้สอดคล้องกับมาตรฐานด้านสิ่งแวดล้อมและความทนทานที่สูงขึ้น",
+            "why": "การเปลี่ยนแปลงของเทคโนโลยีสีและสารเคลือบมีผลโดยตรงต่อกระบวนการเตรียมผิว ขัดกระดาษทราย และการขัดเงา",
+            "action": "มองหาผลิตภัณฑ์วัสดุขัดถูที่ออกแบบมาเฉพาะสำหรับรองรับสีเคลือบและอุตสาหกรรมยานยนต์ยุคใหม่"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "summary": "Today's briefing focuses on global abrasive market expansions, advanced surface finishing technologies for niche materials, and manufacturing shifts in steel and EV sectors.",
@@ -830,70 +894,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ข้อมูลล่าสุดบ่งชี้ถึงการเปลี่ยนแปลงเชิงโครงสร้างในการผลิตของอเมริกา ส่งผลให้การบริโภคเหล็กโดยรวมต่อหน่วยการผลิตลดลง",
             "why": "การเปลี่ยนแปลงรูปแบบการบริโภควัตถุดิบส่งสัญญาณถึงความเข้มข้นในการผลิตและการใช้วัสดุขัดที่เปลี่ยนไปในต่างประเทศ",
             "action": "กระจายความเสี่ยงไปยังกลุ่มอุตสาหกรรมเป้าหมายเพื่อรับมือกับการลดลงของการผลิตเหล็กแบบดั้งเดิมในบางพื้นที่"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "summary": "Today's briefing highlights shifts in global steel production, including stainless steel overcapacity projections for 2027, U.S. steel ranking surges under tariffs and AI booms, and China's metal surface finishing rankings.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปประเด็นข่าววันนี้เน้นการเปลี่ยนแปลงในการผลิตเหล็กทั่วโลก รวมถึงการคาดการณ์กำลังCผลิตเหล็กสเตนเลสส่วนเกินในปี 2027 อันดับเหล็กของสหรัฐฯ ที่พุ่งสูงขึ้นจากภาษีศุลกากรและบูม AI รวมถึงการจัดอันดับผู้ให้บริการขัดแต่งผิวโลหะในจีน"
-      },
-      "items": [
-        {
-          "id": "20261123-w1",
-          "tag": "steel",
-          "rating": "green",
-          "source": "SteelOrbis",
-          "date": "2026-10-29",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOajN6bENva3ZfazkzX3oza09SSkVIbW00a1VuMHFSTlBLVVlFcGdUTDJud0JZNHNDdmw5Vm9TcFk1QlZtUUM1dXkxVmFmVEROZnZrVkpTQ2ZqZjZXNDYxNF9CMGJBb19XeVdIMktqSXY0aHlzYnNxMXd3OUd5V1VUWUJHamg0QnV6Y3ZsYS1nMWNyM1BzLURldEIyNk9TR1UyQ1ZIektrRmNIOVFkSlVJRXJCZUh6Y0F5QnZBc041V0kzT1k1ZmxHQ3RRSDE4dHF5LS1Oczk0UzBRODZkaEVHTEZnUDZwTVZ5QmFPdHMwcGRIYUtuV1U1TS1FbUJGRWc?oc=5",
-          "title": "BIR: Global stainless steel production expected to exceed 70 million mt in 2027 despite overcapacity concerns",
-          "summary": "Global stainless steel production is projected to surpass 70 million metric tons by 2027, driven by sustained demand despite ongoing concerns regarding market overcapacity.",
-          "why": "Higher stainless steel output directly increases the requirement for industrial abrasives used in grinding, deburring, and surface finishing of corrosion-resistant metals.",
-          "action": "Prepare for stable to growing demand in stainless steel fabrication segments and check stock for heavy-duty grinding belts and discs.",
-          "th": {
-            "title": "BIR คาดการณ์การผลิตเหล็กสเตนเลสทั่วโลกจะเกิน 70 ล้านตันในปี 2027 แม้กังวลเรื่องกำลังการผลิตล้นเกิน",
-            "summary": "การผลิตเหล็กสเตนเลสทั่วโลกคาดว่าจะทะยานเกิน 70 ล้านเมตริกตันภายในปี 2027 หนุนโดยความต้องการที่ต่อเนื่องแม้จะมีความกังวลเรื่องกำลังการผลิตล้นตลาด",
-            "why": "ปริมาณการผลิตเหล็กสเตนเลสที่สูงขึ้นเพิ่มความต้องการใช้วัสดุขัดอุตสาหกรรมสำหรับการเจียร ลบคม และขัดแต่งผิวโลหะทนการกัดกร่อนโดยตรง",
-            "action": "เตรียมพร้อมรับมือกับความต้องการที่มั่นคงหรือเติบโตในกลุ่มแปรรูปเหล็กสเตนเลส และตรวจสอบสต็อกสินค้าสายพานขัดและแผ่นขัดสำหรับงานหนัก"
-          }
-        },
-        {
-          "id": "20261123-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndyStar",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb3cySlBsZ0F0ZXgzcmxzMUZTbXFmX2ZOTXVfWUVJRXBXVjJLejZkV3l0SDN4NnVRNXVDNldMX2ZESFpaeGtpUHlKTWVkbi1wc0tfcjNUTHVZdnhaa0xaNXpyc2YzR3hvOVZERl9MdUI2OGFiWGFVMEtwbTlkLVZOSVVwUEh4TnFDN1l1M3c4di1WVkxTcVVFanhfM3g5VXRkTDVSSkljajA0dTRPSVo3Y05ta2xWcmk2YlNjU1hjdmk1Z3VpQ3RxdQ?oc=5",
-          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
-          "summary": "A recent market ranking highlights the top five metal surface finishing and solution suppliers operating in China, reflecting competitive trends in polishing and treatment technologies.",
-          "why": "China remains a dominant manufacturing hub for metal parts and finishing solutions; monitoring their supplier landscape gives insight into regional pricing and technological shifts.",
-          "action": "Benchmark local competitive pressures against Chinese surface finishing standards and evaluate product quality offerings.",
-          "th": {
-            "title": "การเปรียบเทียบจัดอันดับ 5 ซัพพลายเออร์โซลูชันการขัดแต่งผิวโลหะชั้นนำในจีน",
-            "summary": "การจัดอันดับตลาดล่าสุดเน้นย้ำถึง 5 ซัพพลายเออร์ชั้นนำด้านการขัดแต่งผิวโลหะและโซลูชันในประเทศจีน ซึ่งสะท้อนถึงแนวโน้มการแข่งขันในด้านเทคโนโลยีการขัดเงาและการรักษาพื้นผิว",
-            "why": "จีนยังคงเป็นฐานการผลิตชิ้นส่วนโลหะและโซลูชันการขัดแต่งผิวที่สำคัญ การติดตามภูมิทัศน์ซัพพลายเออร์ช่วยให้เห็นภาพด้านราคาและการเปลี่ยนแปลงทางเทคโนโลยีในภูมิภาค",
-            "action": "เปรียบเทียบแรงกดดันจากการแข่งขันในท้องถิ่นกับมาตรฐานการขัดแต่งผิวของจีน และประเมินข้อเสนอด้านคุณภาพสินค้า"
-          }
-        },
-        {
-          "id": "20261123-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "https://economy.ac/",
-          "date": "2026-08-07",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YQWhOYlJ3eW9jTUhwa25XdE55eHh3a2JoODhWdDAtOW00UzhXcWwtNnJJXzZGMjMtNXN6MTYwTUhib3ZHUDNXaTdIbWY2N092QXNsOXFfdw?oc=5",
-          "title": "‘Trump Tariffs and AI Boom’ Propel U.S. Steel Past Japan to World No. 3 for First Time in 26 Years",
-          "summary": "Fueled by trade policies and industrial demand driven by the AI infrastructure boom, U.S. steel production has climbed to the world's number three spot, surpassing Japan.",
-          "why": "Shifts in global steel manufacturing hubs alter the geographic distribution of metal processing, tooling, and surface prep consumable demands.",
-          "action": "Keep track of shifting North American metal manufacturing volumes and related export-import trends for abrasives.",
-          "th": {
-            "title": "ภาษีทรัมป์และกระแสบูม AI ผลักดันให้เหล็กสหรัฐฯแซงญี่ปุ่นขึ้นสู่อันดับ 3 ของโลกเป็นครั้งแรกในรอบ 26 ปี",
-            "summary": "ด้วยแรงหนุนจากนโยบายการค้าและความต้องการทางอุตสาหกรรมจากบูมโครงสร้างพื้นฐาน AI การผลิตเหล็กของสหรัฐฯ ได้ขยับขึ้นสู่อันดับ 3 ของโลกแซงหน้าญี่ปุ่น",
-            "why": "การเปลี่ยนแปลงของศูนย์กลางการผลิตเหล็กโลกส่งผลต่อการกระจายตัวทางภูมิศาสตร์ของความต้องการวัสดุแปรรูปโลหะ เครื่องมือ และวัสดุสิ้นเปลืองสำหรับเตรียมพื้นผิว",
-            "action": "ติดตามปริมาณการผลิตโลหะในอเมริกาเหนือที่เปลี่ยนแปลงไปและแนวโน้มการส่งออก-นำเข้าที่เกี่ยวข้องกับวัสดุขัด"
           }
         }
       ]
