@@ -2,6 +2,89 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-07",
+      "summary": "Today has limited new developments as several headline stories were previously tracked; the most impactful updates include Thailand's upcoming 35% EV import tariff enforcing local parts sourcing by 2027 and the formalized signing of the 10-billion-baht U-Tapao MRO contract.",
+      "directCount": 2,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มากนักเนื่องจากประเด็นหลักส่วนใหญ่ถูกรายงานไปแล้วในรอบสัปดาห์ แต่มีประเด็นสำคัญที่ต้องจับตาคือโครงสร้างภาษี EV ใหม่ที่จะเก็บภาษีนำเข้า 35% ในปี 2570 เพื่อบังคับใช้ชิ้นส่วนในประเทศ และความคืบหน้าการลงนามสัญญาศูนย์ซ่อมบำรุงอากาศยาน MRO อู่ตะเภาหมื่นล้านบาท"
+      },
+      "items": [
+        {
+          "id": "20261207-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "thestandard.co",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yaUgwcWRfNzRNUGdSN21UQnBJR1ZlODRDTTJOVDdYUVlZQXJGNHV2Z2xLTWE1SWJfaWRaTTZYUVI3SjY3R0JMQzNRMTRXXzVMakEtcDZody1QUzM4V0c0NjdFa1ViR0VLYWFV?oc=5",
+          "title": "Thailand Unveils 3-Tier EV Tax Structure Taking Effect 2027 to Mandate Local Content",
+          "summary": "The Thai government has detailed a new automotive tax scheme effective January 1, 2027, imposing a 35% tariff on imported EVs alongside a 3-tier incentive system to drive domestic manufacturing and local parts usage.",
+          "why": "This aggressive tariff structure forces automakers to localize metal stamping, brackets, and structural components, directly driving higher abrasive usage in local auto-parts factories.",
+          "action": "Approach Tier-1 and Tier-2 automotive metal stamping and fabrication plants to introduce deburring belts, flap discs, and surface finishing products tailored for new local production lines.",
+          "th": {
+            "title": "กางภาษี EV ใหม่ ดีเดย์ 1 ม.ค. 2570 รถนำเข้าเสีย 35% เปิด 3 Tier จูงใจค่ายรถใช้ชิ้นส่วนในประเทศ",
+            "summary": "รัฐบาลเปิดรายละเอียดโครงสร้างภาษีรถยนต์ใหม่ที่จะเริ่มใช้วันที่ 1 ม.ค. 2570 โดยตั้งกำแพงภาษีรถนำเข้า 35% พร้อมสิทธิประโยชน์ 3 Tier เพื่อบีบให้ค่ายรถตั้งโรงงานและใช้ชิ้นส่วนในไทย",
+            "why": "กำแพงภาษีนี้จะผลักดันให้เกิดการสั่งผลิตชิ้นส่วนโลหะและโครงสร้างตัวถังในประเทศมากขึ้น ส่งผลให้โรงงานชิ้นส่วนต้องการกระดาษทรายและจานขัดสำหรับงานเจียรลบครีบและเตรียมผิวเพิ่มขึ้นโดยตรง",
+            "action": "เร่งเข้าพบโรงงานปั๊มขึ้นรูปโลหะ Tier-1 และ Tier-2 เพื่อเสนอจานทรายซ้อนและสายพานขัดสำหรับไลน์ผลิตชิ้นส่วนใหม่"
+          }
+        },
+        {
+          "id": "20261207-2",
+          "tag": "aero",
+          "rating": "green",
+          "source": "ผู้จัดการออนไลน์",
+          "date": "2026-10-06",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIazdnNjc2TVdpRWNOSTNQS2tlaWFWdl9KbE5OaEdlLWlZX0RaWERWWjhJV1l0MjdTejNaSHVhOEMwSThnWmtFaUJMWVAydHIxVkFKTktiQ0pXb09KVVRLWg?oc=5",
+          "title": "EEC and Thai Airways Ink 10-Billion-Baht Deal for U-Tapao Aviation MRO Facility",
+          "summary": "The EEC and Thai Airways officially signed a contract to develop a 10-billion-baht aircraft maintenance, repair, and overhaul (MRO) center at U-Tapao, scheduled to break ground in 2027 and open by 2030.",
+          "why": "The formal contract signing confirms substantial long-term aerospace repair activity in Thailand, generating specialized demand for certified precision abrasives, non-woven wheels, and metal polishing products.",
+          "action": "Initiate supply chain certification and begin prospecting Thai Airways' specialized MRO maintenance teams for aerospace-compliant abrasives.",
+          "th": {
+            "title": "เซ็นแล้ว! ‘EEC - การบินไทย’ ลงทุน MRO อู่ตะเภาหมื่นล้าน ตอกเข็มปี 70 เปิดปี 73",
+            "summary": "สกพอ. และการบินไทยลงนามสัญญาลงทุนโครงการศูนย์ซ่อมบำรุงอากาศยาน (MRO) อู่ตะเภา มูลค่า 10,000 ล้านบาท เตรียมเริ่มก่อสร้างปี 2570 และเปิดบริการปี 2573 สร้างรายได้ 4-6 พันล้านบาทต่อปี",
+            "why": "การลงนามสัญญาจริงยืนยันการเกิดขึ้นของศูนย์ซ่อมอากาศยานขนาดใหญ่ ซึ่งจะสร้างความต้องการใช้วัสดุขัดเกรดการบินสำหรับงานซ่อมชิ้นส่วนโลหะและเตรียมผิวคอมโพสิตในระยะยาว",
+            "action": "เริ่มเตรียมมาตรฐานและข้อมูลวัสดุขัดเกรดอากาศยาน พร้อมติดต่อฝ่ายจัดซื้อของกลุ่มธุรกิจซ่อมบำรุงของการบินไทยล่วงหน้า"
+          }
+        },
+        {
+          "id": "20261207-3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "เดลินิวส์",
+          "date": "2026-09-25",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4a1pPNWdwN2tnQnhGMnNoaUpZYnJJbzhLaHNWWkJQNFF6YllrakFyWDlXOC1KTFRtU01OWmdxRmRQOXVoQUNCaXNDQjF3VERtMXdr?oc=5",
+          "title": "10 Steel Associations Petition Ministry of Industry for Mandatory Rebar Standards to Curb Cheap Imports",
+          "summary": "Ten Thai steel associations submitted a petition urging the Ministry of Industry to enforce strict mandatory TISI quality standards on imported steel rebar to protect domestic producers.",
+          "why": "Regulatory protection for domestic steelmakers preserves operational capacity in local steel fabrication plants, stabilizing demand for cut-off wheels and heavy grinding discs.",
+          "action": "Maintain active sales outreach with local steel fabrication and structural rolling mills that gain market share from stricter import controls.",
+          "th": {
+            "title": "10 สมาคมเหล็กพบ ก.อุตฯ จี้ออก มอก. เหล็กเส้น ห่วงนำเข้าพุ่งทะลัก",
+            "summary": "กลุ่ม 10 สมาคมเหล็กเข้าพบกระทรวงอุตสาหกรรมเพื่อผลักดันการบังคับใช้ มอก. เหล็กเส้นนำเข้าอย่างเข้มงวด หวังสกัดสินค้าราคาถูกไม่ได้มาตรฐานจากต่างประเทศ",
+            "why": "การควบคุมมาตรฐานเหล็กนำเข้าจะช่วยพยุงกำลังการผลิตของโรงงานเหล็กและงานแปรรูปโครงสร้างเหล็กในไทย ซึ่งส่งผลดีต่อยอดใช้ใบตัดและใบเจียรเหล็กสำหรับโรงงานกลุ่มนี้",
+            "action": "รักษาฐานลูกค้าโรงงานผลิตและแปรรูปเหล็กในประเทศที่ได้รับประโยชน์จากการปกป้องตลาดเพื่อเสนอขายใบตัดและใบเจียรหนักอย่างต่อเนื่อง"
+          }
+        },
+        {
+          "id": "20261207-4",
+          "tag": "furniture",
+          "rating": "amber",
+          "source": "Matichon Online",
+          "date": "2026-07-13",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tSExWNjZuc1BjdTBOM2F6OWVuN1J4bWo1R1hDUjk4VWdqelZnSy1xTjN4UllKcTFmSjRFck9HVW5NMGlJTTUyQWJ2STVJR096aXd0YnhjUHdaczA?oc=5",
+          "title": "TIWF 2026 Positions Thailand as Regional Woodworking and Furniture Manufacturing Center",
+          "summary": "The Thailand International Woodworking & Furniture Exhibition (TIWF 2026) aims to showcase industrial automation and surface processing for regional wood and furniture exporters.",
+          "why": "Wood and furniture manufacturing requires high volumes of wide sanding belts and orbital sanding discs, providing continuous cross-selling potential alongside MK's DIY B2C channels.",
+          "action": "Prepare promotional campaigns targeting furniture makers and woodworking workshops for wide sanding belts and orbital hook-and-loop discs.",
+          "th": {
+            "title": "TIWF 2026 ปักหมุดงานใหญ่แห่งปี ยกระดับอุตสาหกรรมงานไม้และเฟอร์นิเจอร์สู่ระดับภูมิภาค",
+            "summary": "งานแสดงสินค้านานาชาติด้านงานไม้และเฟอร์นิเจอร์ (TIWF 2026) เตรียมจัดขึ้นเพื่อยกระดับโรงงานแปรรูปไม้และผู้ผลิตเฟอร์นิเจอร์ไทยสู่อาเซียนด้วยเทคโนโลยีการผลิตสมัยใหม่",
+            "why": "โรงงานเฟอร์นิเจอร์และงานไม้แปรรูปเป็นผู้ใช้งานกระดาษทรายสายพานกว้าง (Wide Belt) และจานขัดกลมปริมาณมาก สอดคล้องกับพอร์ตสินค้าอุตสาหกรรมและช่องทาง DIY ของ MK",
+            "action": "จัดแคมเปญเสนอราคากระดาษทรายสายพานผ้าและกระดาษทรายกลมตีนตุ๊กแก เจาะกลุ่มโรงงานเฟอร์นิเจอร์ไม้ที่เตรียมปรับปรุงไลน์ผลิต"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-06",
       "summary": "Today has limited fresh news as major EV tax policies and MRO contracts were covered previously. The standout highlight is PM Anutin confirming Ford's manufacturing expansion in Thailand alongside a strict push for over 50% local content, directly bolstering domestic parts fabrication.",
       "directCount": 1,
@@ -576,5 +659,5 @@ window.NEWS_ARCHIVE = {
       "terms": {}
     }
   ],
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
 };
