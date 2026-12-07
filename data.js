@@ -3,82 +3,64 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-07",
-      "summary": "Today has limited new developments as several headline stories were previously tracked; the most impactful updates include Thailand's upcoming 35% EV import tariff enforcing local parts sourcing by 2027 and the formalized signing of the 10-billion-baht U-Tapao MRO contract.",
-      "directCount": 2,
+      "summary": "Today has limited new developments as major EV tax policies and aerospace MRO projects were previously reported. Key updates center on government plans to manage automotive production declines to protect jobs, joint investment commitments from Japanese and Chinese OEMs, and regulatory crackdowns on substandard steel mills.",
+      "directCount": 0,
       "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มากนักเนื่องจากประเด็นหลักส่วนใหญ่ถูกรายงานไปแล้วในรอบสัปดาห์ แต่มีประเด็นสำคัญที่ต้องจับตาคือโครงสร้างภาษี EV ใหม่ที่จะเก็บภาษีนำเข้า 35% ในปี 2570 เพื่อบังคับใช้ชิ้นส่วนในประเทศ และความคืบหน้าการลงนามสัญญาศูนย์ซ่อมบำรุงอากาศยาน MRO อู่ตะเภาหมื่นล้านบาท"
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก เนื่องจากประเด็นหลักเรื่องโครงสร้างภาษี EV และศูนย์ซ่อมบำรุงอากาศยาน MRO ได้รับการรายงานไปแล้ว โดยความเคลื่อนไหวสำคัญยังคงอยู่ที่แผนรับมือการชะลอตัวของยอดผลิตรถยนต์เพื่อพยุงการจ้างงาน การยืนยันเดินหน้าลงทุนของค่ายรถยนต์ญี่ปุ่นและจีน รวมถึงการตรวจสอบโรงงานเหล็กที่ไม่ได้มาตรฐานอย่างเข้มงวด"
       },
       "items": [
         {
           "id": "20261207-1",
           "tag": "auto",
-          "rating": "green",
-          "source": "thestandard.co",
-          "date": "2026-12-05",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yaUgwcWRfNzRNUGdSN21UQnBJR1ZlODRDTTJOVDdYUVlZQXJGNHV2Z2xLTWE1SWJfaWRaTTZYUVI3SjY3R0JMQzNRMTRXXzVMakEtcDZody1QUzM4V0c0NjdFa1ViR0VLYWFV?oc=5",
-          "title": "Thailand Unveils 3-Tier EV Tax Structure Taking Effect 2027 to Mandate Local Content",
-          "summary": "The Thai government has detailed a new automotive tax scheme effective January 1, 2027, imposing a 35% tariff on imported EVs alongside a 3-tier incentive system to drive domestic manufacturing and local parts usage.",
-          "why": "This aggressive tariff structure forces automakers to localize metal stamping, brackets, and structural components, directly driving higher abrasive usage in local auto-parts factories.",
-          "action": "Approach Tier-1 and Tier-2 automotive metal stamping and fabrication plants to introduce deburring belts, flap discs, and surface finishing products tailored for new local production lines.",
+          "rating": "amber",
+          "source": "Facebook",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMi5gdBVV95cUxOZ3BhczhGU1JEZFJmOFQ0UWlIMmVjWDFoZVpOMlFVb2IxbkdaWVEtbmZVQTFjSUQydTdTSThUY2NZMk9tVmY2MTBURXpKQ29mWHp6QktQMWNBeXJxYUxwM3pqWXY3ZERXSmRZVDZGTmFuMTVVZTVud1ZxTGxaSlRKQ1BJVTNwQl9iYl9JN0xGLU51MUpqUnRCUG9FbFlDSDNVN2drZzFmOWN0VjdjR01veDQ4UmVjN1RJY1lOM05WeDQ0TklsSDJlLXRobzZZLVJ6Z1NCaVprd0MxajBzeGhMQTFrTzFpYWR2REhPR3lZNWZCNU1hWTJoNmVOd0JGRDhNREZMa29JVi1XQzBpMDdXWHdveVpaSU1JX1hhVV9hSGlfVVVWbjlEMExIamJYbmVjRS1LUTlwT19rYnlwTTBsMEJaQ1VvVmMtcHZrSHVfZUxIYmM3d2hGb0YzNG84SDdfTy1OdkR1WGg3ektqNHhqY3NxdENEcERoTHJKUG8taFZ3NXgyWW8ydjRrSVpTcTRxT0FVN0RSRC03RC04djM4R0hzeHpaaWFKSVZYQXFoZWhwWWo3VFozRzdPeGoza3NaMjltem5yR1BNVlhITHppS1FBQlN3cDZUbGFUcHpNbWRwdGN3ejVmU1E4ak5pcmdlZDNfOVFFS1hOUnVJRFFyZVl4ZnRsZFRzc3hDMHFLelFiSzdyVE9hc3c4Zmc1NHpHSkk1VXR4Rnc1V0YwMmJnaWpicHZzRlpicTRyZkItZDZNYUJuSGR1ZG52YW5IT0JsYTJ6WUtTWUZtR3MwSGFTc2lBQU9WaXZWRHBvVzFjR0Rodm95WDdCNnhyRkVyaW4tMnItQ1pPbExEVm9JX2VVRFF3ODJXbDJvVFFoTjBEZjhnd0p3ejhtajVxMklvRy04NGhlT1QwTEZqOXgwbGI3RHdYWFp2eUNNNF9qWC1XdUdPQlh3WHJNa3g0ZG4yWHdrS2dsUEFXNWlpclptX281M1c3dHZ6aXpvLVRaUk9VeHI5bEJyZnV2N1o2V0Q5ajJNeHdBUG9ndE51TDJWVnpUUDgxZkVULW9NZ1FEYnFjenFSdDJLdzk5RlRWdzRrSUNhMlp5c2J2RUZUaGUzbnd6U1FySHV1MDNQanMxZFlzcnRlZ09LdUhtX1BwWWNHT2YyQ2tWUWJKUjl0Y2h2QmxSNWhsamprMmdxRVhZOUJuYTU3ZW4wYmc5cXhxZWx3VTlCOU1VNWhDUDRIRmdrY056VGE4X3lVN0JCLW5pRlZUN1psbWF2U2hWRXVMUU1fZ3JWSG4xLVMzMHlraF9lVnI0MlVOQVdzZw?oc=5",
+          "title": "Government Tackles Automotive Output Softening to Protect 750,000 Manufacturing Jobs",
+          "summary": "In response to export contraction and softening auto production, the Thai government is pursuing structural tax adjustments and import controls to protect domestic automotive supply chains.",
+          "why": "Temporary production dips pressure abrasive consumable turnover in stamping and metal fabrication, but long-term domestic retention policies protect MK's core client base.",
+          "action": "Track machine utilization rates among Tier-1 stamping customers and offer cost-per-part optimization tests to defend consumable volume.",
           "th": {
-            "title": "กางภาษี EV ใหม่ ดีเดย์ 1 ม.ค. 2570 รถนำเข้าเสีย 35% เปิด 3 Tier จูงใจค่ายรถใช้ชิ้นส่วนในประเทศ",
-            "summary": "รัฐบาลเปิดรายละเอียดโครงสร้างภาษีรถยนต์ใหม่ที่จะเริ่มใช้วันที่ 1 ม.ค. 2570 โดยตั้งกำแพงภาษีรถนำเข้า 35% พร้อมสิทธิประโยชน์ 3 Tier เพื่อบีบให้ค่ายรถตั้งโรงงานและใช้ชิ้นส่วนในไทย",
-            "why": "กำแพงภาษีนี้จะผลักดันให้เกิดการสั่งผลิตชิ้นส่วนโลหะและโครงสร้างตัวถังในประเทศมากขึ้น ส่งผลให้โรงงานชิ้นส่วนต้องการกระดาษทรายและจานขัดสำหรับงานเจียรลบครีบและเตรียมผิวเพิ่มขึ้นโดยตรง",
-            "action": "เร่งเข้าพบโรงงานปั๊มขึ้นรูปโลหะ Tier-1 และ Tier-2 เพื่อเสนอจานทรายซ้อนและสายพานขัดสำหรับไลน์ผลิตชิ้นส่วนใหม่"
+            "title": "รัฐบาลเร่งแก้เกมยอดผลิตยานยนต์ชะลอตัว ปกป้องแรงงานในห่วงโซ่การผลิตกว่า 7.5 แสนคน",
+            "summary": "ท่ามกลางการส่งออกรถยนต์ที่ชะลอตัวและยอดผลิตรวมลดลง รัฐบาลเร่งปรับโครงสร้างภาษีและสกัดการนำเข้าเพื่อรักษาเสถียรภาพการจ้างงานในห่วงโซ่อุปทานยานยนต์ไทย",
+            "why": "การลดลงของยอดผลิตรถยนต์ระยะสั้นกระทบต่อการใช้วัสดุขัดเจียร แต่มาตรการหนุนชิ้นส่วนในประเทศจะช่วยพยุงโรงงานปั๊มขึ้นรูปและกลึงโลหะที่เป็นฐานลูกค้าหลัก",
+            "action": "ติดตามอัตราการเดินเครื่องจักรของโรงงานชิ้นส่วน Tier-1 พร้อมนำเสนอแพ็กเกจวัสดุขัดที่ช่วยลดต้นทุนต่อชิ้นงานเพื่อรักษายอดสั่งซื้อ"
           }
         },
         {
           "id": "20261207-2",
-          "tag": "aero",
-          "rating": "green",
-          "source": "ผู้จัดการออนไลน์",
-          "date": "2026-10-06",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIazdnNjc2TVdpRWNOSTNQS2tlaWFWdl9KbE5OaEdlLWlZX0RaWERWWjhJV1l0MjdTejNaSHVhOEMwSThnWmtFaUJMWVAydHIxVkFKTktiQ0pXb09KVVRLWg?oc=5",
-          "title": "EEC and Thai Airways Ink 10-Billion-Baht Deal for U-Tapao Aviation MRO Facility",
-          "summary": "The EEC and Thai Airways officially signed a contract to develop a 10-billion-baht aircraft maintenance, repair, and overhaul (MRO) center at U-Tapao, scheduled to break ground in 2027 and open by 2030.",
-          "why": "The formal contract signing confirms substantial long-term aerospace repair activity in Thailand, generating specialized demand for certified precision abrasives, non-woven wheels, and metal polishing products.",
-          "action": "Initiate supply chain certification and begin prospecting Thai Airways' specialized MRO maintenance teams for aerospace-compliant abrasives.",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Thai PBS",
+          "date": "2026-11-22",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UYnRiY0FyMWtsaHVMLUFKRnRBcmhyWVlKQXVqa0NRS3B4eGZVYTN0T0J0aDdoRGxQV0FmeFZHMXM4Q2psV1l2VmhfV2ZIRC10clg2eHBFNm4?oc=5",
+          "title": "Japanese and Chinese Automakers Reaffirm Thai Investment, Urging Accelerated EV Charging Infrastructure",
+          "summary": "Both Japanese and Chinese carmakers confirmed ongoing investments in Thai manufacturing hubs while asking the government to speed up public charging networks.",
+          "why": "Sustained assembly commitments from both traditional Japanese OEMs and new Chinese EV plants safeguard medium-term demand for robotic grinding, deburring, and metal finishing.",
+          "action": "Deploy sales reps to pitch abrasive and flap disc packages across both Japanese Tier-1 suppliers and expanding Chinese contract manufacturing plants.",
           "th": {
-            "title": "เซ็นแล้ว! ‘EEC - การบินไทย’ ลงทุน MRO อู่ตะเภาหมื่นล้าน ตอกเข็มปี 70 เปิดปี 73",
-            "summary": "สกพอ. และการบินไทยลงนามสัญญาลงทุนโครงการศูนย์ซ่อมบำรุงอากาศยาน (MRO) อู่ตะเภา มูลค่า 10,000 ล้านบาท เตรียมเริ่มก่อสร้างปี 2570 และเปิดบริการปี 2573 สร้างรายได้ 4-6 พันล้านบาทต่อปี",
-            "why": "การลงนามสัญญาจริงยืนยันการเกิดขึ้นของศูนย์ซ่อมอากาศยานขนาดใหญ่ ซึ่งจะสร้างความต้องการใช้วัสดุขัดเกรดการบินสำหรับงานซ่อมชิ้นส่วนโลหะและเตรียมผิวคอมโพสิตในระยะยาว",
-            "action": "เริ่มเตรียมมาตรฐานและข้อมูลวัสดุขัดเกรดอากาศยาน พร้อมติดต่อฝ่ายจัดซื้อของกลุ่มธุรกิจซ่อมบำรุงของการบินไทยล่วงหน้า"
+            "title": "ค่ายรถญี่ปุ่นและจีนยืนยันลงทุนในไทยต่อเนื่อง พร้อมชงรัฐเร่งขยายโครงข่ายสถานีชาร์จ EV",
+            "summary": "ผู้ผลิตรถยนต์ทั้งฝั่งญี่ปุ่นและจีนยืนยันเดินหน้าขยายการลงทุนในไทยอย่างต่อเนื่อง พร้อมผลักดันให้ภาครัฐเร่งขยายโครงสร้างพื้นฐานสถานีชาร์จยานยนต์ไฟฟ้า",
+            "why": "ความมุ่งมั่นลงทุนร่วมกันของทั้งค่ายญี่ปุ่นดั้งเดิมและค่ายรถ EV จีน ช่วยรับประกันความต้องการใช้วัสดุขัดแต่ง ลบครีบ และงานเจียรรอยเชื่อมโลหะในระยะยาว",
+            "action": "วางกลยุทธ์เจาะตลาดแบบคู่ขนาน ทั้งกลุ่มซัพพลายเออร์ญี่ปุ่นเดิม และโรงงานรับจ้างผลิตหรือขึ้นรูปชิ้นส่วนให้ค่ายรถยนต์จีน"
           }
         },
         {
           "id": "20261207-3",
           "tag": "steel",
           "rating": "amber",
-          "source": "เดลินิวส์",
-          "date": "2026-09-25",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4a1pPNWdwN2tnQnhGMnNoaUpZYnJJbzhLaHNWWkJQNFF6YllrakFyWDlXOC1KTFRtU01OWmdxRmRQOXVoQUNCaXNDQjF3VERtMXdr?oc=5",
-          "title": "10 Steel Associations Petition Ministry of Industry for Mandatory Rebar Standards to Curb Cheap Imports",
-          "summary": "Ten Thai steel associations submitted a petition urging the Ministry of Industry to enforce strict mandatory TISI quality standards on imported steel rebar to protect domestic producers.",
-          "why": "Regulatory protection for domestic steelmakers preserves operational capacity in local steel fabrication plants, stabilizing demand for cut-off wheels and heavy grinding discs.",
-          "action": "Maintain active sales outreach with local steel fabrication and structural rolling mills that gain market share from stricter import controls.",
+          "source": "bangkokbiznews",
+          "date": "2026-06-09",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BZE5wSV9tN3JIMkxoeTBjenRHaWFGTThOMkNUWUgwUm4ybm02TTlNLWJ5U1RFdVFRQVBwSldqVWEyUHBIVXhfTnNiSHpzQXhoVDhUYjJoMVAyakhp?oc=5",
+          "title": "Department of Industrial Works Pressured to Crack Down on Substandard Steel Mills",
+          "summary": "Domestic steel associations are pushing industrial regulators to inspect and halt substandard induction furnace operations to prevent low-grade steel from disrupting the market.",
+          "why": "Eliminating substandard mills redirects production volume to compliant EAF mills and certified metal fabricators, strengthening demand for industrial-grade cutting and grinding discs.",
+          "action": "Audit MK's steel fabrication customer accounts to focus sales and credit terms primarily on compliant, TISI-certified steel mills and fabricators.",
           "th": {
-            "title": "10 สมาคมเหล็กพบ ก.อุตฯ จี้ออก มอก. เหล็กเส้น ห่วงนำเข้าพุ่งทะลัก",
-            "summary": "กลุ่ม 10 สมาคมเหล็กเข้าพบกระทรวงอุตสาหกรรมเพื่อผลักดันการบังคับใช้ มอก. เหล็กเส้นนำเข้าอย่างเข้มงวด หวังสกัดสินค้าราคาถูกไม่ได้มาตรฐานจากต่างประเทศ",
-            "why": "การควบคุมมาตรฐานเหล็กนำเข้าจะช่วยพยุงกำลังการผลิตของโรงงานเหล็กและงานแปรรูปโครงสร้างเหล็กในไทย ซึ่งส่งผลดีต่อยอดใช้ใบตัดและใบเจียรเหล็กสำหรับโรงงานกลุ่มนี้",
-            "action": "รักษาฐานลูกค้าโรงงานผลิตและแปรรูปเหล็กในประเทศที่ได้รับประโยชน์จากการปกป้องตลาดเพื่อเสนอขายใบตัดและใบเจียรหนักอย่างต่อเนื่อง"
-          }
-        },
-        {
-          "id": "20261207-4",
-          "tag": "furniture",
-          "rating": "amber",
-          "source": "Matichon Online",
-          "date": "2026-07-13",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tSExWNjZuc1BjdTBOM2F6OWVuN1J4bWo1R1hDUjk4VWdqelZnSy1xTjN4UllKcTFmSjRFck9HVW5NMGlJTTUyQWJ2STVJR096aXd0YnhjUHdaczA?oc=5",
-          "title": "TIWF 2026 Positions Thailand as Regional Woodworking and Furniture Manufacturing Center",
-          "summary": "The Thailand International Woodworking & Furniture Exhibition (TIWF 2026) aims to showcase industrial automation and surface processing for regional wood and furniture exporters.",
-          "why": "Wood and furniture manufacturing requires high volumes of wide sanding belts and orbital sanding discs, providing continuous cross-selling potential alongside MK's DIY B2C channels.",
-          "action": "Prepare promotional campaigns targeting furniture makers and woodworking workshops for wide sanding belts and orbital hook-and-loop discs.",
-          "th": {
-            "title": "TIWF 2026 ปักหมุดงานใหญ่แห่งปี ยกระดับอุตสาหกรรมงานไม้และเฟอร์นิเจอร์สู่ระดับภูมิภาค",
-            "summary": "งานแสดงสินค้านานาชาติด้านงานไม้และเฟอร์นิเจอร์ (TIWF 2026) เตรียมจัดขึ้นเพื่อยกระดับโรงงานแปรรูปไม้และผู้ผลิตเฟอร์นิเจอร์ไทยสู่อาเซียนด้วยเทคโนโลยีการผลิตสมัยใหม่",
-            "why": "โรงงานเฟอร์นิเจอร์และงานไม้แปรรูปเป็นผู้ใช้งานกระดาษทรายสายพานกว้าง (Wide Belt) และจานขัดกลมปริมาณมาก สอดคล้องกับพอร์ตสินค้าอุตสาหกรรมและช่องทาง DIY ของ MK",
-            "action": "จัดแคมเปญเสนอราคากระดาษทรายสายพานผ้าและกระดาษทรายกลมตีนตุ๊กแก เจาะกลุ่มโรงงานเฟอร์นิเจอร์ไม้ที่เตรียมปรับปรุงไลน์ผลิต"
+            "title": "กรมโรงงานฯ เผชิญแรงกดดันเร่งกวาดล้างโรงงานเหล็กเตา IF ไร้มาตรฐาน",
+            "summary": "สมาคมผู้ผลิตเหล็กในประเทศร่วมกดดันหน่วยงานกำกับดูแลให้ตรวจสอบและสั่งปิดโรงงานเหล็กเตาหลอม IF ที่ไม่ได้มาตรฐาน เพื่อสกัดเหล็กคุณภาพต่ำทุ่มตลาด",
+            "why": "การกำจัดโรงงานไม่ได้มาตรฐานช่วยให้คำสั่งซื้อกระจายกลับสู่โรงหลอม EAF และโรงงานแปรรูปเหล็กมาตรฐาน ส่งผลดีต่อความต้องการใบเจียรหนาและใบตัดเกรดอุตสาหกรรม",
+            "action": "คัดกรองฐานลูกค้ารายโรงหลอมและแปรรูปเหล็ก เพื่อมุ่งเน้นกลุ่มโรงงานที่ผ่านมาตรฐาน มอก. และมีเสถียรภาพทางการเงินสูง"
           }
         }
       ],
