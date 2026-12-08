@@ -1,7 +1,35 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "days": [
+    {
+      "date": "2026-12-08",
+      "summary": "Today's global trends highlight market shifts in precision finishing, diamond tooling for hard materials, and metal surface finishing supply chains. These developments signal robust long-term demand for advanced abrasives despite regional trade and cost headwinds.",
+      "directCount": 3,
+      "th": {
+        "summary": "กระแสโลกวันนี้เน้นย้ำการเปลี่ยนแปลงของตลาดในด้านการขัดตกแต่งความละเอียดสูง เครื่องมือเพชรสำหรับวัสดุแข็ง และห่วงโซ่อุปทานการตกแต่งพื้นผิวโลหะ ซึ่งสัญญาณเหล่านี้บ่งชี้ถึงความต้องการที่แข็งแกร่งในระยะยาวสำหรับวัสดุขัดผิวขั้นสูง แม้จะมีความท้าทายด้านการค้าและต้นทุนระดับภูมิภาคก็ตาม"
+      },
+      "items": [
+        {
+          "id": "20261208-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "EIN Presswire",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSjBZUWFXZm1WVUtVQ0phVnpRaGRvWFhiUElicXRfajBxQzgwSVFxR19SY2dvOU1kYi1BLXpIeU1uRjBiQkUybVlTQmc2S1R5THZzTHNiY1JscWdiT1BoTm1lb3UxRXRhMEQtRlc4QUFiRW8yeURHZENDYlBXX0lFdHMxS05XQ0ZKNllNNmhNdGFNVWc1Slc1VFNTNTNmMnpRWnFIR0FDdVNJTlRCRTBJTWZfdFo5cWs?oc=5",
+          "title": "Top 10 Diamond Sanding Belt Manufacturers: Ranked on Verified Evidence",
+          "summary": "A new comparative analysis ranks the top 10 global manufacturers of diamond sanding belts based on verified performance and market evidence.",
+          "why": "Diamond belts represent high-value, niche abrasive products used in demanding industrial applications for hard materials, signaling where premium margins lie.",
+          "action": "Review our current high-performance diamond and super-abrasive belt portfolio to ensure alignment with global standards.",
+          "th": {
+            "title": "10 อันดับผู้ผลิตสายพานขัดเพชรชั้นนำ: จัดอันดับจากหลักฐานที่ได้รับการตรวจสอบ",
+            "summary": "การวิเคราะห์เปรียบเทียบใหม่ได้จัดอันดับ 10 ผู้ผลิตสายพานขัดเพชรระดับโลกโดยอيิงจากประสิทธิภาพที่ได้รับการตรวจสอบและหลักฐานในตลาด",
+            "why": "สายพานเพชรเป็นผลิตภัณฑ์วัสดุขัดมูลค่าสูงที่ใช้ในงานอุตสาหกรรมที่ต้องการความต้องการสูงสำหรับวัสดุแข็ง ซึ่งบ่งชี้ว่ากำไรระดับพรีเมียมอยู่ที่ใด",
+            "action": "ตรวจสอบกลุ่มผลิตภัณฑ์สายพานเพชรและวัสดุขัดความละเอียดสูงของเราในปัจจุบันเพื่อให้แน่ใจว่าสอดคล้องกับมาตรฐานระดับโลก"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "summary": "Today's briefing highlights global market expansion in abrasives driven by precision finishing demand, alongside ongoing shifts in automotive OEM coatings and metal supply chain dynamics.",
@@ -812,88 +840,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ตลาดเหล็กทั่วโลกยังคงต้องรับมือกับภาวะอุปทานล้นเกินและมาตรการกีดกันทางการค้าที่เพิ่มขึ้น ซึ่งส่งผลต่อโครงสร้างต้นทุนการผลิตทั่วโลก",
             "why": "ความต้องการใช้เหล็กและกิจกรรมของโรงงานผลิตเหล็กส่งผลโดยตรงต่อปริมาณการใช้วัสดุสิ้นเปลืองสำหรับงานเจียร ลบคม และเตรียมพื้นผิวของผู้รับเหมางานโลหะ",
             "action": "ติดตามกิจกรรมการผลิตในอุตสาหกรรมเหล็กในประเทศอย่างใกล้ชิด เพื่อปรับระดับสินค้าคงคลังกลุ่มวัสดุขัดให้สอดคล้องกับความผันผวนของการผลิตโลหะ"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "summary": "Today's global briefing highlights long-term projections for precision abrasives, EV manufacturing realities post-COP31, and structural shifts in global steel production, offering clear signals for high-end surface preparation demand.",
-      "directCount": 4,
-      "th": {
-        "summary": "สรุปข้อมูลเชิงลึกระดับโลกประจำวันนี้เน้นย้ำถึงแนวโน้มตลาดวัสดุขัดผิวความแม่นยำสูง ความเป็นจริงของการผลิตรถยนต์ EV หลังการประชุม COP31 และการเปลี่ยนแปลงเชิงโครงสร้างในอุตสาหกรรมเหล็กโลก ซึ่งส่งสัญญาณที่ชัดเจนต่อความต้องการงานเตรียมพื้นผิวคุณภาพสูง"
-      },
-      "items": [
-        {
-          "id": "20261124-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-11-20",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUVVrRmxLbmt4TDNDdmEwM2JqMmZ5Y1FyX21JQzkwc1VRX2o4dDBPeDAwZ1BRQjJBbHRPcWx0aW1KLUdhQXJJUTZpWV9LdG1iaUxPOVZ2UmVaVHN6dUJrRUE1YU02ZGk2Z1BxbkNCbno5SVFZdzU0djRrcXVjWUZMVVpiRzlMRUdrNHNIekRLb0Z0Z0ItT215YWtzNXZmQ192NkNERVFJa3E4Yk43aGVoRA?oc=5",
-          "title": "Abrasives Market To 2035: Precision Manufacturing Demand Drives Expansion",
-          "summary": "Global demand for abrasives is expanding steadily toward 2035, heavily driven by the growing requirement for high-precision manufacturing across industrial sectors.",
-          "why": "It confirms long-term market growth for advanced abrasives and surface finishing tools.",
-          "action": "Ensure our product portfolio aligns with high-precision manufacturing standards.",
-          "th": {
-            "title": "ตลาดวัสดุขัดถึงปี 2035: ความต้องการการผลิตแบบแม่นยำขับเคลื่อนการเติบโต",
-            "summary": "ความต้องการวัสดุขัดทั่วโลกขยายตัวอย่างต่อเนื่องจนถึงปี 2035 โดยขับเคลื่อนจากความต้องการสูงในการผลิตที่มีความแม่นยำสูงในภาคอุตสาหกรรม",
-            "why": "ยืนยันการเติบโตของตลาดระยะยาวสำหรับวัสดุขัดและเครื่องมือตกแต่งผิวขั้นสูง",
-            "action": "ตรวจสอบให้แน่ใจว่ากลุ่มผลิตภัณฑ์ของเราสอดคล้องกับมาตรฐานการผลิตที่มีความแม่นยำสูง"
-          }
-        },
-        {
-          "id": "20261124-w2",
-          "tag": "auto",
-          "rating": "green",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-11-09",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUEhWWFVvZ013aGRlbWZoTlRpblBlTFZRRC1yX1FzUDhCN2FSTGVuV1lYTS00XzViRGsxREtkb1hKYzN0T2NLd1BySWZzTzdKVG9XLXlhS1RZQXJ2dS1yOFJlWTVwaDFfV2otN29fR2ota1dzcm5aU1dHZTZJcGNYZ2dQQk90MGY1bVd0LWdodXNELUczNUFidXctNjNCUDZBa2c1WnZmZUR0YUVnVnphMnRaUG9JLWNpWXM4R3ZkbE1pNUs3?oc=5",
-          "title": "COP31 electrification shake-up: EV rules meet factory reality",
-          "summary": "Automotive factories are adjusting manufacturing processes and supply chains to meet revised EV regulatory frameworks.",
-          "why": "Changes in EV production directly impact body-in-white finishing, casting deburring, and lightweight material prep.",
-          "action": "Monitor changes in EV component designs to anticipate specific abrasive applications.",
-          "th": {
-            "title": "การเปลี่ยนแปลงการใช้ไฟฟ้าจาก COP31: กฎระเบียบ EV พบกับความจริงในโรงงาน",
-            "summary": "โรงงานผลิตรถยนต์กำลังปรับกระบวนการผลิตและห่วงโซ่อุปทานเพื่อให้สอดคล้องกับกรอบกฎระเบียบ EV ที่แก้ไขใหม่",
-            "why": "การเปลี่ยนแปลงในการผลิต EV ส่งผลโดยตรงต่อการตกแต่งผิวตัวถัง การลบครีบงานหล่อ และการเตรียมวัสดุน้ำหนักเบา",
-            "action": "ติดตามการเปลี่ยนแปลงของการออกแบบชิ้นส่วน EV เพื่อคาดการณ์การใช้งานวัสดุขัดที่เฉพาะเจาะจง"
-          }
-        },
-        {
-          "id": "20261124-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "SteelOrbis",
-          "date": "2026-10-29",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOajN6bENva3ZfazkzX3oza09SSkVIbW00a1VuMHFSTlBLVVlFcGdUTDJud0JZNHNDdmw5Vm9TcFk1QlZtUUM1dXkxVmFmVEROZnZrVkpTQ2ZqZjZXNDYxNF9CMGJBb19XeVdIMktqSXY0aHlzYnNxMXd3OUd5V1VUWUJHamg0QnV6Y3ZsYS1nMWNyM1BzLURldEIyNk9TR1UyQ1ZIektrRmNIOVFkSlVJRXJCZUh6Y0F5QnZBc041V0kzT1k1ZmxHQ3RRSDE4dHF5LS1Nczk0UzBRODZkaEVHTEZnUDZwTVZ5QmFPdHMwcGRIYUtuV1U1TS1FbUJGRWc?oc=5",
-          "title": "BIR: Global stainless steel production expected to exceed 70 million mt in 2027 despite overcapacity concerns",
-          "summary": "Global stainless steel output is projected to surpass 70 million metric tons by 2027, despite ongoing market overcapacity issues.",
-          "why": "Higher stainless steel production volumes mean continuous, steady demand for grinding, polishing, and surface conditioning products.",
-          "action": "Maintain adequate stock levels of stainless steel grinding and finishing consumables.",
-          "th": {
-            "title": "BIR: การผลิตสเตนเลสโลกคาดว่าจะเกิน 70 ล้านตันในปี 2027 แม้จะมีความกังวลเรื่องกำลังการผลิตส่วนเกิน",
-            "summary": "ผลผลิตสเตนเลสทั่วโลกคาดว่าจะเกิน 70 ล้านเมตริกตันภายในปี 2027 แม้ว่าจะยังมีปัญหาเรื่องกำลังการผลิตล้นตลาด",
-            "why": "ปริมาณการผลิตสเตนเลสที่สูงขึ้นหมายถึงความต้องการผลิตภัณฑ์เจียร ขัดเงา และปรับสภาพผิวที่ต่อเนื่องและมั่นคง",
-            "action": "รักษาระดับสต็อกสินค้าสิ้นเปลืองสำหรับงานเจียรและตกแต่งผิวสเตนเลสให้เพียงพอ"
-          }
-        },
-        {
-          "id": "20261124-w4",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Recent data indicates a structural shift in American manufacturing, resulting in lower overall steel consumption per unit of output.",
-          "why": "Shifts in raw material consumption patterns signal changing fabrication intensity and abrasive usage abroad.",
-          "action": "Diversify target industrial segments to hedge against localized declines in traditional steel fabrication.",
-          "th": {
-            "title": "อุตสาหกรรมอเมริกันใช้เหล็กลดลง",
-            "summary": "ข้อมูลล่าสุดบ่งชี้ถึงการเปลี่ยนแปลงเชิงโครงสร้างในการผลิตของอเมริกา ส่งผลให้การบริโภคเหล็กโดยรวมต่อหน่วยการผลิตลดลง",
-            "why": "การเปลี่ยนแปลงรูปแบบการบริโภควัตถุดิบส่งสัญญาณถึงความเข้มข้นในการผลิตและการใช้วัสดุขัดที่เปลี่ยนไปในต่างประเทศ",
-            "action": "กระจายความเสี่ยงไปยังกลุ่มอุตสาหกรรมเป้าหมายเพื่อรับมือกับการลดลงของการผลิตเหล็กแบบดั้งเดิมในบางพื้นที่"
           }
         }
       ]
