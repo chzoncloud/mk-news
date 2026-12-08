@@ -4,82 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-08",
-      "summary": "Today's global briefing focuses on advanced coating technologies, precision finishing demand in the growing abrasives market, and the evolution of automotive paint processes.",
-      "directCount": 4,
+      "summary": "Today's global briefing highlights high-performance diamond tooling, regional manufacturing shifts in metal finishing, and automotive smart factory trends.",
+      "directCount": 3,
       "th": {
-        "summary": "สรุปสถานการณ์โลกประจำวันนี้เน้นไปที่เทคโนโลยีการเคลือบผิวขั้นสูง ความต้องการผลิตภัณฑ์ขัดเงาที่มีความแม่นยำในตลาดวัสดุขัด และวิวัฒนาการของกระบวนการพ่นสีรถยนต์"
+        "summary": "สรุปข้อมูลเชิงลึกระดับโลกในวันนี้เน้นย้ำถึงเครื่องมือเพชรประสิทธิภาพสูง การเปลี่ยนแปลงการผลิตระดับภูมิภาคในการตกแต่งผิวโลหะ และแนวโน้มโรงงานอัจฉริยะในอุตสาหกรรมยานยนต์"
       },
       "items": [
         {
           "id": "20261208-w1",
           "tag": "abrasive",
           "rating": "green",
-          "source": "EIN News",
-          "date": "2026-10-19",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaXF6OEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg?oc=5",
-          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
-          "summary": "The global abrasives market is expanding rapidly, fueled by increasing requirements for high-precision surface finishing across manufacturing sectors.",
-          "why": "Higher demand for precision finishing means customers will upgrade their requirements for finer, longer-lasting abrasive papers and grinding tools.",
-          "action": "Review inventory of high-precision finishing products to capture premium segments.",
+          "source": "EIN Presswire",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSjBZUWFXZm1WVUtVQ0phVnpRaGRvWFhiUElicXRfajBxQzgwSVFxR19SY2dvOU1kYi1BLXpIeU1uRjBiQkUybVlTQmc2S1R5THZzTHNiY1JscWdiT1BoTm1lb3UxRXRhMEQtRlc4QUFiRW8yeURHZENDYlBXX0lFdHMxS05XQ0ZKNllNNmhNdGFNVWc1Slc1VFNTNTNmMnpRWnFIR0FDdVNJTlRCRTBJTWZfdFo5cWs?oc=5",
+          "title": "Top 10 Diamond Sanding Belt Manufacturers: Ranked on Verified Evidence",
+          "summary": "A new industry ranking highlights leading manufacturers of diamond sanding belts, reflecting robust demand for ultra-hard abrasive products.",
+          "why": "Diamond belts are critical for high-end grinding of hard materials like ceramics, glass, and superalloys; tracking top players reveals where advanced abrasive technology is heading.",
+          "action": "Monitor high-performance diamond abrasive technologies for potential future sourcing or technical benchmarking.",
           "th": {
-            "title": "ตลาดวัสดุขัดถูเตรียมพุ่งแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 ขับเคลื่อนโดยความต้องการงานขัดผิวความแม่นยำสูง",
-            "summary": "ตลาดวัสดุขัดทั่วโลกกำลังเติบโตอย่างรวดเร็ว โดยได้รับแรงหนุนจากความต้องการงานขัดตกแต่งผิวที่มีความแม่นยำสูงในภาคการผลิต",
-            "why": "ความต้องการงานขัดที่แม่นยำสูงขึ้นหมายความว่าลูกค้าจะยกระดับความต้องการกระดาษทรายและอุปกรณ์ขัดที่มีคุณภาพดีขึ้นและใช้งานได้นานขึ้น",
-            "action": "ทบทวนสต็อกสินค้ากลุ่มผลิตภัณฑ์ขัดความแม่นยำสูงเพื่อเจาะกลุ่มลูกค้าระดับพรีเมียม"
+            "title": "10 อันดับผู้ผลิตสายพานขัดเพชรยอดเยี่ยม จัดอันดับตามหลักฐานที่ตรวจสอบแล้ว",
+            "summary": "การจัดอันดับอุตสาหกรรมใหม่เน้นย้ำถึงผู้ผลิตชั้นนำด้านสายพานขัดเพชร สะท้อนถึงความต้องการที่แข็งแกร่งสำหรับผลิตภัณฑ์วัสดุขัดความแข็งสูงพิเศษ",
+            "why": "สายพานเพชรมีความสำคัญอย่างยิ่งสำหรับการเจียรวัสดุแข็งระดับไฮเอนด์ เช่น เซรามิกส์ กระจก และโลหะผสมพิเศษ การติดตามผู้เล่นรายใหญ่ช่วยให้เห็นทิศทางของเทคโนโลยีวัสดุขัดขั้นสูง",
+            "action": "ติดตามเทคโนโลยีวัสดุขัดเพชรประสิทธิภาพสูงเพื่อเป็นแนวทางในการจัดหาหรือการเทียบเคียงทางเทคนิคในอนาคต"
           }
         },
         {
           "id": "20261208-w2",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "The European coatings industry highlights sustainability, digital integration, and innovative formulations as key drivers for future manufacturing.",
-          "why": "Changes in coating formulations and application methods directly influence how surfaces are prepared and sanded before and after coating.",
-          "action": "Monitor how new sustainable coating types affect surface prep and sanding friction.",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Reno Gazette Journal",
+          "date": "2026-11-16",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcm40eG5FUzIyaHFfVHBTRk45dGk0NmNGdVlWNjgtYzFSQXcxMzl1WFVJbnZWeUxOLUpaS01KOEtteWQ5V2dBZ2FpYVBJbFltRzFhcllfS1ZNVGxtakVlNkh3cWNxeEI4ckVydDhZaXgycVNZV2ZqTG5kNUpuY09rVTJ4X0swQ28wMVRRMjVHR1B1dkdYemk5VUdmb3B5VzJlNW5DSzkyZ0dycC1KU1pubGxTSkR0Tk8teWJ0RW1tRUNZUQ?oc=5",
+          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
+          "summary": "An analysis of leading metal surface finishing suppliers in China offers insight into competitive manufacturing and supply capabilities in Asia.",
+          "why": "China remains a dominant manufacturing and supply hub for abrasives and finishing tools; understanding their competitive positioning helps us benchmark global pricing and product quality.",
+          "action": "Keep an eye on competing surface finishing solutions and pricing trends originating from Chinese manufacturers.",
           "th": {
-            "title": "กำหนดอนาคตยุคใหม่แห่งสารเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
-            "summary": "อุตสาหกรรมสีเคลือบยุโรปเน้นย้ำเรื่องความยั่งยืน การบูรณาการดิจิทัล และสูตรนวัตกรรมใหม่ว่าเป็นตัวขับเคลื่อนสำคัญสำหรับการผลิตในอนาคต",
-            "why": "การเปลี่ยนแปลงสูตรสารเคลือบและวิธีการใช้งานส่งผลโดยตรงต่อวิธีเตรียมพื้นผิวและการขัดก่อนและหลังการเคลือบ",
-            "action": "ติดตามว่าสารเคลือบสูตรยั่งยืนแบบใหม่ส่งผลอย่างไรต่อการเตรียมผิวและความฝืดในการขัด"
+            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะชั้นนำในจีน: เปรียบเทียบการจัดอันดับ",
+            "summary": "การวิเคราะห์ซัพพลายเออร์ด้านการตกแต่งผิวโลหะชั้นนำในจีนให้มุมมองเชิงลึกเกี่ยวกับความสามารถในการแข่งขันด้านการผลิตและห่วงโซ่อุปทานในเอเชีย",
+            "why": "ประเทศจีนยังคงเป็นศูนย์กลางการผลิตและอุปทานที่สำคัญสำหรับวัสดุขัดและเครื่องมือตกแต่งผิว การเข้าใจตำแหน่งทางการแข่งขันจะช่วยให้เราเทียบเคียงราคาระดับโลกและคุณภาพสินค้าได้",
+            "action": "จับตาดูโซลูชันการตกแต่งผิวและแนวโน้มราคาที่แข่งขันได้ซึ่งมาจากผู้ผลิตในจีน"
           }
         },
         {
           "id": "20261208-w3",
           "tag": "auto",
-          "rating": "green",
-          "source": "Car Design News",
-          "date": "2025-08-19",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GNVZ2TXZPTHhGSXdBU2p0djdkS0xTT0V3YjhkeFk5Nmp1b25kVXVOZlhvdHVHa0JBbmE3bWlacHZtYTFBTlVwZ1JsaG0wS1ZUNm5RTS1ZVEFDN1RXU08zX0tacmJUX3dDM2poMVlIX0dRbFBCZW5tQXNFSzZrdlU?oc=5",
-          "title": "The evolution of paint technology",
-          "summary": "Automotive paint technologies continue to evolve with new finishes, environmental standards, and application techniques for modern vehicles.",
-          "why": "Advanced automotive paints require flawless surface preparation, increasing the need for specialized sanding sheets and polishing compounds.",
-          "action": "Identify key sanding and polishing grades used in advanced automotive paint finishing lines.",
-          "th": {
-            "title": "วิวัฒนาการของเทคโนโลยีสีพ่นรถยนต์",
-            "summary": "เทคโนโลยีสีพ่นรถยนต์ยังคงพัฒนาอย่างต่อเนื่องด้วยพื้นผิวแบบใหม่ มาตรฐานสิ่งแวดล้อม และเทคนิคการพ่นสำหรับยานยนต์สมัยใหม่",
-            "why": "สีรถยนต์ยุคใหม่ต้องการการเตรียมพื้นผิวที่ไร้ที่ติ ซึ่งเพิ่มความต้องการกระดาษทรายและน้ำยาขัดเฉพาะทาง",
-            "action": "ระบุเบอร์กระดาษทรายและผลิตภัณฑ์ขัดเงาที่ใช้ในสายการพ่นสีรถยนต์ขั้นสูง"
-          }
-        },
-        {
-          "id": "20261208-w4",
-          "tag": "steel",
           "rating": "amber",
-          "source": "Shanghai Metals Market",
-          "date": "2026-11-27",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWU1SUWg5SVR1Z2tENlZqejIyLXV6Q213UzI3SnZtdHpHbnVtb1RQazNjYWxKaDZFOE94b3o1U1dXRmFLWjRYeFJ3ZkctSVJvZk93NXM4SG1MNmVkMmg3ZlphVE4wUVhfT0twbVhuVzJhdFAxU21sMjg3RnBZUFRfZFlwMm9aUlphSElGTjV4SHpZeVNBN2lYMG5Wd25wSXJmTHJ0a2lHV3FOT1BRbmg1VFE3Y29pWTJFN0VkTFpfa0Q5RjNFaHRRcUhWY25LcUhGaHlRZU14eFBsTW9jZDFmNDFkd2tFUVR6dHBMdHgtWXVYSWs5ckM4MkJJVElJbWR3d0FrYjAxbw?oc=5",
-          "title": "Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
-          "summary": "Electric Arc Furnace (EAF) steel production models are proving resilient and profitable by effectively managing operational costs through vertical integration.",
-          "why": "Metal fabrication and steel mills utilizing EAF represent core industrial customers who consistently consume heavy-duty grinding discs and belts.",
-          "action": "Keep track of metal fabrication trends to anticipate regional demand for heavy industrial grinding products.",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-11-06",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU0NJV1VEcllWeWRPU21VOHlULVpnYWR2ZXVmMk5QSHVZNHFYRC1nN2hlUnJ5VmdXNl9LWmRPTmR2X1lzRlBqcl8tOTZxdE9pNkVTRG14R2NpRHIxNTQ2S2NWcGxQeGF5bWxHdGFxWEN5em12c09Wb1piMnlUejBGc08xemxCQjZUd0llY2k4MmxfVUlkaHlIN21FQ1RPeVl2a3YyZ1BZSE4zeVhHWUVFemF6R3ZyR0lLa0lEMUY1R0k3T0ZlblpKZUFKVEFYV3ZDYlZNQTZYSDRYVjRvSjVLSkE2RTlzdl9tNEctT2JWblVNYndVZnNJeg?oc=5",
+          "title": "Register now: Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
+          "summary": "Automotive and industrial manufacturing sectors are increasingly adopting AI, flexible automation, and smart factory principles to boost efficiency.",
+          "why": "Smart factories demand high-consistency, automated deburring and surface preparation tools that integrate smoothly with robotic systems.",
+          "action": "Explore how our abrasive product lines can fit into automated robotic grinding and finishing workflows.",
           "th": {
-            "title": "Nucor: เตาหลอมไฟฟ้า 100% กำไรสูง และการบูรณาการแนวตั้งช่วยลดต้นทุน",
-            "summary": "โมเดลการผลิตเหล็กด้วยเตาอาร์กไฟฟ้า (EAF) พิสูจน์ให้เห็นถึงความยืดหยุ่นและทำกำไรได้ดีจากการบริหารต้นทุนผ่านการบูรณาการในแนวดิ่ง",
-            "why": "โรงงานแปรรูปโลหะและโรงเหล็กที่ใช้เตา EAF คือกลุ่มลูกค้าอุตสาหกรรมหลักที่ใช้แผ่นเจียรและสายพานขัดเหล็กอย่างต่อเนื่อง",
-            "action": "ติดตามแนวโน้มการแปรรูปโลหะเพื่อคาดการณ์ความต้องการผลิตภัณฑ์ขัดสำหรับอุตสาหกรรมหนักในภูมิภาค"
+            "title": "ลงทะเบียนตอนนี้: แนวโน้มโรงงานอัจฉริยะและบทเรียนสำหรับปี 2027: ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
+            "summary": "ภาคการผลิตยานยนต์และอุตสาหกรรมกำลังนำ AI ระบบอัตโนมัติที่มีความยืดหยุ่น และแนวคิดโรงงานอัจฉริยะมาใช้เพิ่มมากขึ้นเพื่อยกระดับประสิทธิภาพ",
+            "why": "โรงงานอัจฉริยะต้องการเครื่องมือลบคมและเตรียมผิวที่มีความสม่ำเสมอสูง ซึ่งสามารถทำงานร่วมกับระบบหุ่นยนต์ได้อย่างราบรื่น",
+            "action": "สำรวจว่ากลุ่มผลิตภัณฑ์วัสดุขัดของเราสามารถปรับใช้กับกระบวนการขัดและตกแต่งผิวด้วยหุ่นยนต์อัตโนมัติได้อย่างไร"
           }
         }
       ]
