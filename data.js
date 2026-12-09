@@ -3,64 +3,64 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-09",
-      "summary": "Today's fresh news volume is relatively low as major automotive and trade regulatory stories were already reported earlier. Current developments highlight long-term supply chain overhauls in automotive and joint airline investments in the U-Tapao MRO hub.",
-      "directCount": 1,
+      "summary": "Today features limited new developments, highlighted by Toyota urging government safeguards for local assembly over imported vehicles and FTI demanding strict checks on scrap metal imports. These developments keep local automotive and metal supply chains stable while signaling long-term aerospace MRO growth.",
+      "directCount": 0,
       "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มากเนื่องจากประเด็นหลักด้านยานยนต์และนโยบายการค้าได้รายงานไปก่อนหน้าแล้ว โดยความเคลื่อนไหวสำคัญยังคงอยู่ที่การยกเครื่องห่วงโซ่การผลิตยานยนต์และการร่วมทุนศูนย์ซ่อมบำรุงอากาศยาน (MRO) อู่ตะเภา"
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นเด่นอยู่ที่โตโยต้าเรียกร้องให้รัฐปกป้องฐานการผลิตในประเทศมากกว่ารถนำเข้า และ ส.อ.ท. จี้ตรวจเข้มขยะสวมรอยเศษเหล็ก ซึ่งภาพรวมยังช่วยหนุนความต่อเนื่องของซัพพลายเชนยานยนต์และโลหะในไทย พร้อมโอกาสระยะยาวในกลุ่มศูนย์ซ่อมบำรุงอากาศยาน"
       },
       "items": [
         {
           "id": "20261209-1",
           "tag": "auto",
           "rating": "amber",
-          "source": "LINE TODAY",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92NEJKbHE3b0VScURsYS14SGR4czg3bEZHRGNsRmppbUQ5ODJXcy00eHIza2JDUmYtSTZNdl9nNWQxUm00a3ZWczBjdG5hLXVlcS1IUk5B?oc=5",
-          "title": "Thai Automotive Industry at Crossroads: Urgent Restructuring Needed to Retain Production Base",
-          "summary": "Thai automotive manufacturing faces critical pressure to restructure supply chains and upgrade factory capabilities to maintain its regional production hub status.",
-          "why": "Factory retooling and shifts toward updated component standards create new openings for specialized grinding and deburring solutions.",
-          "action": "Engage Tier-1 and Tier-2 auto parts customers to assess their abrasive needs during production line reconfigurations.",
+          "source": "Brand Inside",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3dLU1pEMDZvRXhxME5FbFY5Mkg5anlSaUxzdUJ0Z3RHWjhTN2ZvMHY2N1p4V1VmZjhvdWZUU0hvbXo5b0lyQ0Y4Qlk0UWp1TUdqbjVXLWwyZ19VNVlRRGg2RVVONDhoNG9wdGZUa2JMZDFKa1hhTHJFR05ETFhvTjBRMjgxQml0aW94UkNfd0lqWWxx?oc=5",
+          "title": "Toyota Urges Thai Government to Protect Local Manufacturing Over CBU Vehicle Imports",
+          "summary": "Toyota has warned the Thai government against overly favoring fully imported (CBU) vehicles, calling for policies that protect domestic manufacturing investments and the local supply chain.",
+          "why": "If imported CBU vehicles erode domestic assembly volumes, production at Japanese Tier-1 and Tier-2 component plants will contract, reducing demand for deburring and finishing abrasives.",
+          "action": "Keep close contact with Japanese auto parts customers to track production schedules and offer cost-efficient abrasive solutions to support their competitiveness.",
           "th": {
-            "title": "ยานยนต์ไทยถึงทางแยก เร่งยกเครื่องซัพพลายเชนก่อนสูญเสียฐานการผลิต",
-            "summary": "ภาคการผลิตยานยนต์ไทยเผชิญแรงกดดันในการปรับโครงสร้างห่วงโซ่การผลิตและยกระดับโรงงาน เพื่อรักษาความได้เปรียบในฐานะศูนย์กลางการผลิตระดับภูมิภาค",
-            "why": "การปรับปรุงสายการผลิตและมาตรฐานชิ้นส่วนใหม่เปิดโอกาสในการนำเสนอวัสดุขัดและจานเจียรเฉพาะทางสำหรับงานเตรียมผิวโลหะ",
-            "action": "เข้าพบลูกค้าชิ้นส่วนยานยนต์ Tier-1 และ Tier-2 เพื่อสำรวจและรองรับความต้องการวัสดุขัดในช่วงปรับเปลี่ยนสายการผลิต"
+            "title": "โตโยต้าเตือนรัฐบาลไทยอย่ามัวต้อนรับรถนำเข้า CBU จนกระทบฐานผลิตในประเทศ",
+            "summary": "โตโยต้าเตือนภาครัฐไม่ให้สนับสนุนการนำเข้ารถยนต์สำเร็จรูป (CBU) มากเกินไป จนส่งผลกระทบต่อค่ายรถที่ลงทุนสร้างโรงงานและระบบซัพพลายเชนในประเทศมายาวนาน",
+            "why": "หากรถนำเข้ามาแย่งส่วนแบ่งตลาดในประเทศ ยอดผลิตของซัพพลายเออร์ชิ้นส่วนญี่ปุ่นจะลดลง ส่งผลลบต่อปริมาณการใช้วัสดุขัด ลบครีบ และเจียรผิวโลหะ",
+            "action": "ประสานงานกับโรงงานผลิตชิ้นส่วนยานยนต์ญี่ปุ่นอย่างใกล้ชิดเพื่อติดตามยอดการผลิต และนำเสนอวัสดุขัดที่ช่วยลดต้นทุนชิ้นงาน"
           }
         },
         {
           "id": "20261209-2",
-          "tag": "aero",
-          "rating": "green",
-          "source": "LINE TODAY",
-          "date": "2025-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGRUZSdllROFR5LVMtQ1plTjJMNkFvRmNOeEtsWTJCNGxBbHFYNndUcWc0VVc4c05RVjdrdEIzVlZ3MXZWMGN0TWZ2RzFycWFyODBCYVdR?oc=5",
-          "title": "Thai Airways and Bangkok Airways Partner on 10-Billion-Baht U-Tapao Aviation MRO Hub",
-          "summary": "Thai Airways and Bangkok Airways have agreed to jointly manage facilities for the 10-billion-baht aircraft maintenance center at U-Tapao.",
-          "why": "Large-scale MRO operations generate continuous demand for aerospace-grade abrasives, precision flap wheels, and fine finishing discs.",
-          "action": "Initiate contact with engineering and procurement teams at Thai Airways and Bangkok Airways to pre-qualify our aerospace abrasive product lines.",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Thansettakij",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81NVpBc1NadHpsVUR0N1ZaUnJ4bXR2OXozNWhXSlVzODhHOUtjMnprQnBHYTJiem0xUUExOGR1NW1OVHl5WEZSMHRtSWF3VGZzNnhDOW53?oc=5",
+          "title": "FTI Demands 100% Inspection as Electronic Waste Smuggles In Disguised as Scrap Metal",
+          "summary": "The Federation of Thai Industries (FTI) has urged authorities to enforce 100% inspections after uncovering illicit shipments of electronic waste disguised as 238 tons of industrial scrap metal.",
+          "why": "Thai steel and casting mills consume around 2 million tons of scrap metal annually; tightened border inspections may create short-term logistics friction for metal smelting and fabrication plants.",
+          "action": "Monitor factory inventory levels among metal casting and foundry accounts to ensure abrasive cutting and heavy grinding wheel supplies remain uninterrupted.",
           "th": {
-            "title": "การบินไทยจับมือบางกอกแอร์เวย์ส ลุยศูนย์ซ่อมอากาศยานอู่ตะเภาหมื่นล้าน แบ่งพื้นที่บริหาร",
-            "summary": "การบินไทยและบางกอกแอร์เวย์สบรรลุข้อตกลงร่วมพัฒนาและจัดสรรพื้นที่บริหารในโครงการศูนย์ซ่อมอากาศยาน (MRO) มูลค่า 1 หมื่นล้านบาท ณ อู่ตะเภา",
-            "why": "ศูนย์ซ่อมบำรุงอากาศยานขนาดใหญ่มีความต้องการวัสดุขัดเกรดการบิน จานขัดละเอียด และผ้าทรายสำหรับงานโครงสร้างและชิ้นส่วนเครื่องบินอย่างต่อเนื่อง",
-            "action": "เร่งประสานงานฝ่ายจัดซื้อและวิศวกรรมซ่อมบำรุงของ THAI และ BA เพื่อยื่นขอขึ้นทะเบียนคุณสมบัติสินค้าวัสดุขัดสำหรับงานอากาศยาน"
+            "title": "ส.อ.ท. จี้รัฐเปิดตรวจ 100% สกัดขยะอิเล็กทรอนิกส์สวมรอยเศษเหล็กนำเข้า 238 ตัน",
+            "summary": "สภาอุตสาหกรรมแห่งประเทศไทย (ส.อ.ท.) เรียกร้องให้รัฐบาลเปิดตรวจตู้สินค้า 100% หลังพบการลักลอบนำเข้าขยะอิเล็กทรอนิกส์อันตรายโดยสำแดงเท็จเป็นเศษเหล็กสำหรับโรงงานอุตสาหกรรม",
+            "why": "โรงหลอมและแปรรูปโลหะในไทยต้องพึ่งพาเศษเหล็กนำเข้าปีละราว 2 ล้านตัน มาตรการตรวจสอบที่เข้มงวดอาจกระทบต่อความเร็วในการป้อนวัตถุดิบเข้าสู่สายการผลิตโลหะ",
+            "action": "ติดตามสต็อกและการผลิตของกลุ่มโรงหล่อและแปรรูปโลหะ เพื่อจัดสรรใบตัดและจานเจียรให้พร้อมใช้งานอย่างต่อเนื่อง"
           }
         },
         {
           "id": "20261209-3",
-          "tag": "furniture",
+          "tag": "aero",
           "rating": "amber",
-          "source": "posttoday",
-          "date": "2026-02-20",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxXzVZOHRNaDlMYzJBM2F6S1FPc0Vkcy1Sc2JWRnl1VklJY2ZCSEpsOUJ0RG13b0I1cHBpXzBUOUhlSHdpdV9uV1cyZGJHT2pNaF83cw?oc=5",
-          "title": "ASEAN Furniture Sector Expands as Top 4 Exporters Capture 90% of Global Shipments",
-          "summary": "ASEAN furniture manufacturing shows steady growth, with four leading countries, including Thailand, accounting for 90% of regional export volume.",
-          "why": "Stable export furniture manufacturing sustains recurring B2B demand for wide sanding belts, abrasive rolls, and finish-sanding consumables.",
-          "action": "Promote bundled offers of wide sanding belts and fine finishing paper tailored to large export furniture producers.",
+          "source": "Thansettakij",
+          "date": "2026-08-01",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbG91NDM0Z1ZuZmRPYUc4dlRzSXYwVXRnb1l5dGZyZUJLSDZqUXhOSnVzSXVQeTdRME04Y1c5TVB5SC0wOENDcm9VeDhaT3Fha0ZocE90aEgzNXpNOGVmYklR?oc=5",
+          "title": "Thai Airways Targets 150-Aircraft Fleet, Expanding Long-Term Aerospace Maintenance Pipeline",
+          "summary": "Thai Airways is pursuing an aggressive long-term fleet expansion toward 150 aircraft, solidifying Thailand's strategic ambition to become a premier regional aviation hub.",
+          "why": "A significantly larger domestic commercial fleet will expand heavy maintenance cycles and component overhaul frequency, boosting long-term consumption of aerospace-grade surface-conditioning abrasives.",
+          "action": "Begin evaluating and qualifying aerospace-spec fine finishing and surface-prep abrasive products to prepare for upcoming MRO procurement tenders.",
           "th": {
-            "title": "อุตสาหกรรมเฟอร์นิเจอร์อาเซียนขยายตัว 4 ชาติหลักครองส่วนแบ่งส่งออกกว่า 90%",
-            "summary": "ภาคการผลิตเฟอร์นิเจอร์อาเซียนเติบโตต่อเนื่อง โดย 4 ชาติผู้ส่งออกหลักรวมถึงไทยครองสัดส่วนถึง 90% ของมูลค่าส่งออกในภูมิภาค",
-            "why": "การผลิตเฟอร์นิเจอร์ส่งออกระดับอุตสาหกรรมสร้างความต้องการใช้วัสดุขัดไม้ สายพานกระดาษทรายหน้ากว้าง และม้วนผ้าทรายอย่างสม่ำเสมอ",
-            "action": "จัดชุดข้อเสนอสายพานขัดไม้หน้ากว้างและกระดาษทรายขัดละเอียดสำหรับนำเสนอโรงงานผลิตเฟอร์นิเจอร์เพื่อการส่งออก"
+            "title": "การบินไทยเดินหน้าขยายฝูงบินแตะ 150 ลำ ปูทางดีมานด์งานซ่อมบำรุงอากาศยานระยะยาว",
+            "summary": "การบินไทยวางแผนลงทุนจัดหาฝูงบินแตะ 150 ลำ เพื่อเสริมศักยภาพการแข่งขันและผลักดันให้อุตสาหกรรมการบินของไทยก้าวสู่ศูนย์กลางการบินระดับภูมิภาค",
+            "why": "ขนาดฝูงบินประจำการที่เพิ่มขึ้นอย่างมากจะเพิ่มรอบการซ่อมบำรุงเครื่องบินในประเทศ สร้างความต้องการใช้วัสดุขัดและเตรียมผิวเกรดการบินอย่างต่อเนื่อง",
+            "action": "เร่งคัดสรรและทดสอบสินค้ากลุ่มขัดละเอียดและเตรียมผิวที่ได้มาตรฐานการบิน เพื่อเตรียมความพร้อมสำหรับตลาดจัดซื้อของศูนย์ซ่อม MRO"
           }
         }
       ],
