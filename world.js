@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-09",
-      "summary": "Today's global trend briefing focuses on specialized abrasive tooling for ceramics and stone, evolving coating innovations, and supply chain shifts in the steel and metal industries impacting manufacturing costs.",
+      "summary": "Global market intelligence highlights steady growth in precision finishing demand within a $72B+ abrasives sector, alongside automotive supply chain shifts and North American steel cost pressures.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปเทรนด์โลกประจำวัน เน้นเรื่องเครื่องมือขัดเฉพาะทางสำหรับหินและเซรามิก นวัตกรรมสารเคลือบที่พัฒนาขึ้น และการเปลี่ยนแปลงห่วงโซ่อุปทานในอุตสาหกรรมเหล็กและโลหะที่ส่งผลต่อต้นทุนการผลิต"
+        "summary": "ข้อมูลเชิงลึกระดับโลกชี้ให้เห็นถึงความต้องการที่เติบโตอย่างต่อเนื่องในการขัดแต่งผิวความละเอียดสูงในตลาดวัสดุขัด (Abrasives) มูลค่ากว่า 7.2 หมื่นล้านดอลลาร์ พร้อมกับการเปลี่ยนแปลงในห่วงโซ่อุปทานยานยนต์และแรงกดดันด้านต้นทุนเหล็กในอเมริกาเหนือ"
       },
       "items": [
         {
           "id": "20261209-w1",
           "tag": "abrasive",
           "rating": "green",
-          "source": "Kitsap Sun",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ3NjMHBVQ3dQSkk0ZnVmbHlaM0NyaUZxUGYzVjhMNFNrbnB1eUpybkFqSmgtbk9Cc0pQRF9Ba2xDTk1zTWh0Z2NGV1F6eGlBS0V1YWt5YThWeXNnV3FKVTd0MVR2ak9lVzBoV2Z5X1I0S2dwRjBrZ0x4LVlwbUFYZGhPT2JfS2pjRnlZbF9vXzNGTTJWQnJpY2pJbEJKdVdKb3FpVWFqRE1FcV9RRGlLOFpvbVBCWmcyMTdrRUltLVY?oc=5",
-          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
-          "summary": "A comprehensive market review ranks top suppliers providing diamond flap discs tailored for demanding hard materials like stone, glass, and ceramics.",
-          "why": "High-performance diamond abrasives are critical for precision surface finishing in hard-to-grind materials, signaling a profitable product expansion area.",
-          "action": "Evaluate the viability of sourcing or expanding our premium diamond abrasive line for stone and specialized glass applications.",
+          "source": "EIN News",
+          "date": "2026-10-19",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaXF6OEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg?oc=5",
+          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
+          "summary": "The global abrasives market is projected to reach $72.2 billion by 2030, expanding at a robust 7.6% compound annual growth rate driven heavily by high-precision finishing requirements across industries.",
+          "why": "This validates long-term macro growth for our core product lines, especially in high-end polishing and deburring applications.",
+          "action": "Prioritize marketing high-precision coated and bonded abrasive lines to capture expanding industrial demand.",
           "th": {
-            "title": "10 อันดับซัพพลายเออร์แผ่นขัดเพชร (Diamond Flap Disc) สำหรับงานหิน กระจก และเซรามิก",
-            "summary": "รายงานการจัดอันดับซัพพลายเออร์ชั้นนำที่ผลิตแผ่นขัดเพชรสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
-            "why": "วัสดุขัดเพชรประสิทธิภาพสูงมีความสำคัญมากสำหรับการขัดตกแต่งผิววัสดุแข็ง ซึ่งแสดงให้เห็นถึงโอกาสในการขยายกลุ่มสินค้าที่ทำกำไรได้ดี",
-            "action": "ประเมินความเป็นไปได้ในการจัดหาหรือขยายกลุ่มผลิตภัณฑ์กระดาษทราย/ใบขัดเพชรระดับพรีเมียมสำหรับงานหินและกระจก"
+            "title": "ตลาดวัสดุขัด (Abrasives) จะเติบโตแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 ด้วยอัตราเติบโต 7.6%",
+            "summary": "ตลาดวัสดุขัดทั่วโลกคาดว่าจะเติบโตถึง 7.22 หมื่นล้านดอลลาร์ในปี 2030 ขยายตัว 7.6% ต่อปี ขับเคลื่อนโดยความต้องการขัดแต่งผิวความแม่นยำสูงในภาคอุตสาหกรรม",
+            "why": "สิ่งนี้ยืนยันแนวโน้มการเติบโตในระยะยาวสำหรับกลุ่มผลิตภัณฑ์หลักของเรา โดยเฉพาะในงานขัดเงาและลบคมความละเอียดสูง",
+            "action": "ให้ความสำคัญกับการทำตลาดผลิตภัณฑ์กระดาษทรายและหินเจียรความละเอียดสูงเพื่อรองรับความต้องการอุตสาหกรรมที่ขยายตัว"
           }
         },
         {
           "id": "20261209-w2",
           "tag": "steel",
-          "rating": "amber",
-          "source": "World Economic Forum",
-          "date": "2026-04-21",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3hudkhpWE9BVTdWSk5BQWV2SWpBNHZxOUFfY2Rxcy0weW4tc2c2UFE1blAwRjVvYzRFcE9TdW1iVTdfYXBSVGk0UER5ZDVFQkZybG51bEY2QmhYemE3anRJbERYRW9KUkZHcHZ2eHZCMTRSMWlYMklYTDNPdzZGYzZZOFQtblNBMktoS2RNSndvX1dDRlZQSlBUT1pVdE1FN0ozOFZibUxlaHFGT1FjNUpZWEEyZGFrMTJUTXhPNA?oc=5",
-          "title": "How the Iran war is disrupting India's steel production amid fuel shortages and rising costs",
-          "summary": "Geopolitical conflicts in the Middle East are causing fuel shortages and spiking operational costs, directly disrupting steel production output in major manufacturing hubs like India.",
-          "why": "Steel production slowdowns and rising operational costs in major exporting countries affect regional metal pricing and downstream fabrication activity.",
-          "action": "Monitor metal fabrication trends closely to anticipate demand fluctuations among our industrial metalworking customers.",
+          "rating": "green",
+          "source": "S&P Global",
+          "date": "2026-08-26",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
+          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
+          "summary": "Metal industry stakeholders are voicing cost and market stability concerns as trade policy tensions impact North American metal supply chains.",
+          "why": "Metal price volatility directly affects our manufacturing and automotive/steel sector customers' operating costs and production volumes.",
+          "action": "Monitor raw material price trends closely to anticipate potential procurement adjustments from local metalworking clients.",
           "th": {
-            "title": "สงครามอิหร่านส่งผลกระทบต่อการผลิตเหล็กของอินเดียท่ามกลางภาวะขาดแคลนเชื้อเพลิงและต้นทุนที่สูงขึ้น",
-            "summary": "ความขัดแย้งทางภูมิรัฐศาสตร์ในตะวันออกกลางทำให้เกิดภาวะขาดแคลนเชื้อเพลิงและต้นทุนการดำเนินงานพุ่งสูงขึ้น ส่งผลกระทบโดยตรงต่อปริมาณการผลิตเหล็กในอินเดีย",
-            "why": "การชะลอตัวของการผลิตเหล็กและต้นทุนที่สูงขึ้นในประเทศผู้ส่งออกหลักส่งผลต่อราคากลุ่มโลหะและกิจกรรมการขึ้นรูปโลหะ",
-            "action": "ติดตามสถานการณ์การแปรรูปโลหะอย่างใกล้ชิด เพื่อคาดการณ์ความผันผวนของความต้องการจากกลุ่มลูกค้าอุตสาหกรรมโลหะ"
+            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดาและสหรัฐฯ",
+            "summary": "ผู้มีส่วนเกี่ยวข้องในอุตสาหกรรมโลหะแสดงความกังวลเรื่องต้นทุนและเสถียรภาพของตลาด เนื่องจากความตึงเครียดด้านนโยบายการค้าส่งผลกระทบต่อห่วงโซ่อุปทานโลหะในอเมริกาเหนือ",
+            "why": "ความผันผวนของราคาโลหะส่งผลโดยตรงต่อต้นทุนการดำเนินงานและปริมาณการผลิตของลูกค้าในกลุ่มโลหการและยานยนต์ของเรา",
+            "action": "ติดตามแนวโน้มราคาวัตถุดิบอย่างใกล้ชิดเพื่อเตรียมรับมือกับการปรับเปลี่ยนคำสั่งซื้อของลูกค้ากลุ่มโลหะ"
           }
         },
         {
           "id": "20261209-w3",
-          "tag": "coating",
+          "tag": "auto",
           "rating": "amber",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "Industry leaders highlight how sustainability targets, advanced chemical formulations, and digital integration are reshaping the future of the coatings sector.",
-          "why": "Changes in surface coatings and paint formulations directly influence the preparation and sanding requirements needed before and after coating applications.",
-          "action": "Stay updated on new eco-friendly coating formulas that may require modified surface preparation or finer sanding grit profiles.",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMExMd0h3VTZZUGVhTmVoNENZT0RDYkZhOFlTUzZUd3RmT0RNRGJKVjlQVTBmRnkwa21iZEl6ZlNJYmIzVTjjQzU1eGhrcTFPOHhNQWRlSWVWaDlwR2FIVGZmSWJlQk00ZmNRUE5oc1owOGtPSzM2QzNCY0R4YXJNdjdwWExHVzNDM1JXSGRpMnNTdHQ1QXdnWlk2MFlFc21GRXd5QjVVYVItalFMN2hjZmZqZi1nd2I5aVBhYlRhbTQ?oc=5",
+          "title": "China's car industry consolidation begins: who will survive?",
+          "summary": "China's fiercely competitive automotive manufacturing sector is undergoing consolidation, shifting focus toward operational efficiency and structural survival.",
+          "why": "Automotive manufacturing consolidation alters global export dynamics, influencing how local tier-suppliers source surface prep and finishing tools.",
+          "action": "Keep an eye on shifting automotive export standards and supply chain adjustments from Chinese manufacturing investments in Southeast Asia.",
           "th": {
-            "title": "กำหนดอนาคตใหม่แห่งวงการเคลือบผิว: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
-            "summary": "ผู้นำอุตสาหกรรมเน้นย้ำถึงเป้าหมายด้านความยั่งยืน สูตรเคมีขั้นสูง และการบูรณาการดิจิทัลที่กำลังกำหนดอนาคตของภาคอุตสาหกรรมสีและสารเคลือบ",
-            "why": "การเปลี่ยนแปลงของสูตรสารเคลือบผิวและสีส่งผลโดยตรงต่อกระบวนการเตรียมพื้นผิวและความต้องการกระดาษทรายก่อนและหลังการเคลือบ",
-            "action": "ติดตามข่าวสารเกี่ยวกับสูตรสารเคลือบที่เป็นมิตรต่อสิ่งแวดล้อม ซึ่งอาจต้องปรับเปลี่ยนขั้นตอนการเตรียมพื้นผิวหรือใช้กระดาษทรายเบอร์ละเอียดขึ้น"
+            "title": "อุตสาหกรรมรถยนต์ของจีนเริ่มเข้าสู่กระบวนการควบรวมกิจการ: ใครจะอยู่รอด?",
+            "summary": "ภาคการผลิตยานยนต์ของจีนที่มีการแข่งขันสูงกำลังเผชิญกับการควบรวมกิจการ โดยหันมาเน้นประสิทธิภาพการดำเนินงานและความอยู่รอดทางโครงสร้าง",
+            "why": "การควบรวมในอุตสาหกรรมยานยนต์เปลี่ยนพลวัตการส่งออกระดับโลก ซึ่งส่งผลต่อวิธีที่ซัพพลายเออร์ท้องถิ่นจัดซื้อเครื่องมือเตรียมผิวและขัดแต่ง",
+            "action": "จับตาดูมาตรฐานการส่งออกยานยนต์ที่เปลี่ยนไปและการปรับห่วงโซ่อุปทานจากการลงทุนผลิตของจีนในเอเชียตะวันออกเฉียงใต้"
           }
         }
       ]
