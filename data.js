@@ -3,46 +3,64 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-09",
-      "summary": "Today has limited new developments. Key updates highlight Toyota urging the government to safeguard domestic assembly plants against imported CBUs, while the FTI demands tighter inspection on scrap metal imports following illicit e-waste smuggling.",
-      "directCount": 0,
+      "summary": "Today's fresh news volume is relatively low as major automotive and trade regulatory stories were already reported earlier. Current developments highlight long-term supply chain overhauls in automotive and joint airline investments in the U-Tapao MRO hub.",
+      "directCount": 1,
       "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นสำคัญเน้นไปที่โตโยต้าเรียกร้องให้รัฐบาลปกป้องฐานการผลิตยานยนต์ในประเทศจากปัญหารถนำเข้าสำเร็จรูป (CBU) และ ส.อ.ท. เร่งผลักดันการตรวจเข้มการนำเข้าเศษเหล็กหลังพบการสวมรอยขยะอิเล็กทรอนิกส์"
+        "summary": "วันนี้มีข่าวใหม่ไม่มากเนื่องจากประเด็นหลักด้านยานยนต์และนโยบายการค้าได้รายงานไปก่อนหน้าแล้ว โดยความเคลื่อนไหวสำคัญยังคงอยู่ที่การยกเครื่องห่วงโซ่การผลิตยานยนต์และการร่วมทุนศูนย์ซ่อมบำรุงอากาศยาน (MRO) อู่ตะเภา"
       },
       "items": [
         {
           "id": "20261209-1",
           "tag": "auto",
           "rating": "amber",
-          "source": "Brand Inside",
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3dLU1pEMDZvRXhxME5FbFY5Mkg5anlSaUxzdUJ0Z3RHWjhTN2ZvMHY2N1p4V1VmZjhvdWZUU0hvbXo5b0lyQ0Y4Qlk0UWp1TUdqbjVXLWwyZ19VNVlRRGg2RVVONDhoNG9wdGZUa2JMZDFKa1hhTHJFR05ETFhvTjBRMjgxQml0aW94UkNfd0lqWWxx?oc=5",
-          "title": "Toyota Urges Thai Government to Protect Domestic Auto Plants Against Surging CBU Imports",
-          "summary": "Toyota called on the Thai government to prioritize automakers investing in local production rather than overly favoring completely built-up (CBU) vehicle imports.",
-          "why": "Toyota and its Tier-1 Japanese suppliers form the core customer base for MK's surface-finishing abrasives, making domestic assembly volumes crucial.",
-          "action": "Maintain close communication with Japanese auto parts procurement teams to track 2027 production runs and abrasive stock replenishment.",
+          "source": "LINE TODAY",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92NEJKbHE3b0VScURsYS14SGR4czg3bEZHRGNsRmppbUQ5ODJXcy00eHIza2JDUmYtSTZNdl9nNWQxUm00a3ZWczBjdG5hLXVlcS1IUk5B?oc=5",
+          "title": "Thai Automotive Industry at Crossroads: Urgent Restructuring Needed to Retain Production Base",
+          "summary": "Thai automotive manufacturing faces critical pressure to restructure supply chains and upgrade factory capabilities to maintain its regional production hub status.",
+          "why": "Factory retooling and shifts toward updated component standards create new openings for specialized grinding and deburring solutions.",
+          "action": "Engage Tier-1 and Tier-2 auto parts customers to assess their abrasive needs during production line reconfigurations.",
           "th": {
-            "title": "โตโยต้าเตือนรัฐบาลไทยอย่าเอื้อรถนำเข้า CBU จนกระทบฐานการผลิตยานยนต์ในประเทศ",
-            "summary": "โตโยต้าเรียกร้องให้รัฐบาลไทยให้ความสำคัญกับค่ายรถที่ลงทุนสร้างฐานการผลิตในไทย แทนที่จะสนับสนุนการนำเข้ารถยนต์สำเร็จรูปทั้งคัน (CBU)",
-            "why": "โตโยต้าและซัพพลายเออร์ Tier-1 ญี่ปุ่นคือกลุ่มลูกค้าหลักของ MK ซึ่งปริมาณการผลิตประกอบรถในประเทศส่งผลโดยตรงต่อยอดสั่งซื้อวัสดุขัดผิว",
-            "action": "ประสานงานกับฝ่ายจัดซื้อของโรงงานผลิตชิ้นส่วนยานยนต์ญี่ปุ่นอย่างใกล้ชิด เพื่อติดตามแผนการผลิตและเตรียมสต็อกวัสดุขัดสำหรับปี 2027"
+            "title": "ยานยนต์ไทยถึงทางแยก เร่งยกเครื่องซัพพลายเชนก่อนสูญเสียฐานการผลิต",
+            "summary": "ภาคการผลิตยานยนต์ไทยเผชิญแรงกดดันในการปรับโครงสร้างห่วงโซ่การผลิตและยกระดับโรงงาน เพื่อรักษาความได้เปรียบในฐานะศูนย์กลางการผลิตระดับภูมิภาค",
+            "why": "การปรับปรุงสายการผลิตและมาตรฐานชิ้นส่วนใหม่เปิดโอกาสในการนำเสนอวัสดุขัดและจานเจียรเฉพาะทางสำหรับงานเตรียมผิวโลหะ",
+            "action": "เข้าพบลูกค้าชิ้นส่วนยานยนต์ Tier-1 และ Tier-2 เพื่อสำรวจและรองรับความต้องการวัสดุขัดในช่วงปรับเปลี่ยนสายการผลิต"
           }
         },
         {
           "id": "20261209-2",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Thansettakij",
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81NVpBc1NadHpsVUR0N1ZaUnJ4bXR2OXozNWhXSlVzODhHOUtjMnprQnBHYTJiem0xUUExOGR1NW1OVHl5WEZSMHRtSWF3VGZzNnhDOW53?oc=5",
-          "title": "FTI Demands 100% Inspection as Electronic Waste Smuggled into Thailand Under Scrap Metal Label",
-          "summary": "The Federation of Thai Industries urged strict customs screening after 238 tons of electronic waste were intercepted being illegally imported as industrial scrap steel.",
-          "why": "Stricter scrap metal inspection and raw material delays can disrupt furnace smelting cycles and deburring operations across local steel mills.",
-          "action": "Check inventory levels and heavy-duty grinding wheel usage with steel mill and foundry clients facing customs clearance delays.",
+          "tag": "aero",
+          "rating": "green",
+          "source": "LINE TODAY",
+          "date": "2025-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGRUZSdllROFR5LVMtQ1plTjJMNkFvRmNOeEtsWTJCNGxBbHFYNndUcWc0VVc4c05RVjdrdEIzVlZ3MXZWMGN0TWZ2RzFycWFyODBCYVdR?oc=5",
+          "title": "Thai Airways and Bangkok Airways Partner on 10-Billion-Baht U-Tapao Aviation MRO Hub",
+          "summary": "Thai Airways and Bangkok Airways have agreed to jointly manage facilities for the 10-billion-baht aircraft maintenance center at U-Tapao.",
+          "why": "Large-scale MRO operations generate continuous demand for aerospace-grade abrasives, precision flap wheels, and fine finishing discs.",
+          "action": "Initiate contact with engineering and procurement teams at Thai Airways and Bangkok Airways to pre-qualify our aerospace abrasive product lines.",
           "th": {
-            "title": "ส.อ.ท. จี้รัฐเปิดตรวจ 100% หลังพบขยะอิเล็กทรอนิกส์สวมรอยนำเข้าเป็นเศษเหล็กทะลักเข้าไทย",
-            "summary": "สภาอุตสาหกรรมแห่งประเทศไทย (ส.อ.ท.) หนุนภาครัฐปราบปรามขยะอิเล็กทรอนิกส์สวมรอยเป็นเศษเหล็ก 238 ตัน พร้อมเสนอให้ตรวจตู้สินค้า 100% ถึงโรงงานผู้ใช้จริง",
-            "why": "มาตรการตรวจสอบที่เข้มงวดและความล่าช้าของวัตถุดิบเศษเหล็กอาจกระทบรอบการหลอมและขัดลบครีบของโรงงานเหล็กในไทย",
-            "action": "สำรวจสต็อกและอัตราการใช้หินเจียรกับลูกค้ากลุ่มโรงหล่อและโรงรีดเหล็กที่อาจติดขัดด้านพิธีการศุลกากรนำเข้าเศษโลหะ"
+            "title": "การบินไทยจับมือบางกอกแอร์เวย์ส ลุยศูนย์ซ่อมอากาศยานอู่ตะเภาหมื่นล้าน แบ่งพื้นที่บริหาร",
+            "summary": "การบินไทยและบางกอกแอร์เวย์สบรรลุข้อตกลงร่วมพัฒนาและจัดสรรพื้นที่บริหารในโครงการศูนย์ซ่อมอากาศยาน (MRO) มูลค่า 1 หมื่นล้านบาท ณ อู่ตะเภา",
+            "why": "ศูนย์ซ่อมบำรุงอากาศยานขนาดใหญ่มีความต้องการวัสดุขัดเกรดการบิน จานขัดละเอียด และผ้าทรายสำหรับงานโครงสร้างและชิ้นส่วนเครื่องบินอย่างต่อเนื่อง",
+            "action": "เร่งประสานงานฝ่ายจัดซื้อและวิศวกรรมซ่อมบำรุงของ THAI และ BA เพื่อยื่นขอขึ้นทะเบียนคุณสมบัติสินค้าวัสดุขัดสำหรับงานอากาศยาน"
+          }
+        },
+        {
+          "id": "20261209-3",
+          "tag": "furniture",
+          "rating": "amber",
+          "source": "posttoday",
+          "date": "2026-02-20",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxXzVZOHRNaDlMYzJBM2F6S1FPc0Vkcy1Sc2JWRnl1VklJY2ZCSEpsOUJ0RG13b0I1cHBpXzBUOUhlSHdpdV9uV1cyZGJHT2pNaF83cw?oc=5",
+          "title": "ASEAN Furniture Sector Expands as Top 4 Exporters Capture 90% of Global Shipments",
+          "summary": "ASEAN furniture manufacturing shows steady growth, with four leading countries, including Thailand, accounting for 90% of regional export volume.",
+          "why": "Stable export furniture manufacturing sustains recurring B2B demand for wide sanding belts, abrasive rolls, and finish-sanding consumables.",
+          "action": "Promote bundled offers of wide sanding belts and fine finishing paper tailored to large export furniture producers.",
+          "th": {
+            "title": "อุตสาหกรรมเฟอร์นิเจอร์อาเซียนขยายตัว 4 ชาติหลักครองส่วนแบ่งส่งออกกว่า 90%",
+            "summary": "ภาคการผลิตเฟอร์นิเจอร์อาเซียนเติบโตต่อเนื่อง โดย 4 ชาติผู้ส่งออกหลักรวมถึงไทยครองสัดส่วนถึง 90% ของมูลค่าส่งออกในภูมิภาค",
+            "why": "การผลิตเฟอร์นิเจอร์ส่งออกระดับอุตสาหกรรมสร้างความต้องการใช้วัสดุขัดไม้ สายพานกระดาษทรายหน้ากว้าง และม้วนผ้าทรายอย่างสม่ำเสมอ",
+            "action": "จัดชุดข้อเสนอสายพานขัดไม้หน้ากว้างและกระดาษทรายขัดละเอียดสำหรับนำเสนอโรงงานผลิตเฟอร์นิเจอร์เพื่อการส่งออก"
           }
         }
       ],
