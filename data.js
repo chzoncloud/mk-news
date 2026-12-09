@@ -2,6 +2,53 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-09",
+      "summary": "Today has limited new developments. Key updates highlight Toyota urging the government to safeguard domestic assembly plants against imported CBUs, while the FTI demands tighter inspection on scrap metal imports following illicit e-waste smuggling.",
+      "directCount": 0,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นสำคัญเน้นไปที่โตโยต้าเรียกร้องให้รัฐบาลปกป้องฐานการผลิตยานยนต์ในประเทศจากปัญหารถนำเข้าสำเร็จรูป (CBU) และ ส.อ.ท. เร่งผลักดันการตรวจเข้มการนำเข้าเศษเหล็กหลังพบการสวมรอยขยะอิเล็กทรอนิกส์"
+      },
+      "items": [
+        {
+          "id": "20261209-1",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Brand Inside",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3dLU1pEMDZvRXhxME5FbFY5Mkg5anlSaUxzdUJ0Z3RHWjhTN2ZvMHY2N1p4V1VmZjhvdWZUU0hvbXo5b0lyQ0Y4Qlk0UWp1TUdqbjVXLWwyZ19VNVlRRGg2RVVONDhoNG9wdGZUa2JMZDFKa1hhTHJFR05ETFhvTjBRMjgxQml0aW94UkNfd0lqWWxx?oc=5",
+          "title": "Toyota Urges Thai Government to Protect Domestic Auto Plants Against Surging CBU Imports",
+          "summary": "Toyota called on the Thai government to prioritize automakers investing in local production rather than overly favoring completely built-up (CBU) vehicle imports.",
+          "why": "Toyota and its Tier-1 Japanese suppliers form the core customer base for MK's surface-finishing abrasives, making domestic assembly volumes crucial.",
+          "action": "Maintain close communication with Japanese auto parts procurement teams to track 2027 production runs and abrasive stock replenishment.",
+          "th": {
+            "title": "โตโยต้าเตือนรัฐบาลไทยอย่าเอื้อรถนำเข้า CBU จนกระทบฐานการผลิตยานยนต์ในประเทศ",
+            "summary": "โตโยต้าเรียกร้องให้รัฐบาลไทยให้ความสำคัญกับค่ายรถที่ลงทุนสร้างฐานการผลิตในไทย แทนที่จะสนับสนุนการนำเข้ารถยนต์สำเร็จรูปทั้งคัน (CBU)",
+            "why": "โตโยต้าและซัพพลายเออร์ Tier-1 ญี่ปุ่นคือกลุ่มลูกค้าหลักของ MK ซึ่งปริมาณการผลิตประกอบรถในประเทศส่งผลโดยตรงต่อยอดสั่งซื้อวัสดุขัดผิว",
+            "action": "ประสานงานกับฝ่ายจัดซื้อของโรงงานผลิตชิ้นส่วนยานยนต์ญี่ปุ่นอย่างใกล้ชิด เพื่อติดตามแผนการผลิตและเตรียมสต็อกวัสดุขัดสำหรับปี 2027"
+          }
+        },
+        {
+          "id": "20261209-2",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Thansettakij",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81NVpBc1NadHpsVUR0N1ZaUnJ4bXR2OXozNWhXSlVzODhHOUtjMnprQnBHYTJiem0xUUExOGR1NW1OVHl5WEZSMHRtSWF3VGZzNnhDOW53?oc=5",
+          "title": "FTI Demands 100% Inspection as Electronic Waste Smuggled into Thailand Under Scrap Metal Label",
+          "summary": "The Federation of Thai Industries urged strict customs screening after 238 tons of electronic waste were intercepted being illegally imported as industrial scrap steel.",
+          "why": "Stricter scrap metal inspection and raw material delays can disrupt furnace smelting cycles and deburring operations across local steel mills.",
+          "action": "Check inventory levels and heavy-duty grinding wheel usage with steel mill and foundry clients facing customs clearance delays.",
+          "th": {
+            "title": "ส.อ.ท. จี้รัฐเปิดตรวจ 100% หลังพบขยะอิเล็กทรอนิกส์สวมรอยนำเข้าเป็นเศษเหล็กทะลักเข้าไทย",
+            "summary": "สภาอุตสาหกรรมแห่งประเทศไทย (ส.อ.ท.) หนุนภาครัฐปราบปรามขยะอิเล็กทรอนิกส์สวมรอยเป็นเศษเหล็ก 238 ตัน พร้อมเสนอให้ตรวจตู้สินค้า 100% ถึงโรงงานผู้ใช้จริง",
+            "why": "มาตรการตรวจสอบที่เข้มงวดและความล่าช้าของวัตถุดิบเศษเหล็กอาจกระทบรอบการหลอมและขัดลบครีบของโรงงานเหล็กในไทย",
+            "action": "สำรวจสต็อกและอัตราการใช้หินเจียรกับลูกค้ากลุ่มโรงหล่อและโรงรีดเหล็กที่อาจติดขัดด้านพิธีการศุลกากรนำเข้าเศษโลหะ"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-08",
       "summary": "A newly unveiled EV excise tax structure will penalize imported vehicles starting 2027 and enforce local content requirements, directly boosting domestic auto parts finishing demand, while newly formalized aviation MRO and woodworking developments offer targeted opportunities.",
       "directCount": 1,
@@ -659,5 +706,5 @@ window.NEWS_ARCHIVE = {
       "terms": {}
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 };
