@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-09",
-      "summary": "Today's briefing focuses on global manufacturing dynamics, including the expanding abrasives market driven by precision finishing, spray paint market growth, and metal industry cost pressures.",
+      "summary": "Today's global trend briefing focuses on specialized abrasive tooling for ceramics and stone, evolving coating innovations, and supply chain shifts in the steel and metal industries impacting manufacturing costs.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข่าววันนี้เน้นไปที่พลวัตการผลิตระดับโลก รวมถึงตลาดวัสดุขัดถูที่เติบโตจากความต้องการขัดแต่งผิวความแม่นยำสูง การเติบโตของตลาดสีสเปรย์ และแรงกดดันด้านต้นทุนในอุตสาหกรรมโลหะ"
+        "summary": "สรุปเทรนด์โลกประจำวัน เน้นเรื่องเครื่องมือขัดเฉพาะทางสำหรับหินและเซรามิก นวัตกรรมสารเคลือบที่พัฒนาขึ้น และการเปลี่ยนแปลงห่วงโซ่อุปทานในอุตสาหกรรมเหล็กและโลหะที่ส่งผลต่อต้นทุนการผลิต"
       },
       "items": [
         {
           "id": "20261209-w1",
           "tag": "abrasive",
           "rating": "green",
-          "source": "EIN News",
-          "date": "2026-10-19",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaXF6OEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg?oc=5",
-          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
-          "summary": "The global abrasives market is expanding rapidly at a 7.6% CAGR, heavily fueled by industrial demand for high-precision finishing technologies.",
-          "why": "Direct confirmation that our core industry is growing globally, especially in high-end precision applications.",
-          "action": "Focus our product offerings more toward high-precision sanding and grinding solutions.",
+          "source": "Kitsap Sun",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ3NjMHBVQ3dQSkk0ZnVmbHlaM0NyaUZxUGYzVjhMNFNrbnB1eUpybkFqSmgtbk9Cc0pQRF9Ba2xDTk1zTWh0Z2NGV1F6eGlBS0V1YWt5YThWeXNnV3FKVTd0MVR2ak9lVzBoV2Z5X1I0S2dwRjBrZ0x4LVlwbUFYZGhPT2JfS2pjRnlZbF9vXzNGTTJWQnJpY2pJbEJKdVdKb3FpVWFqRE1FcV9RRGlLOFpvbVBCWmcyMTdrRUltLVY?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "A comprehensive market review ranks top suppliers providing diamond flap discs tailored for demanding hard materials like stone, glass, and ceramics.",
+          "why": "High-performance diamond abrasives are critical for precision surface finishing in hard-to-grind materials, signaling a profitable product expansion area.",
+          "action": "Evaluate the viability of sourcing or expanding our premium diamond abrasive line for stone and specialized glass applications.",
           "th": {
-            "title": "ตลาดวัสดุขัดถูพุ่งแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 เติบโต 7.6% จากความต้องการงานขัดผิวความแม่นยำสูง",
-            "summary": "ตลาดวัสดุขัดถูทั่วโลกกำลังเติบโตอย่างรวดเร็วด้วยอัตรา CAGR 7.6% ซึ่งขับเคลื่อนโดยความต้องการทางอุตสาหกรรมสำหรับเทคโนโลยีการขัดแต่งผิวที่มีความแม่นยำสูง",
-            "why": "เป็นเครื่องยืนยันชัดเจนว่าอุตสาหกรรมหลักของเรากำลังเติบโตทั่วโลก โดยเฉพาะในงานขัดที่มีความแม่นยำสูง",
-            "action": "มุ่งเน้นการนำเสนอสินค้ากลุ่มกระดาษทรายและใบเจียรที่เน้นความแม่นยำสูงให้มากขึ้น"
+            "title": "10 อันดับซัพพลายเออร์แผ่นขัดเพชร (Diamond Flap Disc) สำหรับงานหิน กระจก และเซรามิก",
+            "summary": "รายงานการจัดอันดับซัพพลายเออร์ชั้นนำที่ผลิตแผ่นขัดเพชรสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
+            "why": "วัสดุขัดเพชรประสิทธิภาพสูงมีความสำคัญมากสำหรับการขัดตกแต่งผิววัสดุแข็ง ซึ่งแสดงให้เห็นถึงโอกาสในการขยายกลุ่มสินค้าที่ทำกำไรได้ดี",
+            "action": "ประเมินความเป็นไปได้ในการจัดหาหรือขยายกลุ่มผลิตภัณฑ์กระดาษทราย/ใบขัดเพชรระดับพรีเมียมสำหรับงานหินและกระจก"
           }
         },
         {
           "id": "20261209-w2",
-          "tag": "coating",
+          "tag": "steel",
           "rating": "amber",
-          "source": "Grand View Research",
-          "date": "2026-10-21",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVFFmNzdYeUVNNDNtN3ZwWmZGWDVHVzJZRzBKaUxZWGZvS1d3cWNZRW5NV2ItT19Pb00ya28wdWJCTUUtSGZLNWZuWU9aUm5rMFM2MWlzWXZicFg1aW1ibDVNeUhwQTFkNlNiQlZNUHVqbTdUeXVLUFJTZVZZck5LOG5ScXg?oc=5",
-          "title": "Spray Paints Market Size, Share & Trends Report 2026-2033",
-          "summary": "The spray paints market report highlights ongoing growth and trends from 2026 to 2033 across various industrial and consumer sectors.",
-          "why": "Surface preparation like sanding and abrasive smoothing is always required before spray painting in automotive and metal workshops.",
-          "action": "Monitor spray paint and coating trends to bundle surface prep advice or products for workshops.",
+          "source": "World Economic Forum",
+          "date": "2026-04-21",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3hudkhpWE9BVTdWSk5BQWV2SWpBNHZxOUFfY2Rxcy0weW4tc2c2UFE1blAwRjVvYzRFcE9TdW1iVTdfYXBSVGk0UER5ZDVFQkZybG51bEY2QmhYemE3anRJbERYRW9KUkZHcHZ2eHZCMTRSMWlYMklYTDNPdzZGYzZZOFQtblNBMktoS2RNSndvX1dDRlZQSlBUT1pVdE1FN0ozOFZibUxlaHFGT1FjNUpZWEEyZGFrMTJUTXhPNA?oc=5",
+          "title": "How the Iran war is disrupting India's steel production amid fuel shortages and rising costs",
+          "summary": "Geopolitical conflicts in the Middle East are causing fuel shortages and spiking operational costs, directly disrupting steel production output in major manufacturing hubs like India.",
+          "why": "Steel production slowdowns and rising operational costs in major exporting countries affect regional metal pricing and downstream fabrication activity.",
+          "action": "Monitor metal fabrication trends closely to anticipate demand fluctuations among our industrial metalworking customers.",
           "th": {
-            "title": "รายงานขนาด ส่วนแบ่ง และแนวโน้มตลาดสีสเปรย์ ปี 2026-2033",
-            "summary": "รายงานตลาดสีสเปรย์เน้นย้ำถึงการเติบโตและแนวโน้มตั้งแต่ปี 2026 ถึง 2033 ในภาคอุตสาหกรรมและผู้บริโภคต่างๆ",
-            "why": "งานเตรียมพื้นผิว เช่น การขัดกระดาษทรายและการลบคม จำเป็นต้องทำก่อนการพ่นสีในอุตสาหกรรมยานยนต์และงานโลหะเสมอ",
-            "action": "ติดตามแนวโน้มสีสเปรย์และสารเคลือบเพื่อนำเสนอคำแนะนำหรือผลิตภัณฑ์เตรียมพื้นผิวควบคู่กันไป"
+            "title": "สงครามอิหร่านส่งผลกระทบต่อการผลิตเหล็กของอินเดียท่ามกลางภาวะขาดแคลนเชื้อเพลิงและต้นทุนที่สูงขึ้น",
+            "summary": "ความขัดแย้งทางภูมิรัฐศาสตร์ในตะวันออกกลางทำให้เกิดภาวะขาดแคลนเชื้อเพลิงและต้นทุนการดำเนินงานพุ่งสูงขึ้น ส่งผลกระทบโดยตรงต่อปริมาณการผลิตเหล็กในอินเดีย",
+            "why": "การชะลอตัวของการผลิตเหล็กและต้นทุนที่สูงขึ้นในประเทศผู้ส่งออกหลักส่งผลต่อราคากลุ่มโลหะและกิจกรรมการขึ้นรูปโลหะ",
+            "action": "ติดตามสถานการณ์การแปรรูปโลหะอย่างใกล้ชิด เพื่อคาดการณ์ความผันผวนของความต้องการจากกลุ่มลูกค้าอุตสาหกรรมโลหะ"
           }
         },
         {
           "id": "20261209-w3",
-          "tag": "steel",
+          "tag": "coating",
           "rating": "amber",
-          "source": "S&P Global",
-          "date": "2026-08-26",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
-          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
-          "summary": "The metal industry is raising concerns regarding rising costs and market uncertainties stemming from trade tensions.",
-          "why": "Metal fabrication costs directly affect our B2B customers in steel and metal machining, influencing their spending on consumable abrasives.",
-          "action": "Be aware of metal cost volatility which may cause local customers to look for cost-effective abrasive alternatives.",
+          "source": "European Coatings",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
+          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
+          "summary": "Industry leaders highlight how sustainability targets, advanced chemical formulations, and digital integration are reshaping the future of the coatings sector.",
+          "why": "Changes in surface coatings and paint formulations directly influence the preparation and sanding requirements needed before and after coating applications.",
+          "action": "Stay updated on new eco-friendly coating formulas that may require modified surface preparation or finer sanding grit profiles.",
           "th": {
-            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดาและสหรัฐฯ",
-            "summary": "อุตสาหกรรมโลหะกำลังแสดงความกังวลเกี่ยวกับต้นทุนที่สูงขึ้นและความไม่แน่นอนของตลาดจากความตึงเครียดทางการค้า",
-            "why": "ต้นทุนการผลิตโลหะส่งผลโดยตรงต่อลูกค้า B2B ของเราในกลุ่มอุตสาหกรรมเหล็กและเครื่องจักร ซึ่งมีผลต่อการใช้งบซื้อวัสดุสิ้นเปลืองอย่างกระดาษทราย",
-            "action": "ระมัดระวังเรื่องความผันผวนของต้นทุนโลหะ ซึ่งอาจทำให้ลูกค้ามองหาทางเลือกวัสดุขัดถูที่คุ้มค่าราคามากขึ้น"
+            "title": "กำหนดอนาคตใหม่แห่งวงการเคลือบผิว: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
+            "summary": "ผู้นำอุตสาหกรรมเน้นย้ำถึงเป้าหมายด้านความยั่งยืน สูตรเคมีขั้นสูง และการบูรณาการดิจิทัลที่กำลังกำหนดอนาคตของภาคอุตสาหกรรมสีและสารเคลือบ",
+            "why": "การเปลี่ยนแปลงของสูตรสารเคลือบผิวและสีส่งผลโดยตรงต่อกระบวนการเตรียมพื้นผิวและความต้องการกระดาษทรายก่อนและหลังการเคลือบ",
+            "action": "ติดตามข่าวสารเกี่ยวกับสูตรสารเคลือบที่เป็นมิตรต่อสิ่งแวดล้อม ซึ่งอาจต้องปรับเปลี่ยนขั้นตอนการเตรียมพื้นผิวหรือใช้กระดาษทรายเบอร์ละเอียดขึ้น"
           }
         }
       ]
