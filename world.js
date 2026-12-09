@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "days": [
+    {
+      "date": "2026-12-09",
+      "summary": "Today's briefing focuses on global manufacturing dynamics, including the expanding abrasives market driven by precision finishing, spray paint market growth, and metal industry cost pressures.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปข่าววันนี้เน้นไปที่พลวัตการผลิตระดับโลก รวมถึงตลาดวัสดุขัดถูที่เติบโตจากความต้องการขัดแต่งผิวความแม่นยำสูง การเติบโตของตลาดสีสเปรย์ และแรงกดดันด้านต้นทุนในอุตสาหกรรมโลหะ"
+      },
+      "items": [
+        {
+          "id": "20261209-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "EIN News",
+          "date": "2026-10-19",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaXF6OEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg?oc=5",
+          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
+          "summary": "The global abrasives market is expanding rapidly at a 7.6% CAGR, heavily fueled by industrial demand for high-precision finishing technologies.",
+          "why": "Direct confirmation that our core industry is growing globally, especially in high-end precision applications.",
+          "action": "Focus our product offerings more toward high-precision sanding and grinding solutions.",
+          "th": {
+            "title": "ตลาดวัสดุขัดถูพุ่งแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 เติบโต 7.6% จากความต้องการงานขัดผิวความแม่นยำสูง",
+            "summary": "ตลาดวัสดุขัดถูทั่วโลกกำลังเติบโตอย่างรวดเร็วด้วยอัตรา CAGR 7.6% ซึ่งขับเคลื่อนโดยความต้องการทางอุตสาหกรรมสำหรับเทคโนโลยีการขัดแต่งผิวที่มีความแม่นยำสูง",
+            "why": "เป็นเครื่องยืนยันชัดเจนว่าอุตสาหกรรมหลักของเรากำลังเติบโตทั่วโลก โดยเฉพาะในงานขัดที่มีความแม่นยำสูง",
+            "action": "มุ่งเน้นการนำเสนอสินค้ากลุ่มกระดาษทรายและใบเจียรที่เน้นความแม่นยำสูงให้มากขึ้น"
+          }
+        },
+        {
+          "id": "20261209-w2",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "Grand View Research",
+          "date": "2026-10-21",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVFFmNzdYeUVNNDNtN3ZwWmZGWDVHVzJZRzBKaUxZWGZvS1d3cWNZRW5NV2ItT19Pb00ya28wdWJCTUUtSGZLNWZuWU9aUm5rMFM2MWlzWXZicFg1aW1ibDVNeUhwQTFkNlNiQlZNUHVqbTdUeXVLUFJTZVZZck5LOG5ScXg?oc=5",
+          "title": "Spray Paints Market Size, Share & Trends Report 2026-2033",
+          "summary": "The spray paints market report highlights ongoing growth and trends from 2026 to 2033 across various industrial and consumer sectors.",
+          "why": "Surface preparation like sanding and abrasive smoothing is always required before spray painting in automotive and metal workshops.",
+          "action": "Monitor spray paint and coating trends to bundle surface prep advice or products for workshops.",
+          "th": {
+            "title": "รายงานขนาด ส่วนแบ่ง และแนวโน้มตลาดสีสเปรย์ ปี 2026-2033",
+            "summary": "รายงานตลาดสีสเปรย์เน้นย้ำถึงการเติบโตและแนวโน้มตั้งแต่ปี 2026 ถึง 2033 ในภาคอุตสาหกรรมและผู้บริโภคต่างๆ",
+            "why": "งานเตรียมพื้นผิว เช่น การขัดกระดาษทรายและการลบคม จำเป็นต้องทำก่อนการพ่นสีในอุตสาหกรรมยานยนต์และงานโลหะเสมอ",
+            "action": "ติดตามแนวโน้มสีสเปรย์และสารเคลือบเพื่อนำเสนอคำแนะนำหรือผลิตภัณฑ์เตรียมพื้นผิวควบคู่กันไป"
+          }
+        },
+        {
+          "id": "20261209-w3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "S&P Global",
+          "date": "2026-08-26",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
+          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
+          "summary": "The metal industry is raising concerns regarding rising costs and market uncertainties stemming from trade tensions.",
+          "why": "Metal fabrication costs directly affect our B2B customers in steel and metal machining, influencing their spending on consumable abrasives.",
+          "action": "Be aware of metal cost volatility which may cause local customers to look for cost-effective abrasive alternatives.",
+          "th": {
+            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดาและสหรัฐฯ",
+            "summary": "อุตสาหกรรมโลหะกำลังแสดงความกังวลเกี่ยวกับต้นทุนที่สูงขึ้นและความไม่แน่นอนของตลาดจากความตึงเครียดทางการค้า",
+            "why": "ต้นทุนการผลิตโลหะส่งผลโดยตรงต่อลูกค้า B2B ของเราในกลุ่มอุตสาหกรรมเหล็กและเครื่องจักร ซึ่งมีผลต่อการใช้งบซื้อวัสดุสิ้นเปลืองอย่างกระดาษทราย",
+            "action": "ระมัดระวังเรื่องความผันผวนของต้นทุนโลหะ ซึ่งอาจทำให้ลูกค้ามองหาทางเลือกวัสดุขัดถูที่คุ้มค่าราคามากขึ้น"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "summary": "Today's global briefing highlights high-performance diamond tooling, regional manufacturing shifts in metal finishing, and automotive smart factory trends.",
@@ -812,70 +876,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ตลาดสีเคลือบอุตสาหกรรมยังคงพัฒนาอย่างต่อเนื่องโดยเน้นที่การป้องกันพื้นผิวขั้นสูง ความทนทาน และเทคโนโลยีการเคลือบที่เป็นมิตรต่อสิ่งแวดล้อม",
             "why": "สีเคลือบอุตสาหกรรมจำเป็นต้องมีการเตรียมพื้นผิว การขัดกระดาษทราย และการปรับสภาพผิวชิ้นงานที่แม่นยำ เพื่อให้มั่นใจในเรื่องการยึดเกาะและคุณภาพของผิวเคลือบ",
             "action": "จับคู่ผลิตภัณฑ์กระดาษทรายเตรียมพื้นผิวให้สอดคล้องกับข้อกำหนดในการเตรียมงานพ่นสีและเคลือบ"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "summary": "Today's global briefing highlights specialized metal finishing rankings and technical developments in surface preparation for stone, glass, and ceramics, alongside ongoing shifts in global steel markets.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปข่าวเด่นระดับโลกวันนี้เน้นการจัดอันดับผู้ให้บริการขัดแต่งผิวโลหะระดับโลกและเทคโนโลยีการเตรียมพื้นผิวสำหรับหิน กระจก และเซรามิก พร้อมกับแนวโน้มตลาดเหล็กโลกที่ยังคงเปลี่ยนแปลงอย่างต่อเนื่อง"
-      },
-      "items": [
-        {
-          "id": "20261125-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "The Detroit News",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV2NSZkoweU9KLXZTdElkem9ZNTN5dVlkajVoZ2FTSGNzd0pEalFya0Z3NlBuTUNxUmoxUFB5elI0ZU5iYUtXUDNjbHFLdU4wZHFzLXFmN0hCNlp3VzRkdlNhLVVZbWJUcWFhTjlUZHZ4X0R3SUZOOGxCcmdPS2lZd0lHRk9sRF94YjZNSlktSHhJQ0Vycm5EZ1lzZlRwZ2Z1dGdZc1ItTzRyT0tQSklhV1luRmdvbDdLUkRidGN0a1FVQkRIZ0R2cklmUQ?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A new comparative analysis ranks ten major global metal surface finishing suppliers, offering insights into competitive benchmarks for industrial polishing and deburring.",
-          "why": "Benchmarking top global finishing players helps MK understand technology standards, surface quality expectations, and competitive positioning in industrial abrasives.",
-          "action": "Review the ranked capabilities of these global players to identify potential product gaps or high-demand finishing segments we can target.",
-          "th": {
-            "title": "ซัพพลายเออร์ผู้ให้บริการขัดแต่งผิวโลหะ: การเปรียบเทียบจัดอันดับ 10 ผู้เล่นระดับโลก",
-            "summary": "บทวิเคราะห์เปรียบเทียบผู้ให้บริการขัดแต่งผิวโลหะรายใหญ่ 10 รายทั่วโลก เพื่อให้เห็นภาพรวมเกณฑ์มาตรฐานการแข่งขันด้านการขัดเงาและลบคมในอุตสาหกรรม",
-            "why": "การศึกษาเกณฑ์มาตรฐานของผู้นำระดับโลกช่วยให้ MK เข้าใจมาตรฐานเทคโนโลยี ความคาดหวังด้านคุณภาพผิวงาน และตำแหน่งทางการแข่งขันในตลาดวัสดุขัด",
-            "action": "ตรวจสอบความสามารถของบริษัทชั้นนำเหล่านี้เพื่อระบุช่องว่างด้านผลิตภัณฑ์หรือกลุ่มงานขัดที่กำลังมีความต้องการสูง"
-          }
-        },
-        {
-          "id": "20261125-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "The Detroit News",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
-          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
-          "summary": "An industry ranking identifies the top suppliers of diamond flap discs tailored for demanding hard-material applications including stone, glass, and ceramics.",
-          "why": "Diamond-based abrasives represent high-value segments outside standard metal applications, opening up expansion opportunities into hard substrate finishing.",
-          "action": "Evaluate our current portfolio for hard-material grinding and consider expanding our reach into specialized diamond abrasive applications.",
-          "th": {
-            "title": "10 อันดับซัพพลายเออร์แผ่นเจียรเพชร (Diamond Flap Disc) สำหรับงานหิน กระจก และเซรามิก",
-            "summary": "การจัดอันดับผู้ผลิตชั้นนำสำหรับแผ่นเจียรเคลือบเพชรที่ออกแบบมาโดยเฉพาะสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
-            "why": "วัสดุขัดประเภทเพชร (Diamond Abrasives) ถือเป็นกลุ่มสินค้ามูลค่าสูงนอกเหนือจากงานโลหะทั่วไป ซึ่งช่วยเพิ่มโอกาสขยายตลาดสู่การขัดพื้นผิววัสดุแข็ง",
-            "action": "ประเมินกลุ่มผลิตภัณฑ์สำหรับงานวัสดุแข็งของเรา และพิจารณาขยายตลาดเข้าสู่กลุ่มผลิตภัณฑ์วัสดุขัดเพชรเฉพาะทาง"
-          }
-        },
-        {
-          "id": "20261125-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "S&P Global",
-          "date": "2026-01-12",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2dWZXlTOFZfOHJFLXpFNlJrbExESXByZC1xMjZWUmdKWHI2MXdYemRLcVpjc0psLVRDZkVWb3ZkczVSeVBqZTNGYmkyTjZ2V3kzdk85WlNra3ZzVTFTT0JRbmVZNzByVWF2RHpXUHVsNEoycFJfVzRCYXVWYkN4cm1VN3IzcmN2d3RaaHVER1d6dE1BVkx3Q19uSWhFUVdpekZHWWNWV3IzVDNuQVl5RjZHcWhRa1ltLVZvUWk2bHg5S3Z1bkZONVNaR3F4Zw?oc=5",
-          "title": "Global steel industry battles surplus supply, protectionism",
-          "summary": "The worldwide steel market continues to navigate oversupply conditions and rising trade protectionism, impacting manufacturing cost structures globally.",
-          "why": "Steel demand and mill activity directly dictate the volume of heavy grinding, deburring, and surface prep consumables used by metal fabricators.",
-          "action": "Monitor local steel fabrication activity closely to adjust abrasive inventory levels in response to fluctuating metal production.",
-          "th": {
-            "title": "อุตสาหกรรมเหล็กโลกเผชิญหน้ากับภาวะล้นตลาดและลัทธิกีดกันทางการค้า",
-            "summary": "ตลาดเหล็กทั่วโลกยังคงต้องรับมือกับภาวะอุปทานล้นเกินและมาตรการกีดกันทางการค้าที่เพิ่มขึ้น ซึ่งส่งผลต่อโครงสร้างต้นทุนการผลิตทั่วโลก",
-            "why": "ความต้องการใช้เหล็กและกิจกรรมของโรงงานผลิตเหล็กส่งผลโดยตรงต่อปริมาณการใช้วัสดุสิ้นเปลืองสำหรับงานเจียร ลบคม และเตรียมพื้นผิวของผู้รับเหมางานโลหะ",
-            "action": "ติดตามกิจกรรมการผลิตในอุตสาหกรรมเหล็กในประเทศอย่างใกล้ชิด เพื่อปรับระดับสินค้าคงคลังกลุ่มวัสดุขัดให้สอดคล้องกับความผันผวนของการผลิตโลหะ"
           }
         }
       ]
