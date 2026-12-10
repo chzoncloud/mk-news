@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-10",
-      "summary": "Today's briefing features 3 key global signals covering metal surface finishing, metal casting demand, and anti-corrosion coatings, highlighting shifts in manufacturing standards and coating technologies.",
+      "summary": "Today's briefing highlights precision manufacturing in the abrasive sanding discs market, alongside key shifts in steel production and water-based coatings technology.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข่าวประจำวันนี้ประกอบด้วย 3 สัญญาณสำคัญระดับโลก ครอบคลุมเรื่องการตกแต่งผิวโลหะ ความต้องการในอุตสาหกรรมการหล่อโลหะ และสารเคลือบกันสนิม ซึ่งเน้นย้ำถึงการเปลี่ยนแปลงของมาตรฐานการผลิตและเทคโนโลยีการเคลือบผิว"
+        "summary": "สรุปข่าววันนี้เน้นการเติบโตด้านการผลิตที่มีความแม่นยำในตลาดแผ่นขัดกระดาษทราย พร้อมกับความเคลื่อนไหวสำคัญในอุตสาหกรรมเหล็กและเทคโนโลยีเคลือบสีสูตรน้ำ"
       },
       "items": [
         {
           "id": "20261210-w1",
           "tag": "abrasive",
           "rating": "green",
-          "source": "Detroit Free Press",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "An analysis comparing ten global suppliers of metal surface finishing, highlighting key competitors and capability standards in the market.",
-          "why": "Understanding how top global finishing suppliers position themselves helps MK benchmark our product quality and target competitive niches in the B2B market.",
-          "action": "Review our product portfolio against top global players to identify potential gaps in high-precision finishing offerings.",
+          "source": "IndexBox",
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdU04Q1JpbmhrelRWZjVxTXJ3Y2UteGh3TXBDUWd0dGg5OTZhZUJSQzZYYUR2d3ZFcFV5RWNPcHFYZC1SYlItYTdJYzQ0cHBpME9WX3hFVDhtMXZsREJXeTB4cVJscjdQa2JzM2FWdW5IX09KYmJ2OVFIVHFKZ0hMckhKOHVCRDlGSERVMVBlckZ2NlFGekFJOUtGSi1rRGpOYkpPbHk0bWFQWFlrdm54dkJTVEJqVkpMZVQyc2c2STdxVlNfV1h0SXZEZHg?oc=5",
+          "title": "Abrasive Sanding Discs Market To 2035: Precision Manufacturing and Automation Fuel Growth",
+          "summary": "The global abrasive sanding discs market is projected to expand significantly towards 2035, driven by automated manufacturing and demands for high-precision surface finishing.",
+          "why": "Directly impacts demand for high-end sanding discs and automated-compatible abrasives in industrial sectors.",
+          "action": "Monitor automation trends in surface finishing to align product specifications with automated application needs.",
           "th": {
-            "title": "ซัพพลายเออร์ด้านการตกแต่งผิวโลหะ: การเปรียบเทียบอันดับ 10 ผู้เล่นระดับโลก",
-            "summary": "บทวิเคราะห์เปรียบเทียบซัพพลายเออร์ระดับโลก 10 รายในด้านการตกแต่งผิวโลหะ พร้อมเน้นย้ำถึงคู่แข่งสำคัญและมาตรฐานความสามารถในตลาด",
-            "why": "การทำความเข้าใจว่าซัพพลายเออร์ระดับโลกวางตำแหน่งตัวเองอย่างไร ช่วยให้ MK สามารถเทียบเคียงคุณภาพผลิตภัณฑ์และเจาะกลุ่มตลาดเฉพาะ (Niche) ที่มีศักยภาพได้ดียิ่งขึ้น",
-            "action": "ทบทวนกลุ่มผลิตภัณฑ์ของเราเทียบกับผู้เล่นระดับโลก เพื่อระบุช่องว่างในกลุ่มผลิตภัณฑ์ขัดตกแต่งผิวความละเอียดสูง"
+            "title": "ตลาดแผ่นขัดกระดาษทรายถึงปี 2035: การผลิตที่แม่นยำและระบบอัตโนมัติขับเคลื่อนการเติบโต",
+            "summary": "ตลาดแผ่นขัดกระดาษทรายทั่วโลกคาดว่าจะเติบโตอย่างมากจนถึงปี 2035 โดยได้รับแรงหนุนจากการผลิตแบบอัตโนมัติและความต้องการการขัดผิวที่มีความแม่นยำสูง",
+            "why": "ส่งผลโดยตรงต่อความต้องการแผ่นขัดคุณภาพสูงและผลิตภัณฑ์ขัดที่รองรับระบบอัตโนมัติในภาคอุตสาหกรรม",
+            "action": "ติดตามแนวโน้มระบบอัตโนมัติในการเตรียมพื้นผิว เพื่อปรับสเปกสินค้าให้สอดคล้องกับความต้องการใช้งานแบบอัตโนมัติ"
           }
         },
         {
           "id": "20261210-w2",
-          "tag": "steel",
-          "rating": "green",
+          "tag": "coating",
+          "rating": "amber",
           "source": "Fortune Business Insights",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYlp3TXBwdU5JVl9Gc0pFd3lJSFpjSUhLeEFGOVZVS19BbHBoTFNGb1BFOC1UNEN4c1o0c2xjdTFZYXhVdGRVb0dIeXZqakt1bTJkQy10SC0wRlh0RVVBZHZaWDFYbDk3cHdUbXBsYnRyYTlFVEE?oc=5",
-          "title": "Metal Casting Market Growth Analysis & Industry Forecast, 2034",
-          "summary": "A comprehensive growth analysis of the metal casting market, projecting steady expansion driven by industrial manufacturing demand through 2034.",
-          "why": "Metal castings require extensive deburring, grinding, and surface preparation, directly correlating casting volume with industrial abrasive consumption.",
-          "action": "Monitor metal foundry hubs and prepare tailored abrasive solutions for casting cleanup and fettling applications.",
+          "date": "2026-11-16",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SdDBJYWFObzNtSHBHTGNlU044cmxmMjhZcHE5NXVnZDVoR0x0NEtLS1dQX2F5MmdRY0ROQ3VrXzdmaWJEQThlNUc4NmpJQklzMnpDMGV4Rm9MT1YxQ2EtRHdyVzJIckFuRXdUSF8yWHVEVnFtYUNDUmVEVmJrQ0U?oc=5",
+          "title": "Water Based Coatings Market Size, Share, Analysis, 2034",
+          "summary": "The water-based coatings market continues its steady climb as environmental regulations tighten across industrial and architectural applications.",
+          "why": "Coating shifts affect how surfaces are prepped, primed, and sanded before and after paint application.",
+          "action": "Keep an eye on how water-based paint transitions impact sanding grit sequences and substrate preparation requirements.",
           "th": {
-            "title": "การวิเคราะห์การเติบโตของตลาดการหล่อโลหะและแนวโน้มอุตสาหกรรมถึงปี 2034",
-            "summary": "การวิเคราะห์การเติบโตของตลาดการหล่อโลหะอย่างครอบคลุม โดยคาดการณ์การขยายตัวอย่างต่อเนื่องซึ่งขับเคลื่อนโดยความต้องการด้านการผลิตอุตสาหกรรมจนถึงปี 2034",
-            "why": "งานหล่อโลหะจำเป็นต้องผ่านกระบวนการลบคม เจียร และเตรียมพื้นผิวจำนวนมาก ซึ่งปริมาณการหล่อมีความสัมพันธ์โดยตรงกับการใช้ผลิตภัณฑ์กระดาษทรายและหินเจียร",
-            "action": "ติดตามกลุ่มอุตสาหกรรมโรงหล่อโลหะ และเตรียมโซลูชันกระดาษทรายที่เหมาะสำหรับงานทำความสะอาดและตกแต่งชิ้นงานหล่อ"
+            "title": "ขนาด ส่วนแบ่ง และการวิเคราะห์ตลาดสีเคลือบสูตรน้ำ ถึงปี 2034",
+            "summary": "ตลาดสีเคลือบสูตรน้ำยังคงเติบโตอย่างต่อเนื่อง เนื่องจากการบังคับใช้กฎระเบียบด้านสิ่งแวดล้อมที่เข้มงวดขึ้นในภาคอุตสาหกรรมและงานสถาปัตยกรรม",
+            "why": "การเปลี่ยนแปลงของประเภทสีเคลือบมีผลต่อวิธีการเตรียมพื้นผิว การรองพื้น และการขัดแต่งก่อนและหลังการพ่นสี",
+            "action": "ติดตามผลกระทบของการเปลี่ยนมาใช้สีสูตรน้ำที่มีต่อลำดับเบอร์กระดาษทรายและความต้องการในการเตรียมพื้นผิวชิ้นงาน"
           }
         },
         {
           "id": "20261210-w3",
-          "tag": "coating",
+          "tag": "steel",
           "rating": "amber",
-          "source": "Market.us",
-          "date": "2026-01-28",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zcXBXZDJ0YkdqM3NPS0gwX3JyM2p0UHZnQW5TbTlUR1dsN1ZKczh0cWNoMFc3TjhQOVdvUmNkR0E0R3JSRmJQbThoTkhHVUJYVms1RmRRdkhrcFNEU01XYVBHNUhPMi1PU2ozdml0ZWw?oc=5",
-          "title": "Anti-Corrosion Coatings Market Size, Share | CAGR of 4.5%",
-          "summary": "The anti-corrosion coatings market is expanding at a steady 4.5% CAGR, driven by infrastructure protection and industrial maintenance needs.",
-          "why": "Surface preparation—including rigorous sanding and abrasive blasting—is a critical prerequisite for high-performance anti-corrosion coating adhesion.",
-          "action": "Target industrial coating contractors and paint prep facilities with surface profiling abrasives.",
+          "source": "Shanghai Metals Market",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWU1SUWg5SVR1Z2tENlZqejIyLXV6Q213UzI3SnZtdHpHbnVtb1RQazNjYWxKaDZFOE94b3o1U1dXRmFLWjRYeFJ3ZkctSVJvZk93NXM4SG1MNmVkMmg3ZlphVE4wUVhfT0twbVhuVzJhdFAxU21sMjg3RnBZUFRfZFlwMm9aUlphSElGTjV4SHpZeVNBN2lYMG5Wd25wSXJmTHJ0a2lHV3FOT1BRbmg1VFE3Y29pWTJFN0VkTFpfa0Q5RjNFaHRRcUhWY25LcUhGaHlRZU14eFBsTW9jZDFmNDFkd2tFUVR6dHBMdHgtWXVYSWs5ckM4MkJJVElJbWR3d0FrYjAxbw?oc=5",
+          "title": "Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
+          "summary": "Steel giant Nucor highlights the financial and operational benefits of 100% Electric Arc Furnace (EAF) steelmaking and vertical integration to manage cost pressures.",
+          "why": "EAF steel production methods and changing steel mill volumes directly influence heavy-duty metal grinding and deburring consumable demands.",
+          "action": "Note the ongoing shift toward EAF steel mills, which often generate different scale and surface cleanup requirements compared to traditional blast furnaces.",
           "th": {
-            "title": "ขนาดและส่วนแบ่งตลาดสารเคลือบกันสนิม พร้อมอัตราการเติบโต CAGR 4.5%",
-            "summary": "ตลาดสารเคลือบกันสนิมกำลังเติบโตอย่างมั่นคงด้วยอัตรา CAGR 4.5% ขับเคลื่อนโดยความต้องการด้านการปกป้องโครงสร้างพื้นฐานและการบำรุงรักษาอุตสาหกรรม",
-            "why": "กระบวนการเตรียมผิว ซึ่งรวมถึงการขัดและการพ่นทรายอย่างเข้มข้น เป็นขั้นตอนสำคัญก่อนการทาสีเคลือบกันสนิมเพื่อให้การยึดเกาะมีประสิทธิภาพสูงสุด",
-            "action": "เจาะกลุ่มผู้รับเหมางานเคลือบอุตสาหกรรมและศูนย์เตรียมพื้นผิวก่อนพ่นสีด้วยผลิตภัณฑ์กระดาษทรายสำหรับปรับสภาพผิว"
+            "title": "Nucor: ใช้เตาหลอมไฟฟ้า (EAF) 100%, กำไรสูง และการบูรณาการแนวตั้งเพื่อลดต้นทุน",
+            "summary": "Nucor ยักษ์ใหญ่ด้านเหล็กเน้นย้ำถึงประโยชน์ด้านการเงินและการดำเนินงานของการผลิตเหล็กด้วยเตาหลอมไฟฟ้า (EAF) 100% และการบูรณาการแนวตั้งเพื่อบริหารจัดการต้นทุน",
+            "why": "กรรมวิธีผลิตเหล็กแบบ EAF และปริมาณโรงงานเหล็กที่เปลี่ยนไป ส่งผลโดยตรงต่อความต้องการใช้วัสดุสิ้นเปลืองสำหรับงานเจียรและลบคมโลหะหนัก",
+            "action": "สังเกตแนวโน้มการเปลี่ยนผ่านสู่โรงงานเหล็ก EAF ซึ่งมักสร้างเงื่อนไขและคราบตะกรันที่แตกต่างจากการผลิตด้วยเตาถ่านแบบดั้งเดิม"
           }
         }
       ]
