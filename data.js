@@ -2,6 +2,71 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-10",
+      "summary": "Today has limited new updates as major EV tax and steel policies were previously covered; however, Changan's capacity expansion offers a direct opportunity for auto abrasives, alongside structural moves in aerospace MRO.",
+      "directCount": 1,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มากเนื่องจากประเด็นหลักเรื่องภาษี EV และเหล็กถูกรายงานไปแล้วในช่วงก่อนหน้า อย่างไรก็ตาม การขยายกำลังการผลิตของ Changan เป็นโอกาสทางตรงสำหรับวัสดุขัดสายยานยนต์ ควบคู่ไปกับความคืบหน้าเชิงโครงสร้างในภาคการบิน MRO"
+      },
+      "items": [
+        {
+          "id": "20261210-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Brand Buffet",
+          "date": "2026-11-21",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmdQRE9SS0hGV05VeS1sNE9sMkhrQV9PV180cVlwT3ZTcUxnUkY1QW56UFhEMDFtSjY5bzd2ZGxtUUloTjY0TXRVMG1HWGZTQ1pXM1AxNnltOHM5SDhTaGhfZVVieERqVTFIMWtwRjQ0MzN2TVFoZmQ3a3BDcGtBclFjaWs3OGdxVkRELWhNSnVqWTE3VFA4NmdKVEI0d1U?oc=5",
+          "title": "Changan Establishes Thailand as Global EV Production Base, Targeting 200,000 Units Annually",
+          "summary": "Changan Automobile is accelerating its Thai production facility to serve domestic and export markets, scaling capacity up to 200,000 electric vehicles per year.",
+          "why": "Higher assembly volume directly drives consumable abrasive demand for robotic and manual body-in-white deburring, weld blending, and e-coat prep.",
+          "action": "Target Tier-1 body stamping and parts suppliers in Changan's supply chain to propose our specialized sanding discs and surface finishing rolls.",
+          "th": {
+            "title": "CHANGAN ปักหมุดไทยฐานผลิต EV ส่งออกโลก เตรียมเพิ่มกำลังผลิตแตะ 2 แสนคันต่อปี",
+            "summary": "ฉางอัน ออโตโมบิล เร่งเครื่องโรงงานผลิตในไทยเพื่อป้อนตลาดในประเทศและส่งออกทั่วโลก โดยตั้งเป้าเพิ่มกำลังการผลิตเป็น 200,000 คันต่อปี",
+            "why": "ปริมาณการประกอบตัวถังรถยนต์ที่เพิ่มขึ้นส่งผลโดยตรงต่อการใช้วัสดุขัด ทั้งการลบรอยเชื่อม ลบครีบคม และขัดเตรียมผิวก่อนพ่นสี",
+            "action": "เจาะกลุ่มโรงงาน Tier-1 ที่ปั๊มชิ้นส่วนและโครงสร้างตัวถังในห่วงโซ่ของ Changan เพื่อนำเสนอจานขัดและม้วนทรายขัดแต่งผิว"
+          }
+        },
+        {
+          "id": "20261210-2",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "Facebook",
+          "date": "2025-11-21",
+          "url": "https://news.google.com/rss/articles/CBMipwdBVV95cUxPWVBLaXpLZnJNeVBvdnpLcHZ1S0kzMTlodXhVZjNXRTlORWFLSlgtNWVrVGQzd0txSTBpc2xHTVotalFoVTlWakNxV09HNUlJRFcwcXEwWFJ2aDJQb2EyenpLVDUyX3EzS3ZvajdCTGM2SjBqOHVpUEkzR2d1WDZRRXB0ZWN1dkxEc3FXcmoteUp0VGFxaUw0WlFaYXl0d20xSU12RF9lZnBiWHhpbU1nZ3czTEZUVkdSZ3dBSVpmVHh0QUxpaUxubGU3WDdHMEF0d2gtRmFhdDh0X0FUbmY2Q2N5ZVlDbnB1QkRwMGg4VjJncVdRUlFOWGtsWUpzWnRKS2wtdzZ4OGlFQ0FoRWI1dU9KQU90ZFpqRks1MjRLU3BtV2xFcVYwNllxeHFGUEhZUVBGSUsxbHRZX3NXeERMUXd3Ui1jc3RzOV9aVXhDcXViYXk3Q2Y1WHlwYXA2cnE1UHNIcGx0RnhVVXVJYlpxUm84SVhETzh1bW9vaE9CbnVydEhTU0ZDVzAyMmlURzJ1eUdVeGpsbmNRRjZjeWpXYWdpM0NHNVByLVpCTTJ3X1NNRGVHSHhkZ1JKYm5QZ0lRU001RWk4Z0xKQ21qWHJSR2pqZ3UxbDlRWXZfbXA3QkhxY3JQcTFQbHUwZkM4VTA1VWpEMk82YUV5OXpxNVdSTG10NTBtS0lzQjZRVzcxV3pvVEhaUGhSVVkxT0RrY0RIYldfdXRfSi1KZnNUZXNPZWtPdWYteWNzSjFEekRjSHB4eXRmVzM1UmRLM0ozaVJxSllQcTJuMFpjZWRkTUFObzR1OXEzNHo4cDc5OXdKTVFoVTJWdDRpQnRGcThJdWVhbjQ2cXBDUkVOOTA5WWlqandoeEU4UFoxeVI4M2drVUlBSnprZlJSWHF2R0d5T1NuRHNqbTA3WUlwamMwZ1lCb0FXV1ZPLWpnWTJYU2ZJcHdzRWhzbzBjQ28xeGdZUTBNdFVRbjhKNkRrQ2FmWjNENENwYUdRZzBlZ2h2OW94NWtjbmJGTk5YSnFOU3lwakg5ODUyR2lzbk5NQ1ZxOXdqOThLREhSUjFLcERJQ3hPcHhCRXF2UlgxWEh6YnpvUkZBRkdvNDBEMWFkX0NMLXJpMmhKQkFSdm1tcDN6MkpsWk5XT1FubS1xOHItdDJRY09Ud2lFQU9qcFBETGViYVoyUkgtWVRUdnZuNkNTVDZ2d3UzbzNEeGx5WUtXLTQ3eWYxNmYtaVJLWQ?oc=5",
+          "title": "Thai Airways Incorporates Two Dedicated MRO Subsidiaries for U-Tapao Aviation Hub",
+          "summary": "Thai Airways has registered Thai MRO Group and Thai MRO Services ahead of executing lease agreements and commercial investments at U-Tapao.",
+          "why": "Forming clear operational entities indicates upcoming maintenance facility readiness and structured vendor qualification for aviation surface prep tools.",
+          "action": "Track registration criteria for Thai MRO Services to position our certified aerospace-grade abrasives early in their supply chain.",
+          "th": {
+            "title": "การบินไทยตั้ง 2 บริษัทย่อยลุย MRO อู่ตะเภา รองรับศูนย์ซ่อมอากาศยานหมื่นล้าน",
+            "summary": "การบินไทยจดทะเบียนจัดตั้งบริษัท Thai MRO Group และ Thai MRO Services เตรียมพร้อมทำสัญญาเช่าพื้นที่และลงทุนโครงการศูนย์ซ่อมอู่ตะเภา",
+            "why": "การจัดตั้งนิติบุคคลชัดเจนเป็นก้าวแรกก่อนเริ่มจัดซื้ออุปกรณ์ศูนย์ซ่อมและรับสมัครคู่ค้าจัดหาวัสดุขัดแต่งผิวอากาศยานตามมาตรฐานสากล",
+            "action": "ติดตามขั้นตอนการขึ้นทะเบียนผู้ขายของ Thai MRO Services เพื่อเตรียมนำเสนอสินค้าวัสดุขัดเกรดการบินเข้าสู่ระบบจัดซื้อ"
+          }
+        },
+        {
+          "id": "20261210-3",
+          "tag": "furniture",
+          "rating": "amber",
+          "source": "posttoday",
+          "date": "2026-02-20",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxXzVZOHRNaDlMYzJBM2F6S1FPc0Vkcy1Sc2JWRnl1VklJY2ZCSEpsOUJ0RG13b0I1cHBpXzBUOUhlSHdpdV9uV1cyZGJHT2pNaF83cw?oc=5",
+          "title": "ASEAN Furniture Sector Expands with Four Major Exporters Dominating 90% Regional Share",
+          "summary": "ASEAN furniture exports maintain steady momentum driven by key producers, highlighting resilient production runs across wood and mixed-material manufacturers.",
+          "why": "Ongoing mass production of wood and metal furniture secures steady replacement demand for wide sanding belts and orbital sanding discs.",
+          "action": "Target export-scale furniture factories in Chonburi and Samut Prakan with high-durability wide belts and fine-grit finishing paper.",
+          "th": {
+            "title": "อุตสาหกรรมเฟอร์นิเจอร์อาเซียนขยายตัว ชี้ 4 ชาติหลักครองสัดส่วนส่งออก 90%",
+            "summary": "การส่งออกเฟอร์นิเจอร์อาเซียนเติบโตต่อเนื่องโดยมี 4 ชาติหลักรวมถึงไทยคุมสัดส่วน 90% สะท้อนการผลิตที่มั่นคงในกลุ่มโรงงานงานไม้และโลหะผสม",
+            "why": "รอบการผลิตชิ้นงานเฟอร์นิเจอร์ที่ต่อเนื่องช่วยรักษาระดับการใช้กระดาษทรายสายพานหน้ากว้างและจานขัดลมในโรงงานแปรรูปไม้",
+            "action": "นำเสนอสายพานผ้าทรายขัดไม้หน้ากว้างและกระดาษทรายขัดเนียนแก่โรงงานเฟอร์นิเจอร์ส่งออกแถบชลบุรีและสมุทรปราการ"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-09",
       "summary": "Today features limited new developments, highlighted by Toyota urging government safeguards for local assembly over imported vehicles and FTI demanding strict checks on scrap metal imports. These developments keep local automotive and metal supply chains stable while signaling long-term aerospace MRO growth.",
       "directCount": 0,
@@ -657,72 +722,7 @@ window.NEWS_ARCHIVE = {
         }
       ],
       "terms": {}
-    },
-    {
-      "date": "2026-11-26",
-      "summary": "Limited fresh news today as most major auto and steel stories were reported earlier this week. The government's pledge to safeguard local automotive parts suppliers provides stability for our core abrasive customer base amidst structural industrial transitions.",
-      "directCount": 1,
-      "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มาก เนื่องจากประเด็นหลักด้านยานยนต์และเหล็กส่วนใหญ่ได้รับการรายงานไปแล้วในช่วงต้นสัปดาห์ จุดเด่นอยู่ที่คำยืนยันของรัฐบาลในการปกป้องผู้ผลิตชิ้นส่วนยานยนต์ในประเทศ ซึ่งช่วยสร้างความมั่นคงให้กับฐานลูกค้าวัสดุขัดหลักของเราท่ามกลางช่วงเปลี่ยนผ่านของอุตสาหกรรม"
-      },
-      "items": [
-        {
-          "id": "20261126-1",
-          "tag": "auto",
-          "rating": "green",
-          "source": "bangkokbiznews",
-          "date": "2026-11-25",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vYzNEQVdrd1k3TV91MzdyLTVrbXI4dTQyNkxyLU8td01xTkRKRnNVMUNnb2FQNTRZaFRadlo5M1N1bjBOTGJrVUF2d25UT3g5d0YwSGhhV1lheV9K?oc=5",
-          "title": "Government Pledges Protection for Domestic Automotive Parts Supply Chain and Jobs",
-          "summary": "Deputy PM Anutin reaffirmed that the government will actively support local auto parts manufacturers to protect Thailand's manufacturing footprint and domestic workforce during the EV transition.",
-          "why": "Sustaining Tier-1 and Tier-2 auto parts makers directly protects MK's largest customer segment for metal grinding, deburring, and surface finishing abrasives.",
-          "action": "Maintain close engagement with existing Japanese Tier-1 auto parts accounts to reaffirm supply stability and offer cost-saving abrasive solutions.",
-          "th": {
-            "title": "รัฐบาลยันไม่ทิ้งอุตสาหกรรมยานยนต์ไทย มุ่งรักษาฐานผลิตชิ้นส่วนและการจ้างงาน",
-            "summary": "นายกฯ อนุทิน ยืนยันรัฐบาลพร้อมสนับสนุนผู้ผลิตชิ้นส่วนยานยนต์ในประเทศ เพื่อรักษาฐานการผลิตและการจ้างงานในไทยท่ามกลางการเปลี่ยนผ่านสู่ยานยนต์ไฟฟ้า",
-            "why": "การรักษาผู้ผลิตชิ้นส่วนยานยนต์ Tier-1 และ Tier-2 ในประเทศช่วยปกป้องฐานลูกค้ากลุ่มใหญ่ที่สุดของ MK ที่ใช้วัสดุขัดสำหรับงานเจียร ลบครีบ และเตรียมผิวโลหะ",
-            "action": "รักษาการติดต่ออย่างใกล้ชิดกับลูกค้าชิ้นส่วนยานยนต์ญี่ปุ่น Tier-1 เพื่อสร้างความมั่นใจในห่วงโซ่อุปทานพร้อมนำเสนอโซลูชันวัสดุขัดที่ช่วยลดต้นทุน"
-          }
-        },
-        {
-          "id": "20261126-2",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "THE BETTER",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84NmVsejZxVjhIWmhwN3ZNRWhiS1F2SVhJeDJub3ZiQTFkOXVXSnBoX1R4SUNKY3hFZE1QM3lyaXRfT2xhcG1yWFdTVk94Q1RiclR5cUszTmdfUEE?oc=5",
-          "title": "Thai Automotive Industry Reaches Critical Crossroads Amid Restructuring Pressures",
-          "summary": "Industry analysts warn that Thailand's automotive ecosystem must overhaul manufacturing capabilities to prevent losing production bases to regional competitors as global vehicle architectures shift.",
-          "why": "Structural transitions push metalworking factories to either upgrade precision grinding processes for EV/hybrid components or risk closure, shifting abrasive demand toward higher-precision grades.",
-          "action": "Introduce high-grit finishing films and precision grinding wheels targeted at suppliers retooling for hybrid and EV powertrain assemblies.",
-          "th": {
-            "title": "ยานยนต์ไทยถึงทางแยก เร่งยกเครื่องกระบวนการผลิตก่อนเสียฐานการผลิตในภูมิภาค",
-            "summary": "นักวิเคราะห์เตือนระบบนิเวศยานยนต์ไทยจำเป็นต้องเร่งยกเครื่องขีดความสามารถการผลิตเพื่อป้องกันการสูญเสียฐานการผลิตให้คู่แข่งในภูมิภาคตามทิศทางยานยนต์โลก",
-            "why": "การปรับโครงสร้างบีบให้โรงงานแปรรูปโลหะต้องยกระดับงานขัดเจียรความแม่นยำสูงสำหรับชิ้นส่วนไฮบริด/EV หรือเสี่ยงปิดตัว ส่งผลให้ความต้องการขยับสู่วัสดุขัดเกรดพรีเมียม",
-            "action": "นำเสนอฟิล์มขัดละเอียดและหินเจียรความแม่นยำสูงให้แก่กลุ่มโรงงานที่กำลังปรับสายการผลิตสำหรับชิ้นส่วนระบบส่งกำลังไฮบริดและ EV"
-          }
-        },
-        {
-          "id": "20261126-3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Policy Watch",
-          "date": "2026-11-10",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VWmVLbmlkZW1CRGdoLWM0OWZSaUJlU1RzT2hMR2pOYk55V3JLemhRTWlmU1pqU1l0SThEX0dLMGowSHhEd21GSVdLUDZmR2tUMjIxZkw2ZmNNVGxpdEltNEF0ZC0xVm1w?oc=5",
-          "title": "Environmental Crackdown Hits Prachinburi Steel Smelters Over Hazardous Red Dust",
-          "summary": "Regulators and local authorities are intensifying inspections and enforcement actions against non-compliant steel recycling mills in Prachinburi causing severe red dust pollution and toxic waste leaks.",
-          "why": "Heightened regulatory pressure risks temporary shutdowns of secondary steel smelters while shifting metal processing business toward certified, legally compliant fabrication mills.",
-          "action": "Audit industrial accounts in Prachinburi and Eastern Seaboard, shifting sales focus toward fully compliant, certified steel and metal fabrication facilities.",
-          "th": {
-            "title": "ภาครัฐเดินหน้าตรวจสอบเข้มโรงหลอมเหล็กปราจีนบุรี ปมวิกฤตฝุ่นแดงและกากพิษ",
-            "summary": "หน่วยงานกำกับดูแลและท้องถิ่นยกระดับการตรวจสอบและบังคับใช้กฎหมายต่อโรงงานหลอมเศษเหล็กในปราจีนบุรีที่สร้างมลพิษฝุ่นแดงและการรั่วไหลของกากอุตสาหกรรม",
-            "why": "การคุมเข้มมลพิษอาจนำไปสู่การสั่งพักการผลิตของโรงหลอมเหล็กที่ไม่ได้มาตรฐาน และผลักดันยอดผลิตไปยังโรงงานแปรรูปเหล็กที่ได้มาตรฐานสิ่งแวดล้อม",
-            "action": "ตรวจสอบสถานะโรงงานลูกค้าในแถบปราจีนบุรีและอีสเทิร์นซีบอร์ด เพื่อมุ่งเน้นการขายให้กับโรงงานเหล็กและงานโลหะที่ได้มาตรฐานและปลอดภัยจากการถูกสั่งปิด"
-          }
-        }
-      ],
-      "terms": {}
     }
   ],
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
 };
