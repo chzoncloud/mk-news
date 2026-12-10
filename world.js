@@ -4,82 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-10",
-      "summary": "Today's briefing highlights precision manufacturing in the abrasives sector, global EV and manufacturing shifts, and new metal surface finishing comparisons across international markets.",
-      "directCount": 4,
+      "summary": "Today's briefing features 3 key global signals covering metal surface finishing, metal casting demand, and anti-corrosion coatings, highlighting shifts in manufacturing standards and coating technologies.",
+      "directCount": 3,
       "th": {
-        "summary": "สรุปประเด็นข่าววันนี้เน้นเรื่องการผลิตความแม่นยำในอุตสาหกรรมวัสดุขัด การเปลี่ยนแปลงของอุตสาหกรรม EV และการเปรียบเทียบโซลูชันการตกแต่งพื้นผิวโลหะในตลาดโลก"
+        "summary": "สรุปข่าวประจำวันนี้ประกอบด้วย 3 สัญญาณสำคัญระดับโลก ครอบคลุมเรื่องการตกแต่งผิวโลหะ ความต้องการในอุตสาหกรรมการหล่อโลหะ และสารเคลือบกันสนิม ซึ่งเน้นย้ำถึงการเปลี่ยนแปลงของมาตรฐานการผลิตและเทคโนโลยีการเคลือบผิว"
       },
       "items": [
         {
           "id": "20261210-w1",
           "tag": "abrasive",
           "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-12-09",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdU04Q1JpbmhrelRWZjVxTXJ3Y2UteGh3TXBDUWd0dGg5OTZhZUJSQzZYYUR2d3ZFcFV5RWNPcHFYZC1SYlItYTdJYzQ0cHBpME9WX3hFVDhtMXZsREJXeTB4cVJscjdQa2JzM2FWdW5IX09KYmJ2OVFIVHFKZ0hMckhKOHVCRDlGSERVMVBlckZ2NlFGekFJOUtGSi1rRGpOYkpPbHk0bWFQWFlrdm54dkJTVEJqVkpMZVQyc2c2STdxVlNfV1h0SXZEZHg?oc=5",
-          "title": "Abrasive Sanding Discs Market To 2035: Precision Manufacturing and Automation Fuel Growth",
-          "summary": "The global abrasive sanding discs market is projected for steady growth up to 2035, heavily driven by the adoption of precision manufacturing and factory automation.",
-          "why": "Directly impacts our core product line (sanding discs) and indicates that automated industrial clients will demand higher-tolerance, consistent quality abrasives.",
-          "action": "Ensure our MKSANDING disc offerings highlight consistency and durability suitable for automated robotic sanding applications.",
-          "th": {
-            "title": "ตลาดแผ่นขัดกระดาษทรายถึงปี 2035: การผลิตที่มีความแม่นยำและระบบอัตโนมัติขับเคลื่อนการเติบโต",
-            "summary": "ตลาดแผ่นขัดกระดาษทรายทั่วโลกคาดว่าจะเติบโตอย่างต่อเนื่องจนถึงปี 2035 โดยได้รับแรงหนุนหลักจากการนำการผลิตที่แม่นยำและระบบอัตโนมัติในโรงงานมาใช้",
-            "why": "ส่งผลโดยตรงต่อกลุ่มผลิตภัณฑ์หลักของเรา (แผ่นขัด) และบ่งชี้ว่าลูกค้าภาคอุตสาหกรรมที่ใช้ระบบอัตโนมัติจะต้องการวัสดุขัดที่มีความทนทานและได้มาตรฐานสูง",
-            "action": "ตรวจสอบให้แน่ใจว่าผลิตภัณฑ์แผ่นขัดของ MKSANDING เน้นย้ำเรื่องความสม่ำเสมอและความทนทานที่เหมาะสำหรับงานขัดด้วยหุ่นยนต์อัตโนมัติ"
-          }
-        },
-        {
-          "id": "20261210-w2",
-          "tag": "abrasive",
-          "rating": "green",
           "source": "Detroit Free Press",
           "date": "2026-11-24",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
           "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A comprehensive market ranking compares ten major global suppliers specializing in metal surface finishing, showcasing competitive benchmarks.",
-          "why": "Helps us benchmark against top global players to understand what technical standards and product ranges international clients expect.",
-          "action": "Study the capabilities of top-tier surface finishing suppliers to identify gaps in the Thai B2B market we can fill.",
+          "summary": "An analysis comparing ten global suppliers of metal surface finishing, highlighting key competitors and capability standards in the market.",
+          "why": "Understanding how top global finishing suppliers position themselves helps MK benchmark our product quality and target competitive niches in the B2B market.",
+          "action": "Review our product portfolio against top global players to identify potential gaps in high-precision finishing offerings.",
           "th": {
-            "title": "ซัพพลายเออร์การตกแต่งพื้นผิวโลหะ: การจัดอันดับเปรียบเทียบผู้เล่นระดับโลกสิบราย",
-            "summary": "การจัดอันดับตลาดเชิงลึกเปรียบเทียบซัพพลายเออร์ระดับโลกสิบรายที่เชี่ยวชาญด้านการตกแต่งพื้นผิวโลหะ พร้อมแสดงเกณฑ์มาตรฐานการแข่งขัน",
-            "why": "ช่วยให้เราเทียบเคียงกับผู้เล่นระดับโลกเพื่อทำความเข้าใจมาตรฐานทางเทคนิคและกลุ่มผลิตภัณฑ์ที่ลูกค้าต่างประเทศคาดหวัง",
-            "action": "ศึกษาความสามารถของซัพพลายเออร์การตกแต่งพื้นผิวชั้นนำ เพื่อระบุช่องว่างในตลาด B2B ของไทยที่เราสามารถเข้าไปเติมเต็มได้"
+            "title": "ซัพพลายเออร์ด้านการตกแต่งผิวโลหะ: การเปรียบเทียบอันดับ 10 ผู้เล่นระดับโลก",
+            "summary": "บทวิเคราะห์เปรียบเทียบซัพพลายเออร์ระดับโลก 10 รายในด้านการตกแต่งผิวโลหะ พร้อมเน้นย้ำถึงคู่แข่งสำคัญและมาตรฐานความสามารถในตลาด",
+            "why": "การทำความเข้าใจว่าซัพพลายเออร์ระดับโลกวางตำแหน่งตัวเองอย่างไร ช่วยให้ MK สามารถเทียบเคียงคุณภาพผลิตภัณฑ์และเจาะกลุ่มตลาดเฉพาะ (Niche) ที่มีศักยภาพได้ดียิ่งขึ้น",
+            "action": "ทบทวนกลุ่มผลิตภัณฑ์ของเราเทียบกับผู้เล่นระดับโลก เพื่อระบุช่องว่างในกลุ่มผลิตภัณฑ์ขัดตกแต่งผิวความละเอียดสูง"
+          }
+        },
+        {
+          "id": "20261210-w2",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYlp3TXBwdU5JVl9Gc0pFd3lJSFpjSUhLeEFGOVZVS19BbHBoTFNGb1BFOC1UNEN4c1o0c2xjdTFZYXhVdGRVb0dIeXZqakt1bTJkQy10SC0wRlh0RVVBZHZaWDFYbDk3cHdUbXBsYnRyYTlFVEE?oc=5",
+          "title": "Metal Casting Market Growth Analysis & Industry Forecast, 2034",
+          "summary": "A comprehensive growth analysis of the metal casting market, projecting steady expansion driven by industrial manufacturing demand through 2034.",
+          "why": "Metal castings require extensive deburring, grinding, and surface preparation, directly correlating casting volume with industrial abrasive consumption.",
+          "action": "Monitor metal foundry hubs and prepare tailored abrasive solutions for casting cleanup and fettling applications.",
+          "th": {
+            "title": "การวิเคราะห์การเติบโตของตลาดการหล่อโลหะและแนวโน้มอุตสาหกรรมถึงปี 2034",
+            "summary": "การวิเคราะห์การเติบโตของตลาดการหล่อโลหะอย่างครอบคลุม โดยคาดการณ์การขยายตัวอย่างต่อเนื่องซึ่งขับเคลื่อนโดยความต้องการด้านการผลิตอุตสาหกรรมจนถึงปี 2034",
+            "why": "งานหล่อโลหะจำเป็นต้องผ่านกระบวนการลบคม เจียร และเตรียมพื้นผิวจำนวนมาก ซึ่งปริมาณการหล่อมีความสัมพันธ์โดยตรงกับการใช้ผลิตภัณฑ์กระดาษทรายและหินเจียร",
+            "action": "ติดตามกลุ่มอุตสาหกรรมโรงหล่อโลหะ และเตรียมโซลูชันกระดาษทรายที่เหมาะสำหรับงานทำความสะอาดและตกแต่งชิ้นงานหล่อ"
           }
         },
         {
           "id": "20261210-w3",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "The Detroit News",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
-          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
-          "summary": "An industry ranking highlights the leading suppliers of diamond flap discs tailored for hard materials like stone, glass, and ceramic.",
-          "why": "Diamond abrasives represent high-margin, specialized segments. Monitoring this helps us evaluate expansion beyond standard metal/wood into hard substrate finishing.",
-          "action": "Assess demand in the local Thai market for specialized diamond flap discs in construction and hard-material fabrication.",
-          "th": {
-            "title": "10 อันดับซัพพลายเออร์แผ่นเจียรเพชร (Diamond Flap Disc) สำหรับหิน กระจก และเซรามิก",
-            "summary": "การจัดอันดับอุตสาหกรรมเน้นย้ำถึงซัพพลายเออร์ชั้นนำของแผ่นเจียรเพชรที่ออกแบบมาสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
-            "why": "วัสดุขัดเพชรเป็นกลุ่มผลิตภัณฑ์เฉพาะที่มีกำไรสูง การติดตามเรื่องนี้ช่วยให้เราประเมินการขยายตลาดสู่งานขัดวัสดุแข็ง นอกเหนือจากโลหะและไม้ทั่วไป",
-            "action": "ประเมินความต้องการในตลาดไทยสำหรับแผ่นเจียรเพชรเฉพาะทางในอุตสาหกรรมการก่อสร้างและการแปรรูปวัสดุแข็ง"
-          }
-        },
-        {
-          "id": "20261210-w4",
-          "tag": "auto",
+          "tag": "coating",
           "rating": "amber",
-          "source": "Precedence Research",
-          "date": "2026-12-01",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zaHB4QXYtb2ljaHpkaVhfMklZdHhCRS1IUExrbkNPcnl0dHdCS1Nfb21YT3g1bENHemhVc01lc2JpQl82UFV2bWlZZFltRngxdlFuNUtIVFFveDhBR3RVUFBZWnVva1ZNbHc?oc=5",
-          "title": "Electric Vehicle Market Size, Companies and Trends",
-          "summary": "Recent analyses outline ongoing EV market dynamics, manufacturer positioning, and structural growth trends globally.",
-          "why": "EV production requires different component finishing (lightweight aluminum, composites) compared to traditional combustion engines, directly shifting abrasive specs.",
-          "action": "Keep track of EV component manufacturing trends in Thailand to anticipate requirements for specialized deburring and surface prep.",
+          "source": "Market.us",
+          "date": "2026-01-28",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zcXBXZDJ0YkdqM3NPS0gwX3JyM2p0UHZnQW5TbTlUR1dsN1ZKczh0cWNoMFc3TjhQOVdvUmNkR0E0R3JSRmJQbThoTkhHVUJYVms1RmRRdkhrcFNEU01XYVBHNUhPMi1PU2ozdml0ZWw?oc=5",
+          "title": "Anti-Corrosion Coatings Market Size, Share | CAGR of 4.5%",
+          "summary": "The anti-corrosion coatings market is expanding at a steady 4.5% CAGR, driven by infrastructure protection and industrial maintenance needs.",
+          "why": "Surface preparation—including rigorous sanding and abrasive blasting—is a critical prerequisite for high-performance anti-corrosion coating adhesion.",
+          "action": "Target industrial coating contractors and paint prep facilities with surface profiling abrasives.",
           "th": {
-            "title": "ขนาดตลาดรถยนต์ไฟฟ้า บริษัท และแนวโน้ม",
-            "summary": "การวิเคราะห์ล่าสุดสรุปพลวัตของตลาด EV ตำแหน่งทางการตลาดของผู้ผลิต และแนวโน้มการเติบโตทั่วโลก",
-            "why": "การผลิต EV ต้องการการตกแต่งชิ้นส่วนที่แตกต่างออกไป (อะลูมิเนียมน้ำหนักเบา, วัสดุคอมโพสิต) เมื่อเทียบกับเครื่องยนต์สันดาปแบบดั้งเดิม ซึ่งส่งผลให้สเปกวัสดุขัดเปลี่ยนไปโดยตรง",
-            "action": "ติดตามแนวโน้มการผลิตชิ้นส่วน EV ในประเทศไทย เพื่อคาดการณ์ความต้องการผลิตภัณฑ์ขัดและเตรียมผิวเฉพาะทาง"
+            "title": "ขนาดและส่วนแบ่งตลาดสารเคลือบกันสนิม พร้อมอัตราการเติบโต CAGR 4.5%",
+            "summary": "ตลาดสารเคลือบกันสนิมกำลังเติบโตอย่างมั่นคงด้วยอัตรา CAGR 4.5% ขับเคลื่อนโดยความต้องการด้านการปกป้องโครงสร้างพื้นฐานและการบำรุงรักษาอุตสาหกรรม",
+            "why": "กระบวนการเตรียมผิว ซึ่งรวมถึงการขัดและการพ่นทรายอย่างเข้มข้น เป็นขั้นตอนสำคัญก่อนการทาสีเคลือบกันสนิมเพื่อให้การยึดเกาะมีประสิทธิภาพสูงสุด",
+            "action": "เจาะกลุ่มผู้รับเหมางานเคลือบอุตสาหกรรมและศูนย์เตรียมพื้นผิวก่อนพ่นสีด้วยผลิตภัณฑ์กระดาษทรายสำหรับปรับสภาพผิว"
           }
         }
       ]
