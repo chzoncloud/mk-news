@@ -1,7 +1,89 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "days": [
+    {
+      "date": "2026-12-10",
+      "summary": "Today's briefing highlights precision manufacturing in the abrasives sector, global EV and manufacturing shifts, and new metal surface finishing comparisons across international markets.",
+      "directCount": 4,
+      "th": {
+        "summary": "สรุปประเด็นข่าววันนี้เน้นเรื่องการผลิตความแม่นยำในอุตสาหกรรมวัสดุขัด การเปลี่ยนแปลงของอุตสาหกรรม EV และการเปรียบเทียบโซลูชันการตกแต่งพื้นผิวโลหะในตลาดโลก"
+      },
+      "items": [
+        {
+          "id": "20261210-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "IndexBox",
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdU04Q1JpbmhrelRWZjVxTXJ3Y2UteGh3TXBDUWd0dGg5OTZhZUJSQzZYYUR2d3ZFcFV5RWNPcHFYZC1SYlItYTdJYzQ0cHBpME9WX3hFVDhtMXZsREJXeTB4cVJscjdQa2JzM2FWdW5IX09KYmJ2OVFIVHFKZ0hMckhKOHVCRDlGSERVMVBlckZ2NlFGekFJOUtGSi1rRGpOYkpPbHk0bWFQWFlrdm54dkJTVEJqVkpMZVQyc2c2STdxVlNfV1h0SXZEZHg?oc=5",
+          "title": "Abrasive Sanding Discs Market To 2035: Precision Manufacturing and Automation Fuel Growth",
+          "summary": "The global abrasive sanding discs market is projected for steady growth up to 2035, heavily driven by the adoption of precision manufacturing and factory automation.",
+          "why": "Directly impacts our core product line (sanding discs) and indicates that automated industrial clients will demand higher-tolerance, consistent quality abrasives.",
+          "action": "Ensure our MKSANDING disc offerings highlight consistency and durability suitable for automated robotic sanding applications.",
+          "th": {
+            "title": "ตลาดแผ่นขัดกระดาษทรายถึงปี 2035: การผลิตที่มีความแม่นยำและระบบอัตโนมัติขับเคลื่อนการเติบโต",
+            "summary": "ตลาดแผ่นขัดกระดาษทรายทั่วโลกคาดว่าจะเติบโตอย่างต่อเนื่องจนถึงปี 2035 โดยได้รับแรงหนุนหลักจากการนำการผลิตที่แม่นยำและระบบอัตโนมัติในโรงงานมาใช้",
+            "why": "ส่งผลโดยตรงต่อกลุ่มผลิตภัณฑ์หลักของเรา (แผ่นขัด) และบ่งชี้ว่าลูกค้าภาคอุตสาหกรรมที่ใช้ระบบอัตโนมัติจะต้องการวัสดุขัดที่มีความทนทานและได้มาตรฐานสูง",
+            "action": "ตรวจสอบให้แน่ใจว่าผลิตภัณฑ์แผ่นขัดของ MKSANDING เน้นย้ำเรื่องความสม่ำเสมอและความทนทานที่เหมาะสำหรับงานขัดด้วยหุ่นยนต์อัตโนมัติ"
+          }
+        },
+        {
+          "id": "20261210-w2",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Detroit Free Press",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "A comprehensive market ranking compares ten major global suppliers specializing in metal surface finishing, showcasing competitive benchmarks.",
+          "why": "Helps us benchmark against top global players to understand what technical standards and product ranges international clients expect.",
+          "action": "Study the capabilities of top-tier surface finishing suppliers to identify gaps in the Thai B2B market we can fill.",
+          "th": {
+            "title": "ซัพพลายเออร์การตกแต่งพื้นผิวโลหะ: การจัดอันดับเปรียบเทียบผู้เล่นระดับโลกสิบราย",
+            "summary": "การจัดอันดับตลาดเชิงลึกเปรียบเทียบซัพพลายเออร์ระดับโลกสิบรายที่เชี่ยวชาญด้านการตกแต่งพื้นผิวโลหะ พร้อมแสดงเกณฑ์มาตรฐานการแข่งขัน",
+            "why": "ช่วยให้เราเทียบเคียงกับผู้เล่นระดับโลกเพื่อทำความเข้าใจมาตรฐานทางเทคนิคและกลุ่มผลิตภัณฑ์ที่ลูกค้าต่างประเทศคาดหวัง",
+            "action": "ศึกษาความสามารถของซัพพลายเออร์การตกแต่งพื้นผิวชั้นนำ เพื่อระบุช่องว่างในตลาด B2B ของไทยที่เราสามารถเข้าไปเติมเต็มได้"
+          }
+        },
+        {
+          "id": "20261210-w3",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "The Detroit News",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "An industry ranking highlights the leading suppliers of diamond flap discs tailored for hard materials like stone, glass, and ceramic.",
+          "why": "Diamond abrasives represent high-margin, specialized segments. Monitoring this helps us evaluate expansion beyond standard metal/wood into hard substrate finishing.",
+          "action": "Assess demand in the local Thai market for specialized diamond flap discs in construction and hard-material fabrication.",
+          "th": {
+            "title": "10 อันดับซัพพลายเออร์แผ่นเจียรเพชร (Diamond Flap Disc) สำหรับหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับอุตสาหกรรมเน้นย้ำถึงซัพพลายเออร์ชั้นนำของแผ่นเจียรเพชรที่ออกแบบมาสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
+            "why": "วัสดุขัดเพชรเป็นกลุ่มผลิตภัณฑ์เฉพาะที่มีกำไรสูง การติดตามเรื่องนี้ช่วยให้เราประเมินการขยายตลาดสู่งานขัดวัสดุแข็ง นอกเหนือจากโลหะและไม้ทั่วไป",
+            "action": "ประเมินความต้องการในตลาดไทยสำหรับแผ่นเจียรเพชรเฉพาะทางในอุตสาหกรรมการก่อสร้างและการแปรรูปวัสดุแข็ง"
+          }
+        },
+        {
+          "id": "20261210-w4",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Precedence Research",
+          "date": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zaHB4QXYtb2ljaHpkaVhfMklZdHhCRS1IUExrbkNPcnl0dHdCS1Nfb21YT3g1bENHemhVc01lc2JpQl82UFV2bWlZZFltRngxdlFuNUtIVFFveDhBR3RVUFBZWnVva1ZNbHc?oc=5",
+          "title": "Electric Vehicle Market Size, Companies and Trends",
+          "summary": "Recent analyses outline ongoing EV market dynamics, manufacturer positioning, and structural growth trends globally.",
+          "why": "EV production requires different component finishing (lightweight aluminum, composites) compared to traditional combustion engines, directly shifting abrasive specs.",
+          "action": "Keep track of EV component manufacturing trends in Thailand to anticipate requirements for specialized deburring and surface prep.",
+          "th": {
+            "title": "ขนาดตลาดรถยนต์ไฟฟ้า บริษัท และแนวโน้ม",
+            "summary": "การวิเคราะห์ล่าสุดสรุปพลวัตของตลาด EV ตำแหน่งทางการตลาดของผู้ผลิต และแนวโน้มการเติบโตทั่วโลก",
+            "why": "การผลิต EV ต้องการการตกแต่งชิ้นส่วนที่แตกต่างออกไป (อะลูมิเนียมน้ำหนักเบา, วัสดุคอมโพสิต) เมื่อเทียบกับเครื่องยนต์สันดาปแบบดั้งเดิม ซึ่งส่งผลให้สเปกวัสดุขัดเปลี่ยนไปโดยตรง",
+            "action": "ติดตามแนวโน้มการผลิตชิ้นส่วน EV ในประเทศไทย เพื่อคาดการณ์ความต้องการผลิตภัณฑ์ขัดและเตรียมผิวเฉพาะทาง"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "summary": "Global market intelligence highlights steady growth in precision finishing demand within a $72B+ abrasives sector, alongside automotive supply chain shifts and North American steel cost pressures.",
@@ -812,70 +894,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ผู้นำอุตสาหกรรมวางกลยุทธ์โรงงานอัจฉริยะสำหรับปี 2027 โดยเน้นการบูรณาการ AI ความยืดหยุ่น และการแข่งขัน",
             "why": "โรงงานยานยนต์และอุตสาหกรรมกำลังยกระดับสู่ระบบอัตโนมัติ ซึ่งส่งผลต่อรูปแบบการเตรียมพื้นผิวและการขัดด้วยหุ่นยนต์",
             "action": "ศึกษาแนวทางการนำผลิตภัณฑ์วัสดุขัดไปใช้งานร่วมกับระบบหุ่นยนต์ขัดอัตโนมัติสำหรับลูกค้าภาคอุตสาหกรรม"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "summary": "Today's briefing highlights global shifts in automotive manufacturing, particularly China's EV market evolution emphasizing innovation over price cuts, alongside industrial developments in metal casting and industrial coatings growth.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปประเด็นข่าววันนี้เน้นการเปลี่ยนแปลงระดับโลกในอุตสาหกรรมการผลิตยานยนต์ โดยเฉพาะตลาด EV ของจีนที่เน้นนวัตกรรมมากกว่าการลดราคา ควบคู่ไปกับการพัฒนาในอุตสาหกรรมการหล่อโลหะและการเติบโตของสีเคลือบอุตสาหกรรม"
-      },
-      "items": [
-        {
-          "id": "20261126-w1",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2025-10-15",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU1ZfWl9XM09kcWJoajJKYmMtRS1tVjlUUjdQMG5VOEpuTnJSYzRqUmZHNjRWZDdCaVlPYmI1SHBzTXBmbjNFS2hQR3pxeG1pRmU0NnNrN3lFU3JQWkhzQ3F2UFQ0Z1p2akFsbmF2dHZLSTNvZkg5Qzl0b0hkYm1Bb3BYV3VDdDBkazRvNTRWcnNuUEVDV1lMUGljZkQyZm05N0p6Z2UwdWhZV1l0YnhYLXNvRlBlZGRQ?oc=5",
-          "title": "China's EV market shift: Innovation beats price cuts",
-          "summary": "Chinese electric vehicle manufacturers are shifting strategies from aggressive price wars toward advanced product innovation and higher manufacturing quality standards.",
-          "why": "Higher manufacturing quality and product innovation in EVs mean stricter surface finish requirements for body panels, lightweight frames, and interior components.",
-          "action": "Monitor high-precision finishing requirements for next-generation EV parts.",
-          "th": {
-            "title": "การเปลี่ยนผ่านของตลาด EV ในจีน: นวัตกรรมเหนือสงครามราคา",
-            "summary": "ผู้ผลิตรถยนต์ไฟฟ้าในจีนกำลังเปลี่ยนกลยุทธ์จากการทำสงครามราคาดุเดือด ไปสู่การพัฒนานวัตกรรมผลิตภัณฑ์ขั้นสูงและมาตรฐานคุณภาพการผลิตที่สูงขึ้น",
-            "why": "คุณภาพการผลิตและนวัตกรรมที่สูงขึ้นในรถยนต์ EV หมายถึงข้อกำหนดด้านการตกแต่งพื้นผิวที่เข้มงวดขึ้นสำหรับชิ้นส่วนตัวถัง โครงสร้างน้ำหนักเบา และชิ้นส่วนภายใน",
-            "action": "ติดตามความต้องการด้านการขัดแต่งความแม่นยำสูงสำหรับชิ้นส่วน EV รุ่นใหม่"
-          }
-        },
-        {
-          "id": "20261126-w2",
-          "tag": "steel",
-          "rating": "green",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-02",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYlp3TXBwdU5JVl9Gc0pFd3lJSFpjSUhLeEFGOVZVS19BbHBoTFNGb1BFOC1UNEN4c1o0c2xjdTFZYXhVdGRVb0dIeXZqakt1bTJkQy10SC0wRlh0RVVBZHZaWDFYbDk3cHdUbXBsYnRyYTlFVEE?oc=5",
-          "title": "Metal Casting Market Growth Analysis & Industry Forecast, 2034",
-          "summary": "The global metal casting market is projected for steady expansion, driven by demand from automotive, aerospace, and general industrial sectors.",
-          "why": "Metal casting processes generate substantial burrs, rough surfaces, and flashings, creating continuous demand for grinding wheels, abrasive belts, and deburring tools.",
-          "action": "Ensure strong stock availability of heavy-duty grinding and deburring abrasives for foundries.",
-          "th": {
-            "title": "การวิเคราะห์การเติบโตของตลาดการหล่อโลหะและการคาดการณ์อุตสาหกรรมถึงปี 2034",
-            "summary": "ตลาดการหล่อโลหะทั่วโลกคาดว่าจะเติบโตอย่างต่อเนื่อง ขับเคลื่อนโดยความต้องการจากภาคยานยนต์ อากาศยาน และอุตสาหกรรมทั่วไป",
-            "why": "กระบวนการหล่อโลหะทำให้เกิดครีบส่วนเกิน พื้นผิวขรุขระ และรอยต่อ ซึ่งสร้างความต้องการใช้อย่างต่อเนื่องสำหรับล้อเจียร สายพานขัด และเครื่องมือลบคม",
-            "action": "ตรวจสอบสต็อกสินค้ากลุ่มล้อเจียรและอุปกรณ์ลบคมสำหรับงานหล่อโลหะให้เพียงพอ"
-          }
-        },
-        {
-          "id": "20261126-w3",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "Precedence Research",
-          "date": "2020-08-05",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mTzdaZ0FCMS01d2xsN0RxaVZ0RTNGdGhLN2luSzNZY2pTdUI3Q1A5OEVQLUo3cjBNazBoRGU1T0VkQWo5Z3FOVk1aNjZ1SDhPbmFUa3Zrc2FtaFEwYzA4ZVdfVFh3OHlaUk1RR09R?oc=5",
-          "title": "Industrial Coatings Market Companies, Size & Trends 2026-2035",
-          "summary": "The industrial coatings market continues to evolve with a focus on advanced surface protection, durability, and environmentally friendly coating technologies.",
-          "why": "Industrial coatings require precise surface preparation, sanding, and profiling of substrates to ensure proper adhesion and finish quality.",
-          "action": "Align surface preparation abrasives with primer and coating prep requirements.",
-          "th": {
-            "title": "บริษัท ขนาด และแนวโน้มตลาดสีเคลือบอุตสาหกรรม 2026-2035",
-            "summary": "ตลาดสีเคลือบอุตสาหกรรมยังคงพัฒนาอย่างต่อเนื่องโดยเน้นที่การป้องกันพื้นผิวขั้นสูง ความทนทาน และเทคโนโลยีการเคลือบที่เป็นมิตรต่อสิ่งแวดล้อม",
-            "why": "สีเคลือบอุตสาหกรรมจำเป็นต้องมีการเตรียมพื้นผิว การขัดกระดาษทราย และการปรับสภาพผิวชิ้นงานที่แม่นยำ เพื่อให้มั่นใจในเรื่องการยึดเกาะและคุณภาพของผิวเคลือบ",
-            "action": "จับคู่ผลิตภัณฑ์กระดาษทรายเตรียมพื้นผิวให้สอดคล้องกับข้อกำหนดในการเตรียมงานพ่นสีและเคลือบ"
           }
         }
       ]
