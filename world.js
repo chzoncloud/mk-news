@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "days": [
+    {
+      "date": "2026-12-11",
+      "summary": "Today's briefing focuses on global manufacturing shifts, metal surface finishing comparisons, and high-performance diamond applications in emerging sectors.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปประเด็นข่าววันนี้เน้นการเปลี่ยนแปลงด้านการผลิตระดับโลก การเปรียบเทียบการตกแต่งพื้นผิวโลหะ และการใช้งานเพชรสังเคราะห์สมรรถนะสูงในอุตสาหกรรมแห่งอนาคต"
+      },
+      "items": [
+        {
+          "id": "20261211-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "The Detroit News",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "A comprehensive market ranking highlights key global players supplying diamond flap discs for hard materials like stone, glass, and ceramics.",
+          "why": "Diamond abrasives represent the high-margin frontier of surface finishing, moving beyond traditional metals into hard non-ferrous materials.",
+          "action": "Evaluate our product lineup for hard material applications like glass and ceramics to capture higher-margin segments.",
+          "th": {
+            "title": "จัดอันดับ 10 ซัพพลายเออร์แผ่นเจียรเพชร (Diamond Flap Disc) ชั้นนำสำหรับหิน กระจก และเซรามิก",
+            "summary": "รายงานการจัดอันดับตลาดได้เน้นย้ำถึงผู้เล่นระดับโลกรายสำคัญที่จัดหาแผ่นเจียรเพชรสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
+            "why": "กลุ่มผลิตภัณฑ์สารขัดถูเพชรคือกลุ่มสินค้าที่มีกำไรสูง ขยายขอบเขตจากโลหะแบบดั้งเดิมไปสู่วัสดุแข็งอื่นๆ",
+            "action": "ประเมินกลุ่มผลิตภัณฑ์ของเราสำหรับการใช้งานกับวัสดุแข็ง เช่น กระจกและเซรามิก เพื่อเจาะตลาดกลุ่มที่มีอัตรากำไรสูงขึ้น"
+          }
+        },
+        {
+          "id": "20261211-w2",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Detroit Free Press",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "A comparative market analysis of ten leading global metal surface finishing suppliers reveals key competitive differentiators.",
+          "why": "Understanding how top global players position their finishing solutions helps us benchmark our technical capabilities and service offerings.",
+          "action": "Review our technical support and product quality against these global benchmarks to find local competitive advantages.",
+          "th": {
+            "title": "ซัพพลายเออร์งานตกแต่งพื้นผิวโลหะ: เปรียบเทียบการจัดอันดับ 10 ผู้เล่นระดับโลก",
+            "summary": "การวิเคราะห์ตลาดเปรียบเทียบซัพพลายเออร์ด้านการตกแต่งพื้นผิวโลหะชั้นนำ 10 รายทั่วโลก เพื่อเผยให้เห็นจุดเด่นในการแข่งขัน",
+            "why": "การเข้าใจวิธีที่ผู้เล่นระดับโลกนำเสนอโซลูชันการขัดแต่ง ช่วยให้เราเปรียบเทียบขีดความสามารถทางเทคนิคและการบริการของเราได้",
+            "action": "ตรวจสอบการสนับสนุนทางเทคนิคและคุณภาพผลิตภัณฑ์ของเราเทียบกับมาตรฐานระดับโลกเหล่านี้ เพื่อหาจุดได้เปรียบในตลาด"
+          }
+        },
+        {
+          "id": "20261211-w3",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYlp3TXBwdU5JVl9Gc0pFd3lJSFpjSUhLeEFGOVZVS19BbHBoTFNGb1BFOC1UNEN4c1o0c2xjdTFZYXhVdGRVb0dIeXZqakt1bTJkQy10SC0wRlh0RVVBZHZaWDFYbDk3cHdUbXBsYnRyYTlFVEE?oc=5",
+          "title": "Metal Casting Market Growth Analysis & Industry Forecast, 2034",
+          "summary": "The global metal casting market report projects steady long-term growth, driven by heavy industrial and automotive casting demands.",
+          "why": "Metal castings require extensive deburring, grinding, and surface preparation, directly driving baseline consumption of industrial abrasives.",
+          "action": "Maintain strong inventory and tailored abrasive solutions for foundries and casting finishing operations.",
+          "th": {
+            "title": "วิเคราะห์การเติบโตและแนวโน้มอุตสาหกรรมการหล่อโลหะถึงปี 2034",
+            "summary": "รายงานตลาดการหล่อโลหะทั่วโลกคาดการณ์การเติบโตในระยะยาวอย่างมั่นคง ขับเคลื่อนโดยความต้องการหล่อโลหะในอุตสาหกรรมหนักและยานยนต์",
+            "why": "งานหล่อโลหะจำเป็นต้องผ่านกระบวนการลบครีบ เจียร และเตรียมพื้นผิวอย่างมาก ซึ่งส่งผลโดยตรงต่อความต้องการใช้วัสดุขัดถูอุตสาหกรรม",
+            "action": "รักษาระดับสินค้าคงคลังและโซลูชันกระดาษทราย/ใบเจียรที่ตอบโจทย์โรงหล่อและงานตกแต่งผิวโลหะหล่อโดยเฉพาะ"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "summary": "Today's briefing highlights precision manufacturing in the abrasive sanding discs market, alongside key shifts in steel production and water-based coatings technology.",
@@ -812,70 +876,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ตลาดวัสดุขัดทั่วโลกกำลังขยายตัวอย่างรวดเร็ว โดยคาดว่าจะแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 ด้วยอัตราการเติบโตเฉลี่ย 7.6% ขับเคลื่อนโดยความต้องการงานขัดผิวความแม่นยำสูงในภาคการผลิต",
             "why": "ยืนยันความต้องการในระยะยาวที่แข็งแกร่งสำหรับผลิตภัณฑ์วัสดุขัดทั่วโลก ซึ่งสนับสนุนกลยุทธ์การขยายธุรกิจ",
             "action": "รักษาสต็อกสินค้าให้พร้อมและติดตามกลุ่มผลิตภัณฑ์วัสดุขัดความแม่นยำสูงเพื่อทำกำไรให้มากขึ้น"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "summary": "Today's briefing focuses on global manufacturing shifts, including stainless steel production forecasts, metal finishing supply chain comparisons, and smart factory trends for 2027.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปรายงานประจำวันนี้เน้นการเปลี่ยนแปลงในภาคการผลิตระดับโลก รวมถึงการคาดการณ์การผลิตสแตนเลส การเปรียบเทียบห่วงโซ่อุปทานการตกแต่งผิวโลหะ และเทรนด์โรงงานอัจฉริยะสำหรับปี 2027"
-      },
-      "items": [
-        {
-          "id": "20261127-w1",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "SteelOrbis",
-          "date": "2026-10-29",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOajN6bENva3ZfazkzX3oza09SSkVIbW00a1VuMHFSTlBLVVlFcGdUTDJud0JZNHNDdmw5Vm9TcFk1QlZtUUM1dXkxVmFmVEROZnZrVkpTQ2ZqZjZXNDYxNF9CMGJBb19XeVdIMktqSXY0aHlzYnNxMXd3OUd5V1VUWUJHamg0QnV6Y3ZsYS1nMWNyM1BzLURldEIyNk9TR1UyQ1ZIektrRmNIOVFkSlVJRXJCZUh6Y0F5QnZBc041V0kzT1k1ZmxHQ3RRSDE4dHF5LS1Oczk0UzBRODZkaEVHTEZnUDZwTVZ5QmFPdHMwcGRIYUtuV1U1TS1FbUJGRWc?oc=5",
-          "title": "BIR: Global stainless steel production expected to exceed 70 million mt in 2027 despite overcapacity concerns",
-          "summary": "Global stainless steel production is projected to surpass 70 million metric tons in 2027, driven by sustained demand despite ongoing overcapacity issues.",
-          "why": "Higher stainless steel production directly correlates with increased demand for grinding, deburring, and surface finishing abrasives.",
-          "action": "Prepare for stable to higher demand in stainless steel fabrication and stock up on specialized grinding belts and discs.",
-          "th": {
-            "title": "BIR: คาดการณ์การผลิตสแตนเลสทั่วโลกจะเกิน 70 ล้านตันในปี 2027 แม้มีความกังวลเรื่องกำลังผลิตส่วนเกิน",
-            "summary": "การผลิตสแตนเลสทั่วโลกคาดว่าจะทะยานเกิน 70 ล้านตันในปี 2027 จากความต้องการที่ยังคงมีอยู่อย่างต่อเนื่อง",
-            "why": "ปริมาณการผลิตสแตนเลสที่เพิ่มขึ้นส่งผลโดยตรงต่อความต้องการใช้กระดาษทราย แผ่นเจียร และผลิตภัณฑ์ขัดผิว",
-            "action": "เตรียมพร้อมรับมือกับความต้องการในกลุ่มอุตสาหกรรมแปรรูปสแตนเลส และสำรองสินค้ากลุ่มใบเจียรและสายพานขัดให้พร้อม"
-          }
-        },
-        {
-          "id": "20261127-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndyStar",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb3cySlBsZ0F0ZXgzcmxzMUZTbXFmX2ZOTXVfWUVJRXBXVjJLejZkV3l0SDN4NnVRNXVDNldMX2ZESFpaeGtpUHlKTWVkbi1wc0tfcjNUTHVZdnhaa0xaNXpyc2YzR3hvOVZERl9MdUI2OGFiWGFVMEtwbTlkLVZOSVVwUEh4TnFDN1l1M3c4di1WVkxTcVVFanhfM3g5VXRkTDVSSkljajA0dTRPSVo3Y05ta2xWcmk2YlNjU1hjdmk1Z3VpQ3RxdQ?oc=5",
-          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
-          "summary": "A comprehensive comparison highlights the top metal surface finishing suppliers in China, showcasing competitive technologies and market positioning.",
-          "why": "Chinese competitors and suppliers heavily influence global pricing and technological standards in metal surface finishing and abrasives.",
-          "action": "Monitor competitor pricing strategies and manufacturing capabilities emerging from Chinese suppliers to maintain market competitiveness.",
-          "th": {
-            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะชั้นนำในจีน: การเปรียบเทียบจัดอันดับ",
-            "summary": "บทวิเคราะห์เปรียบเทียบซัพพลายเออร์ด้านการตกแต่งผิวโลหะในจีน แสดงให้เห็นถึงเทคโนโลยีและการแข่งขันในตลาด",
-            "why": "ผู้ผลิตและซัพพลายเออร์จากจีนมีอิทธิพลอย่างมากต่อโครงสร้างราคาและมาตรฐานเทคโนโลยีการขัดแต่งผิวโลหะทั่วโลก",
-            "action": "ติดตามกลยุทธ์ด้านราคาและเทคโนโลยีจากซัพพลายเออร์จีน เพื่อรักษาความสามารถในการแข่งขันในตลาด"
-          }
-        },
-        {
-          "id": "20261127-w3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-11-06",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU0NJV1VEcllWeWRPU21VOHlULVpnYWR2ZXVmMk5QSHVZNHFYRC1nN2hlUnJ5VmdXNl9LWmRPTmR2X1lzRlBqcl8tOTZxdE9pNkVTRG14R2NpRHIxNTQ2S2NWcGxQeGF5bWxHdGFxWEN5em12c09Wb1piMnlUejBGc08xemxCQjZUd0llY2k4MmxfVUlkaHlIN21FQ1RPeVl2a3YyZ1BZSE4zeVhHWUVFemF6R3ZyR0lLa0lEMUY1R0k3T0ZlblpKZUFKVEFYV3ZDYlZNQTZYSDRYVjRvSjVLSkE2RTlzdl9tNEctT2JWblVNYndVZnNJeg?oc=5",
-          "title": "Register now: Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
-          "summary": "Industry leaders outline smart factory strategies for 2027, emphasizing AI integration, operational flexibility, and global manufacturing competitiveness.",
-          "why": "Automotive and industrial plants are upgrading production lines with automation, changing how surface prep and robotic grinding are applied.",
-          "action": "Explore how our abrasive products can integrate with automated robotic sanding and grinding systems for industrial clients.",
-          "th": {
-            "title": "ลงทะเบียนด่วน: เทรนด์โรงงานอัจฉริยะและบทเรียนสำหรับปี 2027 ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
-            "summary": "ผู้นำอุตสาหกรรมวางกลยุทธ์โรงงานอัจฉริยะสำหรับปี 2027 โดยเน้นการบูรณาการ AI ความยืดหยุ่น และการแข่งขัน",
-            "why": "โรงงานยานยนต์และอุตสาหกรรมกำลังยกระดับสู่ระบบอัตโนมัติ ซึ่งส่งผลต่อรูปแบบการเตรียมพื้นผิวและการขัดด้วยหุ่นยนต์",
-            "action": "ศึกษาแนวทางการนำผลิตภัณฑ์วัสดุขัดไปใช้งานร่วมกับระบบหุ่นยนต์ขัดอัตโนมัติสำหรับลูกค้าภาคอุตสาหกรรม"
           }
         }
       ]
