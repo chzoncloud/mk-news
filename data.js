@@ -2,6 +2,89 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-11",
+      "summary": "There are few brand new headlines today as several major policy and project milestones were previously reported. However, sustained multi-year capital pledges from Japanese automakers and high EV transition readiness among local parts suppliers present clear positive growth for MK abrasives.",
+      "directCount": 2,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มากนักเนื่องจากประเด็นนโยบายหลักหลายเรื่องได้รายงานไปแล้วในรอบสัปดาห์ แต่แผนการลงทุนต่อเนื่องของค่ายรถยนต์ญี่ปุ่นและความพร้อมของโรงงานชิ้นส่วนไทยในการปรับสู่ชิ้นส่วน EV ถือเป็นโอกาสเชิงบวกที่ชัดเจนในการจำหน่ายวัสดุขัดผิวโลหะของ MK"
+      },
+      "items": [
+        {
+          "id": "20261211-1",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "posttoday",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oVEdERDV3bUFCd2NHWlh2aGhhci1aYmpzampuWjVMa0sxNXU2SkFlOGlGM05rMEgwem1fakF2TzF5LVYwTklKenBHQ2FKRF96LTN2SkFILWdvdXdxREQwTQ?oc=5",
+          "title": "US Tightens Restrictions on Chinese Autos, Putting Thailand's China+1 Hub at Risk",
+          "summary": "Escalating US tariff barriers on Chinese automotive exports threaten Thailand's role as a secondary export hub under the China+1 strategy. If finished vehicle export channels face trade blockades, manufacturing volume could encounter major bottlenecks.",
+          "why": "Potential export roadblocks for Thai-assembled Chinese vehicles could cap assembly run rates, softening consumption of grinding wheels and sanding belts in automated body lines.",
+          "action": "Balance commercial exposure by supporting both established Japanese Tier-1 suppliers and expanding Chinese EV assembly plants.",
+          "th": {
+            "title": "สหรัฐฯ ปิดประตูรับรถยนต์จีน สะเทือนยุทธศาสตร์ China+1 ในไทย",
+            "summary": "สหรัฐฯ เพิ่มมาตรการกีดกันทางการค้าต่อรถยนต์จีน เสี่ยงกระทบสถานะไทยในการเป็นฐานผลิตเพื่อส่งออก และอาจทำให้ยอดการผลิตในประเทศชะลอตัว",
+            "why": "ความเสี่ยงต่อการส่งออกรถยนต์จีนที่ผลิตในไทยอาจกระทบยอดการผลิตโดยรวม ซึ่งจะลดความต้องการใช้วัสดุขัดในสายการผลิต",
+            "action": "กระจายความเสี่ยงโดยรักษาฐานลูกค้าชิ้นส่วนยานยนต์ญี่ปุ่นควบคู่กับการเจาะโรงงานประกอบ EV จีน"
+          }
+        },
+        {
+          "id": "20261211-2",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Forbes Thailand",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTy1UUGJ0Z0ZFQzc2bmxFcmtJUnRFUnFXeFptaTE0Z3VJTmgyWjl0c19DNWF2bXZZbkozMENZQWZzNmJEdXRadk1YVkRCRnJtZnE3bmNNUnJTV3lhaGktcHhZelZHazJkazV5YndvTzVSMHI3ZW1ucmowR3JMQnczSVlUUDQ0ME40OWFSM0ZNM3lDUnBNRmEzdi1kdmNYZmlTLXc?oc=5",
+          "title": "Six Japanese Automakers Commit 134 Billion Baht Over 5 Years to Upgrade Thai Plants",
+          "summary": "Six leading Japanese car manufacturers have pledged 134 billion Baht over five years to modernize Thai production lines and align with revised excise tax structures. The investment will reinforce local tier-1 and tier-2 supply chains for hybrid and advanced manufacturing.",
+          "why": "This major reinvestment directly solidifies production activity within MK's core ICP—Japanese automotive Tier-1 metal stamping, welding, and surface-finishing factories.",
+          "action": "Accelerate engineering sales visits to Japanese Tier-1 accounts to pitch high-durability flap discs and non-woven wheels for upgraded chassis lines.",
+          "th": {
+            "title": "6 ค่ายรถญี่ปุ่นทุ่ม 1.34 แสนล้านบาทใน 5 ปี ขยายฐานผลิตในไทย",
+            "summary": "ค่ายรถยนต์ญี่ปุ่น 6 รายประกาศเม็ดเงินลงทุนรวม 1.34 แสนล้านบาทตลอด 5 ปีข้างหน้าเพื่อยกระดับโรงงานผลิตและปรับตัวตามโครงสร้างภาษีใหม่",
+            "why": "เม็ดเงินลงทุนมหาศาลนี้ช่วยรักษาและเพิ่มกิจกรรมการผลิตของกลุ่มลูกค้าหลักของเราอย่างโรงงานชิ้นส่วนและประกอบรถยนต์ญี่ปุ่น",
+            "action": "เร่งทีมขายเชิงเทคนิคเข้าพบโรงงานชิ้นส่วนญี่ปุ่น Tier-1 เพื่อนำเสนอจานทรายซ้อนและลูกขัดใยสังเคราะห์สำหรับไลน์ผลิตที่ปรับปรุงใหม่"
+          }
+        },
+        {
+          "id": "20261211-3",
+          "tag": "auto",
+          "rating": "green",
+          "source": "THE BETTER",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzWHlURFdGYnJHeV9hQkQ3WXItd2dycUdpQTJ1aHJiSzNQaUxnLURIZnk5OFp6S1lXMGFNRWFjcF95d0hRVDg5SHI5emxGRmNqSVBOcTE4b3MxdW8?oc=5",
+          "title": "80% of Thai Auto Parts Suppliers Ready to Enter Global EV Supply Chains",
+          "summary": "The Ministry of Industry confirms that 80% of domestic automotive parts makers have the capability to produce components for EV platforms. The government is accelerating supply chain linkage programs to connect local machine shops with global EV builders.",
+          "why": "Fabricating lightweight EV chassis, aluminum battery enclosures, and motor housings demands extensive metal deburring, weld blending, and precision surface preparation.",
+          "action": "Target local parts makers with dedicated abrasive belts and conditioning discs optimized for non-ferrous aluminum deburring.",
+          "th": {
+            "title": "ชิ้นส่วนยานยนต์ไทย 80% มีความพร้อมเชื่อมโยงสู่ซัพพลายเชน EV ระดับโลก",
+            "summary": "กระทรวงอุตสาหกรรมชี้ผู้ผลิตชิ้นส่วนไทยกว่า 80% มีศักยภาพป้อนไลน์ผลิต EV พร้อมผลักดันการเชื่อมโยงเข้าสู่เครือข่ายยานยนต์ไฟฟ้าระดับโลก",
+            "why": "การผลิตแชสซีน้ำหนักเบา ถาดแบตเตอรี่อะลูมิเนียม และโครงมอเตอร์ EV ต้องพึ่งพาการลบครีบ ลบรอยเชื่อม และเตรียมผิวโลหะอย่างเข้มข้น",
+            "action": "เร่งทำตลาดสายพานผ้าทรายและจานขัดเตรียมผิวเฉพาะทางสำหรับงานอะลูมิเนียมไปยังกลุ่มโรงงานผลิตชิ้นส่วนที่กำลังปรับไลน์"
+          }
+        },
+        {
+          "id": "20261211-4",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "posttoday",
+          "date": "2026-07-27",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lak5sZXQtNktSd3dqWTVQcmdhN2JJdGVhSEUxUzk5RFI5TUs4T3kzMzBqVDdNUnp4N2k3M2FBalNXd0UwaS1XeUxkczM4Rzg4QnVBQXJR?oc=5",
+          "title": "EECO Mobilizes Capital to Drive U-Tapao Aviation MRO Regional Hub",
+          "summary": "The Eastern Economic Corridor Office is mobilizing public and private financing to construct high-capacity MRO hangars and technical support facilities at U-Tapao. The goal is to build an international maintenance hub servicing narrow-body and wide-body commercial aircraft.",
+          "why": "Long-term growth in regional airframe and engine overhaul operations will create steady demand for aerospace-compliant, high-precision finishing abrasives.",
+          "action": "Research required aerospace material testing and certification standards to qualify MK specialty abrasives ahead of MRO hangar commissioning.",
+          "th": {
+            "title": "อีอีซีเดินหน้าแผนระดมทุน ดันอู่ตะเภาสู่ศูนย์กลาง MRO ซ่อมบำรุงอากาศยาน",
+            "summary": "สกพอ. เดินหน้าระดมทุนพัฒนาศูนย์ซ่อมบำรุงอากาศยาน (MRO) อู่ตะเภา มุ่งดึงดูดสายการบินและผู้ประกอบการระดับภูมิภาค",
+            "why": "การเติบโตระยะยาวของศูนย์ซ่อมบำรุงอากาศยานจะสร้างอุปสงค์ต่อเนื่องสำหรับวัสดุขัดผิวเกรดการบินความแม่นยำสูง",
+            "action": "ศึกษาข้อกำหนดมาตรฐานและการรับรองวัสดุขัดเกรดการบิน เพื่อเตรียมความพร้อมในการขึ้นทะเบียนคู่ค้าก่อนศูนย์ซ่อมเปิดดำเนินการ"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-10",
       "summary": "Today has limited new updates as major EV tax and steel policies were previously covered; however, Changan's capacity expansion offers a direct opportunity for auto abrasives, alongside structural moves in aerospace MRO.",
       "directCount": 1,
@@ -724,5 +807,5 @@ window.NEWS_ARCHIVE = {
       "terms": {}
     }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 };
