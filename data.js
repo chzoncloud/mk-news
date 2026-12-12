@@ -3,64 +3,46 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-12",
-      "summary": "Today has relatively few new breaking developments as major automotive tax structures and aerospace MRO contracts were heavily reported over the past week; focus remains on domestic parts integration and manufacturing stability.",
-      "directCount": 1,
+      "summary": "Fresh industry developments are limited today as earlier announcements regarding EV tax structures and MRO investments continue to dominate the headlines. Today's updates focus on secondary aerospace feasibility studies, steel regulatory enforcement, and regional automotive supplier attraction.",
+      "directCount": 0,
       "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มากเนื่องจากประเด็นโครงสร้างภาษี EV และการลงทุน MRO ได้รับการรายงานไปแล้วในรอบสัปดาห์ โดยภาพรวมยังเน้นการผลักดันการใช้ชิ้นส่วนในประเทศและการรักษาเสถียรภาพฐานการผลิต"
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก เนื่องจากประเด็นโครงสร้างภาษีอีวีและการลงทุนศูนย์ซ่อม MRO ที่รายงานไปก่อนหน้านี้ยังคงเป็นประเด็นหลักในรอบสัปดาห์ สำหรับวันนี้มีข้อมูลเพิ่มเติมเกี่ยวกับการศึกษาศูนย์ซ่อมอากาศยาน การกวดขันโรงงานเหล็กที่ไม่ได้มาตรฐาน และการเจรจาดึงดูดโรงงานผลิตยางล้อยานยนต์"
       },
       "items": [
         {
           "id": "20261212-1",
-          "tag": "auto",
-          "rating": "green",
-          "source": "efin.finance",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxZzAxanJOcGV0djlwZ0d6cTE2TDNCWDVQNTAyWlFINmRBdTNQZmR0YXJ4d3dPLVZ2VVZFM1haMGFvQmR4WHVscVBvbVJMMTQ4eXUzR1NqMU9HU3lkTXdJdTJn?oc=5",
-          "title": "PM Appeals to Automakers to Maximize Local Parts Usage and Tech Transfer for Future Mobility Hub",
-          "summary": "The Prime Minister urged global carmakers to deepen local component procurement and transfer technology to domestic suppliers to solidify Thailand's position as a future automotive hub.",
-          "why": "Higher domestic content requirements stimulate machining, stamping, and fabrication volumes among Japanese Tier-1 and Tier-2 parts makers, directly lifting abrasive consumption for deburring and surface finishing.",
-          "action": "Target Japanese Tier-1 and Tier-2 automotive metal component suppliers with high-durability grinding belts and deburring discs to support rising local production quotas.",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "thansettakij",
+          "date": "2026-06-16",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pbFFnQlhiSG5UMVBfTjVmMUZtNXc4ZkYyOFljMVFtQlQwalZ5WUpidFlzX3prejlBWGoydDYzUUZXMlY4bE56VFUwZnZrLVJfWlRtV2t0Wi0xOWkzeVFLTUFJOVIwUQ?oc=5",
+          "title": "EECO Explores U-Tapao Aviation MRO Expansion with VietJet Study",
+          "summary": "The Eastern Economic Corridor Office (EECO) is advancing plans for the U-Tapao MRO hub while awaiting feasibility and investment proposals from VietJet.",
+          "why": "VietJet potentially joining U-Tapao alongside Thai Airways broadens the future pipeline for aerospace-grade abrasives and airframe surface preparation.",
+          "action": "Track VietJet's hangar study timeline to prepare compliant aerospace abrasive product specifications for future maintenance procurement.",
           "th": {
-            "title": "นายกฯ วอนค่ายรถเพิ่มสัดส่วนใช้ชิ้นส่วนไทยและถ่ายทอดเทคโนโลยี ดันไทยเป็นฐานผลิตยานยนต์แห่งอนาคต",
-            "summary": "นายกรัฐมนตรีเรียกร้องค่ายรถยนต์ระดับโลกเพิ่มการจัดซื้อชิ้นส่วนในประเทศและถ่ายทอดเทคโนโลยีแก่ซัพพลายเออร์ไทย เพื่อเสริมความแข็งแกร่งให้ไทยเป็นฐานการผลิตและส่งออกยานยนต์",
-            "why": "การผลักดันให้ใช้ชิ้นส่วนในประเทศเพิ่มขึ้นส่งผลให้โรงงานชิ้นส่วนยานยนต์ (Tier-1 และ Tier-2) ปั๊มและกลึงชิ้นงานโลหะมากขึ้น ส่งผลบวกโดยตรงต่อความต้องการใช้วัสดุขัด ลบคม และเจียรผิวโลหะของ MK",
-            "action": "เร่งเข้าพบฝ่ายจัดซื้อและวิศวกรโรงงานชิ้นส่วนยานยนต์ญี่ปุ่นเพื่อนำเสนอสายพานขัดและจานขัดลบครีบที่รองรับการผลิตชิ้นส่วนในประเทศที่กำลังเพิ่มขึ้น"
+            "title": "EECO เดินหน้าขยายศูนย์ซ่อม MRO อู่ตะเภา รอผลศึกษาแผนลงทุนจากเวียตเจ็ท",
+            "summary": "สำนักงาน อีอีซี เร่งผลักดันศูนย์ซ่อมบำรุงอากาศยานอู่ตะเภา โดยอยู่ระหว่างรอผลการศึกษาและข้อเสนอการลงทุนจากสายการบินเวียตเจ็ท",
+            "why": "หากเวียตเจ็ทเข้าร่วมลงทุนในฮับอู่ตะเภาเพิ่มเติมจากการบินไทย จะช่วยขยายขนาดตลาดงานซ่อมบำรุงผิวอากาศยานและวัสดุขัดเกรดการบินในระยะยาว",
+            "action": "ติดตามความคืบหน้าการพัฒนาศูนย์ซ่อมเพื่อเตรียมความพร้อมด้านสเปกวัสดุขัดสำหรับการประมูลงานซ่อมบำรุงในอนาคต"
           }
         },
         {
           "id": "20261212-2",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Thai PBS",
-          "date": "2026-11-22",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UYnRiY0FyMWtsaHVMLUFKRnRBcmhyWVlKQXVqa0NRS3B4eGZVYTN0T0J0aDdoRGxQV0FmeFZHMXM4Q2psV1l2VmhfV2ZIRC10clg2eHBFNm4?oc=5",
-          "title": "Japanese and Chinese Automakers Reaffirm Thai Investment Commitment While Urging Rapid EV Charger Expansion",
-          "summary": "Automakers from both Japan and China confirmed their ongoing investments to maintain Thailand as their regional production hub, while requesting faster government rollout of EV charging infrastructure.",
-          "why": "Sustained factory operations from both traditional Japanese OEMs and emerging Chinese EV makers ensure production assembly lines remain active without contraction.",
-          "action": "Secure inventory availability for automated robotic sanding discs and non-woven finishing wheels used on automotive paint shops and assembly body lines.",
-          "th": {
-            "title": "ค่ายรถญี่ปุ่น-จีน ยืนยันลงทุนไทยต่อเนื่อง พร้อมขอรัฐเร่งขยายสถานีชาร์จ EV",
-            "summary": "ผู้ผลิตรถยนต์ทั้งจากญี่ปุ่นและจีนยืนยันเดินหน้าลงทุนฐานการผลิตในไทยอย่างต่อเนื่อง พร้อมเรียกร้องให้ภาครัฐเร่งรัดการขยายสถานีชาร์จยานยนต์ไฟฟ้าเพื่อรองรับตลาด",
-            "why": "การยืนยันไม่ย้ายฐานและเดินหน้าขยายการผลิตช่วยรักษาอัตราการเดินเครื่องของโรงงานประกอบและห่วงโซ่อุปทาน ทำให้ปริมาณการใช้วัสดุขัดสิ้นเปลืองในสายการผลิตไม่หดตัว",
-            "action": "เตรียมสต็อกสินค้ากลุ่มจานขัดหุ่นยนต์และลูกขัดใยสังเคราะห์สำหรับงานเตรียมผิวก่อนพ่นสีเพื่อรองรับไลน์ประกอบรถยนต์อย่างต่อเนื่อง"
-          }
-        },
-        {
-          "id": "20261212-3",
           "tag": "steel",
           "rating": "amber",
-          "source": "Policy Watch",
-          "date": "2026-11-10",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VWmVLbmlkZW1CRGdoLWM0OWZSaUJlU1RzT2hMR2pOYk55V3JLemhRTWlmU1pqU1l0SThEX0dLMGowSHhEd21GSVdLUDZmR2tUMjIxZkw2ZmNNVGxpdEltNEF0ZC0xVm1w?oc=5",
-          "title": "Prachinburi 'Red Dust' Crisis Triggers Regulatory Scrutiny on Substandard Steel Mills",
-          "summary": "Severe environmental and toxic dust issues linked to unregulated induction furnace steel plants in Prachinburi have spurred industrial authorities to enforce stricter operational standards.",
-          "why": "Stricter government crackdowns on substandard and polluting steel mills protect standardized domestic steel fabricators, which represent MK's core customer base for heavy-duty grinding abrasives.",
-          "action": "Focus commercial efforts on ISO-certified, environmentally compliant steel fabrication plants that will gain market share as non-compliant mills face shutdown.",
+          "source": "thairath.co.th",
+          "date": "2026-05-22",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yOEdKVkRNRnBpc1dWRGRuNzNtN1NHR09mSlc3eHpQem1iLUg4TVY0bkN2eDF4bWhhZ3JfTU5idGxKN2trZUJfS1hRMlkxZHQ5T29sTVBMdU5fTHR0V09GQ2h0c19ZSGRrVU9oaTI3eVQydWc?oc=5",
+          "title": "Ministry of Industry Cracks Down on Substandard Induction Furnace Steel Mills",
+          "summary": "Ten Thai steel associations commended the Ministry of Industry for enforcing strict legal action and shutting down substandard induction furnace (IF) steel facilities.",
+          "why": "Enforcing standards protects compliant domestic structural steel fabricators, stabilizing local demand for grinding discs, deburring tools, and heavy abrasives.",
+          "action": "Target abrasive sales efforts toward certified domestic steel fabricators that gain market share from the regulatory purge of substandard operators.",
           "th": {
-            "title": "วิกฤตฝุ่นแดงโรงเหล็กปราจีนบุรี จุดชนวนภาครัฐคุมเข้มโรงงานเหล็กไม่ได้มาตรฐาน",
-            "summary": "ปัญหามลพิษฝุ่นพิษสีแดงจากโรงงานหลอมเหล็กเตาอินดักชั่น (IF) ในพื้นที่ปราจีนบุรีผลักดันให้หน่วยงานรัฐยกระดับการตรวจสอบและบังคับใช้กฎหมายกับโรงงานที่ไม่ได้มาตรฐาน",
-            "why": "การกวาดล้างโรงงานเหล็กผิดกฎหมายและด้อยคุณภาพช่วยปกป้องโรงงานเหล็กและงานโครงสร้างโลหะมาตรฐานที่เป็นลูกค้ากลุ่มเป้าหมายหลักของ MK ในการใช้วัสดุขัดเจียรงานหนัก",
-            "action": "โฟกัสการขายไปยังกลุ่มโรงงานแปรรูปเหล็กและโครงสร้างโลหะที่ได้รับรองมาตรฐาน ISO และผ่านเกณฑ์สิ่งแวดล้อม ซึ่งมีแนวโน้มได้รับคำสั่งซื้อเพิ่มขึ้นจากการปิดตัวของโรงงานเถื่อน"
+            "title": "10 สมาคมเหล็กหนุนกระทรวงอุตสาหกรรม เดินหน้าปราบบริษัทผลิตเหล็กเตา IF ไร้มาตรฐาน",
+            "summary": "กลุ่ม 10 สมาคมเหล็กแสดงความพอใจที่กระทรวงอุตสาหกรรมบังคับใช้กฎหมายเข้มงวดและสั่งปิดโรงงานเหล็กเตาอินดักชั่น (IF) ที่ไม่ได้มาตรฐาน",
+            "why": "การกวาดล้างผู้ผลิตไร้มาตรฐานช่วยพยุงโรงงานแปรรูปเหล็กมาตรฐานในไทย ซึ่งเป็นกลุ่มลูกค้าหลักที่ใช้วัสดุขัด เจียร และลบครีบ",
+            "action": "มุ่งเจาะกลุ่มโรงงานแปรรูปเหล็กโครงสร้างที่ได้มาตรฐาน มอก. ซึ่งจะได้รับอานิสงส์และมีปริมาณการผลิตชิ้นงานเพิ่มขึ้น"
           }
         }
       ],
