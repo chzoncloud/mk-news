@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-12",
-      "summary": "Today's briefing focuses on global manufacturing dynamics, including shifting US-Canada trade tensions impacting metals, ongoing EV infrastructure and battery trends, and structural changes in metal surface finishing requirements.",
+      "summary": "Today's briefing focuses on global manufacturing dynamics, including metal casting market forecasts, automotive OEM coatings trends, and regional steel market disruptions.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปสถานการณ์ประจำวันนี้เน้นไปที่พลวัตการผลิตระดับโลก ความตึงเครียดทางการค้าสหรัฐฯ-แคนาดาที่ส่งผลต่ออุตสาหกรรมโลหะ แนวโน้มยานยนต์ไฟฟ้าและแบตเตอรี่ และการเปลี่ยนแปลงข้อกำหนดการตกแต่งผิวโลหะ"
+        "summary": "สรุปข่าวประจำวันนี้เน้นพลวัตการผลิตระดับโลก ได้แก่ การคาดการณ์ตลาดการหล่อโลหะ แนวโน้มการเคลือบผิวรถยนต์ OEM และความผันผวนของตลาดเหล็กในระดับภูมิภาค"
       },
       "items": [
         {
           "id": "20261212-w1",
           "tag": "steel",
-          "rating": "amber",
-          "source": "S&P Global",
-          "date": "2026-08-26",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
-          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
-          "summary": "Metal industry stakeholders are raising concerns over cost pressures and market volatility stemming from ongoing trade frictions between Canada and the US.",
-          "why": "Trade disputes and cost shifts in the metal sector directly influence raw material prices and manufacturing output, affecting our customers' demand for grinding and finishing supplies.",
-          "action": "Monitor raw material price fluctuations closely to adjust inventory purchasing strategies proactively.",
+          "rating": "green",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYlp3TXBwdU5JVl9Gc0pFd3lJSFpjSUhLeEFGOVZVS19BbHBoTFNGb1BFOC1UNEN4c1o0c2xjdTFZYXhVdGRVb0dIeXZqakt1bTJkQy10SC0wRlh0RVVBZHZaWDFYbDk3cHdUbXBsYnRyYTlFVEE?oc=5",
+          "title": "Metal Casting Market Growth Analysis & Industry Forecast, 2034",
+          "summary": "A comprehensive report detailing the growth analysis and long-term industry forecast for the global metal casting market up to 2034.",
+          "why": "Metal casting requires heavy fettling, grinding, and deburring, directly translating to a steady and growing demand for bonded and coated abrasives.",
+          "action": "Monitor metal casting growth zones to align inventory for heavy-duty grinding wheels and snagging products.",
           "th": {
-            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดากับสหรัฐฯ",
-            "summary": "ผู้มีส่วนเกี่ยวข้องในอุตสาหกรรมโลหะแสดงความกังวลเกี่ยวกับแรงกดดันด้านต้นทุนและความผันผวนของตลาดอันเนื่องมาจากความขัดแย้งทางการค้าระหว่างแคนาดาและสหรัฐฯ",
-            "why": "ข้อพิพาททางการค้าและการเปลี่ยนแปลงต้นทุนในภาคโลหะส่งผลโดยตรงต่อราคาวัตถุดิบและปริมาณการผลิต ซึ่งกระทบต่อความต้องการสินค้าประเภทขัดและตกแต่งผิวของลูกค้าเรา",
-            "action": "ติดตามความผันผวนของราคาวัตถุดิบอย่างใกล้ชิดเพื่อปรับกลยุทธ์การจัดซื้อสินค้าคงคลังเชิงรุก"
+            "title": "การวิเคราะห์การเติบโตของตลาดการหล่อโลหะและการคาดการณ์อุตสาหกรรมถึงปี 2034",
+            "summary": "รายงานฉบับสมบูรณ์ที่ให้รายละเอียดเกี่ยวกับการวิเคราะห์การเติบโตและการคาดการณ์อุตสาหกรรมระยะยาวสำหรับตลาดการหล่อโลหะทั่วโลกจนถึงปี 2034",
+            "why": "กระบวนการหล่อโลหะต้องมีการตกแต่งผิว การเจียร และการลบคม ซึ่งจะช่วยสร้างความต้องการอย่างต่อเนื่องสำหรับสินค้าประเภทหินเจียรและกระดาษทราย",
+            "action": "ติดตามพื้นที่การเติบโตของการหล่อโลหะเพื่อเตรียมสต็อกสินค้ากลุ่มหินเจียรและผลิตภัณฑ์สำหรับงานหนักให้สอดคล้องกัน"
           }
         },
         {
           "id": "20261212-w2",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "IEA - International Energy Agency",
-          "date": "2026-05-20",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmhMdjBTMHNNQVA3WnI0QWx2dnlrZDVLUklVdE1XNmsxeEVPZ2tUN0pVUkstbzBOYXZsbFVjcVhpWk8wUXlvRGhUcVR4alN2TmQyQ1Y0SnVhMUVoeEtna2V2R0ZSdGVoR2hTQVZBaFdqdG5INHdoVzUzNW93TkxfNVUxVQ?oc=5",
-          "title": "Electric vehicle batteries - Global EV Outlook 2026",
-          "summary": "The IEA Global EV Outlook highlights ongoing manufacturing trends, supply chain developments, and technology shifts in electric vehicle batteries.",
-          "why": "EV battery manufacturing and structural casing production require specialized precision grinding, deburring, and surface finishing tools.",
-          "action": "Explore specialized abrasive products tailored for EV battery casing and lightweight metal components.",
+          "tag": "coating",
+          "rating": "green",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
+          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
+          "summary": "An industry report analyzing the size and future trends of the automotive original equipment manufacturer (OEM) coatings market through 2034.",
+          "why": "Automotive manufacturing relies heavily on precision surface preparation and sanding before and during the coating application process.",
+          "action": "Keep an eye on automotive OEM coating specifications to anticipate shifts in fine-grit sanding and surface prep requirements.",
           "th": {
-            "title": "แบตเตอรี่รถยนต์ไฟฟ้า - แนวโน้มยานยนต์ไฟฟ้าโลกปี 2026",
-            "summary": "รายงานแนวโน้ม EV โลกของ IEA เน้นย้ำถึงแนวโน้มการผลิต การพัฒนาห่วงโซ่อุปทาน และการเปลี่ยนแปลงทางเทคโนโลยีในแบตเตอรี่รถยนต์ไฟฟ้า",
-            "why": "การผลิตแบตเตอรี่ EV และโครงสร้างตัวถังต้องใช้เครื่องมือเจียร ลบคม และตกแต่งผิวที่มีความแม่นยำสูง",
-            "action": "สำรวจผลิตภัณฑ์กระดาษทรายและหินเจียรเฉพาะทางที่ออกแบบมาสำหรับโครงสร้างแบตเตอรี่ EV และชิ้นส่วนโลหะน้ำหนักเบา"
+            "title": "ขนาดตลาดสารเคลือบผิวรถยนต์ OEM และรายงานอุตสาหกรรม ปี 2034",
+            "summary": "รายงานอุตสาหกรรมที่วิเคราะห์ขนาดและแนวโน้มในอนาคตของตลาดสารเคลือบผิวสำหรับผู้ผลิตยานยนต์ดั้งเดิม (OEM) จนถึงปี 2034",
+            "why": "อุตสาหกรรมการผลิตยานยนต์พึ่งพาการเตรียมพื้นผิวและการขัดกระดาษทรายที่มีความแม่นยำสูง ทั้งก่อนและระหว่างกระบวนการพ่นเคลือบสี",
+            "action": "จับตาดูกฎระเบียบและสเปกสารเคลือบของค่ายรถยนต์ OEM เพื่อคาดการณ์ความต้องการกระดาษทรายขัดละเอียดและการเตรียมพื้นผิว"
           }
         },
         {
           "id": "20261212-w3",
           "tag": "steel",
           "rating": "amber",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Recent data indicates a structural shift in American manufacturing toward lower overall steel consumption per unit of output.",
-          "why": "Changes in metal consumption patterns affect regional fabrication activity and the baseline volume of surface preparation and grinding consumables required.",
-          "action": "Diversify target customer segments across different metal types (aluminum, alloys) rather than relying solely on traditional steel volume.",
+          "source": "World Economic Forum",
+          "date": "2026-04-21",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3hudkhpWE9BVTdWSk5BQWV2SWpBNHZxOUFfY2Rxcy0weW4tc2c2UFE1blAwRjVvYzRFcE9TdW1iVTdfYXBSVGk0UER5ZDVFQkZybG51bEY2QmhYemE3anRJbERYRW9KUkZHcHZ2eHZCMTRSMWlYMklYTDNPdzZGYzZZOFQtblNBMktoS2RNSndvX1dDRlZQSlBUT1pVdE1FN0ozOFZibUxlaHFGT1FjNUpZWEEyZGFrMTJUTXhPNA?oc=5",
+          "title": "How the Iran war is disrupting India's steel production amid fuel shortages and rising costs",
+          "summary": "An analysis of geopolitical conflicts impacting energy supplies and driving up production costs within India's vital steel sector.",
+          "why": "Global steel production output fluctuations directly impact local metal fabrication volumes and, consequently, consumable abrasive usage.",
+          "action": "Diversify supplier relationships and monitor raw material cost trends driven by Middle East energy disruptions.",
           "th": {
-            "title": "อุตสาหกรรมอเมริกันใช้เหล็กลดลง",
-            "summary": "ข้อมูลล่าสุดบ่งชี้ถึงการเปลี่ยนแปลงเชิงโครงสร้างในการผลิตของอเมริกาไปสู่การใช้เหล็กลดลงต่อหน่วยผลผลิตโดยรวม",
-            "why": "การเปลี่ยนแปลงรูปแบบการบริโภคโลหะส่งผลต่อกิจกรรมการขึ้นรูปในระดับภูมิภาคและปริมาณการใช้วัสดุสิ้นเปลืองสำหรับเตรียมพื้นผิวและเจียร",
-            "action": "กระจายกลุ่มลูกค้าเป้าหมายไปยังโลหะประเภทอื่น ๆ (เช่น อลูมิเนียม โลหะผสม) แทนที่จะพึ่งพาปริมาณเหล็กแบบดั้งเดิมเพียงอย่างเดียว"
+            "title": "ผลกระทบสงครามอิหร่านต่อการผลิตเหล็กของอินเดียท่ามกลางภาวะขาดแคลนเชื้อเพลิงและต้นทุนที่พุ่งสูง",
+            "summary": "บทวิเคราะห์เกี่ยวกับความขัดแย้งทางภูมิรัฐศาสตร์ที่ส่งผลกระทบต่ออุปทานพลังงานและผลักดันต้นทุนการผลิตในอุตสาหกรรมเหล็กที่สำคัญของอินเดีย",
+            "why": "ความผันผวนของปริมาณการผลิตเหล็กทั่วโลกส่งผลกระทบโดยตรงต่อปริมาณงานแปรรูปโลหะในท้องถิ่น และส่งผลต่อการใช้วัสดุสิ้นเปลืองอย่างกระดาษทรายด้วย",
+            "action": "กระจายความเสี่ยงด้านความสัมพันธ์กับซัพพลายเออร์และติดตามแนวโน้มต้นทุนวัตถุดิบที่ได้รับผลกระทบจากวิกฤตพลังงานในตะวันออกกลาง"
           }
         }
       ]
