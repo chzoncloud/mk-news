@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "days": [
+    {
+      "date": "2026-12-12",
+      "summary": "Today's briefing focuses on global manufacturing dynamics, including shifting US-Canada trade tensions impacting metals, ongoing EV infrastructure and battery trends, and structural changes in metal surface finishing requirements.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปสถานการณ์ประจำวันนี้เน้นไปที่พลวัตการผลิตระดับโลก ความตึงเครียดทางการค้าสหรัฐฯ-แคนาดาที่ส่งผลต่ออุตสาหกรรมโลหะ แนวโน้มยานยนต์ไฟฟ้าและแบตเตอรี่ และการเปลี่ยนแปลงข้อกำหนดการตกแต่งผิวโลหะ"
+      },
+      "items": [
+        {
+          "id": "20261212-w1",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "S&P Global",
+          "date": "2026-08-26",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
+          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
+          "summary": "Metal industry stakeholders are raising concerns over cost pressures and market volatility stemming from ongoing trade frictions between Canada and the US.",
+          "why": "Trade disputes and cost shifts in the metal sector directly influence raw material prices and manufacturing output, affecting our customers' demand for grinding and finishing supplies.",
+          "action": "Monitor raw material price fluctuations closely to adjust inventory purchasing strategies proactively.",
+          "th": {
+            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดากับสหรัฐฯ",
+            "summary": "ผู้มีส่วนเกี่ยวข้องในอุตสาหกรรมโลหะแสดงความกังวลเกี่ยวกับแรงกดดันด้านต้นทุนและความผันผวนของตลาดอันเนื่องมาจากความขัดแย้งทางการค้าระหว่างแคนาดาและสหรัฐฯ",
+            "why": "ข้อพิพาททางการค้าและการเปลี่ยนแปลงต้นทุนในภาคโลหะส่งผลโดยตรงต่อราคาวัตถุดิบและปริมาณการผลิต ซึ่งกระทบต่อความต้องการสินค้าประเภทขัดและตกแต่งผิวของลูกค้าเรา",
+            "action": "ติดตามความผันผวนของราคาวัตถุดิบอย่างใกล้ชิดเพื่อปรับกลยุทธ์การจัดซื้อสินค้าคงคลังเชิงรุก"
+          }
+        },
+        {
+          "id": "20261212-w2",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "IEA - International Energy Agency",
+          "date": "2026-05-20",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmhMdjBTMHNNQVA3WnI0QWx2dnlrZDVLUklVdE1XNmsxeEVPZ2tUN0pVUkstbzBOYXZsbFVjcVhpWk8wUXlvRGhUcVR4alN2TmQyQ1Y0SnVhMUVoeEtna2V2R0ZSdGVoR2hTQVZBaFdqdG5INHdoVzUzNW93TkxfNVUxVQ?oc=5",
+          "title": "Electric vehicle batteries - Global EV Outlook 2026",
+          "summary": "The IEA Global EV Outlook highlights ongoing manufacturing trends, supply chain developments, and technology shifts in electric vehicle batteries.",
+          "why": "EV battery manufacturing and structural casing production require specialized precision grinding, deburring, and surface finishing tools.",
+          "action": "Explore specialized abrasive products tailored for EV battery casing and lightweight metal components.",
+          "th": {
+            "title": "แบตเตอรี่รถยนต์ไฟฟ้า - แนวโน้มยานยนต์ไฟฟ้าโลกปี 2026",
+            "summary": "รายงานแนวโน้ม EV โลกของ IEA เน้นย้ำถึงแนวโน้มการผลิต การพัฒนาห่วงโซ่อุปทาน และการเปลี่ยนแปลงทางเทคโนโลยีในแบตเตอรี่รถยนต์ไฟฟ้า",
+            "why": "การผลิตแบตเตอรี่ EV และโครงสร้างตัวถังต้องใช้เครื่องมือเจียร ลบคม และตกแต่งผิวที่มีความแม่นยำสูง",
+            "action": "สำรวจผลิตภัณฑ์กระดาษทรายและหินเจียรเฉพาะทางที่ออกแบบมาสำหรับโครงสร้างแบตเตอรี่ EV และชิ้นส่วนโลหะน้ำหนักเบา"
+          }
+        },
+        {
+          "id": "20261212-w3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Progressive Policy Institute",
+          "date": "2026-09-23",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
+          "title": "American Industry Is Using Less Steel",
+          "summary": "Recent data indicates a structural shift in American manufacturing toward lower overall steel consumption per unit of output.",
+          "why": "Changes in metal consumption patterns affect regional fabrication activity and the baseline volume of surface preparation and grinding consumables required.",
+          "action": "Diversify target customer segments across different metal types (aluminum, alloys) rather than relying solely on traditional steel volume.",
+          "th": {
+            "title": "อุตสาหกรรมอเมริกันใช้เหล็กลดลง",
+            "summary": "ข้อมูลล่าสุดบ่งชี้ถึงการเปลี่ยนแปลงเชิงโครงสร้างในการผลิตของอเมริกาไปสู่การใช้เหล็กลดลงต่อหน่วยผลผลิตโดยรวม",
+            "why": "การเปลี่ยนแปลงรูปแบบการบริโภคโลหะส่งผลต่อกิจกรรมการขึ้นรูปในระดับภูมิภาคและปริมาณการใช้วัสดุสิ้นเปลืองสำหรับเตรียมพื้นผิวและเจียร",
+            "action": "กระจายกลุ่มลูกค้าเป้าหมายไปยังโลหะประเภทอื่น ๆ (เช่น อลูมิเนียม โลหะผสม) แทนที่จะพึ่งพาปริมาณเหล็กแบบดั้งเดิมเพียงอย่างเดียว"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "summary": "Today's briefing features 3 fresh global intelligence signals focusing on bonded abrasives in Australia, global metal surface finishing suppliers, and diamond flap disc applications for hard materials.",
@@ -848,34 +912,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ข้อมูลล่าสุดบ่งชี้ถึงการเปลี่ยนแปลงเชิงโครงสร้างในภาคการผลิตของอเมริกาไปใช้วัสดุทางเลือกและเน้นความมีประสิทธิภาพ ส่งผลให้การบริโภคเหล็กโดยรวมลดลง",
             "why": "การเปลี่ยนแปลงการใช้โลหะส่งผลโดยตรงต่อปริมาณการใช้วัสดุขัดในอุตสาหกรรมหนักและการผลิต",
             "action": "กระจายกลุ่มเป้าหมายไปยังโลหะประเภทอื่น (เช่น อลูมิเนียม วัสดุคอมโพสิต) แทนที่จะพึ่งพาเหล็กแบบเดิมอย่างเดียว"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "summary": "Global trends highlight steady growth in the abrasives and metal surface finishing sectors, driven by demand for precision finishing, green steel regulations, and advanced coating technologies.",
-      "directCount": 5,
-      "th": {
-        "summary": "แนวโน้มโลกชี้ให้เห็นการเติบโตอย่างต่อเนื่องในภาคธุรกิจวัสดุขัดและงานตกแต่งพื้นผิวโลหะ ซึ่งขับเคลื่อนโดยความต้องการงานขัดผิวความแม่นยำสูง กฎระเบียบเหล็กสีเขียว และเทคโนโลยีการเคลือบขั้นสูง"
-      },
-      "items": [
-        {
-          "id": "20261128-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "EIN News",
-          "date": "2026-10-19",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaFExOEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg?oc=5",
-          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
-          "summary": "The global abrasives market is expanding rapidly, projected to hit $72.2 billion by 2030 with a 7.6% CAGR, heavily driven by the need for high-precision finishing in manufacturing.",
-          "why": "Confirms strong long-term macroeconomic demand for abrasive consumable products worldwide, supporting expansion strategies.",
-          "action": "Keep inventory secure and monitor premium high-precision abrasive lines to capture higher margins.",
-          "th": {
-            "title": "ตลาดวัสดุขัดทั่วโลกคาดว่าจะแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 เติบโต 7.6% ต่อปี",
-            "summary": "ตลาดวัสดุขัดทั่วโลกกำลังขยายตัวอย่างรวดเร็ว โดยคาดว่าจะแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 ด้วยอัตราการเติบโตเฉลี่ย 7.6% ขับเคลื่อนโดยความต้องการงานขัดผิวความแม่นยำสูงในภาคการผลิต",
-            "why": "ยืนยันความต้องการในระยะยาวที่แข็งแกร่งสำหรับผลิตภัณฑ์วัสดุขัดทั่วโลก ซึ่งสนับสนุนกลยุทธ์การขยายธุรกิจ",
-            "action": "รักษาสต็อกสินค้าให้พร้อมและติดตามกลุ่มผลิตภัณฑ์วัสดุขัดความแม่นยำสูงเพื่อทำกำไรให้มากขึ้น"
           }
         }
       ]
