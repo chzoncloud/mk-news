@@ -2,6 +2,71 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-12",
+      "summary": "Today has relatively few new developments as earlier briefings covered major policy shifts. Key updates highlight government enforcement of over 50% local content in auto manufacturing alongside continuous capacity additions at U-Tapao MRO hub.",
+      "directCount": 1,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก เนื่องจากประเด็นหลักส่วนใหญ่ได้รับการรายงานไปแล้วในช่วงก่อนหน้า ข่าวเด่นมุ่งเน้นที่รัฐบาลผลักดันสัดส่วนชิ้นส่วนในประเทศเกิน 50% สำหรับค่ายรถยนต์ ควบคู่กับความคืบหน้าของศูนย์ซ่อมบำรุงอากาศยาน MRO ที่อู่ตะเภา"
+      },
+      "items": [
+        {
+          "id": "20261212-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Facebook",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMihwhBVV95cUxOZm45dnI4RFowR25VM05fRkplN0tHUW43bjFBQ0g3cWFqVWJLWklsV2tGUDI4eldGSkZTQzVBaE5GTFYxZTc5eWtVQTF5OVc3UU1IZEk0TFJiN1ZMaEw1OGdwWFAyTElycWJjTV8tODE5SE10S0pBWHVMTkE2VWpBdlhJQnh1dnVFQXBYQ2FGZEJIR2tqN2hQckRUNjNPcVhhY3RYZV9GdzRSRHI3MS1zMEQ0SUpseVRQWndxaS1IU2U4NFZmU1NuT0VZaURsTkl4S2g1aFFGTU5RSHN1R3Vfdk9FTGQ0RF9UMnBRZW82X2RyYld5ajVxYjZlaDBYNUpMZEEyUS1nLXdMaUZtaVFXTnJmQS1CNVNfUS1PM3F6d21LNHItS09WRDZ3TXR4UEI1NmdlWVNJbkZJNUVPWnZsWnJLYVNlXzRaaXZfVmhNb1lUejBGNS1IT1J0dUNycnhWVDJkZGJ0QVBoSVp0UE9rd09iSWdWZm5yZ0pKMU5POUhab0JWYncyNjlFT0I4X0FWMW5yMEp2X3BPWGFaeElZTUhvS0MyTnEyZDZjR1paUE5VM0lqNGpvWUZUS0Z1TmNHTkJKSnVrTlhiRzRaZDFKM00wSzZRTFZOVVI1akNlQnRwbGZlaEZybXZKdXhRQU82N0w1dkU5VU4yeThTQVdjYmI0bTZEaGtJd2xQSmJXOWwzVFZ5NE44YlEtY3AzQzhDeDVPMUpRTlFRT0tiV3MxS19sRlNCZVladVhndXA3QlpEV245ZkM4aW05blU2V1M4UVZSTjR1bUlyN2E1dnlxbDV3OXVwZ1V5WUhOT3RXMHEydmFya1hzZzltd2U4aUFZSThIQWFXRUl4VDNPNWtaaVdFTmNNTm9VNTJwT3pmRGlva3pHWDFfQ0VRTlFRNE5BOWtEbjF6NlNpcDVuVkF6Vm9WSFQ3QTdDeHNBSElXS0E1Z0R4VDZCTFVaMVQ0RlFoNlJnSXlNQkN1Tnp5T0w5aXNhVXFWN1hvT3Nhazk1dGZnYTN4UmtVZDdKaVN3aFJyQlNRZ1Q0amxJRFVEWGhaYnAxajFrcGJENGNUVkNUdVFJQXdVQnFYc3hpaXhwZk50M2hYUUxrdXpaZzJETlRMN3RJSkFuT05CNmFsNl8xcElOSWVxZ1BvbXhtR0NqX1ZEYTZPVmtrbkFHaFI1QnBZRFllM0RTczlxcGpHN2ZEa1l3dVRZWEgwU2tuT1hhTXl0QlpfcGxpc3FpSTZaeFM2NkJKN3JqNjBvLTg5ZkF2eTBDNE9QVXBCNXc2WXhrSjJOMXZJT2dwWWk1ZjkwOFA2UFVlMWhaMmF3bVNySmp4Q3FGRk5DU2swY2kyeE9Ld3VTZmM5em5oNA?oc=5",
+          "title": "PM Guarantees Automakers Retain Thai Bases, Mandates Over 50% Local Content",
+          "summary": "Prime Minister Anutin reaffirmed that global automakers are not exiting Thailand, highlighting Ford's large factory acquisition and government plans to enforce a minimum 50% local parts requirement.",
+          "why": "A strict 50% local content requirement compels Tier-1 and Tier-2 parts makers to stamp, weld, and grind components locally, directly driving consumption of abrasive discs, belts, and wheels.",
+          "action": "Approach Ford's local Tier-1 component suppliers and metal stamping partners to pitch customized deburring and weld-grinding abrasive solutions.",
+          "th": {
+            "title": "นายกฯ การันตีค่ายรถโลกไม่ย้ายฐาน พร้อมดันเกณฑ์ชิ้นส่วนในประเทศเกิน 50%",
+            "summary": "นายกฯ ยืนยันค่ายรถยนต์ระดับโลกไม่ย้ายฐานการผลิต ชี้ฟอร์ดเข้าซื้อโรงงานขนาดใหญ่ขยายการผลิต พร้อมเตรียมผลักดันเงื่อนไขใช้ชิ้นส่วนในประเทศให้เกิน 50%",
+            "why": "การบังคับใช้ชิ้นส่วนในประเทศ 50% บังคับให้ซัพพลายเออร์ต้องปั๊ม เชื่อม และเจียรชิ้นงานในไทยมากขึ้น ส่งผลให้ความต้องการใช้วัสดุขัด จานขัด และสายพานขัดเพิ่มขึ้นโดยตรง",
+            "action": "เร่งเข้าพบซัพพลายเออร์ชิ้นส่วน Tier-1 ของฟอร์ดและโรงงานปั๊มขึ้นรูปโลหะ เพื่อนำเสนอวัสดุขัดสำหรับงานลบครีบและขัดรอยเชื่อม"
+          }
+        },
+        {
+          "id": "20261212-2",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "thansettakij",
+          "date": "2026-06-16",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pbFFnQlhiSG5UMVBfTjVmMUZtNXc4ZkYyOFljMVFtQlQwalZ5WUpidFlzX3prejlBWGoydDYzUUZXMlY4bE56VFUwZnZrLVJfWlRtV2t0Wi0xOWkzeVFLTUFJOVIwUQ?oc=5",
+          "title": "EECO Targets U-Tapao Maintenance Hub as Vietjet Weighs Investment Plan",
+          "summary": "The EEC Policy Committee is accelerating plans for the U-Tapao aircraft maintenance center, awaiting an investment study from Vietjet to set up regional aircraft repair facilities.",
+          "why": "Expanding MRO facilities beyond Thai Airways attracts more regional airlines, generating sustained long-term demand for aerospace-grade precision abrasives and surface conditioning products.",
+          "action": "Compile product technical data sheets for aerospace-grade specialty abrasives to prepare for prospective aircraft maintenance subcontractors in the EEC.",
+          "th": {
+            "title": "อีอีซี ปักหมุดศูนย์ซ่อมฯ อู่ตะเภา รอเวียตเจ็ทสรุปแผนลงทุน",
+            "summary": "สกพอ. เดินหน้าผลักดันศูนย์ซ่อมบำรุงอากาศยานอู่ตะเภา โดยรอผลการศึกษาแผนลงทุนจากสายการบินเวียตเจ็ทเพื่อขยายฐานซ่อมบำรุงในภูมิภาค",
+            "why": "การดึงดูดสายการบินเอกชนเข้ามาร่วมตั้งศูนย์ MRO เพิ่มเติม จะขยายขนาดตลาดซ่อมบำรุงอากาศยานในไทย และเพิ่มการใช้วัสดุขัดเตรียมผิวเกรดการบินในระยะยาว",
+            "action": "รวบรวมเอกสารสเปกทางเทคนิคของวัสดุขัดเกรดอากาศยาน เพื่อเตรียมพร้อมนำเสนอกลุ่มผู้รับเหมาช่วงงานซ่อมบำรุงเครื่องบินในพื้นที่อีอีซี"
+          }
+        },
+        {
+          "id": "20261212-3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Matichon Online",
+          "date": "2026-05-21",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UYW10Tk1DUVRKUmhSc0EtelBFYk5QMlZpSE5XTGR1S1FEaGFuVExkWVVjZ3Fyc3dnek5ZNlozMWNUNWxSQTVrY3FmOTVDT0MzX0E2SjZkYm1QQ28?oc=5",
+          "title": "Steel Associations Urge Ministry Action on Cheap Chinese Influx and IF Furnace Rules",
+          "summary": "Ten local steel associations submitted demands to the Ministry of Industry to curb substandard Chinese steel dumping and impose stricter environmental and quality controls on induction furnace (IF) plants.",
+          "why": "Regulatory crackdowns on non-compliant IF mills protect established domestic electric arc furnace (EAF) and structural steel plants, stabilizing local steel fabrication and abrasive consumption.",
+          "action": "Audit current steel mill clients to identify compliant domestic fabricators and offer long-lasting heavy-duty grinding wheels to help them optimize production costs.",
+          "th": {
+            "title": "10 สมาคมเหล็กร้อง ก.อุตฯ สกัดเหล็กจีนทุ่มตลาด จี้คุมเข้มเตา IF",
+            "summary": "10 สมาคมอุตสาหกรรมเหล็กยื่นข้อเรียกร้องกระทรวงอุตสาหกรรม แก้ปัญหาเหล็กจีนราคาต่ำทุ่มตลาด พร้อมเร่งคุมเข้มมาตรฐานสิ่งแวดล้อมและคุณภาพโรงงานเตาหลอม IF",
+            "why": "การจัดระเบียบโรงงานเตา IF ที่ไม่ได้มาตรฐานช่วยพยุงผู้ผลิตเหล็กโครงสร้างและโรงหล่อในประเทศที่เป็นลูกค้าระยะยาวของวัสดุขัดและหินเจียรขนาดใหญ่",
+            "action": "คัดกรองฐานลูกค้าโรงงานผลิตเหล็กและโครงสร้างโลหะที่ได้มาตรฐาน เพื่อนำเสนอใบเจียรทนทานพิเศษสำหรับช่วยโรงงานลดต้นทุนการขัดแต่งผิว"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-11",
       "summary": "There are few brand new headlines today as several major policy and project milestones were previously reported. However, sustained multi-year capital pledges from Japanese automakers and high EV transition readiness among local parts suppliers present clear positive growth for MK abrasives.",
       "directCount": 2,
@@ -704,108 +769,7 @@ window.NEWS_ARCHIVE = {
         }
       ],
       "terms": {}
-    },
-    {
-      "date": "2026-11-28",
-      "summary": "Today has limited fresh news; key highlights include Thailand adjusting EV incentives to favor Japanese hybrid vehicles, EECO guaranteeing EV export resilience against US tariffs, and long-term MRO progress at U-Tapao with Thai Airways.",
-      "directCount": 1,
-      "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยมีประเด็นสำคัญคือรัฐบาลปรับแผนภาษี EV เอื้อรถยนต์ไฮบริดญี่ปุ่นเพื่อดึงการลงทุนเพิ่ม EECO ยืนยันฐานผลิต EV ไทยแกร่งรับมือภาษีสหรัฐฯ ได้ และความคืบหน้าการเซ็นสัญญาศูนย์ซ่อม MRO อู่ตะเภาหมื่นล้านของการบินไทย"
-      },
-      "items": [
-        {
-          "id": "20261128-1",
-          "tag": "auto",
-          "rating": "green",
-          "source": "Thansettakij",
-          "date": "2026-11-25",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UQTZORjhVcGVwRVdaRkJGYVZ5TVNsLW9zWHNiTG1nTEdYeU1yRy1hTEhFRy0xYzRON3ZFMllvTXNLcGR3di1VMnRma2Y3c1B3WmR3LUNFUDdWdk0?oc=5",
-          "title": "Government Adjusts EV Policies to Favor Japanese Hybrids, Prompting Fresh Toyota and Honda Investments",
-          "summary": "The Thai government is recalibrating EV incentives to support hybrid vehicles (HEVs/PHEVs), encouraging Japanese giants Toyota and Honda to inject new production capital into Thailand.",
-          "why": "Hybrid vehicle manufacturing maintains higher metal part volumes and combustion-engine machining than pure EVs, directly boosting demand for grinding wheels, sanding belts, and deburring abrasives across Japanese OEM supply chains.",
-          "action": "Prioritize Japanese tier-1 automotive component suppliers producing hybrid powertrain and metal stamping parts for custom abrasive belt and disc trials.",
-          "th": {
-            "title": "รัฐบาลปรับหมาก EV เอื้อไฮบริดญี่ปุ่น โตโยต้า-ฮอนด้า ลุยลงทุนใหม่",
-            "summary": "รัฐบาลไทยปรับโครงสร้างสิทธิประโยชน์ EV เพื่อสนับสนุนรถยนต์ไฮบริด (HEV/PHEV) จูงใจให้ค่ายรถยนต์ญี่ปุ่นชั้นนำอย่างโตโยต้าและฮอนด้าเดินหน้าลงทุนสายการผลิตใหม่ในไทย",
-            "why": "การผลิตรถยนต์ไฮบริดยังต้องใช้ชิ้นส่วนโลหะและกระบวนการกลึงไสเครื่องยนต์มากกว่า EV 100% ซึ่งช่วยหนุนความต้องการหินเจียร สายพานขัด และจานขัดลบครีบในกลุ่มโรงงานซัพพลายเออร์ญี่ปุ่นโดยตรง",
-            "action": "เร่งเจาะกลุ่มโรงงาน Tier-1 สัญชาติญี่ปุ่นที่ผลิตชิ้นส่วนระบบส่งกำลังไฮบริดและงานปั๊มขึ้นรูปโลหะ เพื่อนำเสนอทดสอบกระดาษทรายสายพานและจานขัดอุตสาหกรรม"
-          }
-        },
-        {
-          "id": "20261128-2",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Thansettakij",
-          "date": "2026-11-27",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5ZFBWTnV2aWhQeW50UnhoY3UtdFVXME9IZjFQRGRvRldYWnljbi1OejVjcXhNb2NxeDFWN2VQSlFBcmJwdUREOXdRWFhPWl90bWZFOWxn?oc=5",
-          "title": "EECO Affirms Resilient Thai EV Base, Projecting Limited Impact from Potential US Tariffs",
-          "summary": "The Eastern Economic Corridor Office confirmed that Thailand's EV production ecosystem remains solid, with upcoming US trade tariffs expected to have minimal direct disruption on domestic plants.",
-          "why": "Sustained stability in EEC automotive manufacturing protects overall stamping, chassis finishing, and body shop tooling volume from sharp export contractions.",
-          "action": "Maintain active sales pipelines across EEC-based automotive assemblers while monitoring export trade policies.",
-          "th": {
-            "title": "EECO การันตีฐานผลิต EV ไทยแกร่ง ชี้ภาษีสหรัฐฯ กระทบรถไทยจำกัด",
-            "summary": "สำนักงานอีอีซีระบุว่าฐานการผลิตยานยนต์ไฟฟ้าในไทยยังคงมีความแข็งแกร่ง และคาดว่านโยบายกำแพงภาษีของสหรัฐฯ จะส่งผลกระทบต่ออุตสาหกรรมรถยนต์ในไทยอย่างจำกัด",
-            "why": "ความต่อเนื่องของฐานผลิตยานยนต์ในพื้นที่ EEC ช่วยพยุงยอดการใช้งานวัสดุขัดผิวในไลน์งานปั๊มขึ้นรูป ตัวถัง และแชสซีส์ไม่ให้หยุดชะงัก",
-            "action": "รักษาฐานลูกค้าโรงงานผลิตยานยนต์ในโซน EEC และติดตามแนวโน้มมาตรการกีดกันทางการค้าอย่างใกล้ชิด"
-          }
-        },
-        {
-          "id": "20261128-3",
-          "tag": "aero",
-          "rating": "amber",
-          "source": "ผู้จัดการออนไลน์",
-          "date": "2026-10-06",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIazdnNjc2TVdpRWNOSTNQS2tlaWFWdl9KbE5OaEdlLWlZX0RaWERWWjhJV1l0MjdTejNaSHVhOEMwSThnWmtFaUJMWVAydHIxVkFKTktiQ0pXb09KVVRLWg?oc=5",
-          "title": "EEC and Thai Airways Formalize 10-Billion-Baht U-Tapao MRO Deal, Targeting Construction by 2027",
-          "summary": "The EEC and Thai Airways have signed an agreement to invest 10 billion baht in an aircraft maintenance, repair, and overhaul (MRO) center at U-Tapao, aiming for ground-breaking in 2027.",
-          "why": "While commercial operations will start around 2030, this official signing solidifies Thailand's long-term aerospace cluster, where high-precision aviation abrasives will be heavily utilized for engine overhaul and surface preparation.",
-          "action": "Begin cataloging aviation-grade surface conditioning products and seek technical distributor certifications required for aerospace MRO suppliers.",
-          "th": {
-            "title": "เซ็นแล้ว! ‘EEC - การบินไทย’ ลงทุน MRO อู่ตะเภาหมื่นล้าน คาดตอกเข็มปี 70 เปิดปี 73",
-            "summary": "อีอีซีและการบินไทยลงนามสัญญาลงทุนศูนย์ซ่อมบำรุงอากาศยาน (MRO) อู่ตะเภาพูลค่าหมื่นล้านบาท วางเป้าเริ่มตอกเสาเข็มก่อสร้างปี 2570 และเปิดบริการปี 2573",
-            "why": "แม้จะเปิดให้บริการในระยะยาว แต่การเซ็นสัญญาอย่างเป็นทางการนี้ยืนยันการเกิดคลัสเตอร์ซ่อมเครื่องบินในไทย ซึ่งจำเป็นต้องใช้วัสดุขัดเกรดการบินความแม่นยำสูงในการซ่อมบำรุงเครื่องยนต์และเตรียมผิวชิ้นส่วน",
-            "action": "เริ่มเตรียมรายการสินค้าวัสดุขัดเกรดการบิน (Non-woven/Finishing) และศึกษามาตรฐานรับรองเพื่อเตรียมตัวเป็นซัพพลายเออร์ในห่วงโซ่ MRO"
-          }
-        },
-        {
-          "id": "20261128-4",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Facebook",
-          "date": "2026-11-03",
-          "url": "https://news.google.com/rss/articles/CBMilgdBVV95cUxPZmFnVjVBZ3l0cVloNFNiLVlLYzFUNUZKZjhORnI3Q1EwZmRQclk1Y21mcEROZ1pDUmZsTXA0OHhiTWVYQjFjZ2xGZWdCMHJDRk9wbG8zNGlUdFpBb0g4NnVhVnhhbjFHakhfX2ZFM0lIN0pTNXBUU1gwcTExbW5udnhqX1JmeG5WSHZxbkExME9hRVMxVVp3ODkzWmE3S2hweWM5aGZ1eUxTVjM5bmM5MXVmSW50bXJLcC01Sm9mdnlYZE9PcWNTcDZOZVpteE01dTBYWDFhRVRFT2d4WV9CV0dRdlZMcl9LbUNKR0hCZVA1NmYzRnRGNUlsN0xOX2REWkFZTUdPcmg5VDM3Y1NfTk4wcGxON0JkVXoyS2ZHUU1zRHhKUjZWQXZZVEtSLW1mbkxEUEwyUzM0TGozTGc4MXBscDIyaDgxZC1uN0Riam14SXBLR09yZzNEU1RUYk5Kd1ZMdW13cTZIbHAtNFBpekczaWJQMVVaSXB0ZEZadG40ZnI4UE1lMHpWM1MzQ3pLYzZsVHZxNldYby1mYjBrRzFabzZkNXZXcnFIVkV0N2VlTUh2MHBWWDkxS001MFp6X0VQUEsxcTJHMjd3T1k5b2Z2UGxKT2haMFZWWThsUEdmU1dBLVZPNlZhYUk0eHZMZW16T3hXWjg4dUM3WFVSLU5icEhBTUxPaEZTeTBQcmFPMVpRQk1Pb0p3cGpQUmFaRXY3V1ZsUGw4Y21PS2ZVS1VfODZxMy0zOHpHMFR5dHFaOEliSGtGSHdFU2dKMWM1VFlmM0tTUlhwNzE1NGdhckJYSjdBbHRiS1pNVFd6WFJFaWYxbG91aGNWT2xPSWhLY2ltMXJFMjR6a0tpdFhnczloVC1RT05SN1RtUlNnREZRYXl3cTUxU0JvVGRaWVJrb0x0WVRWSjAyT0dCbG10Ui10QTExeFNDb25vSFdiNmVidmkxNFUydUpyTjEyN1dXM2xqQUg2a2VJc0Q5cUVmWm8teElKdnhZRHhtWXpINVhXY01fVXpjN0JVWHhTWExqUzFJWmdGN25tVGFjdFl5MFdkZEExRWdjR2hvMDBpTXU3bml1RXdpQmJkelpJc0hNSEtfU0ktaWs3VzZGc0g0UThMTzFfWGZMUnp3TmNYMEZzNThsME5CS2FObTN2VHR3ekdrM1VVd2NVdUtKM1F0YjFvUnNFb1dJUVhUQ3owR3FYenR5ZlE?oc=5",
-          "title": "35% EV Import Tariff by 2027 Prompts Call to Deepen Domestic Parts Supply Chain Beyond Simple Assembly",
-          "summary": "Industry bodies EVAT and FTI emphasize that planned 35% import tariffs on EVs starting 2027 must be leveraged to force localization of precision component manufacturing rather than mere completely knocked down (CKD) assembly.",
-          "why": "A policy shift from vehicle assembly to localized component manufacturing expands the machining, stamping, and polishing factory base, widening the customer pool for specialized abrasives.",
-          "action": "Identify sub-tier parts makers transitioning to EV drivetrain, casing, and bracket manufacturing to offer abrasive finishing solutions.",
-          "th": {
-            "title": "ขึ้นภาษี EV นำเข้า 35% ปี 2570 ชี้โจทย์ใหญ่ต้องหนุนห่วงโซ่ชิ้นส่วนในประเทศให้เกินกว่าแค่โรงประกอบ",
-            "summary": "สมาคม EVAT และ ส.อ.ท. ชี้ว่าแผนขึ้นภาษีนำเข้า EV 35% ในปี 2570 ต้องถูกใช้เป็นแรงผลักดันให้เกิดการผลิตชิ้นส่วนขั้นสูงและการถ่ายทอดเทคโนโลยีในไทย ไม่ใช่เพียงแค่โรงงานประกอบรถยนต์เท่านั้น",
-            "why": "หากเกิดการย้ายฐานการผลิตชิ้นส่วนมาในไทยจริง จะช่วยเพิ่มจำนวนโรงงานตัด กลึง เจียร และขัดผิวโลหะ ขยายฐานลูกค้ากระดาษทรายและจานขัดของเรา",
-            "action": "ติดตามโรงงานผลิตชิ้นส่วนซัพพลายเออร์ที่เริ่มปรับสายการผลิตมารองรับโครงสร้างรถยนต์ไฟฟ้า เพื่อนำเสนอวัสดุขัดลบคมและเก็บผิวชิ้นงาน"
-          }
-        },
-        {
-          "id": "20261128-5",
-          "tag": "furniture",
-          "rating": "white",
-          "source": "TechTalkThai",
-          "date": "2026-08-19",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVlOYVRsUTg0SXkyMTY4cE94S1lIcnVUa1IyN2lZTUhCSnBQd204T2lvUUNiMnhxRFRkd00zUXEwVTE4QWFPRnBmbjFmMzdua2FqNDdTR2NpWVBmTWRrT0EtNnpFYTUzaTVucHV3bHVpQUd6LVF0UlZ5dnFOZjZWX3NTRm9GNEFDNDI5UE9yNnVENkdPc0MxamhLdHJRX0k3ZVhZUkVGN1E?oc=5",
-          "title": "TIWF 2026 Highlights Regional Woodworking and Furniture Manufacturing Innovations",
-          "summary": "The Thailand International Woodworking & Furniture Exhibition (TIWF 2026) aims to showcase industrial machinery and smart manufacturing advancements across Southeast Asia.",
-          "why": "Woodworking machinery and furniture production lines rely heavily on wide sanding belts, orbital sanding discs, and wood finishing consumables.",
-          "action": "Review exhibiting manufacturer lists to explore potential B2B partnerships for wood-sanding belts and DIY packaging sales on Shopee and TikTok.",
-          "th": {
-            "title": "TIWF 2026 ปักหมุดงานใหญ่ ยกระดับอุตสาหกรรมงานไม้และเฟอร์นิเจอร์สู่อาเซียน",
-            "summary": "งานแสดงสินค้า TIWF 2026 เดินหน้าโชว์นวัตกรรมเครื่องจักรงานไม้และเทคโนโลยีการผลิตเฟอร์นิเจอร์เพื่อยกระดับขีดความสามารถการแข่งขันในภูมิภาคอาเซียน",
-            "why": "อุตสาหกรรมงานไม้และเฟอร์นิเจอร์เป็นกลุ่มที่ใช้งานกระดาษทรายสายพานหน้ากว้าง กระดาษทรายกลม และอุปกรณ์ขัดเรียบปริมาณมากอย่างต่อเนื่อง",
-            "action": "ตรวจสอบรายชื่อผู้ผลิตที่เข้าร่วมแสดงงานเพื่อเจาะกลุ่มโรงงานไม้ B2B และพัฒนาแพ็กรวมกระดาษทรายไม้สำหรับจำหน่ายทาง Shopee และ TikTok"
-          }
-        }
-      ],
-      "terms": {}
     }
   ],
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 };
