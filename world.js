@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-12",
-      "summary": "Today's briefing focuses on global manufacturing dynamics, including metal casting market forecasts, automotive OEM coatings trends, and regional steel market disruptions.",
+      "summary": "Today's global intelligence briefing highlights key shifts in automotive coating technologies, steel market tariff pressures, and specialized surface finishing sectors like diamond tools for hard materials.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข่าวประจำวันนี้เน้นพลวัตการผลิตระดับโลก ได้แก่ การคาดการณ์ตลาดการหล่อโลหะ แนวโน้มการเคลือบผิวรถยนต์ OEM และความผันผวนของตลาดเหล็กในระดับภูมิภาค"
+        "summary": "สรุปข้อมูลแนวโน้มโลกประจำวันนี้ เน้นการเปลี่ยนแปลงสำคัญในเทคโนโลยีสีเคลือบยานยนต์ แรงกดดันด้านภาษีในตลาดเหล็ก และกลุ่มธุรกิจเก็บผิวงานเฉพาะทาง เช่น เครื่องมือเพชรสำหรับวัสดุแข็ง"
       },
       "items": [
         {
           "id": "20261212-w1",
-          "tag": "steel",
-          "rating": "green",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYlp3TXBwdU5JVl9Gc0pFd3lJSFpjSUhLeEFGOVZVS19BbHBoTFNGb1BFOC1UNEN4c1o0c2xjdTFZYXhVdGRVb0dIeXZqakt1bTJkQy10SC0wRlh0RVVBZHZaWDFYbDk3cHdUbXBsYnRyYTlFVEE?oc=5",
-          "title": "Metal Casting Market Growth Analysis & Industry Forecast, 2034",
-          "summary": "A comprehensive report detailing the growth analysis and long-term industry forecast for the global metal casting market up to 2034.",
-          "why": "Metal casting requires heavy fettling, grinding, and deburring, directly translating to a steady and growing demand for bonded and coated abrasives.",
-          "action": "Monitor metal casting growth zones to align inventory for heavy-duty grinding wheels and snagging products.",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "European Coatings",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
+          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
+          "summary": "The coatings industry is focusing on next-generation innovations driven by sustainability requirements and digital integration in manufacturing.",
+          "why": "Surface coatings and abrasive preparation go hand-in-hand; innovations in coating technology often require new pre-treatment and sanding methods.",
+          "action": "Monitor how eco-friendly and digitalized coating processes impact surface prep requirements.",
           "th": {
-            "title": "การวิเคราะห์การเติบโตของตลาดการหล่อโลหะและการคาดการณ์อุตสาหกรรมถึงปี 2034",
-            "summary": "รายงานฉบับสมบูรณ์ที่ให้รายละเอียดเกี่ยวกับการวิเคราะห์การเติบโตและการคาดการณ์อุตสาหกรรมระยะยาวสำหรับตลาดการหล่อโลหะทั่วโลกจนถึงปี 2034",
-            "why": "กระบวนการหล่อโลหะต้องมีการตกแต่งผิว การเจียร และการลบคม ซึ่งจะช่วยสร้างความต้องการอย่างต่อเนื่องสำหรับสินค้าประเภทหินเจียรและกระดาษทราย",
-            "action": "ติดตามพื้นที่การเติบโตของการหล่อโลหะเพื่อเตรียมสต็อกสินค้ากลุ่มหินเจียรและผลิตภัณฑ์สำหรับงานหนักให้สอดคล้องกัน"
+            "title": "กำหนดอนาคตใหม่แห่งงานเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
+            "summary": "อุตสาหกรรมสีเคลือบกำลังมุ่งเน้นนวัตกรรมยุคใหม่ที่ขับเคลื่อนด้วยข้อกำหนดด้านความยั่งยืนและการบูรณาการดิจิทัลในการผลิต",
+            "why": "งานเคลือบพื้นผิวและกระบวนการเตรียมผิวด้วยกระดาษทรายต้องทำควบคู่กัน นวัตกรรมสีเคลือบมักต้องการวิธีการเตรียมผิวและการขัดที่เปลี่ยนไป",
+            "action": "ติดตามว่ากระบวนการเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมและดิจิทัลส่งผลอย่างไรต่อความต้องการเตรียมพื้นผิว"
           }
         },
         {
           "id": "20261212-w2",
-          "tag": "coating",
-          "rating": "green",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
-          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
-          "summary": "An industry report analyzing the size and future trends of the automotive original equipment manufacturer (OEM) coatings market through 2034.",
-          "why": "Automotive manufacturing relies heavily on precision surface preparation and sanding before and during the coating application process.",
-          "action": "Keep an eye on automotive OEM coating specifications to anticipate shifts in fine-grit sanding and surface prep requirements.",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "S&P Global",
+          "date": "2026-08-26",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
+          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
+          "summary": "Steel and metal producers are raising concerns over mounting costs and market volatility driven by shifting trade policies and tariffs.",
+          "why": "Metal costs directly impact fabrication, machining, and grinding volumes in local and global manufacturing supply chains.",
+          "action": "Keep an eye on metal price fluctuations as they influence customer demand for cutting and grinding consumables.",
           "th": {
-            "title": "ขนาดตลาดสารเคลือบผิวรถยนต์ OEM และรายงานอุตสาหกรรม ปี 2034",
-            "summary": "รายงานอุตสาหกรรมที่วิเคราะห์ขนาดและแนวโน้มในอนาคตของตลาดสารเคลือบผิวสำหรับผู้ผลิตยานยนต์ดั้งเดิม (OEM) จนถึงปี 2034",
-            "why": "อุตสาหกรรมการผลิตยานยนต์พึ่งพาการเตรียมพื้นผิวและการขัดกระดาษทรายที่มีความแม่นยำสูง ทั้งก่อนและระหว่างกระบวนการพ่นเคลือบสี",
-            "action": "จับตาดูกฎระเบียบและสเปกสารเคลือบของค่ายรถยนต์ OEM เพื่อคาดการณ์ความต้องการกระดาษทรายขัดละเอียดและการเตรียมพื้นผิว"
+            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดาและสหรัฐฯ",
+            "summary": "ผู้ผลิตเหล็กและโลหะแสดงความกังวลเกี่ยวกับต้นทุนที่เพิ่มขึ้นและความผันผวนของตลาดจากนโยบายการค้าและภาษีที่เปลี่ยนไป",
+            "why": "ต้นทุนโลหะส่งผลโดยตรงต่อปริมาณงานขึ้นรูป การตัดแต่ง และการเจียรในห่วงโซ่อุปทานการผลิตทั้งในและต่างประเทศ",
+            "action": "ติดตามความผันผวนของราคาโลหะ เนื่องจากมีผลต่อความต้องการใช้วัสดุสิ้นเปลืองสำหรับตัดและเจียรของลูกค้า"
           }
         },
         {
           "id": "20261212-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "World Economic Forum",
-          "date": "2026-04-21",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3hudkhpWE9BVTdWSk5BQWV2SWpBNHZxOUFfY2Rxcy0weW4tc2c2UFE1blAwRjVvYzRFcE9TdW1iVTdfYXBSVGk0UER5ZDVFQkZybG51bEY2QmhYemE3anRJbERYRW9KUkZHcHZ2eHZCMTRSMWlYMklYTDNPdzZGYzZZOFQtblNBMktoS2RNSndvX1dDRlZQSlBUT1pVdE1FN0ozOFZibUxlaHFGT1FjNUpZWEEyZGFrMTJUTXhPNA?oc=5",
-          "title": "How the Iran war is disrupting India's steel production amid fuel shortages and rising costs",
-          "summary": "An analysis of geopolitical conflicts impacting energy supplies and driving up production costs within India's vital steel sector.",
-          "why": "Global steel production output fluctuations directly impact local metal fabrication volumes and, consequently, consumable abrasive usage.",
-          "action": "Diversify supplier relationships and monitor raw material cost trends driven by Middle East energy disruptions.",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "The Detroit News",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "Recent industry benchmarking highlights top global suppliers of diamond flap discs for hard materials like stone, glass, and ceramics.",
+          "why": "Diamond abrasives represent high-value, high-performance finishing tools for hard surfaces, signaling a shift toward specialized technical products.",
+          "action": "Evaluate our product portfolio for high-end diamond and superabrasive applications in hard materials.",
           "th": {
-            "title": "ผลกระทบสงครามอิหร่านต่อการผลิตเหล็กของอินเดียท่ามกลางภาวะขาดแคลนเชื้อเพลิงและต้นทุนที่พุ่งสูง",
-            "summary": "บทวิเคราะห์เกี่ยวกับความขัดแย้งทางภูมิรัฐศาสตร์ที่ส่งผลกระทบต่ออุปทานพลังงานและผลักดันต้นทุนการผลิตในอุตสาหกรรมเหล็กที่สำคัญของอินเดีย",
-            "why": "ความผันผวนของปริมาณการผลิตเหล็กทั่วโลกส่งผลกระทบโดยตรงต่อปริมาณงานแปรรูปโลหะในท้องถิ่น และส่งผลต่อการใช้วัสดุสิ้นเปลืองอย่างกระดาษทรายด้วย",
-            "action": "กระจายความเสี่ยงด้านความสัมพันธ์กับซัพพลายเออร์และติดตามแนวโน้มต้นทุนวัตถุดิบที่ได้รับผลกระทบจากวิกฤตพลังงานในตะวันออกกลาง"
+            "title": "จัดอันดับ 10 ผู้ผลิตแผ่นขัดเงาเพชร (Diamond Flap Disc) ชั้นนำสำหรับหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับล่าสุดในอุตสาหกรรมเผยให้เห็นผู้ผลิตแผ่นขัดเพชรชั้นนำระดับโลกสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
+            "why": "วัสดุขัดเพชรคือเครื่องมือตกแต่งผิวที่มีมูลค่าสูงและมีประสิทธิภาพสูงสำหรับพื้นผิวแข็ง สะท้อนถึงแนวโน้มความต้องการสินค้าเชิงเทคนิคเฉพาะทาง",
+            "action": "ประเมินกลุ่มผลิตภัณฑ์ของเราสำหรับงานที่ใช้เพชรและวัสดุขัดความแข็งสูงในงานวัสดุแข็ง"
           }
         }
       ]
