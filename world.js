@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "days": [
+    {
+      "date": "2026-12-13",
+      "summary": "Today's global trend briefing highlights a strong resurgence in disc sanders for metal fabrication, automotive OEM coatings projections through 2034, and strategic shifts in steel and metal casting industries.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปเทรนด์โลกประจำวันนี้เน้นย้ำถึงการเติบโตของเครื่องขัดกระดาษทรายกลมในงานโลหะ แนวโน้มตลาดสีพ่นรถยนต์ OEM ถึงปี 2034 และการเปลี่ยนแปลงเชิงกลยุทธ์ในอุตสาหกรรมเหล็กและการหล่อโลหะ"
+      },
+      "items": [
+        {
+          "id": "20261213-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "IndexBox",
+          "date": "2026-12-13",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN0NSb2JMT1NZRUxUUjhDeWpsYkxKMFh1QklRenl4WjVUM0didDhvZ1htSHBWT1U1cEhmLWVIV2VObFlTZU5VaEQ2WU5hM2VoVlhnX28wLW5xSy1Vd29ia2ljTldtdTNYbnN2d3lVaHNfUGR3MGlUUThhNzlqXzRFN2UwRmNCUDFMb1ZXWW8xVGtIUzJTSFVPMzJzbFlOU2FuUUJ2Z1hhbXI0TEpfZlRMMDlUSEg4MU5Nakt2VHRYY2EySEN2dTBIVU9n?oc=5",
+          "title": "Disc Sanders Market To 2035: Metal Fabrication and Auto Repair Fuel Forward Growth",
+          "summary": "The global market for disc sanders is expanding rapidly, driven by continuous demand in metal fabrication and automotive repair sectors.",
+          "why": "Direct correlation to our core abrasive consumables; higher demand for disc sanders means increased consumption of sanding discs and surface prep materials.",
+          "action": "Ensure strong stock availability and promotional focus on sanding discs compatible with popular disc sanders.",
+          "th": {
+            "title": "ตลาดเครื่องขัดกระดาษทรายกลมถึงปี 2035: การผลิตโลหะและการซ่อมรถยนต์ขับเคลื่อนการเติบโต",
+            "summary": "ตลาดโลกสำหรับเครื่องขัดกระดาษทรายกลมกำลังขยายตัวอย่างรวดเร็ว ขับเคลื่อนโดยความต้องการต่อเนื่องในกลุ่มงานผลิตโลหะและซ่อมบำรุงรถยนต์",
+            "why": "เชื่อมโยงโดยตรงกับวัสดุสิ้นเปลืองด้านการขัดของเรา ความต้องการเครื่องขัดที่สูงขึ้นหมายถึงการบริโภคแผ่นกระดาษทรายและวัสดุเตรียมผิวที่เพิ่มขึ้น",
+            "action": "ตรวจสอบสต็อกสินค้าแผ่นขัดให้พร้อมและเน้นการทำตลาดแผ่นขัดที่ใช้กับเครื่องขัดกระดาษทรายรุ่นยอดนิยม"
+          }
+        },
+        {
+          "id": "20261213-w2",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
+          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
+          "summary": "A comprehensive report outlines long-term growth and technical evolution in the automotive OEM coatings sector extending towards 2034.",
+          "why": "Coatings and surface finishing go hand-in-hand. Shifts in automotive painting and surface treatment standards dictate how parts must be prepped and sanded.",
+          "action": "Monitor coating technology trends to align our abrasive surface profile offerings with new automotive finish requirements.",
+          "th": {
+            "title": "ขนาดตลาดสีเคลือบ OEM ยานยนต์ รายงานอุตสาหกรรมถึงปี 2034",
+            "summary": "รายงานฉบับสมบูรณ์ระบุถึงการเติบโตระยะยาวและวิวัฒนาการทางเทคนิคในกลุ่มสีเคลือบ OEM ยานยนต์จนถึงปี 2034",
+            "why": "งานเคลือบสีและการเตรียมพื้นผิวเป็นของคู่กัน การเปลี่ยนแปลงในมาตรฐานการพ่นสีและเตรียมผิวรถยนต์กำหนดวิธีที่ชิ้นงานต้องผ่านการเตรียมผิวและขัด",
+            "action": "ติดตามแนวโน้มเทคโนโลยีสีเคลือบเพื่อปรับผลิตภัณฑ์กลุ่มงานเตรียมผิวให้สอดคล้องกับข้อกำหนดผิวงานยานยนต์ใหม่ๆ"
+          }
+        },
+        {
+          "id": "20261213-w3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYlp3TXBwdU5JVl9Gc0pFd3lJSFpjSUhLeEFGOVZVS19BbHBoTFNGb1BFOC1UNEN4c1o0c2xjdTFZYXhVdGRVb0dIeXZqakt1bTJkYy10SC0wRlh0RVVBZHZaWDFYbDk3cHdUbXBsYnRyYTlFVEE?oc=5",
+          "title": "Metal Casting Market Growth Analysis & Industry Forecast, 2034",
+          "summary": "Growth analysis of the global metal casting market highlights expanding industrial applications and long-term forecasts through 2034.",
+          "why": "Metal casting processes generate extensive burrs, flash, and rough surfaces that heavily rely on heavy-duty grinding wheels, belts, and deburring abrasives.",
+          "action": "Identify key foundries and casting plants as prime targets for heavy-duty grinding and deburring solutions.",
+          "th": {
+            "title": "การวิเคราะห์การเติบโตของตลาดการหล่อโลหะและการคาดการณ์อุตสาหกรรมถึงปี 2034",
+            "summary": "การวิเคราะห์การเติบโตของตลาดการหล่อโลหะทั่วโลกเน้นย้ำถึงการขยายตัวของการใช้งานในอุตสาหกรรมและการคาดการณ์ระยะยาวถึงปี 2034",
+            "why": "กระบวนการหล่อโลหะทำให้เกิดครีบและผิวที่ขรุขระจำนวนมาก ซึ่งต้องพึ่งพาหินเจียร สายพานขัด และวัสดุกำจัดครีบสำหรับงานหนัก",
+            "action": "ระบุโรงหล่อและอุตสาหกรรมขึ้นรูปโลหะหลักเพื่อเป็นเป้าหมายสำคัญสำหรับโซลูชันงานเจียรและลบคมงานหนัก"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "summary": "Today's global intelligence briefing highlights key shifts in automotive coating technologies, steel market tariff pressures, and specialized surface finishing sectors like diamond tools for hard materials.",
@@ -848,70 +912,6 @@ window.WORLD_ARCHIVE = {
             "summary": "รายงานอุตสาหกรรมฉบับสมบูรณ์ระบุแนวโน้มการเติบโตระยะยาวของตลาดสารเคลือบ OEM สำหรับยานยนต์จนถึงปี 2034",
             "why": "กระบวนการผลิตและการทำสีรถยนต์มีความเกี่ยวข้องโดยตรงกับการเตรียมพื้นผิว การขัด และการตกแต่งก่อนพ่นสี",
             "action": "ติดตามการเปลี่ยนแปลงของเทคโนโลยีสารเคลือบเพื่อคาดการณ์รูปแบบการเตรียมและตกแต่งพื้นผิวรถยนต์ที่เปลี่ยนไป"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "summary": "Today's briefing focuses on global surface preparation, automotive pre-treatment trends, and shifting steel dynamics, highlighting how advanced coatings and changing metal production impact abrasives demand.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปสถานการณ์ประจำวันเน้นเรื่องการเตรียมพื้นผิวระดับโลก แนวโน้มการเคลือบสีรถยนต์ และการเปลี่ยนแปลงในอุตสาหกรรมเหล็ก เพื่อดูผลกระทบต่อความต้องการวัสดุขัดกระดาษทราย"
-      },
-      "items": [
-        {
-          "id": "20261129-w1",
-          "tag": "coating",
-          "rating": "green",
-          "source": "European Coatings",
-          "date": "2025-06-17",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd21RWG1HSjhUUkpxbnAzbHotdG5VREtScy1uanpIZG9wQUZUc2hhZmROMDdfNnFRZEZ4anNGb2lWaFJTNVZLRGg4T2NFSzhvZk9NVDZPeFRLTEhRNXVveEZxSnAtdHZNYXZiWU5YaGxBMkFJMDZkbTBocDhfVGppVkZBSEtISkUtN19oZ2JldEE1N3JGZVMzMm13SHkyeXRMYS1sRkFTc3RyQUxHenF6SzBIenZ2S1lBeEJSOVJFUFdqb29EMHh1RUxB?oc=5",
-          "title": "Trends in pre-treatment and electrodeposition coating for automotive bodies",
-          "summary": "This report outlines recent advancements in pre-treatment and electrodeposition (ED) coatings for automotive manufacturing, emphasizing improved corrosion resistance and surface preparation.",
-          "why": "Pre-treatment and coating processes require precise surface preparation and sanding before and between layers. Knowing how auto bodies are treated helps us anticipate customer needs for specialized abrasives.",
-          "action": "Monitor changes in automotive primer and coating standards to identify upcoming sanding requirements.",
-          "th": {
-            "title": "แนวโน้มการเตรียมพื้นผิวและการเคลือบสีด้วยไฟฟ้าสำหรับตัวถังรถยนต์",
-            "summary": "รายงานนี้ระบุถึงความก้าวหน้าล่าสุดในการเตรียมพื้นผิวและการเคลือบด้วยไฟฟ้า (ED) สำหรับการผลิตรถยนต์ โดยเน้นการป้องกันการสนิมและการเตรียมผิวที่ดีขึ้น",
-            "why": "กระบวนการเตรียมผิวและการเคลือบต้องอาศัยการขัดเตรียมพื้นผิวที่แม่นยำ การรู้ว่าตัวถังรถยนต์ถูกจัดการอย่างไรช่วยให้เราคาดการณ์ความต้องการกระดาษทรายเฉพาะทางได้",
-            "action": "ติดตามการเปลี่ยนแปลงของมาตรฐานสีรองพื้นและสารเคลือบรถยนต์เพื่อหาความต้องการกระดาษทรายที่อาจเกิดขึ้น"
-          }
-        },
-        {
-          "id": "20261129-w2",
-          "tag": "steel",
-          "rating": "green",
-          "source": "Shanghai Metals Market",
-          "date": "2026-05-19",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMmw1akRRMFZCQ2I5NGhHdE1NOXhoaE1GY0h5UmxlQVNUVGxHTko2U0NBQ0o0Q19ZYmZ1VnBCTTB6a2JJQTFNOUpDSUtpWXdaR3hkeGhlOXF4dF9yUElCd1ZkWTl4MmZGOWhVeUlXc2VCMXFCOHQzZ0ZGZ1RtZ3p6aUNObEczWFhKMkdKQ3JuRWF5SjVNZmpOQVBaSGs4TWJKS1lVa0VTdmoxdDBQTF8zRDlxME1qeEtOUzJzSTBERURobWltWTlVUlpaZ3d2WlFRNEY1b0UwbVVfLXw0cXBZ?oc=5",
-          "title": "[SMM Global Steel Company Special] Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
-          "summary": "An analysis of Nucor's 100% Electric Arc Furnace (EAF) steel production model, highlighting how scrap-based steelmaking is driving efficiency and cost control.",
-          "why": "EAF steel production uses recycled scrap metal, which often has different surface properties, scale, and impurities compared to blast-furnace steel, changing how steel is deburred and finished.",
-          "action": "Keep an eye on EAF steel production growth, as scrap-based steel fabrication may require different grinding and deburring solutions.",
-          "th": {
-            "title": "เจาะลึก Nucor: เตาอาร์กไฟฟ้า 100%, กำไรสูง และการรวมกิจการเพื่อลดต้นทุน",
-            "summary": "การวิเคราะห์โมเดลการผลิตเหล็กด้วยเตาอาร์กไฟฟ้า (EAF) 100% ของ Nucor ซึ่งแสดงให้เห็นว่าการผลิตเหล็กจากเศษโลหะช่วยเพิ่มประสิทธิภาพและควบคุมต้นทุนอย่างไร",
-            "why": "การผลิตเหล็กด้วยเตา EAF ใช้เศษโลหะรีไซเคิล ซึ่งมักมีพื้นผิวและสิ่งเจือปนต่างจากเหล็กจากเตาลมเป่า (Blast Furnace) ส่งผลต่อวิธีการขัดลบคมและตกแต่งผิว",
-            "action": "จับตาการเติบโตของการผลิตเหล็ก EAF เนื่องจากงานแปรรูปเหล็กจากเศษโลหะอาจต้องการโซลูชันการเจียรและลบคมที่แตกต่างไป"
-          }
-        },
-        {
-          "id": "20261129-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Recent data suggests a structural shift in American manufacturing toward alternative materials and efficiency, resulting in lower overall steel consumption.",
-          "why": "Changes in metal usage directly affect the total volume of industrial abrasives consumed in heavy manufacturing and fabrication.",
-          "action": "Diversify our target segments across different metal types (aluminum, composites) rather than relying solely on traditional steel.",
-          "th": {
-            "title": "อุตสาหกรรมอเมริกันใช้เหล็กน้อยลง",
-            "summary": "ข้อมูลล่าสุดบ่งชี้ถึงการเปลี่ยนแปลงเชิงโครงสร้างในภาคการผลิตของอเมริกาไปใช้วัสดุทางเลือกและเน้นความมีประสิทธิภาพ ส่งผลให้การบริโภคเหล็กโดยรวมลดลง",
-            "why": "การเปลี่ยนแปลงการใช้โลหะส่งผลโดยตรงต่อปริมาณการใช้วัสดุขัดในอุตสาหกรรมหนักและการผลิต",
-            "action": "กระจายกลุ่มเป้าหมายไปยังโลหะประเภทอื่น (เช่น อลูมิเนียม วัสดุคอมโพสิต) แทนที่จะพึ่งพาเหล็กแบบเดิมอย่างเดียว"
           }
         }
       ]
