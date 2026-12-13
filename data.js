@@ -2,6 +2,71 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-13",
+      "summary": "New news flow is limited today, but the government's push for a 50% local content requirement and Ford's plant expansion signal immediate positive demand for abrasives among automotive parts suppliers.",
+      "directCount": 1,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก แต่สัญญาณบวกเด่นชัดจากนโยบายผลักดันสัดส่วนชิ้นส่วนในประเทศเกิน 50% และการขยายโรงงานของฟอร์ด ซึ่งส่งผลดีโดยตรงต่อความต้องการใช้วัสดุขัดของซัพพลายเออร์ยานยนต์ในไทย"
+      },
+      "items": [
+        {
+          "id": "20261213-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Facebook",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMihwhBVV95cUxOZm45dnI4RFowR25VM05fRkplN0tHUW43bjFBQ0g3cWFqVWJLWklsV2tGUDI4eldGSkZTQzVBaE5GTFYxZTc5eWtVQTF5OVc3UU1IZEk0TFJiN1ZMaEw1OGdwWFAyTElycWJjTV8tODE5SE10S0pBWHVMTkE2VWpBdlhJQnh1dnVFQXBYQ2FGZEJIR2tqN2hQckRUNjNPcVhhY3RYZV9GdzRSRHI3MS1zMEQ0SUpseVRQWndxaS1IU2U4NFZmU1NuT0VZaURsTkl4S2g1aFFGTU5RSHN1R3Vfdk9FTGQ0RF9UMnBRZW82X2RyYld5ajVxYjZlaDBYNUpMZEEyUS1nLXdMaUZtaVFXTnJmQS1CNVNfUS1PM3F6d21LNHItS09WRDZ3TXR4UEI1NmdlWVNJbkZJNUVPWnZsWnJLYVNlXzRaaXZfVmhNb1lUejBGNS1IT1J0dUNycnhWVDJkZGJ0QVBoSVp0UE9rd09iSWdWZm5yZ0pKMU5POUhab0JWYncyNjlFT0I4X0FWMW5yMEp2X3BPWGFaeElZTUhvS0MyTnEyZDZjR1paUE5VM0lqNGpvWUZUS0Z1TmNHTkJKSnVrTlhiRzRaZDFKM00wSzZRTFZOVVI1akNlQnRwbGZlaEZybXZKdXhRQU82N0w1dkU5VU4yeThTQVdjYmI0bTZEaGtJd2xQSmJXOWwzVFZ5NE44YlEtY3AzQzhDeDVPMUpRTlFRT0tiV3MxS19sRlNCZVladVhndXA3QlpEV245ZkM4aW05blU2V1M4UVZSTjR1bUlyN2E1dnlxbDV3OXVwZ1V5WUhOT3RXMHEydmFya1hzZzltd2U4aUFZSThIQWFXRUl4VDNPNWtaaVdFTmNNTm9VNTJwT3pmRGlva3pHWDFfQ0VRTlFRNE5BOWtEbjF6NlNpcDVuVkF6Vm9WSFQ3QTdDeHNBSElXS0E1Z0R4VDZCTFVaMVQ0RlFoNlJnSXlNQkN1Tnp5T0w5aXNhVXFWN1hvT3Nhazk1dGZnYTN4UmtVZDdKaVN3aFJyQlNRZ1Q0amxJRFVEWGhaYnAxajFrcGJENGNUVkNUdVFJQXdVQnFYc3hpaXhwZk50M2hYUUxrdXpaZzJETlRMN3RJSkFuT05CNmFsNl8xcElOSWVxZ1BvbXhtR0NqX1ZEYTZPVmtrbkFHaFI1QnBZRFllM0RTczlxcGpHN2ZEa1l3dVRZWEgwU2tuT1hhTXl0QlpfcGxpc3FpSTZaeFM2NkJKN3JqNjBvLTg5ZkF2eTBDNE9QVXBCNXc2WXhrSjJOMXZJT2dwWWk1ZjkwOFA2UFVlMWhaMmF3bVNySmp4Q3FGRk5DU2swY2kyeE9Ld3VTZmM5em5oNA?oc=5",
+          "title": "PM Assures Automakers Staying in Thailand, Mandates Over 50% Local Content Requirement",
+          "summary": "Prime Minister Anutin confirmed global carmakers including Ford are expanding local investments rather than relocating. The government is pushing BOI mechanisms to enforce over 50% domestic parts content in supply chains.",
+          "why": "A mandated 50% local parts threshold directly increases stamping, casting, and machining volume in Thailand, accelerating abrasive consumption for surface grinding and deburring.",
+          "action": "Accelerate sales pitches of high-durability flap discs and grinding wheels to Tier 1 and Tier 2 auto metal fabricators.",
+          "th": {
+            "title": "นายกฯ ยืนยันค่ายรถไม่ย้ายฐาน พร้อมดันเงื่อนไขใช้ชิ้นส่วนในประเทศเกิน 50%",
+            "summary": "นายกฯ อนุทิน ยืนยันค่ายรถยนต์ระดับโลกเช่นฟอร์ดยังคงขยายโรงงานในไทย พร้อมเดินหน้าบอร์ดบีโอไอดันสัดส่วนการใช้ชิ้นส่วนในประเทศให้เกิน 50% เพื่อเสริมแกร่งซัพพลายเชน",
+            "why": "เกณฑ์บังคับใช้ชิ้นส่วนในประเทศ 50% จะกระตุ้นยอดผลิตงานปั๊ม หล่อ และแมชชีนนิ่งโลหะในไทย ส่งผลให้ความต้องการใช้วัสดุขัด เจียร และลบครีบเพิ่มขึ้นโดยตรง",
+            "action": "เร่งเข้าพบโรงงานผลิตชิ้นส่วนยานยนต์ Tier 1 และ Tier 2 เพื่อนำเสนอจานขัดผ้าทรายและหินเจียรประสิทธิภาพสูงรองรับงานผลิตที่เพิ่มขึ้น"
+          }
+        },
+        {
+          "id": "20261213-2",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Thai PBS",
+          "date": "2026-11-22",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UYnRiY0FyMWtsaHVMLUFKRnRBcmhyWVlKQXVqa0NRS3B4eGZVYTN0T0J0aDdoRGxQV0FmeFZHMXM4Q2psV1l2VmhfV2ZIRC10clg2eHBFNm4?oc=5",
+          "title": "Japanese and Chinese Automakers Reaffirm Thai Manufacturing Commitments",
+          "summary": "Automotive manufacturers from both Japan and China reaffirmed their ongoing manufacturing investments in Thailand, while urging the government to speed up EV charging infrastructure.",
+          "why": "Confirmed commitment from Japanese automakers stabilizes production runs, ensuring steady recurring demand for polishing and sanding belts in assembly plants.",
+          "action": "Maintain close inventory coordination and technical service for Japanese automotive OEM and stamping partners to protect recurring monthly orders.",
+          "th": {
+            "title": "ค่ายรถญี่ปุ่นและจีนประสานเสียง ยืนยันเดินหน้าลงทุนฐานผลิตในไทยต่อเนื่อง",
+            "summary": "ผู้ผลิตรถยนต์ทั้งค่ายญี่ปุ่นและจีนยืนยันความเชื่อมั่นเดินหน้าขยายการลงทุนในไทยต่อเนื่อง พร้อมเรียกร้องให้รัฐบาลเร่งขยายโครงสร้างพื้นฐานสถานีชาร์จ EV",
+            "why": "ความต่อเนื่องของค่ายรถญี่ปุ่นช่วยรักษาอัตราการเดินเครื่องจักรในโรงงาน ทำให้เกิดการบริโภคสายพานขัดและผ้าทรายสิ้นเปลืองอย่างสม่ำเสมอ",
+            "action": "รักษาการประสานงานสต็อกสินค้าและบริการเทคนิคกับโรงงานซัพพลายเออร์ค่ายญี่ปุ่นอย่างใกล้ชิดเพื่อรักษายอดสั่งซื้อประจำ"
+          }
+        },
+        {
+          "id": "20261213-3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Policy Watch",
+          "date": "2026-11-10",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VWmVLbmlkZW1CRGdoLWM0OWZSaUJlU1RzT2hMR2pOYk55V3JLemhRTWlmU1pqU1l0SThEX0dLMGowSHhEd21GSVdLUDZmR2tUMjIxZkw2ZmNNVGxpdEltNEF0ZC0xVm1w?oc=5",
+          "title": "Prachinburi Steel Mills Face Regulatory Crackdown Over Toxic Dust and Waste",
+          "summary": "Industrial regulators and local groups are tightening scrutiny on polluting steel melting plants in Prachinburi over toxic red dust and improper hazardous waste handling.",
+          "why": "Enforcement drives uncertified mills out of business and channels steel fabrication demand toward standardized factories that prioritize professional abrasive tools.",
+          "action": "Screen client database in the Eastern region to focus sales resources exclusively on certified, compliant steel fabrication plants.",
+          "th": {
+            "title": "โรงงานเหล็กปราจีนบุรีเผชิญการตรวจสอบเข้ม หลังเจอปัญหาวิกฤตฝุ่นแดงและขยะพิษ",
+            "summary": "หน่วยงานกำกับดูแลและชุมชนเพิ่มความเข้มงวดในการตรวจสอบโรงหลอมเหล็กในปราจีนบุรี หลังเกิดปัญหามลพิษฝุ่นแดงและการจัดการกากอุตสาหกรรมอันตราย",
+            "why": "การกวาดล้างโรงงานที่ไม่ได้มาตรฐานช่วยผลักดันคำสั่งงานผลิตเหล็กไปยังโรงงานมาตรฐาน ซึ่งเป็นกลุ่มลูกค้าหลักที่เลือกใช้วัสดุขัดคุณภาพสูง",
+            "action": "คัดกรองรายชื่อลูกค้าโรงงานเหล็กในภาคตะวันออก เพื่อโฟกัสทีมขายไปยังโรงงานที่มีมาตรฐานอุตสาหกรรมและมีสิ่งแวดล้อมถูกต้อง"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-12",
       "summary": "Fresh industry developments are limited today as earlier announcements regarding EV tax structures and MRO investments continue to dominate the headlines. Today's updates focus on secondary aerospace feasibility studies, steel regulatory enforcement, and regional automotive supplier attraction.",
       "directCount": 0,
@@ -686,72 +751,7 @@ window.NEWS_ARCHIVE = {
         }
       ],
       "terms": {}
-    },
-    {
-      "date": "2026-11-29",
-      "summary": "News volume is relatively light today with many repeating themes from recent days. The standout development is the government's aggressive plan to restructure automotive import tariffs to protect 750,000 domestic manufacturing jobs, which safeguards our core abrasive consumption base.",
-      "directCount": 1,
-      "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มากนักและส่วนใหญ่ซ้ำกับประเด็นในรอบสัปดาห์ ไฮไลต์สำคัญที่สุดคือแผนรื้อโครงสร้างภาษีนำเข้ารถยนต์ของรัฐบาลเพื่อปกป้องฐานแรงงานการผลิต 7.5 แสนคน ซึ่งช่วยรักษาปริมาณการใช้วัสดุขัดในโรงงานผลิตชิ้นส่วนยานยนต์ในประเทศ"
-      },
-      "items": [
-        {
-          "id": "20261129-1",
-          "tag": "auto",
-          "rating": "green",
-          "source": "bangkokbiznews",
-          "date": "2026-11-29",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UMUhpR1Vtb1BzTXBEUmNQMnJpT01LQkJjamtDcy1JcFJwMGI3QkhkYUNiM2RfYy0tSTNFdkRpemRkLUtxZGVYcURkcHlNUE1qNmJKT2ZoemhuMUVQ?oc=5",
-          "title": "Government Overhauls Auto Structure with Import Tariffs to Safeguard 750,000 Manufacturing Jobs",
-          "summary": "The government is rolling out aggressive tariff measures to deter fully assembled vehicle imports and enforce local production. This strategy aims to defend Thailand's manufacturing ecosystem and protect over 750,000 automotive workers.",
-          "why": "Forcing automakers to manufacture and assemble locally rather than importing CBU units directly protects domestic stamping, deburring, and metal finishing operations where MK abrasives are heavily used.",
-          "action": "Target Tier-1 and Tier-2 Japanese stamping and chassis component suppliers with specialized grinding disc and flap wheel contracts.",
-          "th": {
-            "title": "ผ่าแผนรื้อโครงสร้างยานยนต์ยุค 'อนุทิน' งัดภาษีสกัดนำเข้า เดิมพันฐานผลิตแรงงาน 7.5 แสนคน",
-            "summary": "รัฐบาลเดินหน้ามาตรการภาษีเพื่อสกัดการนำเข้ารถยนต์สำเร็จรูปและบีบให้เกิดการประกอบในประเทศ หวังรักษาเสถียรภาพอุตสาหกรรมยานยนต์และปกป้องการจ้างงานกว่า 7.5 แสนคน",
-            "why": "การบีบให้ค่ายรถต้องผลิตและประกอบชิ้นส่วนในประเทศแทนการนำเข้าสำเร็จรูป ช่วยพยุงยอดการใช้งานวัสดุขัดในงานเจียร ลบคม และขัดผิวโลหะของโรงงานซัพพลายเออร์",
-            "action": "เร่งเข้าพบฝ่ายจัดซื้อของโรงงานปั๊มขึ้นรูปและผลิตชิ้นส่วนแชสซีส์ Tier-1 และ Tier-2 ของญี่ปุ่นเพื่อเสนอสัญญาจานขัดและล้อทรายลบคม"
-          }
-        },
-        {
-          "id": "20261129-2",
-          "tag": "furniture",
-          "rating": "amber",
-          "source": "kasikornbank.com",
-          "date": "2025-10-09",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0I3LUFaeENxbzdDQVF4UDdVMFlmRWp4Y3BBdFZ6OGFQeUdZZ3Y5dHA5Q2ZxRXJIaTUtLVNVY29QM3RuSk1RMmpaeXhucHEwLWRiMFlsbkJRNEtYY3RWSDZNNXRBUXdfb0hDV0IzR1pkRW5ERC1xSkQtN21WZTVveUNtdURRYmN3QjQxUDRHS2g1dDNkSGdRVVJGU2tBNGJ3WDREcGh1N2VrdnN6MExB?oc=5",
-          "title": "Thai Furniture Exports Forecast to Contract 4.5% Following US Front-Loading Wave",
-          "summary": "Kasikorn Research projects Thai furniture exports will decline by 4.5% after a 9.3% surge driven by temporary US tariff front-loading. Weakening overseas demand and cautious global spending are expected to cool factory throughput.",
-          "why": "Export contractions reduce factory sanding belt and disc consumption among large wood furniture exporters, though local and custom DIY woodworking remains stable.",
-          "action": "Pivot promotional efforts toward B2C woodcrafting abrasives via Shopee/TikTok while offering cost-saving sanding belts to commercial furniture makers.",
-          "th": {
-            "title": "กสิกรฯ คาดส่งออกเฟอร์นิเจอร์ปีหน้าหดตัว 4.5% หลังผ่านช่วงเร่งนำเข้าของสหรัฐฯ",
-            "summary": "ศูนย์วิจัยกสิกรไทยประเมินส่งออกเฟอร์นิเจอร์ไทยจะหดตัว 4.5% หลังเติบโตสูง 9.3% ในปีก่อนหน้าจากการเร่งนำเข้าล่วงหน้าของสหรัฐฯ ท่ามกลางอุปสงค์โลกที่ชะลอตัว",
-            "why": "การชะลอตัวของการส่งออกกระทบยอดสั่งซื้อกระดาษทรายสายพานและจานขัดของโรงงานเฟอร์นิเจอร์ไม้ขนาดใหญ่ แม้งานไม้สั่งทำและ DIY ภายในประเทศยังประคองตัวได้",
-            "action": "กระจายความเสี่ยงด้วยการทำโปรโมชันกระดาษทรายงานไม้เจาะกลุ่ม DIY ทาง Shopee/TikTok ควบคู่กับการนำเสนอสายพานขัดรุ่นประหยัดต้นทุนให้โรงงานเฟอร์นิเจอร์"
-          }
-        },
-        {
-          "id": "20261129-3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "ThaiPublica",
-          "date": "2025-05-11",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeGdXNGRGSzBwQnlaWkY3aGgxNWtJbXpEQjljbXU1elFkZFVwUFZfVFNsMUtHWUY5S3REWnpXOU9zdlNDTFpQU2FneEsyQ1RMRDdncDFYVFpSSFZQdUM0ekQ1ZnBTSlVPMkEtYjhfT1NXdmtXVG9zU2VaRlJIWGlGSThR?oc=5",
-          "title": "SCB EIC Warns of Steel Influx from China, South Korea, and Japan Driven by US Tariffs",
-          "summary": "Analysis from SCB EIC warns that US tariff pressures could divert excess steel supplies from China, South Korea, and Japan into Southeast Asia, heavily squeezing Thai steelmakers. Local producers risk severe margin pressures and output cuts.",
-          "why": "While cheap imported steel benefits general structural fabricators, distressed domestic steel mills often slash maintenance, grinding operations, and tooling budgets.",
-          "action": "Shift sales focus toward downstream steel fabricators and sheet-metal workshops that benefit from lower raw material input costs.",
-          "th": {
-            "title": "SCB EIC เตือนเหล็กทะลักเข้าไทยจากจีน-เกาหลีใต้-ญี่ปุ่น ผลพวงกำแพงภาษีสหรัฐฯ",
-            "summary": "ศูนย์วิจัย SCB EIC วิเคราะห์ว่าการปรับขึ้นภาษีของสหรัฐฯ อาจผลักดันให้เหล็กส่วนเกินจากจีน เกาหลีใต้ และญี่ปุ่น ไหลบ่าเข้ามายังตลาดอาเซียนและกดดันผู้ผลิตเหล็กในไทยอย่างหนัก",
-            "why": "แม้เหล็กนำเข้าราคาถูกจะช่วยลดต้นทุนให้โรงงานแปรรูปโครงสร้างโลหะ แต่โรงหลอมและโรงรีดเหล็กในประเทศอาจต้องลดกำลังการผลิตและตัดงบประมาณการใช้วัสดุขัดเจียรซ่อมบำรุง",
-            "action": "เบนเข็มทีมขายไปยังกลุ่มผู้แปรรูปโลหะแผ่นและโรงงานประกอบโครงสร้างเหล็กปลายน้ำที่ได้ประโยชน์จากต้นทุนวัตถุดิบเหล็กที่ลดลง"
-          }
-        }
-      ],
-      "terms": {}
     }
   ],
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
 };
