@@ -3,64 +3,82 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-14",
-      "summary": "New industry headlines are limited today as recent EV tariff debates continue to dominate. Key focus remains on Toyota urging policymakers to safeguard domestic assembly over imports, alongside government measures protecting 750,000 automotive supply chain jobs.",
-      "directCount": 2,
+      "summary": "Today's fresh news flow is relatively light, highlighted by the FTI urging a 33-35% tariff on imported EVs to protect domestic assembly lines, alongside milestone progress on the U-Tapao MRO hub. Sustained domestic vehicle and component manufacturing directly preserves factory demand for MK abrasives.",
+      "directCount": 1,
       "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มากนัก เนื่องจากประเด็นกำแพงภาษี EV ยังคงเป็นกระแสหลัก จุดสนใจสำคัญอยู่ที่โตโยต้าเรียกร้องให้รัฐบาลปกป้องฐานการผลิตในประเทศมากกว่ารถนำเข้า ควบคู่กับนโยบายรัฐที่มุ่งรักษาแรงงานในห่วงโซ่ยานยนต์ 7.5 แสนตำแหน่ง"
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยมีประเด็นเด่นคือ ส.อ.ท. เสนอเก็บภาษี EV นำเข้า 33-35% เพื่อปกป้องฐานการผลิตยานยนต์ในประเทศ ควบคู่กับความคืบหน้าสัญญา MRO อู่ตะเภา ซึ่งการรักษาฐานการผลิตรถยนต์ในไทยช่วยพยุงยอดการใช้วัสดุขัดของ MK ได้โดยตรง"
       },
       "items": [
         {
           "id": "20261214-1",
           "tag": "auto",
           "rating": "green",
-          "source": "Brand Inside",
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3dLU1pEMDZvRXhxME5FbFY5Mkg5anlSaUxzdUJ0Z3RHWjhTN2ZvMHY2N1p4V1VmZjhvdWZUU0hvbXo5b0lyQ0Y4Qlk0UWp1TUdqbjVXLWwyZ19VNVlRRGg2RVVONDhoNG9wdGZUa2JMZDFKa1hhTHJFR05ETFhvNjBRMjgxQml0aW94UkNfd0lqWWxx?oc=5",
-          "title": "Toyota Cautions Thai Government Against Favoring CBU Imports Over Established Domestic Manufacturers",
-          "summary": "Toyota has publicly urged the Thai government not to prioritize completely built-up (CBU) imports at the expense of automakers with established domestic assembly and supply chains. The automaker emphasized that long-term industrial resilience relies on supporting local production capacity.",
-          "why": "As Toyota and its Japanese Tier-1 suppliers represent MK's core abrasive market, government backing for domestic assembly directly safeguards demand for metal stamping, deburring, and surface finishing abrasives.",
-          "action": "Maintain close touchpoints with Japanese Tier-1 press and welding shops to secure annual abrasive supply contracts while local assembly policies remain favorable.",
+          "source": "LINE TODAY",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRU0VZb2dGb1B5WlFMSUNDazZtbVctRHlKM0dUcmFuTF8wTmh3N2w2ZEFabzc2c2xfcEhoVkpaTEkwb3RRVXk0bDZqcE5QdUZ2MERXOS1VQ2Y0NGc3N3hVNW1paHFWQ2dBWlhVQldpal9uZGdTeDBaSHF6WjB2Zw?oc=5",
+          "title": "FTI Proposes 33-35% Import Tariff on EVs to Safeguard Domestic Auto Assembly Plants",
+          "summary": "The Federation of Thai Industries is lobbying for 33-35% import tariffs on foreign EVs to prevent market dumping and encourage automakers to invest in local production lines. The measure aims to reassure established Japanese and multinational auto manufacturers maintaining assembly operations in Thailand.",
+          "why": "Keeping vehicle assembly and Tier-1 body/part manufacturing inside Thailand directly protects our core market for grinding wheels, flap discs, and surface finishing belts.",
+          "action": "Maintain close technical and inventory support for Japanese OEM parts makers, offering specialized flap wheels and non-woven abrasives for body-in-white prep.",
           "th": {
-            "title": "โตโยต้าเตือนรัฐบาลไทยอย่าเอื้อรถนำเข้า CBU จนกระทบผู้ผลิตที่ลงทุนสร้างฐานในประเทศ",
-            "summary": "โตโยต้าเรียกร้องให้รัฐบาลทบทวนนโยบาย ไม่ให้ความสำคัญกับรถยนต์นำเข้าทั้งคัน (CBU) มากกว่าค่ายรถที่ลงทุนสร้างโรงงานและห่วงโซ่อุปทานในไทย โดยเน้นย้ำว่าความเข้มแข็งของอุตสาหกรรมขึ้นอยู่กับการสนับสนุนฐานการผลิตในประเทศ",
-            "why": "โตโยต้าและซัพพลายเออร์ญี่ปุ่น Tier-1 คือกลุ่มลูกค้าหลักของ MK นโยบายที่ปกป้องการประกอบในประเทศช่วยรักษาปริมาณการใช้จานขัด กระดาษทราย และสายพานขัดในงานปั๊มและขัดแต่งโลหะโดยตรง",
-            "action": "รักษาความสัมพันธ์ใกล้ชิดกับโรงงานปั๊มขึ้นรูปและประกอบชิ้นส่วนเครือข่ายญี่ปุ่น เพื่อต่อสัญญาจัดส่งวัสดุขัดรายปีอย่างต่อเนื่อง"
+            "title": "ส.อ.ท. หนุนเก็บภาษี EV นำเข้า 33-35% หวังปกป้องโรงงานประกอบรถยนต์ในประเทศ",
+            "summary": "สภาอุตสาหกรรมแห่งประเทศไทยผลักดันการจัดเก็บภาษีนำเข้ารถยนต์ไฟฟ้า 33-35% เพื่อสกัดการทุ่มตลาด และกระตุ้นให้ค่ายรถยนต์เร่งลงทุนเปิดไลน์ผลิตในไทย สร้างความเชื่อมั่นให้แก่ค่ายรถยนต์ดั้งเดิม",
+            "why": "การปกป้องฐานการผลิตและประกอบชิ้นส่วนยานยนต์ในประเทศ ช่วยรักษายอดการใช้งานจานทราย สายพานขัด และหินเจียรของ MK ในกลุ่มโรงงาน Tier-1",
+            "action": "รักษาความสัมพันธ์และสต็อกสินค้าสำหรับโรงงานชิ้นส่วนยานยนต์ญี่ปุ่น พร้อมนำเสนอผ้าทรายและล้อขัดใยสังเคราะห์สำหรับงานเตรียมผิวก่อนพ่นสี"
           }
         },
         {
           "id": "20261214-2",
-          "tag": "auto",
-          "rating": "green",
-          "source": "bangkokbiznews",
-          "date": "2026-11-29",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UMUhpR1Vtb1BzTXBEUmNQMnJpT01LQkJjamtDcy1JcFJwMGI3QkhkYUNiM2RfYy0tSTNFdkRpemRkLUtxZGVYcURkcHlNUE1qNmJKT2ZoemhuMUVQ?oc=5",
-          "title": "Government Reshapes Auto Policy with Tariffs to Safeguard 750,000 Supply Chain Manufacturing Jobs",
-          "summary": "The government is restructuring automotive policy through defensive tariffs on imported vehicles to preserve Thailand's 750,000-strong automotive manufacturing workforce. The strategy aims to mandate local part sourcing and sustain traditional internal combustion and hybrid component factories.",
-          "why": "Protecting local production volume ensures steady factory operating hours, preserving ongoing consumption of grinding wheels and deburring belts in precision parts plants.",
-          "action": "Target Tier-1 and Tier-2 engine, chassis, and transmission machining plants that are benefiting from domestic protection with trial offers for MK heavy-duty grinding discs.",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "ผู้จัดการออนไลน์",
+          "date": "2026-10-06",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIazdnNjc2TVdpRWNOSTNQS2tlaWFWdl9KbE5OaEdlLWlZX0RaWERWWjhJV1l0MjdTejNaSHVhOEMwSThnWmtFaUJMWVAydHIxVkFKTktiQ0pXb09KVVRLWg?oc=5",
+          "title": "EECO and Thai Airways Formalize 10-Billion-Baht U-Tapao Aviation MRO Center",
+          "summary": "The EEC Office and Thai Airways signed an official contract for the 10-billion-baht U-Tapao MRO hub, scheduling groundbreaking for 2027 with full operations by 2030. The heavy maintenance facility expects to generate 4,000 to 6,000 million baht in annual regional servicing revenue.",
+          "why": "Aircraft overhaul operations require high-precision, aerospace-certified abrasives for engine turbine blade deburring, landing gear repairs, and structural airframe sanding.",
+          "action": "Begin screening aerospace-grade abrasive suppliers and review FAA/EASA-compliant material certifications to prepare for vendor registrations with Thai MRO entities.",
           "th": {
-            "title": "รัฐบาลปรับโครงสร้างยานยนต์ งัดกำแพงภาษีสกัดนำเข้าเพื่อปกป้องแรงงาน 7.5 แสนคน",
-            "summary": "ภาครัฐเดินหน้าปรับโครงสร้างอุตสาหกรรมยานยนต์โดยใช้ภาษีสกัดรถยนต์นำเข้า เพื่อรักษาฐานแรงงานการผลิตยานยนต์กว่า 750,000 ตำแหน่ง พร้อมผลักดันการใช้ชิ้นส่วนในประเทศสำหรับเครื่องยนต์สันดาป ไฮบริด และอีวี",
-            "why": "การรักษากำลังการผลิตในประเทศช่วยให้โรงงานผลิตชิ้นส่วนเดินเครื่องต่อเนื่อง ส่งผลให้ความต้องการใช้วัสดุขัดเจียร ลบคม และเตรียมผิวคงตัวไม่ลดลง",
-            "action": "เข้าเจาะโรงงานกลึงและขึ้นรูปชิ้นส่วนแชสซีและระบบขับเคลื่อน Tier-1 และ Tier-2 ที่ได้รับอานิสงส์จากมาตรการคุ้มครอง ด้วยข้อเสนอทดลองใช้จานเจียรและผ้าทรายคุณภาพสูงของ MK"
+            "title": "อีอีซี จับมือ การบินไทย เซ็นสัญญาตั้งศูนย์ซ่อม MRO อู่ตะเภา 10,000 ล้านบาท",
+            "summary": "สกพอ. และการบินไทยลงนามสัญญาพัฒนาศูนย์ซ่อมบำรุงอากาศยานอู่ตะเภา วงเงิน 10,000 ล้านบาท เตรียมลงเสาเข็มปี 2570 และเปิดบริการปี 2573 ตั้งเป้าทำรายได้ซ่อมบำรุงระดับภูมิภาคปีละ 4-6 พันล้านบาท",
+            "why": "ศูนย์ซ่อมอากาศยานหนักจำเป็นต้องใช้วัสดุขัดความแม่นยำสูงมาตรฐานการบิน สำหรับงานลบครีบใบพัด งานซ่อมชุดล้อ และงานขัดลำตัวเครื่องบิน",
+            "action": "เริ่มคัดกรองพันธมิตรผู้ผลิตวัสดุขัดเกรดการบิน และเตรียมเอกสารรับรองมาตรฐานสากลเพื่อพร้อมยื่นขึ้นทะเบียนซัพพลายเออร์กับหน่วยงาน Thai MRO"
           }
         },
         {
           "id": "20261214-3",
           "tag": "steel",
           "rating": "amber",
-          "source": "Thansettakij",
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81NVpBc1NadHpsVUR0N1ZaUnJ4bXR2OXozNWhXSlVzODhHOUtjMnprQnBHYTJiem0xUUExOGR1NW1OVHl5WEZSMHRtSWF3VGZzNnhDOW53?oc=5",
-          "title": "FTI Demands 100% Inspection as 238 Tons of E-Waste Disguised as Scrap Metal Enter Thailand",
-          "summary": "The Federation of Thai Industries has called for mandatory 100% border inspection after discovering 238 tons of electronic hazardous waste falsely declared as metal scrap. The influx threatens environmental standards and distorts raw material pricing for certified domestic metal recyclers.",
-          "why": "Stricter border inspections and crackdowns on substandard scrap protect compliant domestic steel melting and recycling plants, ensuring stable manufacturing activity among legitimate metal clients.",
-          "action": "Focus sales development on certified steel foundries and structural fabricators that maintain standard operations and high-volume grinding wheel requirements.",
+          "source": "เดลินิวส์",
+          "date": "2026-09-25",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4a1pPNWdwN2tnQnhGMnNoaUpZYnJJbzhLaHNWWkJQNFF6YllrakFyWDlXOC1KTFRtU01OWmdxRmRQOXVoQUNCaXNDQjF3VERtMXdr?oc=5",
+          "title": "Steel Industry Alliances Urge Ministry to Implement Stringent Standards on Imported Rebar",
+          "summary": "A coalition of 10 domestic steel associations petitioned the Ministry of Industry to enforce strict TISI standards and regulate imported steel rebar that harms domestic mills. The push aims to level the playing field and protect compliant domestic electric arc furnace (EAF) manufacturers.",
+          "why": "If compliant domestic steel rolling mills and fabrication workshops recover market share, local demand for heavy-duty cut-off wheels and weld-seam grinding discs will rise.",
+          "action": "Promote cost-effective cut-off wheels and coarse grinding discs to structural steel fabricators actively bidding on domestic infrastructure projects.",
           "th": {
-            "title": "ส.อ.ท. จี้รัฐตรวจเข้ม 100% หลังพบขยะอิเล็กทรอนิกส์ 238 ตันสวมรอยเศษเหล็กทะลักเข้าไทย",
-            "summary": "สภาอุตสาหกรรมแห่งประเทศไทยเรียกร้องให้เปิดตรวจตู้สินค้าเศษเหล็ก 100% หลังพบการลักลอบนำเข้าขยะอิเล็กทรอนิกส์ปนเปื้อน 238 ตัน ซึ่งส่งผลกระทบต่อสิ่งแวดล้อมและบิดเบือนโครงสร้างราคาวัตถุดิบของผู้ผลิตเหล็กมาตรฐาน",
-            "why": "การตรวจสอบเข้มงวดช่วยคุ้มครองโรงหลอมและโรงงานแปรรูปโลหะมาตรฐานในประเทศ ทำให้กลุ่มลูกค้าโรงงานเหล็กถูกกฎหมายยังคงผลิตและสั่งซื้อหินเจียรต่อเนื่อง",
-            "action": "มุ่งเน้นทำตลาดกับโรงหล่อและโรงงานโครงสร้างเหล็กที่ได้มาตรฐาน มอก. ซึ่งมีความต้องการจานตัดและหินเจียรหนาสำหรับงานตัดแต่งสม่ำเสมอ"
+            "title": "10 สมาคมเหล็กจี้กระทรวงอุตสาหกรรมคุมเข้ม มอก. เหล็กเส้น สกัดสินค้านำเข้าไม่ได้มาตรฐาน",
+            "summary": "สมาคมผู้ผลิตเหล็ก 10 สมาคมร่วมยื่นหนังสือถึงกระทรวงอุตสาหกรรม ให้เร่งบังคับใช้ มอก. เข้มงวดกับเหล็กเส้นนำเข้า เพื่อปกป้องโรงงานเหล็กเตาอาร์กไฟฟ้า (EAF) ในประเทศที่ได้มาตรฐาน",
+            "why": "หากโรงงานรีดเหล็กและโรงงานแปรรูปโครงสร้างเหล็กในประเทศฟื้นตัว ยอดการใช้ใบตัดขนาดใหญ่และใบเจียรลบรอยเชื่อมจะกลับมาเพิ่มขึ้น",
+            "action": "ทำโปรโมชันใบตัดเหล็กและหินเจียรขนาด 4-7 นิ้วที่เน้นความคุ้มค่าเจาะกลุ่มโรงงานแปรรูปเหล็กโครงสร้าง"
+          }
+        },
+        {
+          "id": "20261214-4",
+          "tag": "furniture",
+          "rating": "amber",
+          "source": "Thansettakij",
+          "date": "2026-07-12",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTbVhNaVNKdGxyaVdOOEpkRmV6YnRxaEVaMk1FdFdsTUNFLXZBZFR2YVBCS09LSGxzX3BtMG14VEZjVVRVZnhxMURPWXlxdUhPak5hay1R?oc=5",
+          "title": "Thai Wood Products Industry Targets Global Supply Chains to Drive High-Value Exports",
+          "summary": "The Thai timber and wood processing sector is accelerating partnerships with international design and retail chains to boost value-added exports of solid wood products and furniture. The initiative focuses on sustainable, precision-finished timber components over raw timber sales.",
+          "why": "Shifting toward high-value, smooth-finished wooden furniture increases plant consumption of wide sanding belts, orbital sanding discs, and fine-grit finishing paper.",
+          "action": "Target medium-to-large wood furniture factories with MK wide sanding paper belts and hook-and-loop orbital discs designed for hardwood finishing.",
+          "th": {
+            "title": "อุตสาหกรรมไม้ไทยเร่งเครื่องเชื่อมเครือข่ายโลก ดันมูลค่าส่งออกเฟอร์นิเจอร์แปรรูป",
+            "summary": "กลุ่มอุตสาหกรรมไม้และแปรรูปของไทยจับมือพันธมิตรค้าปลีกและดีไซน์ระดับสากล หวังผลักดันการส่งออกผลิตภัณฑ์ไม้แปรรูปและเฟอร์นิเจอร์มูลค่าสูง แทนการส่งออกไม้แปรรูปขั้นต้น",
+            "why": "การเน้นงานเฟอร์นิเจอร์ไม้เนื้อแข็งคุณภาพสูงช่วยกระตุ้นการใช้กระดาษทรายสายพานหน้ากว้าง และกระดาษทรายกลมสำหรับงานขัดเรียบขัดเงา",
+            "action": "เจาะกลุ่มโรงงานผลิตเฟอร์นิเจอร์ไม้ส่งออกด้วยสายพานผ้าทรายหน้ากว้างและจานขัดหลังสักหลาดเกรดงานไม้คุณภาพสูง"
           }
         }
       ],
