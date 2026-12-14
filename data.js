@@ -2,6 +2,89 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-14",
+      "summary": "New market developments are relatively limited today, but key movements include the FTI's backing of EV import tariffs to protect domestic auto manufacturing and the formal contract signing for the 10-billion-baht U-Tapao MRO hub. Both initiatives reinforce medium- and long-term demand for abrasive consumables in automotive assembly and aircraft maintenance.",
+      "directCount": 2,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มากนัก แต่มีประเด็นสำคัญคือ ส.อ.ท. หนุนกำแพงภาษี EV นำเข้าเพื่อปกป้องฐานการผลิตยานยนต์ในประเทศ และการลงนามสัญญาโครงการศูนย์ซ่อม MRO อู่ตะเภา 1 หมื่นล้านบาท ซึ่งช่วยเสริมความมั่นคงของอุปสงค์วัสดุขัดในสายการผลิตยานยนต์และศูนย์ซ่อมอากาศยานระยะยาว"
+      },
+      "items": [
+        {
+          "id": "20261214-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "LINE TODAY / The Better",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRU0VZb2dGb1B5WlFMSUNDazZtbVctRHlKM0dUcmFuTF8wTmh3N2w2ZEFabzc2c2xfcEhoVkpaTEkwb3RRVXk0bDZqcE5QdUZ2MERXOS1VQ2Y0NGc3N3hVNW1paHFWQ2dBWlhVQldpal9uZGdTeDBaSHF6WjB2Zw?oc=5",
+          "title": "FTI Backs 33-35% EV Import Tariff to Boost Local Manufacturing Confidence",
+          "summary": "The Federation of Thai Industries endorses a 33-35% import tariff on completely built-up (CBU) EVs to encourage international automakers to invest in local assembly and domestic component manufacturing.",
+          "why": "Tariffs against finished imports directly safeguard domestic vehicle assembly and stamping lines, preserving high-volume consumption of deburring, grinding, and surface-finishing abrasives.",
+          "action": "Target Tier-1 and Tier-2 automotive parts manufacturers preparing local EV production lines with MK flap discs, non-woven wheels, and sanding belts.",
+          "th": {
+            "title": "ส.อ.ท. หนุนกำแพงภาษีนำเข้า EV 33-35% ชี้สร้างความเชื่อมั่น ดึงค่ายรถปักหมุดลงทุนผลิตในไทย",
+            "summary": "สภาอุตสาหกรรมแห่งประเทศไทยสนับสนุนการเก็บภาษีนำเข้ารถยนต์ไฟฟ้า CBU 33-35% เพื่อสกัดการนำเข้าสำเร็จรูป และจูงใจให้ค่ายรถยนต์ลงทุนตั้งโรงงานประกอบรวมถึงผลิตชิ้นส่วนในประเทศ",
+            "why": "การปกป้องการผลิตในประเทศช่วยให้โรงงานประกอบรถยนต์และปั๊มขึ้นรูปโลหะยังคงดำเนินงานต่อเนื่อง ซึ่งรักษาปริมาณการใช้วัสดุขัด เจียร และลบครีบของ MK ไว้อย่างมั่นคง",
+            "action": "เร่งเจาะกลุ่มผู้ผลิตชิ้นส่วนยานยนต์ Tier 1 และ 2 ที่กำลังเตรียมไลน์ผลิตสำหรับ EV ภายในประเทศ โดยนำเสนอจานทรายซ้อน ล้อขัดใยสังเคราะห์ และสายพานขัด"
+          }
+        },
+        {
+          "id": "20261214-2",
+          "tag": "aero",
+          "rating": "green",
+          "source": "ผู้จัดการออนไลน์",
+          "date": "2026-10-06",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIazdnNjc2TVdpRWNOSTNQS2tlaWFWdl9KbE5OaEdlLWlZX0RaWERWWjhJV1l0MjdTejNaSHVhOEMwSThnWmtFaUJMWVAydHIxVkFKTktiQ0pXb09KVVRLWg?oc=5",
+          "title": "EEC and Thai Airways Formally Sign 10-Billion-Baht U-Tapao Aviation MRO Deal",
+          "summary": "The EEC Office and Thai Airways have signed a formal agreement to develop an aircraft maintenance hub at U-Tapao with 10 billion baht in capital, projecting annual revenues of 4-6 billion baht upon launch.",
+          "why": "Formal contract execution transitions the U-Tapao MRO hub into active development, securing future industrial demand for aviation-grade surface preparation, paint removal, and precision grinding consumables.",
+          "action": "Initiate contact with Thai Airways' technical procurement division to understand compliance standards and prepare MK products for aerospace MRO vendor qualification.",
+          "th": {
+            "title": "เซ็นสัญญาแล้ว! EEC จับมือ การบินไทย ลงทุนศูนย์ซ่อม MRO อู่ตะเภา 1 หมื่นล้านบาท",
+            "summary": "สกพอ. และการบินไทย ลงนามสัญญาอย่างเป็นทางการเพื่อพัฒนาศูนย์ซ่อมบำรุงอากาศยานอู่ตะเภา มูลค่าลงทุน 10,000 ล้านบาท คาดสร้างรายได้ปีละ 4,000-6,000 ล้านบาทเมื่อเปิดให้บริการ",
+            "why": "การลงนามสัญญาอย่างเป็นทางการช่วยยืนยันการเกิดขึ้นของศูนย์ซ่อมบำรุง ซึ่งจะสร้างความต้องการใช้วัสดุขัดเกรดการบินสำหรับงานลอกสี ซ่อมผิวโครงสร้าง และเจียรแต่งชิ้นส่วนอย่างต่อเนื่อง",
+            "action": "เข้าติดต่อฝ่ายจัดซื้อและวิศวกรรมซ่อมบำรุงของการบินไทย เพื่อศึกษามาตรฐานข้อกำหนดและเตรียมขึ้นทะเบียนสินค้า MK เข้าสู่ระบบซัพพลายเออร์เกรดอากาศยาน"
+          }
+        },
+        {
+          "id": "20261214-3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "เดลินิวส์",
+          "date": "2026-09-25",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4a1pPNWdwN2tnQnhGMnNoaUpZYnJJbzhLaHNWWkJQNFF6YllrakFyWDlXOC1KTFRtU01OWmdxRmRQOXVoQUNCaXNDQjF3VERtMXdr?oc=5",
+          "title": "Ten Steel Associations Urge Ministry of Industry to Enforce Strict Standards on Imported Rebar",
+          "summary": "Domestic steel producer groups are lobbying the Ministry of Industry to strictly implement mandatory TIS standards on rebar imports to shield local mills from cheap foreign dumping.",
+          "why": "Preventing cheap imported steel from flooding the market protects the operational viability of local steel rolling mills, preserving consumption of heavy cutting and snagging wheels.",
+          "action": "Reinforce relationships with domestic steel fabricators and rebar producers, promoting MK heavy-duty cutting and grinding discs tailored for metal processing mills.",
+          "th": {
+            "title": "10 สมาคมเหล็กจี้กระทรวงอุตสาหกรรมคุมเข้ม มอก. สกัดเหล็กเส้นนำเข้าราคาถูก",
+            "summary": "กลุ่มผู้ผลิตเหล็กในประเทศ 10 สมาคมเข้าพบกระทรวงอุตสาหกรรม เรียกร้องให้ออกและบังคับใช้มาตรฐาน มอก. เหล็กเส้นนำเข้าอย่างเข้มงวดเพื่อสกัดเหล็กราคาถูกจากต่างประเทศ",
+            "why": "การปกป้องโรงงานผลิตและโรงรีดเหล็กไทยจากการทุ่มตลาด ช่วยรักษาการเดินเครื่องจักรและคงปริมาณการใช้ใบตัดและหินเจียรขนาดใหญ่ในโรงงานโลหะ",
+            "action": "กระชับความสัมพันธ์กับกลุ่มลูกค้าโรงงานรีดเหล็กและแปรรูปโครงสร้างเหล็ก พร้อมนำเสนอใบเจียรและใบตัดเกรดงานหนักที่เน้นความคุ้มค่าและทนทานสูง"
+          }
+        },
+        {
+          "id": "20261214-4",
+          "tag": "furniture",
+          "rating": "amber",
+          "source": "Thansettakij",
+          "date": "2026-07-12",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTbVhNaVNKdGxyaVdOOEpkRmV6YnRxaEVaMk1FdFdsTUNFLXZBZFR2YVBCS09LSGxzX3BtMG14VEZjVVRVZnhxMURPWXlxdUhPak5hay1R?oc=5",
+          "title": "Thai Wood Industry Expands Global Supply Chain Ties to Drive High-Value Exports",
+          "summary": "The Thai timber and furniture sector is actively partnering with global trade networks to raise manufacturing standards and boost exports of premium wooden products.",
+          "why": "Export-grade woodworking requires extensive calibrated sanding and fine surface preparation, driving consumption of wide sanding belts, paper rolls, and orbital discs.",
+          "action": "Market MK wide sanding belts and anti-clogging finishing paper directly to export-oriented furniture and wood-processing factories.",
+          "th": {
+            "title": "อุตสาหกรรมไม้ไทยเร่งเครื่อง เชื่อมเครือข่ายธุรกิจโลก ดันมูลค่าส่งออกเฟอร์นิเจอร์",
+            "summary": "สมาคมและผู้ประกอบการอุตสาหกรรมไม้ไทยเร่งขยายความร่วมมือกับเครือข่ายการค้าระดับโลก เพื่อยกระดับมาตรฐานการผลิตและผลักดันการส่งออกผลิตภัณฑ์ไม้และเฟอร์นิเจอร์มูลค่าสูง",
+            "why": "โรงงานผลิตเฟอร์นิเจอร์ไม้เพื่อการส่งออกจำเป็นต้องใช้กระดาษทรายสายพานกว้างและแผ่นขัดกลมคุณภาพสูงจำนวนมากเพื่อเตรียมผิวงานให้ได้มาตรฐานระดับสากล",
+            "action": "นำเสนอกระดาษทรายสายพานขัดไม้หน้ากว้างและกระดาษทรายขัดแห้งชนิดกันฝุ่นอุดตัน (anti-clogging) ให้แก่โรงงานผลิตเฟอร์นิเจอร์ไม้ส่งออกรายใหญ่"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-13",
       "summary": "Today has limited new developments. The standout updates are the government enforcing a >50% local parts mandate for automotive plants and regulatory pressure on substandard steel smelters, both of which support demand for compliant, high-spec abrasives.",
       "directCount": 2,
@@ -704,72 +787,7 @@ window.NEWS_ARCHIVE = {
         }
       ],
       "terms": {}
-    },
-    {
-      "date": "2026-11-30",
-      "summary": "News volume is light today as many headlines repeat previously reported trade and investment policies; however, confirmed plant expansions from automakers Changan and BYD alongside Thai Airways' long-term fleet growth provide solid tailwinds for industrial surface finishing demand.",
-      "directCount": 2,
-      "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มากนักเนื่องจากข่าวส่วนใหญ่เป็นการตอกย้ำนโยบายการค้าและการลงทุนเดิม อย่างไรก็ตาม การยืนยันขยายกำลังการผลิตของโรงงาน Changan และ BYD ประกอบกับแผนขยายฝูงบินระยะยาวของการบินไทย ยังคงเป็นปัจจัยหนุนเชิงบวกต่อความต้องการวัสดุขัดและเตรียมผิวโลหะ"
-      },
-      "items": [
-        {
-          "id": "20261130-1",
-          "tag": "auto",
-          "rating": "green",
-          "source": "Brand Buffet",
-          "date": "2026-11-21",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmdQRE9SS0hGV05VeS1sNE9sMkhrQV9PV180cVlwT3ZTcUxnUkY1QW56UFhEMDFtSjY5bzd2ZGxtUUloTjY0TXRVMG1HWGZTQ1pXM1AxNnltOHM5SDhTaGhfZVVieERqVTFIMWtwRjQ0MzN2TVFoZmQ3a3BDcGtBclFjaWs3OGdxVkRELWhNSnVqWTE3VFA4NmdKVEI0d1U?oc=5",
-          "title": "Changan Pins Thailand as Global EV Export Hub, Ramping Up Production to 200,000 Units Annually",
-          "summary": "Changan reaffirmed its commitment to Thailand by preparing to expand EV manufacturing capacity to 200,000 units per year for both domestic sales and global exports.",
-          "why": "Scaling vehicle assembly to 200,000 units directly drives large-volume consumption of grinding belts, sanding discs, and paint-prep abrasives across stamping and body shops.",
-          "action": "Target Tier-1 sheet metal stamping and chassis fabrication suppliers feeding Changan's Rayong manufacturing hub with MK heavy-duty grinding discs.",
-          "th": {
-            "title": "CHANGAN ปักหมุดไทยฐานผลิต EV ส่งออกโลก เตรียมเพิ่มกำลังผลิตสู่ 2 แสนคันต่อปี",
-            "summary": "CHANGAN ยืนยันการลงทุนในไทย เตรียมเพิ่มกำลังการผลิตรถยนต์ EV เป็น 200,000 คันต่อปี เพื่อรองรับตลาดในประเทศและการส่งออกไปทั่วโลก",
-            "why": "การขยายกำลังผลิตสู่ระดับ 2 แสนคันช่วยเพิ่มการใช้วัสดุขัดรอยเชื่อม สายพานขัดเจียร และจานขัดเตรียมผิวก่อนพ่นสีในสายการผลิตและโรงงานปั๊มโลหะโดยตรง",
-            "action": "รุกเจาะกลุ่มซัพพลายเออร์ Tier-1 งานขึ้นรูปตัวถังและโครงสร้างโลหะที่ป้อนโรงงาน CHANGAN ในระยอง เพื่อเสนอจานทรายและผ้าทรายขัดงานหนัก"
-          }
-        },
-        {
-          "id": "20261130-2",
-          "tag": "auto",
-          "rating": "green",
-          "source": "ภูมิใจ ไทย",
-          "date": "2026-11-20",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hdjlkQ21VVWpjYWFkLUhzZUw1YklWRWhNX05wZ2J5WkRIRWk4VDNmV01Fb2RnVXZlb2lLdEJRb2Z1SXU0ZGZIZTlRTQ?oc=5",
-          "title": "BYD Prepares Expansion of Thai EV Plant, Prioritizing Local Supply Chains and Worldwide Exports",
-          "summary": "Following high-level talks, BYD confirmed plans to expand its Thai EV manufacturing facilities while aggressively increasing local auto-parts utilization for export units.",
-          "why": "A strong push toward domestic part sourcing forces local machine shops and metal stamping plants to expand deburring, weld blending, and surface finishing operations.",
-          "action": "Promote MK precision deburring abrasives and polishing wheels directly to local parts manufacturers securing component contracts with BYD.",
-          "th": {
-            "title": "นายกฯ เผย BYD เตรียมขยายฐานผลิต EV ในไทย ดันชิ้นส่วนในประเทศและส่งออกทั่วโลก",
-            "summary": "หลังการหารือระดับผู้นำ BYD เตรียมเดินหน้าขยายโรงงาน EV ในไทย พร้อมผลักดันการใช้ชิ้นส่วนที่ผลิตในประเทศมากขึ้นเพื่อประกอบส่งออกสู่ตลาดโลก",
-            "why": "การเร่งใช้วัตถุดิบและชิ้นส่วนในประเทศ (Local Content) ทำให้โรงปั๊มโลหะและโรงกลึงต้องเพิ่มขั้นตอนการลบครีบคม เจียรแนวเชื่อม และขัดผิวชิ้นส่วนจำนวนมาก",
-            "action": "นำเสนอจานขัดลบครีบ (Deburring) และล้อขัดเงาโลหะของ MK ให้แก่โรงงานผลิตชิ้นส่วนยานยนต์ในไทยที่เข้าสู่ห่วงโซ่อุปทานของ BYD"
-          }
-        },
-        {
-          "id": "20261130-3",
-          "tag": "aero",
-          "rating": "amber",
-          "source": "Thansettakij",
-          "date": "2026-08-01",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbG91NDM0Z1ZuZmRPYUc4dlRzSXYwVXRnb1l5dGZyZUJLSDZqUXhOSnVzSXVQeTdRME04Y1c5TVB5SC0wOENDcm9VeDhaT3Fha0ZocE90aEgzNXpNOGVmYklR?oc=5",
-          "title": "Thai Airways Commits to 150-Aircraft Fleet, Strengthening Long-Term Aircraft Maintenance Workload",
-          "summary": "Thai Airways is driving an aggressive fleet expansion toward 150 aircraft to reclaim global market presence, reinforcing future domestic base maintenance demands.",
-          "why": "A drastically larger domestic fleet increases recurring maintenance and overhaul cycles, creating continuous demand for aviation-grade surface conditioning abrasives.",
-          "action": "Begin evaluating and curating aviation-compliant non-woven and surface finishing abrasives to prepare for future vendor registrations with MRO hangars.",
-          "th": {
-            "title": "การบินไทย เดินหน้าขยายฝูงบินแตะ 150 ลำ หนุนปริมาณงานซ่อมบำรุงระยะยาว",
-            "summary": "การบินไทยเดินหน้าขยายฝูงบินขนาดใหญ่สู่ 150 ลำเพื่อฟื้นฟูส่วนแบ่งตลาดระดับโลก ซึ่งจะช่วยสร้างปริมาณงานซ่อมบำรุงอากาศยานภายในประเทศอย่างต่อเนื่องในระยะยาว",
-            "why": "จำนวนฝูงบินที่เพิ่มขึ้นจะช่วยขยายรอบการซ่อมบำรุงใหญ่ (Heavy Maintenance) ซึ่งต้องใช้วัสดุขัดและแผ่นใยขัดมาตรฐานการบินสำหรับเตรียมผิวโลหะและคอมโพสิต",
-            "action": "ศึกษาข้อกำหนดด้านมาตรฐานวัสดุขัดเกรดการบิน (Aerospace-grade abrasives) และเตรียมกลุ่มผลิตภัณฑ์เพื่อขึ้นทะเบียนเป็นซัพพลายเออร์ศูนย์ MRO ในอนาคต"
-          }
-        }
-      ],
-      "terms": {}
     }
   ],
-  "updated": "2026-12-13"
+  "updated": "2026-12-14"
 };
