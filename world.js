@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "days": [
+    {
+      "date": "2026-12-14",
+      "summary": "Today's briefing focuses on global manufacturing dynamics, including powder coatings trends, coating additives market growth, and tariff impacts on North American metals and steel supply chains.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปทิศทางอุตสาหกรรมโลกประจำวันนี้ เน้นเรื่องแนวโน้มตลาดพาวเดอร์โค้ทติ้ง การเติบโตของสารเติมแต่งผิวเคลือบ และผลกระทบจากมาตรการภาษีต่อห่วงโซ่อุปทานเหล็กและโลหะในอเมริกาเหนือ"
+      },
+      "items": [
+        {
+          "id": "20261214-w1",
+          "tag": "coating",
+          "rating": "green",
+          "source": "MarketsandMarkets",
+          "date": "2026-08-23",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNemtIMHFiZUJnSkx6VkNqNjlnbndvRjh4WUNDbHNESmhLYVRnc0R4a1EzRW1YQUxvLXZ4Q3V6djlKQnRYczZyUFFybUEzemVSNjhzZ2pMa3h1Um1yWFQ4eDY0QUxvdF8tSG90QmFET1MzUzkxWkxwU2I1eGtrNjJfSjYyYmg0NjBhcTBDcA?oc=5",
+          "title": "us Powder Coatings Market Size, Share,Trends, Growth Analysis Report, 2031",
+          "summary": "The US powder coatings market report analyzes size, share, and long-term growth trends extending toward 2031, reflecting strong industrial demand for durable surface finishes.",
+          "why": "Powder coating preparation requires intensive surface pre-treatment, mechanical cleaning, and sanding, directly influencing demand for our industrial abrasives.",
+          "action": "Monitor growth in powder-coated metal products to anticipate surface prep and abrasive consumption shifts.",
+          "th": {
+            "title": "รายงานขนาด ส่วนแบ่ง และแนวโน้มตลาดพาวเดอร์โค้ทติ้งในสหรัฐฯ ถึงปี 2031",
+            "summary": "รายงานตลาดพาวเดอร์โค้ทติ้งในสหรัฐฯ วิเคราะห์ขนาด ส่วนแบ่ง และแนวโน้มการเติบโตระยะยาวถึงปี 2031 สะท้อนความต้องการพื้นผิวที่ทนทานในภาคอุตสาหกรรม",
+            "why": "กระบวนการพาวเดอร์โค้ทติ้งต้องอาศัยการเตรียมพื้นผิว การทำความสะอาดเชิงกล และการขัดที่เข้มข้น ซึ่งส่งผลโดยตรงต่อความต้องการใช้อุปกรณ์ขัดอุตสาหกรรมของเรา",
+            "action": "ติดตามการเติบโตของผลิตภัณฑ์โลหะเคลือบสีฝุ่นเพื่อคาดการณ์ความต้องการเตรียมพื้นผิวและวัสดุขัดที่เปลี่ยนไป"
+          }
+        },
+        {
+          "id": "20261214-w2",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10TVNUVVlScmhhc1JDQ2FXMUJVUnk4Y1l0NEdHQW93bkZpVUhoSC1Ia01lYk5YRjMzanJCTklyak14NkdXSU1BeWZ6ZE5odnRtZ0NXTmUyLWV4VXRzRHd1cEJHSHplc25GV25TVkNXeXV3YW5EWXNiU3BRUQ?oc=5",
+          "title": "Coating Additives Market Size, Share & Growth Report, 2034",
+          "summary": "A comprehensive outlook on the coating additives market highlights ongoing material innovations and sector expansion projected through 2034.",
+          "why": "Advances in coating formulations often go hand-in-hand with new application methods and stricter surface preparation requirements across industrial sectors.",
+          "action": "Keep an eye on advanced coating tech to understand how substrate finishing and pre-treatment specs are evolving globally.",
+          "th": {
+            "title": "รายงานขนาด ส่วนแบ่ง และการเติบโตของตลาดสารเติมแต่งสารเคลือบผิวถึงปี 2034",
+            "summary": "ภาพรวมเชิงลึกของตลาดสารเติมแต่งสารเคลือบผิว เน้นย้ำนวัตกรรมวัสดุและการขยายตัวของภาคอุตสาหกรรมที่คาดการณ์ถึงปี 2034",
+            "why": "ความก้าวหน้าในสูตรสารเคลือบมักมาพร้อมกับวิธีพ่นเคลือบใหม่ๆ และข้อกำหนดการเตรียมพื้นผิวที่เข้มงวดขึ้นในภาคอุตสาหกรรม",
+            "action": "ติดตามเทคโนโลยีสารเคลือบขั้นสูงเพื่อทำความเข้าใจว่าสเปกการตกแต่งพื้นผิวและการเตรียมผิวกำลังพัฒนาไปในทิศทางใดทั่วโลก"
+          }
+        },
+        {
+          "id": "20261214-w3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "S&P Global",
+          "date": "2026-08-26",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
+          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
+          "summary": "Metal industry stakeholders raise alarms regarding rising costs and supply chain uncertainties stemming from trade tensions between Canada and the US.",
+          "why": "Cost fluctuations and supply bottlenecks in raw metals directly impact manufacturing activity and metal fabrication margins, influencing abrasive consumption.",
+          "action": "Factor potential metal cost volatility into B2B customer purchasing forecasts for grinding and deburring consumables.",
+          "th": {
+            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดา-สหรัฐฯ",
+            "summary": "ผู้มีส่วนได้ส่วนเสียในอุตสาหกรรมโลหะแสดงความกังวลเกี่ยวกับต้นทุนที่สูงขึ้นและความไม่แน่นอนของห่วงโซ่อุปทานจากความตึงเครียดทางการค้าระหว่างแคนาดาและสหรัฐฯ",
+            "why": "ความผันผวนของต้นทุนและปัญหาคอขวดในโลหะดิบส่งผลโดยตรงต่อกิจกรรมการผลิตและอัตรากำไรของงานแปรรูปโลหะ ซึ่งมีผลต่อการใช้วัสดุขัด",
+            "action": "นำความผันผวนของต้นทุนโลหะมาประกอบการพิจารณาในการคาดการณ์การสั่งซื้อสินค้าสิ้นเปลืองสำหรับงานเจียรและลบคมของลูกค้า B2B"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "summary": "Today's global trend briefing highlights a strong resurgence in disc sanders for metal fabrication, automotive OEM coatings projections through 2034, and strategic shifts in steel and metal casting industries.",
@@ -848,70 +912,6 @@ window.WORLD_ARCHIVE = {
             "summary": "รายงานแนวโน้ม EV โลกจาก IEA เน้นย้ำการเปลี่ยนแปลงโครงสร้างในการผลิตยานยนต์ไฟฟ้า ห่วงโซ่อุปทาน และพลวัตการค้าระหว่างประเทศ",
             "why": "การเปลี่ยนแปลงปริมาณการผลิต EV ส่งผลโดยตรงต่อความต้องการในการปั๊มโลหะ การหล่อโครงสร้าง และการลบคมชิ้นส่วน",
             "action": "ปรับสต็อกสินค้ากลุ่มงานเจียรและลบคมหนักให้สอดคล้องกับศูนย์กลางห่วงโซ่อุปทานยานยนต์ที่เปลี่ยนไป"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "summary": "Today's briefing highlights global market forecasts and manufacturing trends in cutting-off wheels, high-speed power tool consumables, and automotive OEM coatings, signaling steady demand for precision surface finishing and fabrication supplies.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปทิศทางตลาดโลกและแนวโน้มการผลิตประจำวัน เน้นตลาดแผ่นตัด วัสดุสิ้นเปลืองสำหรับเครื่องมือไฟฟ้าความเร็วสูง และสารเคลือบยานยนต์ ซึ่งบ่งชี้ถึงความต้องการที่มั่นคงในด้านการเตรียมผิวและการผลิตชิ้นงาน"
-      },
-      "items": [
-        {
-          "id": "20261130-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-11-29",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeWl6b2Y2YnZ3X2ExaUd4Z0pmYlZtcmVJTmM1dW1NbDJHNVhFbF9DTGpXTG5TZUVIUmdyR0hncDJuTm8ySDVoT3VCRVFyYjlqdDRrbWRZTmhSYUJCbjhVMk9aT3ZEWUl3NEdjX0RVWVFxVFVsWUh2eHI5cmJaSVFZbjIwbGM4eDFMNy1mSnllWXpQX1FVeXJUaWNON0FTb0lwZnNqcG85cFVnQXlWRUc1T19rTlYwaGNmNmR0NHhOSTFYMVBoMkg5OTdudGNMWWFzd2w4U0tDcw?oc=5",
-          "title": "Cut-Off Wheels Market Forecast to 2035: Replacement Demand in Metal Fabrication and Electronics Drives 5.5% CAGR",
-          "summary": "The cut-off wheels market is projected to grow at a 5.5% CAGR through 2035, heavily driven by replacement demand in metal fabrication and electronics manufacturing.",
-          "why": "Cut-off wheels are a core consumable product line for our business. Strong replacement demand means reliable, recurring sales opportunities in metalworking.",
-          "action": "Ensure stable stock and competitive pricing on high-turnover cutting wheels for metal fabrication clients.",
-          "th": {
-            "title": "คาดการณ์ตลาดแผ่นตัดถึงปี 2035: ความต้องการทดแทนในงานโลหะและอิเล็กทรอนิกส์หนุนการเติบโต 5.5%",
-            "summary": "ตลาดแผ่นตัดคาดว่าจะเติบโต 5.5% ต่อปีจนถึงปี 2035 โดยได้รับแรงหนุนหลักจากความต้องการเปลี่ยนทดแทนในอุตสาหกรรมการผลิตโลหะและอิเล็กทรอนิกส์",
-            "why": "แผ่นตัดเป็นสินค้าสิ้นเปลืองหลักของธุรกิจเรา ความต้องการเปลี่ยนทดแทนที่สูงหมายถึงโอกาสในการขายที่ต่อเนื่องในกลุ่มงานโลหะ",
-            "action": "รักษาสต็อกสินค้าและราคาให้แข่งขันได้สำหรับแผ่นตัดโลหะที่มีอัตราการหมุนเวียนสูง"
-          }
-        },
-        {
-          "id": "20261130-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-11-29",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR2NZS0d3UXk5VVdVUWY2ZURSRnV3VDBtdkRkSkFicTJUbWo0djlSWHNfd3pjanY0RlFpTzQxbDVXemxpZXhsWkhMTzV1N1lQcVVkdW1uSTRoLV9oN0xuWDA0MWd5eU5YSnRjbUxGU0FNRFg4R0FHRndfQWR3bkFRYXYzal9ha2Z0Skc4aEd0WGV3YjBzMi1Yakdoalc1MnpLZmNHakRYMERyVUhOWHZONXFUTEI4SVJJN0V2azZwWlE4Y3pNWmt1Qll6Ulp5NXc?oc=5",
-          "title": "High Speed Power Tool Consumables Market Forecast to 2035, Driven by Metalworking and Construction Demand",
-          "summary": "Growth in metalworking and construction is projected to steadily expand the high-speed power tool consumables market through 2035.",
-          "why": "Sanding discs, grinding pads, and related consumables used with power tools form the backbone of our product offerings.",
-          "action": "Align our product catalog with heavy-duty power tool accessories suited for demanding metalworking environments.",
-          "th": {
-            "title": "คาดการณ์ตลาดวัสดุสิ้นเปลืองเครื่องมือไฟฟ้าความเร็วสูงถึงปี 2035 หนุนโดยงานโลหะและการก่อสร้าง",
-            "summary": "การเติบโตในอุตสาหกรรมโลหะและการก่อสร้างจะช่วยขยายตลาดวัสดุสิ้นเปลืองสำหรับเครื่องมือไฟฟ้าความเร็วสูงอย่างต่อเนื่องจนถึงปี 2035",
-            "why": "แผ่นขัด กระดาษทราย และอุปกรณ์สิ้นเปลืองที่ใช้กับเครื่องมือไฟฟ้าคือหัวใจสำคัญของสินค้าที่เราจัดจำหน่าย",
-            "action": "ปรับปรุงแคตตาล็อกสินค้าให้ครอบคลุมอุปกรณ์เสริมสำหรับเครื่องมือไฟฟ้างานหนักที่เหมาะกับสภาพแวดล้อมงานโลหะ"
-          }
-        },
-        {
-          "id": "20261130-w3",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-09",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
-          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
-          "summary": "A comprehensive industry report outlines long-term growth trajectories for automotive OEM coatings extending toward 2034.",
-          "why": "Automotive manufacturing and finishing processes directly require surface preparation, sanding, and polishing agents before painting.",
-          "action": "Monitor coating technology shifts to anticipate changes in how automotive surfaces are prepped and finished.",
-          "th": {
-            "title": "รายงานขนาดและอุตสาหกรรมตลาดสารเคลือบ OEM ยานยนต์ถึงปี 2034",
-            "summary": "รายงานอุตสาหกรรมฉบับสมบูรณ์ระบุแนวโน้มการเติบโตระยะยาวของตลาดสารเคลือบ OEM สำหรับยานยนต์จนถึงปี 2034",
-            "why": "กระบวนการผลิตและการทำสีรถยนต์มีความเกี่ยวข้องโดยตรงกับการเตรียมพื้นผิว การขัด และการตกแต่งก่อนพ่นสี",
-            "action": "ติดตามการเปลี่ยนแปลงของเทคโนโลยีสารเคลือบเพื่อคาดการณ์รูปแบบการเตรียมและตกแต่งพื้นผิวรถยนต์ที่เปลี่ยนไป"
           }
         }
       ]
