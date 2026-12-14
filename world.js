@@ -4,64 +4,82 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-14",
-      "summary": "Today's briefing focuses on global metal finishing intelligence, manufacturing shift drivers, and EV platform evolution affecting surface prep demand.",
+      "summary": "Today's briefing focuses on global metal finishing intelligence, shifting steel industry dynamics under tariffs, and the evolution of automotive coating standards.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข้อมูลแนวโน้มโลกประจำวันนี้เน้นไปที่ข่าวสารด้านงานตกแต่งผิวโลหะ ปัจจัยขับเคลื่อนการผลิต และวิวัฒนาการแพลตฟอร์มรถยนต์ไฟฟ้าที่ส่งผลต่อความต้องการใช้อุปกรณ์เตรียมพื้นผิว"
+        "summary": "สรุปข่าวประจำวันนี้เน้นไปที่ข้อมูลเชิงลึกด้านการตกแต่งผิวโลหะระดับโลก การเปลี่ยนแปลงของอุตสาหกรรมเหล็กภายใต้มาตรการภาษี และวิวัฒนาการของมาตรฐานการเคลือบยานยนต์"
       },
       "items": [
         {
           "id": "20261214-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-12-13",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN0NSb2JMT1NZRUxUUjhDeWpsYkxKMFh1QklRenl4WjVUM0didDhvZ1htSHBWT1U1cEhmLWVIV2VObFlTZU5VaEQ2WU5hM2VoVlhnX28wLW5xSy1Vd29ia2ljTldtdTNYbnN2d3lVaHNfUGR3MGlUUThhNzlqXzRFN2UwRmNCUDFMb1ZXWW8xVGtIUzJTSFVPMzJzbFlOU2FuUUJ2Z1hhbXI0TEpfZlRMMDlUSEg4MU5Nakt2VHRYY2EySEN2dTBIVU9n?oc=5",
-          "title": "Disc Sanders Market To 2035: Metal Fabrication and Auto Repair Fuel Forward Growth",
-          "summary": "The global disc sanders market is projected for steady expansion through 2035, driven heavily by metal fabrication and automotive repair applications.",
-          "why": "Disc sanders are primary application tools for our coated abrasive discs, indicating healthy downstream hardware demand.",
-          "action": "Ensure strong inventory levels and competitive pricing on industrial-grade sanding discs for fabrication workshops.",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "The American Action Forum",
+          "date": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWJGdlVBWU54VE1ZdVlmTTFTRkV5SEl5YXhVSTI3UmdLMkxZYVZKTGZMcEtnaF95Slh2OVZEcXkyQUtYVnFCSVlVTTBya1dfWktUOWNDeVJ0Y1ZiLXlYMXBZVngwZm5PUjlseG9rQTljakd2bVM3QUswbHNLWC1Hb1lWd1R4X24yZnVYTjR4bjJmQXc4Y25MVkJ0Q2ZjcnZx?oc=5",
+          "title": "President Trump’s Steel and Aluminum Tariffs: 1.0 vs. 2.0",
+          "summary": "Analysis of the evolving steel and aluminum tariff policies compares the impact of older frameworks with newer protectionist measures on global metal supply chains.",
+          "why": "Tariffs directly influence where steel is sourced and manufactured, shifting regional production hubs and affecting metal component fabricators who buy our abrasives.",
+          "action": "Monitor regional steel cost fluctuations and maintain close ties with metal-working clients adjusting to tariff impacts.",
           "th": {
-            "title": "ตลาดเครื่องขัดกระดาษทรายแผ่นกลมถึงปี 2035: งานแปรรูปโลหะและการซ่อมรถยนต์ขับเคลื่อนการเติบโต",
-            "summary": "ตลาดเครื่องขัดแผ่นกลมทั่วโลกมีแนวโน้มเติบโตต่อเนื่องถึงปี 2035 โดยได้รับแรงหนุนหลักจากอุตสาหกรรมแปรรูปโลหะและการซ่อมบำรุงรถยนต์",
-            "why": "เครื่องขัดแผ่นกลมเป็นอุปกรณ์หลักที่ใช้คู่กับกระดาษทรายกลมของเรา ซึ่งบ่งชี้ถึงความต้องการใช้อุปกรณ์ฮาร์ดแวร์ปลายน้ำที่ยังคงแข็งแกร่ง",
-            "action": "รักษาระดับสินค้าคงคลังและราคาที่แข่งขันได้สำหรับกระดาษทรายกลมเกรดอุตสาหกรรมสำหรับกลุ่มโรงงานแปรรูป"
+            "title": "ภาษีเหล็กและอลูมิเนียมของประธานาธิบดีทรัมป์: เปรียบเทียบ 1.0 กับ 2.0",
+            "summary": "การวิเคราะห์นโยบายภาษีเหล็กและอลูมิเนียมที่เปลี่ยนแปลงไป โดยเปรียบเทียบผลกระทบของโครงสร้างเดิมกับมาตรการปกป้องทางการค้าใหม่ๆ ต่อห่วงโซ่อุปทานโลหะทั่วโลก",
+            "why": "มาตรการภาษีมีผลโดยตรงต่อแหล่งที่มาและการผลิตเหล็ก ซึ่งช่วยโยกย้ายฐานการผลิตระดับภูมิภาคและส่งผลกระทบต่อกลุ่มผู้ผลิตชิ้นส่วนโลหะที่ใช้กระดาษทรายและวัสดุขัดของเรา",
+            "action": "ติดตามความผันผวนของต้นทุนเหล็กในภูมิภาคและรักษาความสัมพันธ์ใกล้ชิดกับลูกค้ากลุ่มแปรรูปโลหะที่ได้รับผลกระทบจากนโยบายภาษี"
           }
         },
         {
           "id": "20261214-w2",
-          "tag": "steel",
+          "tag": "coating",
           "rating": "amber",
-          "source": "Shanghai Metals Market",
-          "date": "2026-11-27",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWU1SUWg5SVR1Z2tENlZqejIyLXV6Q213UzI3SnZtdHpHbnVtb1RQazNjYWxKaDZFOE94b3o1U1dXRmFLWjRYeFJ3ZkctSVJvZk93NXM4SG1MNmVkMmg3ZlphVE4wUVhfT0twbVhuVzJhdFAxU21sMjg3RnBZUFRfZFlwMm9aUlphSElGTjV4SHpZeVNBN2lYMG5Wd25wSXJmTHJ0a2lHV3FOT1BRbmg1VFE3Y29pWTJFN0VkTFpfa0Q5RjNFaHRRcUhWY25LcUhGaHlRZU14eFBsTW9jZDFmNDFkd2tFUVR6dHBMdHgtWXVYSWs5ckM4MkJJVElJbWR3d0FrYjAxbw?oc=5",
-          "title": "Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
-          "summary": "Nucor continues to showcase success using 100% Electric Arc Furnace (EAF) steel production and vertical integration to manage cost pressures.",
-          "why": "EAF steel manufacturing growth changes scrap metal and scaling patterns, affecting regional metal processing workflows.",
-          "action": "Monitor how EAF steel mills impact local structural steel surface preparation requirements.",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
+          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
+          "summary": "A comprehensive forecast report highlights market growth drivers, material advancements, and long-term expansion in automotive OEM coatings through 2034.",
+          "why": "Automotive manufacturing and surface coating processes are closely tied to pre-painting surface prep, sanding, and finishing needs.",
+          "action": "Keep track of new paint technology standards that may require finer or specialized abrasive surface preparation.",
           "th": {
-            "title": "Nucor: ใช้เตาหลอมไฟฟ้า EAF 100%, ทำกำไรสูง และบูรณาการแนวตั้งเพื่อลดต้นทุน",
-            "summary": "Nucor ยังคงแสดงความสำเร็จในการใช้กระบวนการผลิตเหล็กด้วยเตาอาร์กไฟฟ้า (EAF) 100% และการบูรณาการทางธุรกิจเพื่อบริหารจัดการแรงกดดันด้านต้นทุน",
-            "why": "การเติบโตของการผลิตเหล็กด้วยเตา EAF เปลี่ยนแปลงรูปแบบเศษโลหะและการขึ้นรูป ซึ่งส่งผลต่อขั้นตอนการเตรียมผิวโลหะในระดับภูมิภาค",
-            "action": "ติดตามดูว่าโรงงานเหล็ก EAF ส่งผลกระทบอย่างไรต่อความต้องการเตรียมพื้นผิวเหล็กโครงสร้างในท้องถิ่น"
+            "title": "ขนาดตลาดสารเคลือบ OEM ยานยนต์ รายงานอุตสาหกรรม ปี 2034",
+            "summary": "รายงานคาดการณ์ตลาดฉบับสมบูรณ์เน้นย้ำถึงปัจจัยขับเคลื่อนการเติบโตของตลาด ความก้าวหน้าของวัสดุ และการขยายตัวระยะยาวในตลาดสารเคลือบ OEM ยานยนต์จนถึงปี 2034",
+            "why": "กระบวนการผลิตยานยนต์และการเคลือบผิวมีความเกี่ยวข้องอย่างใกล้ชิดกับขั้นตอนการเตรียมพื้นผิว การขัดกระดาษทราย และความต้องการเก็บงานก่อนพ่นสี",
+            "action": "ติดตามมาตรฐานเทคโนโลยีสีใหม่ๆ ที่อาจต้องใช้กระบวนการเตรียมพื้นผิวด้วยวัสดุขัดที่ละเอียดหรือมีความจำเพาะเจาะจงมากขึ้น"
           }
         },
         {
           "id": "20261214-w3",
           "tag": "auto",
-          "rating": "amber",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYWWo2ZGl4Nk5WWlNfU3JWNG5FUVZ3ZlJIc2pfaFJvbXNLclhWNk10Tzc0MHJqZkhqUEZiMXAydFNqVkE1cktXRkQyZjFEaXZBb1BndkJGWUNiTkhkc2hFYnFzUW9vdmQ1Rjc3aU9lVWRVVDQ?oc=5",
-          "title": "EV Platform Market Size, Share, Trends, Industry Report, 2034",
-          "summary": "The electric vehicle platform market report outlines massive structural changes in vehicle architecture and lightweight metal usage through 2034.",
-          "why": "EV platforms use specialized aluminum and high-strength steel alloys that require precise deburring, grinding, and surface conditioning.",
-          "action": "Keep an eye on specialized finishing solutions suited for EV lightweight metal structures.",
+          "rating": "green",
+          "source": "Automotive News",
+          "date": "2026-10-27",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUJfVkZHR05MSjFfSVpWeWRYbTJydDU4dW85TFNpWENDc1hOVk9MY1RzZzk1Q2lOTk9Vd1pZa2lLZmtsMEdxSFpBbnNIdk4wcFNfUHlpaUU3Q25UUUdqOG91Y3RTeW5Pc2hIdDluQW40SEUtbnZ1MmJyZ3VJOVVsbDNHRldrQQ?oc=5",
+          "title": "How the U.S. is becoming an outlier in the global EV race",
+          "summary": "An examination of shifting EV adoption rates and industrial strategies reveals why the U.S. market is charting a unique course compared to other global regions.",
+          "why": "Shifts in EV manufacturing footprints alter regional factory tooling, lightweighting requirements, and metal/composite component finishing demand.",
+          "action": "Observe how North American EV supply chains handle lightweight metals and composites, influencing future abrasive requirements.",
           "th": {
-            "title": "ตลาดแพลตฟอร์มรถยนต์ไฟฟ้า ขนาด ส่วนแบ่ง แนวโน้ม และรายงานอุตสาหกรรมถึงปี 2034",
-            "summary": "รายงานตลาดแพลตฟอร์มรถยนต์ไฟฟ้าเผยให้เห็นการเปลี่ยนแปลงเชิงโครงสร้างครั้งใหญ่ในด้านสถาปัตยกรรมยานยนต์และการใช้วลหะน้ำหนักเบาจนถึงปี 2034",
-            "why": "แพลตฟอร์ม EV ใช้อลูมิเนียมพิเศษและโลหะผสมเหล็กความแข็งแรงสูง ซึ่งต้องอาศัยการลบคม การเจียร และการปรับสภาพพื้นผิวที่มีความแม่นยำสูง",
-            "action": "จับตาดูโซลูชันการขัดแต่งผิวพิเศษที่เหมาะสำหรับโครงสร้างโลหะน้ำหนักเบาในรถยนต์ไฟฟ้า"
+            "title": "สหรัฐฯ กำลังกลายเป็นประเทศนอกกลุ่มในเส้นทางรถยนต์ไฟฟ้า (EV) ระดับโลกได้อย่างไร",
+            "summary": "การตรวจสอบอัตราการยอมรับรถยนต์ EV และกลยุทธ์ทางอุตสาหกรรมที่เปลี่ยนไป เผยให้เห็นเหตุผลที่ตลาดสหรัฐฯ กำลังดำเนินไปในทิศทางที่แตกต่างจากภูมิภาคอื่นๆ ทั่วโลก",
+            "why": "การเปลี่ยนแปลงของฐานการผลิตรถยนต์ EV ส่งผลต่อเครื่องมือในโรงงาน ความต้องการวัสดุน้ำหนักเบา และความต้องการขัดแต่งชิ้นส่วนโลหะและคอมโพสิตในระดับภูมิภาค",
+            "action": "สังเกตวิธีที่ห่วงโซ่อุปทาน EV ในอเมริกาเหนือจัดการกับโลหะที่มีน้ำหนักเบาและวัสดุคอมโพสิต ซึ่งจะส่งผลต่อความต้องการวัสดุขัดในอนาคต"
+          }
+        },
+        {
+          "id": "20261214-w4",
+          "tag": "steel",
+          "rating": "white",
+          "source": "Progressive Policy Institute",
+          "date": "2026-09-23",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
+          "title": "American Industry Is Using Less Steel",
+          "summary": "Recent data analysis highlights structural changes in U.S. manufacturing leading to a downward trend in domestic steel consumption.",
+          "why": "Lower domestic steel usage reflects broader industrial shifts toward alternative materials like aluminum and composites, changing fabrication workflows.",
+          "action": "Keep an eye on material substitution trends in manufacturing, as replacing steel with aluminum or composites requires different grinding and finishing techniques.",
+          "th": {
+            "title": "อุตสาหกรรมอเมริกันกำลังใช้เหล็กน้อยลง",
+            "summary": "การวิเคราะห์ข้อมูลล่าสุดเน้นย้ำถึงการเปลี่ยนแปลงเชิงโครงสร้างในภาคการผลิตของสหรัฐฯ ซึ่งนำไปสู่แนวโน้มการบริโภคเหล็กในประเทศที่ลดลง",
+            "why": "การใช้เหล็กในประเทศที่ลดลงสะท้อนถึงการเปลี่ยนแปลงทางอุตสาหกรรมในวงกว้างไปสู่วัสดุทางเลือก เช่น อลูมิเนียมและคอมโพสิต ซึ่งเปลี่ยนกระบวนการทำงานในการผลิต",
+            "action": "จับตาดูแนวโน้มการใช้วัสดุแทนที่ในการผลิต เนื่องจากพฤติกรรมการเปลี่ยนจากเหล็กมาใช้อลูมิเนียมหรือคอมโพสิตต้องอาศัยเทคนิคการเจียรและการตกแต่งผิวที่แตกต่างกัน"
           }
         }
       ]
