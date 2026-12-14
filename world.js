@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-14",
-      "summary": "Today's briefing focuses on global manufacturing dynamics, including powder coatings trends, coating additives market growth, and tariff impacts on North American metals and steel supply chains.",
+      "summary": "Today's briefing focuses on global metal finishing intelligence, manufacturing shift drivers, and EV platform evolution affecting surface prep demand.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปทิศทางอุตสาหกรรมโลกประจำวันนี้ เน้นเรื่องแนวโน้มตลาดพาวเดอร์โค้ทติ้ง การเติบโตของสารเติมแต่งผิวเคลือบ และผลกระทบจากมาตรการภาษีต่อห่วงโซ่อุปทานเหล็กและโลหะในอเมริกาเหนือ"
+        "summary": "สรุปข้อมูลแนวโน้มโลกประจำวันนี้เน้นไปที่ข่าวสารด้านงานตกแต่งผิวโลหะ ปัจจัยขับเคลื่อนการผลิต และวิวัฒนาการแพลตฟอร์มรถยนต์ไฟฟ้าที่ส่งผลต่อความต้องการใช้อุปกรณ์เตรียมพื้นผิว"
       },
       "items": [
         {
           "id": "20261214-w1",
-          "tag": "coating",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "MarketsandMarkets",
-          "date": "2026-08-23",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNemtIMHFiZUJnSkx6VkNqNjlnbndvRjh4WUNDbHNESmhLYVRnc0R4a1EzRW1YQUxvLXZ4Q3V6djlKQnRYczZyUFFybUEzemVSNjhzZ2pMa3h1Um1yWFQ4eDY0QUxvdF8tSG90QmFET1MzUzkxWkxwU2I1eGtrNjJfSjYyYmg0NjBhcTBDcA?oc=5",
-          "title": "us Powder Coatings Market Size, Share,Trends, Growth Analysis Report, 2031",
-          "summary": "The US powder coatings market report analyzes size, share, and long-term growth trends extending toward 2031, reflecting strong industrial demand for durable surface finishes.",
-          "why": "Powder coating preparation requires intensive surface pre-treatment, mechanical cleaning, and sanding, directly influencing demand for our industrial abrasives.",
-          "action": "Monitor growth in powder-coated metal products to anticipate surface prep and abrasive consumption shifts.",
+          "source": "IndexBox",
+          "date": "2026-12-13",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN0NSb2JMT1NZRUxUUjhDeWpsYkxKMFh1QklRenl4WjVUM0didDhvZ1htSHBWT1U1cEhmLWVIV2VObFlTZU5VaEQ2WU5hM2VoVlhnX28wLW5xSy1Vd29ia2ljTldtdTNYbnN2d3lVaHNfUGR3MGlUUThhNzlqXzRFN2UwRmNCUDFMb1ZXWW8xVGtIUzJTSFVPMzJzbFlOU2FuUUJ2Z1hhbXI0TEpfZlRMMDlUSEg4MU5Nakt2VHRYY2EySEN2dTBIVU9n?oc=5",
+          "title": "Disc Sanders Market To 2035: Metal Fabrication and Auto Repair Fuel Forward Growth",
+          "summary": "The global disc sanders market is projected for steady expansion through 2035, driven heavily by metal fabrication and automotive repair applications.",
+          "why": "Disc sanders are primary application tools for our coated abrasive discs, indicating healthy downstream hardware demand.",
+          "action": "Ensure strong inventory levels and competitive pricing on industrial-grade sanding discs for fabrication workshops.",
           "th": {
-            "title": "รายงานขนาด ส่วนแบ่ง และแนวโน้มตลาดพาวเดอร์โค้ทติ้งในสหรัฐฯ ถึงปี 2031",
-            "summary": "รายงานตลาดพาวเดอร์โค้ทติ้งในสหรัฐฯ วิเคราะห์ขนาด ส่วนแบ่ง และแนวโน้มการเติบโตระยะยาวถึงปี 2031 สะท้อนความต้องการพื้นผิวที่ทนทานในภาคอุตสาหกรรม",
-            "why": "กระบวนการพาวเดอร์โค้ทติ้งต้องอาศัยการเตรียมพื้นผิว การทำความสะอาดเชิงกล และการขัดที่เข้มข้น ซึ่งส่งผลโดยตรงต่อความต้องการใช้อุปกรณ์ขัดอุตสาหกรรมของเรา",
-            "action": "ติดตามการเติบโตของผลิตภัณฑ์โลหะเคลือบสีฝุ่นเพื่อคาดการณ์ความต้องการเตรียมพื้นผิวและวัสดุขัดที่เปลี่ยนไป"
+            "title": "ตลาดเครื่องขัดกระดาษทรายแผ่นกลมถึงปี 2035: งานแปรรูปโลหะและการซ่อมรถยนต์ขับเคลื่อนการเติบโต",
+            "summary": "ตลาดเครื่องขัดแผ่นกลมทั่วโลกมีแนวโน้มเติบโตต่อเนื่องถึงปี 2035 โดยได้รับแรงหนุนหลักจากอุตสาหกรรมแปรรูปโลหะและการซ่อมบำรุงรถยนต์",
+            "why": "เครื่องขัดแผ่นกลมเป็นอุปกรณ์หลักที่ใช้คู่กับกระดาษทรายกลมของเรา ซึ่งบ่งชี้ถึงความต้องการใช้อุปกรณ์ฮาร์ดแวร์ปลายน้ำที่ยังคงแข็งแกร่ง",
+            "action": "รักษาระดับสินค้าคงคลังและราคาที่แข่งขันได้สำหรับกระดาษทรายกลมเกรดอุตสาหกรรมสำหรับกลุ่มโรงงานแปรรูป"
           }
         },
         {
           "id": "20261214-w2",
-          "tag": "coating",
+          "tag": "steel",
           "rating": "amber",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10TVNUVVlScmhhc1JDQ2FXMUJVUnk4Y1l0NEdHQW93bkZpVUhoSC1Ia01lYk5YRjMzanJCTklyak14NkdXSU1BeWZ6ZE5odnRtZ0NXTmUyLWV4VXRzRHd1cEJHSHplc25GV25TVkNXeXV3YW5EWXNiU3BRUQ?oc=5",
-          "title": "Coating Additives Market Size, Share & Growth Report, 2034",
-          "summary": "A comprehensive outlook on the coating additives market highlights ongoing material innovations and sector expansion projected through 2034.",
-          "why": "Advances in coating formulations often go hand-in-hand with new application methods and stricter surface preparation requirements across industrial sectors.",
-          "action": "Keep an eye on advanced coating tech to understand how substrate finishing and pre-treatment specs are evolving globally.",
+          "source": "Shanghai Metals Market",
+          "date": "2026-11-27",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWU1SUWg5SVR1Z2tENlZqejIyLXV6Q213UzI3SnZtdHpHbnVtb1RQazNjYWxKaDZFOE94b3o1U1dXRmFLWjRYeFJ3ZkctSVJvZk93NXM4SG1MNmVkMmg3ZlphVE4wUVhfT0twbVhuVzJhdFAxU21sMjg3RnBZUFRfZFlwMm9aUlphSElGTjV4SHpZeVNBN2lYMG5Wd25wSXJmTHJ0a2lHV3FOT1BRbmg1VFE3Y29pWTJFN0VkTFpfa0Q5RjNFaHRRcUhWY25LcUhGaHlRZU14eFBsTW9jZDFmNDFkd2tFUVR6dHBMdHgtWXVYSWs5ckM4MkJJVElJbWR3d0FrYjAxbw?oc=5",
+          "title": "Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
+          "summary": "Nucor continues to showcase success using 100% Electric Arc Furnace (EAF) steel production and vertical integration to manage cost pressures.",
+          "why": "EAF steel manufacturing growth changes scrap metal and scaling patterns, affecting regional metal processing workflows.",
+          "action": "Monitor how EAF steel mills impact local structural steel surface preparation requirements.",
           "th": {
-            "title": "รายงานขนาด ส่วนแบ่ง และการเติบโตของตลาดสารเติมแต่งสารเคลือบผิวถึงปี 2034",
-            "summary": "ภาพรวมเชิงลึกของตลาดสารเติมแต่งสารเคลือบผิว เน้นย้ำนวัตกรรมวัสดุและการขยายตัวของภาคอุตสาหกรรมที่คาดการณ์ถึงปี 2034",
-            "why": "ความก้าวหน้าในสูตรสารเคลือบมักมาพร้อมกับวิธีพ่นเคลือบใหม่ๆ และข้อกำหนดการเตรียมพื้นผิวที่เข้มงวดขึ้นในภาคอุตสาหกรรม",
-            "action": "ติดตามเทคโนโลยีสารเคลือบขั้นสูงเพื่อทำความเข้าใจว่าสเปกการตกแต่งพื้นผิวและการเตรียมผิวกำลังพัฒนาไปในทิศทางใดทั่วโลก"
+            "title": "Nucor: ใช้เตาหลอมไฟฟ้า EAF 100%, ทำกำไรสูง และบูรณาการแนวตั้งเพื่อลดต้นทุน",
+            "summary": "Nucor ยังคงแสดงความสำเร็จในการใช้กระบวนการผลิตเหล็กด้วยเตาอาร์กไฟฟ้า (EAF) 100% และการบูรณาการทางธุรกิจเพื่อบริหารจัดการแรงกดดันด้านต้นทุน",
+            "why": "การเติบโตของการผลิตเหล็กด้วยเตา EAF เปลี่ยนแปลงรูปแบบเศษโลหะและการขึ้นรูป ซึ่งส่งผลต่อขั้นตอนการเตรียมผิวโลหะในระดับภูมิภาค",
+            "action": "ติดตามดูว่าโรงงานเหล็ก EAF ส่งผลกระทบอย่างไรต่อความต้องการเตรียมพื้นผิวเหล็กโครงสร้างในท้องถิ่น"
           }
         },
         {
           "id": "20261214-w3",
-          "tag": "steel",
+          "tag": "auto",
           "rating": "amber",
-          "source": "S&P Global",
-          "date": "2026-08-26",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
-          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
-          "summary": "Metal industry stakeholders raise alarms regarding rising costs and supply chain uncertainties stemming from trade tensions between Canada and the US.",
-          "why": "Cost fluctuations and supply bottlenecks in raw metals directly impact manufacturing activity and metal fabrication margins, influencing abrasive consumption.",
-          "action": "Factor potential metal cost volatility into B2B customer purchasing forecasts for grinding and deburring consumables.",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYWWo2ZGl4Nk5WWlNfU3JWNG5FUVZ3ZlJIc2pfaFJvbXNLclhWNk10Tzc0MHJqZkhqUEZiMXAydFNqVkE1cktXRkQyZjFEaXZBb1BndkJGWUNiTkhkc2hFYnFzUW9vdmQ1Rjc3aU9lVWRVVDQ?oc=5",
+          "title": "EV Platform Market Size, Share, Trends, Industry Report, 2034",
+          "summary": "The electric vehicle platform market report outlines massive structural changes in vehicle architecture and lightweight metal usage through 2034.",
+          "why": "EV platforms use specialized aluminum and high-strength steel alloys that require precise deburring, grinding, and surface conditioning.",
+          "action": "Keep an eye on specialized finishing solutions suited for EV lightweight metal structures.",
           "th": {
-            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดา-สหรัฐฯ",
-            "summary": "ผู้มีส่วนได้ส่วนเสียในอุตสาหกรรมโลหะแสดงความกังวลเกี่ยวกับต้นทุนที่สูงขึ้นและความไม่แน่นอนของห่วงโซ่อุปทานจากความตึงเครียดทางการค้าระหว่างแคนาดาและสหรัฐฯ",
-            "why": "ความผันผวนของต้นทุนและปัญหาคอขวดในโลหะดิบส่งผลโดยตรงต่อกิจกรรมการผลิตและอัตรากำไรของงานแปรรูปโลหะ ซึ่งมีผลต่อการใช้วัสดุขัด",
-            "action": "นำความผันผวนของต้นทุนโลหะมาประกอบการพิจารณาในการคาดการณ์การสั่งซื้อสินค้าสิ้นเปลืองสำหรับงานเจียรและลบคมของลูกค้า B2B"
+            "title": "ตลาดแพลตฟอร์มรถยนต์ไฟฟ้า ขนาด ส่วนแบ่ง แนวโน้ม และรายงานอุตสาหกรรมถึงปี 2034",
+            "summary": "รายงานตลาดแพลตฟอร์มรถยนต์ไฟฟ้าเผยให้เห็นการเปลี่ยนแปลงเชิงโครงสร้างครั้งใหญ่ในด้านสถาปัตยกรรมยานยนต์และการใช้วลหะน้ำหนักเบาจนถึงปี 2034",
+            "why": "แพลตฟอร์ม EV ใช้อลูมิเนียมพิเศษและโลหะผสมเหล็กความแข็งแรงสูง ซึ่งต้องอาศัยการลบคม การเจียร และการปรับสภาพพื้นผิวที่มีความแม่นยำสูง",
+            "action": "จับตาดูโซลูชันการขัดแต่งผิวพิเศษที่เหมาะสำหรับโครงสร้างโลหะน้ำหนักเบาในรถยนต์ไฟฟ้า"
           }
         }
       ]
