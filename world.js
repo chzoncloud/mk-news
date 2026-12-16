@@ -1,7 +1,89 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "days": [
+    {
+      "date": "2026-12-16",
+      "summary": "Today's global briefing highlights key developments in disc sanders demand for metal and auto repair, metal finishing suppliers in China, diamond flap disc applications, and smart factory trends impacting manufacturing competitiveness.",
+      "directCount": 4,
+      "th": {
+        "summary": "สรุปสถานการณ์โลกประจำวันนี้เน้นย้ำถึงการเติบโตของตลาดเครื่องขัดกระดาษทรายกลมสำหรับงานโลหะและซ่อมรถยนต์ ซัพพลายเออร์งานตกแต่งผิวโลหะในจีน การประยุกต์ใช้จานทรายซ้อนเพชร และแนวโน้มโรงงานอัจฉริยะที่มีผลต่อความสามารถในการแข่งขันการผลิต"
+      },
+      "items": [
+        {
+          "id": "20261216-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "IndexBox",
+          "date": "2026-12-13",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN0NSb2JMT1NZRUxUUjhDeWpsYkxKMFh1QklRenl4WjVUM0didDhvZ1htSHBWT1U1cEhmLWVIV2VObFlTZU5VaEQ2WU5hM2VoVlhnX28wLW5xSy1Vd29ia2ljTldtdTNYbnN2d3lVaHNfUGR3MGlUUThhNzlqXzRFN2UwRmNCUDFMb1ZXWW8xVGtIUzJTSFVPMzJzbFlOU2FuUUJ2Z1hhbXI0TEpfZlRMMDlUSEg4MU5Nakt2VHRYY2EySEN2dTBIVU9n?oc=5",
+          "title": "Disc Sanders Market To 2035: Metal Fabrication and Auto Repair Fuel Forward Growth",
+          "summary": "The global market for disc sanders is projected to grow steadily through 2035, driven by expanding applications in metal fabrication and automotive repair sectors.",
+          "why": "Disc sanders are core tools that consume large volumes of abrasive discs. Growth in this market directly signals robust ongoing demand for coated abrasive consumables.",
+          "action": "Ensure strong stock availability and technical support for high-demand sanding discs suited for metal fabrication and body shops.",
+          "th": {
+            "title": "ตลาดเครื่องขัดกระดาษทรายกลมถึงปี 2035: การผลิตโลหะและการซ่อมรถยนต์ขับเคลื่อนการเติบโต",
+            "summary": "ตลาดโลกสำหรับเครื่องขัดกระดาษทรายกลมคาดว่าจะเติบโตอย่างต่อเนื่องจนถึงปี 2035 โดยได้รับแรงหนุนจากการใช้งานที่ขยายตัวในภาคการผลิตโลหะและการซ่อมแซมยานยนต์",
+            "why": "เครื่องขัดกระดาษทรายกลมเป็นอุปกรณ์หลักที่ใช้กระดาษทรายขัดเป็นจำนวนมาก การเติบโตของตลาดนี้บ่งบอกถึงความต้องการวัสดุสิ้นเปลืองประเภทกระดาษทรายเคลือบที่ยังคงมีอยู่อย่างต่อเนื่อง",
+            "action": "รักษาระดับสินค้าคงคลังและการสนับสนุนทางเทคนิคสำหรับแผ่นขัดกระดาษทรายที่ตรงใจตลาดงานโลหะและอู่ซ่อมสีรถยนต์"
+          }
+        },
+        {
+          "id": "20261216-w2",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Ventura County Star",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLWhKMW1SYUpwbnlCR1dDVjJXRnB3bWtqaTJtbmM0VGpsbVBEZ0Qzc0MwVml0NkFRamdybER1Ukd1LTl0akwxT1JaR20zNVZIUzhReVhheW52TGxpRVZzbThhU1g1TXdKd294STAzVHBHV0pmd1hwYno0bDZtYTBOMGR3SGg1b1RxYV9IV3JtM1JpcHdKTzlxTFdUakxCdDFTbWFYaFp0RWZRdzFyaHYzOElKZkJ3X3o3LThLRw?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "A new competitive ranking highlights leading global suppliers of diamond flap discs tailored for hard materials like stone, glass, and technical ceramics.",
+          "why": "Diamond abrasives represent high-margin, high-performance segments moving beyond traditional metals into hard brittle materials.",
+          "action": "Monitor advanced diamond abrasive technologies as potential high-value additions to our specialty product portfolio.",
+          "th": {
+            "title": "จัดอันดับ 10 ซัพพลายเออร์จานทรายซ้อนเพชรยอดเยี่ยมสำหรับหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับการแข่งขันครั้งใหม่เน้นย้ำถึงซัพพลายเออร์ชั้นนำระดับโลกของจานทรายซ้อนเพชรที่ออกแบบมาสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิกอุตสาหกรรม",
+            "why": "วัสดุขัดเพชรเป็นกลุ่มผลิตภัณฑ์ที่มีมูลค่าและประสิทธิภาพสูง ซึ่งขยายขอบเขตจากโลหะแบบดั้งเดิมไปสู่วัสดุแข็งเปราะ",
+            "action": "ติดตามเทคโนโลยีวัสดุขัดเพชรขั้นสูงเพื่อพิจารณาเพิ่มเป็นกลุ่มสินค้ามูลค่าสูงในพอร์ตโฟลิโอของเรา"
+          }
+        },
+        {
+          "id": "20261216-w3",
+          "tag": "abrasive",
+          "rating": "amber",
+          "source": "Tallahassee Democrat",
+          "date": "2026-11-17",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR19UM09VaFFHRlBhaEZfQUV6cUV3ejN1U1FuR01EVVVNN2lnenBpTU1ORWhsUUh5UzA2RGg3WlRhVkVHOEc1YXFGRmdEcTJZVm9QRi0xRXlCdWRNNjVrOUNVVkxKOHh5OVNiWlBfTVVEOEtVSlpBZjY5amcyQVQ5RnFhdGRsUHhiRkM5Y1BteHI0VXN0NkE0M2paZkpXLW8zM2xyN3dDWjhMZy1IcVpuYW9wem5VVVlHelFSNFZudTdEVHVPQW1LRElEems?oc=5",
+          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
+          "summary": "An analysis evaluates the top five metal surface finishing solutions providers in China, showcasing regional manufacturing capabilities and export positioning.",
+          "why": "China remains a dominant global manufacturing and sourcing hub for abrasives and surface finishing technology, influencing global pricing and supply chains.",
+          "action": "Keep an eye on Chinese manufacturing trends and pricing pressure to maintain our competitive edge in regional B2B supply.",
+          "th": {
+            "title": "เปรียบเทียบและจัดอันดับ 5 ซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะชั้นนำในจีน",
+            "summary": "บทวิเคราะห์ประเมินผู้ให้บริการโซลูชันการตกแต่งผิวโลหะ 5 อันดับแรกในจีน โดยแสดงถึงขีดความสามารถในการผลิตระดับภูมิภาคและตำแหน่งทางการส่งออก",
+            "why": "ประเทศจีนยังคงเป็นศูนย์กลางการผลิตและจัดหาวัสดุขัดและเทคโนโลยีการตกแต่งผิวระดับโลก ซึ่งส่งผลกระทบต่อราคาทั่วโลกและห่วงโซ่อุปทาน",
+            "action": "จับตาดูแนวโน้มการผลิตและแรงกดดันด้านราคาจากจีนเพื่อรักษาความได้เปรียบในการแข่งขันในตลาด B2B ภูมิภาค"
+          }
+        },
+        {
+          "id": "20261216-w4",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-11-06",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX2ltODhEWmdwajV4a29aUXNVbmN6WjI1bUhaVjZvRFY2Nk56LWM0dVI2djBuRU1vc2pRYThNM0x2cUxqVWF4bnFXNHZrYXk1d3l2OFlKWHo0RUFrTk9mS3pvVzBiYWJ4Mm9lNk1DZmZ6WDBKeXVncjFWLVdnZ3NULWJYWVI2T256YXE0b2tiVl9mLVgzbmo4S2p3SEF3UmdZVnNETmlhY0J3M3ZUSklZMkIwWXpvTWJhcl9ldUhrTXV4OWxabURWa2lnaHpCNWJBVElRRDZCMWE3Xy00N0pzWlNtNmJOcmM?oc=5",
+          "title": "Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
+          "summary": "Manufacturing leaders discuss smart factory evolution heading into 2027, emphasizing production flexibility, artificial intelligence integration, and agility.",
+          "why": "As industrial customers upgrade factories with AI and automated grinding cells, their expectations for abrasive consistency and automated tool changes will rise.",
+          "action": "Prepare our technical sales approach to support automated and robotic deburring/grinding applications for advanced manufacturing plants.",
+          "th": {
+            "title": "แนวโน้มโรงงานอัจฉริยะและบทเรียนสู่ปี 2027: ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
+            "summary": "ผู้นำด้านการผลิตอภิปรายถึงวิวัฒนาการของโรงงานอัจฉริยะมุ่งสู่ปี 2027 โดยเน้นย้ำเรื่องความยืดหยุ่นในการผลิต การผสานปัญญาประดิษฐ์ และความคล่องตัว",
+            "why": "ในขณะที่ลูกค้าอุตสาหกรรมยกระดับโรงงานด้วยระบบ AI และเซลล์งานขัดอัตโนมัติ ความคาดหวังในความสม่ำเสมอของวัสดุขัดและการเปลี่ยนเครื่องมืออัตโนมัติจะสูงขึ้น",
+            "action": "เตรียมแนวทางการขายเชิงเทคนิคเพื่อรองรับงานขัด/ลบครีบแบบอัตโนมัติและหุ่นยนต์สำหรับโรงงานผลิตยุคใหม่"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "summary": "Today's briefing features new product launches in industrial abrasives by global players like Klingspor, alongside global EV manufacturing shifts and steel supply trends that directly impact metal fabrication and surface finishing demand.",
@@ -866,70 +948,6 @@ window.WORLD_ARCHIVE = {
             "summary": "การเปรียบเทียบเชิงลึกแสดงให้เห็นถึงผู้ให้บริการโซลูชันการตกแต่งพื้นผิวโลหะชั้นนำระดับโลก พร้อมรายละเอียดความสามารถทางเทคโนโลยีและการเข้าถึงตลาด",
             "why": "การเทียบเคียงกับผู้ให้บริการตกแต่งพื้นผิวโลหะระดับโลกช่วยให้เราเข้าใจมาตรฐานการแข่งขัน ความคาดหวังของลูกค้าที่เปลี่ยนไป และเกณฑ์มาตรฐานของผลิตภัณฑ์",
             "action": "ตรวจสอบการบริการและมาตรฐานทางเทคนิคของคู่แข่งเพื่อรักษาความได้เปรียบในการแข่งขันด้านโซลูชันการตกแต่งพื้นผิว"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "summary": "Today's global briefing highlights ongoing growth in precision abrasives and surface finishing markets, alongside regional shifts in steel production and metal fabrication that impact consumable tool demand.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปทิศทางโลกประจำวันนี้เน้นย้ำถึงการเติบโตอย่างต่อเนื่องของตลาดวัสดุขัดและงานตกแต่งพื้นผิวที่มีความแม่นยำสูง ควบคู่ไปกับการเปลี่ยนแปลงในภาคการผลิตเหล็กและการขึ้นรูปโลหะ ซึ่งส่งผลต่อความต้องการใช้อุปกรณ์สิ้นเปลือง"
-      },
-      "items": [
-        {
-          "id": "20261202-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "EIN News",
-          "date": "2026-10-19",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaXF6OEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg?oc=5",
-          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
-          "summary": "The global abrasives market is projected to reach $72.2 billion by 2030, expanding at a robust 7.6% CAGR driven by a surge in demand for high-precision finishing across various manufacturing sectors.",
-          "why": "Strong market growth in precision finishing confirms that high-value, quality abrasive products will see steady long-term demand from industrial clients.",
-          "action": "Prioritize marketing high-precision and specialty finishing lines to capture expanding industrial budgets.",
-          "th": {
-            "title": "ตลาดวัสดุขัดเตรียมพุ่งแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 ด้วยอัตราเติบโต 7.6% หนุนโดยความต้องการงานขัดผิวความแม่นยำสูง",
-            "summary": "ตลาดวัสดุขัดทั่วโลกคาดว่าจะเติบโตแตะ 7.22 หมื่นล้านดอลลาร์ในปี 2030 ขยายตัวด้วยอัตรา CAGR 7.6% จากความต้องการงานขัดตกแต่งผิวที่มีความแม่นยำสูงในภาคการผลิต",
-            "why": "การเติบโตอย่างแข็งแกร่งของตลาดงานขัดความแม่นยำสูงยืนยันว่าผลิตภัณฑ์กลุ่มพรีเมียมและคุณภาพสูงจะมี Demand อย่างต่อเนื่องจากลูกค้าอุตสาหกรรม",
-            "action": "ให้ความสำคัญกับการทำตลาดกลุ่มสินค้าขัดผิวความแม่นยำสูงเพื่อรองรับงบประมาณภาคอุตสาหกรรมที่ขยายตัว"
-          }
-        },
-        {
-          "id": "20261202-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-11-29",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR2NZS0d3UXk5VVdVUWY2ZURSRnV3VDBtdkRkSkFicTJUbWo0djlSWHNfd3pjanY0RlFpTzQxbDVXemxpZXhsWkhMTzV1N1lQcVVkdW1uSTRoLV9oN0xuWDA0MWd5eU5YSnRjbUxGU0FNRFg4R0FHRndfQWR3bkFRYXYzal9ha2Z0Skc4aEd0WGV3YjBzMi1Yakdoalc1MnpLZmNHakRYMERyVUhOWHZONXFUTEI4SVJJN0V2azZwWlE4Y3pNWmt1Qll6Ulp5NXc?oc=5",
-          "title": "High Speed Power Tool Consumables Market Forecast to 2035, Driven by Metalworking and Construction Demand",
-          "summary": "The high speed power tool consumables market is set for steady growth through 2035, heavily underpinned by ongoing activities in metalworking and construction sectors.",
-          "why": "Power tool consumables like grinding wheels and sanding discs are directly tied to our core business; growth here signals healthy shop-floor activity.",
-          "action": "Ensure strong stock availability and competitive offerings for high-turnover power tool consumables.",
-          "th": {
-            "title": "คาดการณ์ตลาดวัสดุสิ้นเปลืองสำหรับเครื่องมือไฟฟ้าความเร็วสูงถึงปี 2035 ขับเคลื่อนโดยความต้องการในงานโลหะและการก่อสร้าง",
-            "summary": "ตลาดวัสดุสิ้นเปลืองสำหรับเครื่องมือไฟฟ้าความเร็วสูงมีแนวโน้มเติบโตต่อเนื่องถึงปี 2035 โดยได้รับแรงหนุนหลักจากภาคอุตสาหกรรมงานโลหะและการก่อสร้าง",
-            "why": "วัสดุสิ้นเปลืองสำหรับเครื่องมือไฟฟ้า เช่น ใบเจียรและกระดาษทราย เป็นสินค้าหลักของเรา การเติบโตนี้สะท้อนถึงกิจกรรมในโรงงานที่ยังคงคึกคัก",
-            "action": "เตรียมสต็อกสินค้ากลุ่มวัสดุสิ้นเปลืองสำหรับเครื่องมือไฟฟ้าให้พร้อมและเสนอราคาที่แข่งขันได้"
-          }
-        },
-        {
-          "id": "20261202-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Shanghai Metals Market",
-          "date": "2026-11-27",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWU1SUWg5SVR1Z2tENlZqejIyLXV6Q213UzI3SnZtdHpHbnVtb1RQazNjYWxKaDZFOE94b3o1U1dXRmFLWjRYeFJ3ZkctSVJvZk93NXM4SG1MNmVkMmg3ZlphVE4wUVhfT0twbVhuVzJhdFAxU21sMjg3RnBZUFRfZFlwMm9aUlphSElGTjV4SHpZeVNBN2lYMG5Wd25wSXJmTHJ0a2lHV3FOT1BRbmg1VFE3Y29pWTJFN0VkTFpfa0Q5RjNFaHRRcUhWY25LcUhGaHlRZU14eFBsTW9jZDFmNDFkd2tFUVR6dHBMdHgtWXVYSWs5ckM4MkJJVElJbWR3d0FrYjAxbw?oc=5",
-          "title": "[SMM Global Steel Company Special] Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
-          "summary": "Industry analysis highlights how electric arc furnace (EAF) steelmakers like Nucor achieve operational efficiency and cost control through vertical integration and clean recycling tech.",
-          "why": "Steel production methods (like EAF) affect how metal is finished and prepped, influencing the type of grinding and deburring tools steel mills and service centers require.",
-          "action": "Monitor steel mill processing trends to align abrasive grit recommendations for steel service centers.",
-          "th": {
-            "title": "[เจาะลึกบริษัทเหล็กระดับโลกโดย SMM] Nucor: ใช้เตา EAF 100%, ทำกำไรสูง และบูรณาการแนวตั้งเพื่อลดต้นทุน",
-            "summary": "การวิเคราะห์อุตสาหกรรมเผยให้เห็นวิธีที่ผู้ผลิตเหล็กด้วยเตาอาร์กไฟฟ้า (EAF) เช่น Nucor สร้างประสิทธิภาพการดำเนินงานและการควบคุมต้นทุนผ่านการบูรณาการแนวตั้งและเทรีไซเคิล",
-            "why": "กระบวนการผลิตเหล็กส่งผลต่อสภาพพื้นผิวและการเตรียมผิว ซึ่งมีอิทธิพลต่อประเภทของเครื่องมือเจียรและลบคมที่โรงงานเหล็กและศูนย์บริการโลหะต้องการใช้งาน",
-            "action": "ติดตามแนวโน้มการประมวลผลของโรงงานเหล็กเพื่อแนะนำความหยาบของวัสดุขัดให้สอดคล้องกับศูนย์บริการเหล็ก"
           }
         }
       ]
