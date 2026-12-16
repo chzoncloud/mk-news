@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-16",
-      "summary": "Today's briefing highlights shifts in metal surface finishing suppliers, coating innovations emphasizing digital sustainability, and global automotive production adjustments impacting abrasive and coating demand.",
+      "summary": "Today's briefing focuses on global manufacturing shifts, specialized diamond tool applications, and coating additive developments affecting metal and material surface preparation.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปประเด็นสำคัญวันนี้เน้นการเปลี่ยนแปลงของซัพพลายเออร์งานขัดผิวโลหะ นวัตกรรมการเคลือบที่เน้นความยั่งยืนด้านดิจิทัล และการปรับตัวของการผลิตยานยนต์ระดับโลกที่มีผลต่อความต้องการวัสดุขัดและสารเคลือบ"
+        "summary": "สรุปข่าววันนี้เน้นการเปลี่ยนแปลงด้านการผลิตระดับโลก เครื่องมือเพชรสำหรับงานเฉพาะทาง และการพัฒนาสารเติมแต่งเคลือบผิวที่ส่งผลต่อการเตรียมพื้นผิวโลหะและวัสดุ"
       },
       "items": [
         {
           "id": "20261216-w1",
-          "tag": "metal",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "Detroit Free Press",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A comprehensive ranking comparing ten major global players in the metal surface finishing sector, showcasing competitive positioning and technological approaches.",
-          "why": "Helps MK benchmark against global leaders in surface finishing and understand competitive benchmarks.",
-          "action": "Review global competitor strategies in metal surface finishing to identify gaps in our product portfolio.",
+          "source": "Ventura County Star",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLWhKMW1SYUpwbnlCR1dDVjJXRnB3bWtqaTJtbmM0VGpsbVBEZ0Qzc0MwVml0NkFRamdybER1Ukd1LTl0akwxT1JaR20zNVZIUzhReVhheW52TGxpRVZzbThhU1g1TXdKd294STAzVHBHV0pmd1hwYno0bDZtYTBOMGR3SGg1b1RxYV9IV3JtM1JpcHdKTzlxTFdUakxCdDFTbWFYaFp0RWZRdzFyaHYzOElKZkJ3X3o3LThLRw?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "A ranking of top global diamond flap disc suppliers highlights growing industrial demand for high-performance finishing tools in stone, glass, and hard ceramic applications.",
+          "why": "Diamond abrasives represent high-margin product lines. Monitoring top suppliers helps us benchmark material quality and identify new hard-surface segments beyond standard metal.",
+          "action": "Evaluate our product lineup for hard non-metallic materials like glass and ceramics to capture niche high-margin demand.",
           "th": {
-            "title": "ซัพพลายเออร์ผู้ให้บริการตกแต่งผิวโลหะ: การเปรียบเทียบจัดอันดับผู้เล่นระดับโลก 10 ราย",
-            "summary": "การจัดอันดับและเปรียบเทียบผู้เล่นรายใหญ่ 10 รายใน10 อันดับแรกของตลาดตกแต่งผิวโลหะทั่วโลก แสดงถึงตำแหน่งทางการแข่งขันและแนวทางเทคโนโลยี",
-            "why": "ช่วยให้ MK ใช้เป็นเกณฑ์มาตรฐานเทียบกับผู้นำระดับโลกด้านการตกแต่งผิวและเข้าใจจุดแข็งคู่แข่ง",
-            "action": "ศึกษาและทบทวนกลยุทธ์ของคู่แข่งระดับโลกเพื่อหาช่องว่างในการพัฒนาผลิตภัณฑ์ของเรา"
+            "title": "จัดอันดับ 10 ซัพพลายเออร์แผ่นเจียรผ้าทรายเพชร (Diamond Flap Disc) ชั้นนำสำหรับงานหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับซัพพลายเออร์แผ่นเจียรเพชรชั้นนำระดับโลก สะท้อนถึงความต้องการเครื่องมือขัดแต่งประสิทธิภาพสูงในอุตสาหกรรมหิน กระจก และเซรามิกแข็งที่เพิ่มขึ้น",
+            "why": "วัสดุขัดเงาเพชรเป็นสินค้าที่มีอัตรากำไรสูง การติดตามซัพพลายเออร์ชั้นนำช่วยให้เราเปรียบเทียบคุณภาพและเจาะกลุ่มวัสดุแข็งนอกเหนือจากโลหะทั่วไปได้",
+            "action": "ประเมินกลุ่มผลิตภัณฑ์สำหรับวัสดุแข็งที่ไม่ใช่โลหะ เช่น กระจกและเซรามิก เพื่อรองรับความต้องการเฉพาะกลุ่มที่มีกำไรสูง"
           }
         },
         {
           "id": "20261216-w2",
           "tag": "coating",
-          "rating": "green",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "Industry discussions focus on how digital integration and sustainability are reshaping the future of coating technologies and manufacturing processes.",
-          "why": "Coating technologies go hand-in-hand with surface preparation and sanding; shifts here affect abrasive requirements.",
-          "action": "Monitor sustainable coating trends to align our surface preparation advice with modern finishing systems.",
+          "rating": "amber",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10TVNUVVlScmhhc1JDQ2FXMUJVUnk4Y1l0NEdHQW93bkZpVUhoSC1Ia01lYk5YRjMzanJCTklyak14NkdXSU1BeWZ6ZE5odnRtZ0NXTmUyLWV4VXRzRHd1cEJHSHplc25GV25TVkNXeXV3YW5EWXNiU3BRUQ?oc=5",
+          "title": "Coating Additives Market Size, Share & Growth Report, 2034",
+          "summary": "The global coating additives market continues steady expansion, driven by demands for enhanced surface durability and high-performance finishes across manufacturing sectors.",
+          "why": "Advances in coating additives change how paints and surface protections cure and bond, which directly affects post-coating sanding and preparation requirements.",
+          "action": "Keep track of how advanced coating formulations impact surface hardness and sanding difficulty for industrial end-users.",
           "th": {
-            "title": "กำหนดอนาคตยุคใหม่แห่งการเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
-            "summary": "การอภิปรายในอุตสาหกรรมมุ่งเน้นไปที่การบูรณาการด้านดิจิทัลและความยั่งยืนที่กำลังหล่อหลอมอนาคตของเทคโนโลยีการเคลือบและกระบวนการผลิต",
-            "why": "เทคโนโลยีการเคลือบมีความเกี่ยวโยงกับการเตรียมพื้นผิวและการขัด การเปลี่ยนแปลงนี้จึงส่งผลต่อความต้องการวัสดุขัด",
-            "action": "ติดตามแนวโน้มการเคลือบที่ยั่งยืนเพื่อปรับคำแนะนำด้านการเตรียมพื้นผิวให้สอดคล้องกับระบบเคลือบยุคใหม่"
+            "title": "รายงานขนาด ส่วนแบ่ง และการเติบโตของตลาดสารเติมแต่งสารเคลือบ (Coating Additives) ถึงปี 2034",
+            "summary": "ตลาดสารเติมแต่งสารเคลือบผิวทั่วโลกเติบโตอย่างต่อเนื่อง ขับเคลื่อนด้วยความต้องการความทนทานของพื้นผิวและการเคลือบประสิทธิภาพสูงในภาคการผลิต",
+            "why": "ความก้าวหน้าของสารเติมแต่งเปลี่ยนกระบวนการเซ็ตตัวและการยึดเกาะ ส่งผลโดยตรงต่อข้อกำหนดในการขัดกระดาษทรายและการเตรียมพื้นผิวก่อนและหลังเคลือบ",
+            "action": "ติดตามว่าสูตรสารเคลือบขั้นสูงส่งผลต่อความแข็งของพื้นผิวและความยากในการขัดอย่างไรสำหรับผู้ใช้งานอุตสาหกรรม"
           }
         },
         {
           "id": "20261216-w3",
           "tag": "auto",
           "rating": "amber",
-          "source": "Automotive News",
-          "date": "2026-10-27",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUJfVkZHR05MSjFfSVpWeWRYbTJydDU4dW85TFNpWENDc1hOVk9MY1RzZzk1Q2lOTk9Vd1pZa2lLZmtsMEdxSFpBbnNIdk4wcFNfUHlpaUU3Q25UUUdqOG91Y3RTeW5Pc2hIdDluQW40SEUtbnZ1MmJyZ3VJOVVsbDNHRldrQQ?oc=5",
-          "title": "How the U.S. is becoming an outlier in the global EV race",
-          "summary": "An analysis of the unique trajectory of electric vehicle adoption and manufacturing shifts within the North American market.",
-          "why": "Automotive manufacturing and EV body structures drive heavy demand for industrial abrasives, deburring, and sanding supplies.",
-          "action": "Anticipate localized shifts in automotive supply chains and adjust inventory for specialized auto-body abrasives.",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-11-06",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX2ltODhEWmdwajV4a29aUXNVbmN6WjI1bUhaVjZvRFY2Nk56LWM0dVI2djBuRU1vc2pRYThNM0x2cUxqVWF4bnFXNHZrYXk1d3l2OFlKWHo0RUFrTk9mS3pvVzBiYWJ4Mm9lNk1DZmZ6WDBKeXVncjFWLVdnZ3NULWJYWVI2T256YXE0b2tiVl9mLVgzbmo4S2p3SEF3UmdZVnNETmlhY0J3M3ZUSklZMkIwWXpvTWJhcl9ldUhrTXV4OWxabURWa2lnaHpCNWJBVElRRDZCMWE3Xy00N0pzWlNtNmJOcmM?oc=5",
+          "title": "Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
+          "summary": "Automotive and general manufacturing plants are accelerating smart factory automation, focusing on production flexibility, AI integration, and cost control.",
+          "why": "As factories adopt automated robotic grinding and finishing cells, abrasive suppliers must provide consistent, machine-compatible formats like belts and discs.",
+          "action": "Prepare to support industrial clients transitioning to automated robotic sanding by ensuring high dimensional consistency in our abrasive rolls and belts.",
           "th": {
-            "title": "สหรัฐฯ กำลังกลายเป็นประเทศนอกกลุ่มในกระแสรถยนต์ไฟฟ้า (EV) ระดับโลกได้อย่างไร",
-            "summary": "การวิเคราะห์ทิศทางเฉพาะตัวของการยอมรับรถยนต์ไฟฟ้าและการเปลี่ยนแปลงการผลิตภายในตลาดอเมริกาเหนือ",
-            "why": "การผลิตยานยนต์และโครงสร้างตัวถัง EV เป็นตัวขับเคลื่อนความต้องการใช้วัสดุขัดอุตสาหกรรม งานลบคม และอุปกรณ์ขัด",
-            "action": "คาดการณ์การเปลี่ยนแปลงในห่วงโซ่อุปทานยานยนต์และปรับสต็อกสินค้าสำหรับกลุ่มงานขัดซ่อมตัวถังรถยนต์"
+            "title": "เทรนด์โรงงานอัจฉริยะและบทเรียนสำหรับปี 2027: ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
+            "summary": "โรงงานยานยนต์และอุตสาหกรรมทั่วไปกำลังเร่งระบบอัตโนมัติในโรงงานอัจฉริยะ โดยเน้นความยืดหยุ่นในการผลิต การผสาน AI และการควบคุมต้นทุน",
+            "why": "เมื่อโรงงานหันมาใช้ระบบขัดและตกแต่งผิวด้วยหุ่นยนต์อัตโนมัติ ผู้จำหน่ายวัสดุขัดต้องจัดหาผลิตภัณฑ์ที่มีขนาดสม่ำเสมอและรองรับกับเครื่องจักร เช่น สายพานและแผ่นกลม",
+            "action": "เตรียมความพร้อมสนับสนุนลูกค้าอุตสาหกรรมที่เปลี่ยนไปใช้ระบบขัดอัตโนมัติ ด้วยการรักษามาตรฐานความสม่ำเสมอของมิติในกระดาษทรายม้วนและสายพานขัด"
           }
         }
       ]
