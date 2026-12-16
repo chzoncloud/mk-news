@@ -3,64 +3,64 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-16",
-      "summary": "Today there are not many new developments as major automotive and aerospace MRO stories were already tracked; available intelligence focuses on ASEAN furniture export momentum, southern automotive supply chain expansion, and intense competition in the domestic steel market.",
-      "directCount": 0,
+      "summary": "There is limited fresh news today; key developments focus on proposed automotive stimulus policies and stricter scrap metal import regulations. Both movements aim to protect local manufacturing capacity, sustaining industrial abrasive demand across automotive and metalworking plants.",
+      "directCount": 1,
       "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มากเนื่องจากประเด็นสำคัญด้านยานยนต์และศูนย์ซ่อมอากาศยาน MRO ถูกรายงานไปแล้วในรอบสัปดาห์ ข่าวที่เหลือเน้นไปที่การเติบโตของภาคส่งออกเฟอร์นิเจอร์อาเซียน การขยายห่วงโซ่อุปทานยานยนต์ในภาคใต้ และการแข่งขันในตลาดโรงงานเหล็ก"
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นสำคัญเน้นไปที่ข้อเสนอมาตรการกระตุ้นการผลิตยานยนต์ในประเทศและการคุมเข้มการนำเข้าเศษโลหะ ซึ่งช่วยปกป้องฐานการผลิตในไทยและรักษาความต้องการใช้วัสดุขัดในโรงงานยานยนต์และโลหะการ"
       },
       "items": [
         {
           "id": "20261216-1",
           "tag": "auto",
-          "rating": "amber",
-          "source": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
-          "date": "2026-11-13",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ILWpaaG45MllkYnBjNUU4dEl1TFRnTnF1WjBoLTZqV0dPUnR0cFBWX0s1R1hpS3dQY096Z2pHWlh3bnE0UmVrdF9VTXVEQ2ZMUVNFUw?oc=5",
-          "title": "Government Invites Chinese Tire Giants to Build Plants in Songkhla",
-          "summary": "Southern political representatives are courting leading Chinese tire makers to establish factories in Songkhla to absorb local natural rubber supplies.",
-          "why": "New tire manufacturing hubs expand long-term demand for mold maintenance abrasives, surface conditioning tools, and heavy workshop grinding.",
-          "action": "Track project approvals in Songkhla to prepare mold maintenance and industrial grinding product proposals for prospective plant operators.",
+          "rating": "green",
+          "source": "สำนักข่าวอินโฟเควสท์",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0eFc3Y1VNeFhidUdYMHZJZ291TGpBdWZLYlJaTWhoM2tZX20tT2VYaFhmLXJHa2IxVzFYekhFX3ZTeVlXUjVaM0paTmFadnZm?oc=5",
+          "title": "FTI Eyes EV Tariffs and Proposed Trade-in Scheme to Stimulate Auto Production",
+          "summary": "The Federation of Thai Industries noted that imposing tariffs on imported EVs and launching a vehicle trade-in program will spur investment in local high-tech parts. The scheme intends to rejuvenate domestic car manufacturing by replacing older vehicles with locally assembled units.",
+          "why": "A revitalized domestic assembly market directly drives metal stamping, welding, and deburring activity, creating immediate demand for MK sanding belts and grinding discs.",
+          "action": "Connect with tier-1 auto parts suppliers preparing for trade-in production runs and present MK's flap discs and surface conditioning solutions.",
           "th": {
-            "title": "ชวนยักษ์ใหญ่ยางล้อจีนตั้งโรงงานในสงขลา ดันการแปรรูปยางพาราไทย",
-            "summary": "แกนนำภาครัฐเดินหน้าชักชวนกลุ่มผู้ผลิตยางรถยนต์รายใหญ่จากจีนเข้ามาตั้งฐานการผลิตในสงขลา เพื่อดูดซับผลผลิตยางพาราในพื้นที่",
-            "why": "การเกิดขึ้นของโรงงานผลิตยางล้อและชิ้นส่วนยานยนต์ช่วยเพิ่มความต้องการวัสดุขัดล้างทำความสะอาดแม่พิมพ์และงานซ่อมบำรุงในโรงงาน",
-            "action": "ติดตามความคืบหน้าการลงทุนในสงขลาเพื่อวางแผนนำเสนอหินเจียรและวัสดุขัดแม่พิมพ์แก่โรงงานที่จะเข้ามาตั้งฐานผลิต"
+            "title": "ส.อ.ท. ชี้ขึ้นภาษี EV นำเข้าและโครงการรถเก่าแลกรถใหม่ช่วยปลุกการผลิตชิ้นส่วนในประเทศ",
+            "summary": "ส.อ.ท. ระบุว่าการเก็บภาษี EV นำเข้าควบคู่โครงการ 'รถเก่าแลกรถใหม่' จะช่วยดึงดูดการลงทุนชิ้นส่วนไฮเทคและฟื้นฟูตลาดรถยนต์ในประเทศ โดยกระตุ้นการผลิตรถยนต์ที่ประกอบในไทย",
+            "why": "การเร่งยอดผลิตรถยนต์ในประเทศส่งผลให้โรงงานขึ้นรูปโลหะ งานเชื่อม และลบครีบชิ้นส่วนทำงานเพิ่มขึ้น เพิ่มความต้องการใช้วัสดุขัดและสายพานผ้าทรายของ MK โดยตรง",
+            "action": "เร่งเข้าพบซัพพลายเออร์ชิ้นส่วนยานยนต์ Tier-1 เพื่อนำเสนอจานทรายซ้อนและวัสดุเตรียมผิวก่อนทำสีเพื่อรองรับยอดผลิตใหม่"
           }
         },
         {
           "id": "20261216-2",
-          "tag": "furniture",
+          "tag": "auto",
           "rating": "amber",
-          "source": "posttoday",
-          "date": "2026-02-20",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxXzVZOHRNaDlMYzJBM2F6S1FPc0Vkcy1Sc2JWRnl1VklJY2ZCSEpsOUJ0RG13b0I1cHBpXzBUOUhlSHdpdV9uV1cyZGJHT2pNaF83cw?oc=5",
-          "title": "ASEAN Furniture Sector Expands as Four Nations Dominate 90% of Regional Exports",
-          "summary": "Thailand and three ASEAN peers continue to capture 90% of regional furniture exports, benefiting from steady international demand and production clustering.",
-          "why": "Healthy wooden furniture manufacturing ensures ongoing baseline consumption of wide sanding belts, disc abrasives, and fine finishing sheets.",
-          "action": "Target tier-1 export furniture factories with bulk supply packages of MK wide sanding belts and finishing abrasives.",
+          "source": "Brand Inside",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3dLU1pEMDZvRXhxME5FbFY5Mkg5anlSaUxzdUJ0Z3RHWjhTN2ZvMHY2N1p4V1VmZjhvdWZUU0hvbXo5b0lyQ0Y4Qlk0UWp1TUdqbjVXLWwyZ19VNVlRRGg2RVVONDhoNG9wdGZUa2JMZDFKa1hhTHJFR05ETFhvTjBRMjgxQml0aW94UkNfd0lqWWxx?oc=5",
+          "title": "Toyota Urges Thai Government to Protect Domestic Auto Manufacturing Ecosystem",
+          "summary": "Toyota has appealed to the government to prioritize long-term domestic investors over incentivizing fully assembled vehicle imports. The automaker warned that unchecked imports jeopardize local component suppliers and hundreds of thousands of manufacturing jobs.",
+          "why": "As Japanese carmakers and their supply chains represent MK's core target clientele, policy measures that protect local assembly directly safeguard our baseline consumable sales.",
+          "action": "Strengthen relationships with Japanese tier-1 and tier-2 purchasing managers by proposing cost-down abrasive audit programs to enhance their factory efficiency.",
           "th": {
-            "title": "อุตสาหกรรมเฟอร์นิเจอร์อาเซียนขยายตัว 4 ชาติครองสัดส่วนส่งออก 90%",
-            "summary": "ไทยและอีก 3 ชาติอาเซียนครองส่วนแบ่งส่งออกเฟอร์นิเจอร์ถึง 90% ของทั้งภูมิภาค โดยได้รับแรงหนุนจากคำสั่งซื้อในตลาดส่งออกและฐานการผลิตที่มั่นคง",
-            "why": "การผลิตเฟอร์นิเจอร์ไม้ที่ยังเติบโตต่อเนื่องช่วยรักษาปริมาณการใช้กระดาษทรายสายพานกว้าง กระดาษทรายกลม และผ้าทรายตกแต่งผิว",
-            "action": "รุกตลาดโรงงานผลิตเฟอร์นิเจอร์ไม้ส่งออกด้วยการเสนอขายสายพานขัดขนาดใหญ่และกระดาษทรายขัดเงาผิวไม้แบบสั่งผลิต"
+            "title": "โตโยต้าเตือนรัฐบาลอย่าเน้นอุ้มรถนำเข้า วอนปกป้องห่วงโซ่การผลิตในไทย",
+            "summary": "โตโยต้าเรียกร้องให้รัฐบาลให้ความสำคัญกับค่ายรถที่ลงทุนสร้างฐานผลิตในไทยมากกว่าการสนับสนุนรถนำเข้าสำเร็จรูป เพื่อปกป้องซัพพลายเชนและแรงงานยานยนต์ในประเทศ",
+            "why": "โรงงานญี่ปุ่นและห่วงโซ่อุปทานคือลูกค้าอุดมคติของ MK การที่ค่ายรถเรียกร้องปกป้องฐานผลิตในไทยจะช่วยรักษาปริมาณการใช้วัสดุขัดไม่ให้หดตัว",
+            "action": "เข้าพบฝ่ายจัดซื้อโรงงานชิ้นส่วนยานยนต์ญี่ปุ่นเพื่อนำเสนอบริการตรวจสอบประสิทธิภาพวัสดุขัด (Cost-Down Audit) ช่วยลูกค้าลดต้นทุนการผลิต"
           }
         },
         {
           "id": "20261216-3",
           "tag": "steel",
           "rating": "amber",
-          "source": "SondhiX",
-          "date": "2026-06-13",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kY19SS2JXYVZSUF9XVnpPaDVoeTVXdGQ1cHVqUzBLNmdaWjZwT0kzY3pVaERuenhNelpxQlZEZ2hOS2pmajZ0OHN4VnZvUDBpOFpmc2hn?oc=5",
-          "title": "Revived Mill Xin Ke Yuan Faces Steep Barriers in Contested Thai Steel Market",
-          "summary": "Chinese-invested mill Xin Ke Yuan is struggling to regain dominance in Thailand due to fierce local competition and stricter regulatory enforcement.",
-          "why": "Margin pressures and volatility among steel producers heighten payment risks but prompt steel fabricators to search for more cost-efficient cutting and grinding wheels.",
-          "action": "Enforce strict credit checks on commodity steel clients while offering cost-saving MK grinding and cutting discs to downstream fabricators.",
+          "source": "bangkokbiznews",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54aURraFlyVDBKMUpOandSdDhkVGlMQTlZbnNfNFp5QWxmUkk2WW9IMVh4bjVqOThaS21mMHh1QUxMajBXVnU5Qm1CdHpoV3NETEdEVk9Gc21zUVFL?oc=5",
+          "title": "FTI Backs Stricter Quality Controls on 4.1 Million Tons of Scrap Metal Imports",
+          "summary": "Thailand currently imports 4.1 million tons of steel and aluminum scrap per year, leading the FTI to demand rigorous controls against hazardous residues. Tighter screening will benefit compliant domestic smelters and metal recyclers adhering to industrial environmental standards.",
+          "why": "Standardizing metal processing weeds out irregular operators and strengthens legitimate metal casting and secondary smelting facilities that rely on high-grade grinding tools.",
+          "action": "Identify compliant secondary aluminum and steel processing plants to market MK's heavy-duty grinding wheels and cutoff discs.",
           "th": {
-            "title": "ซิน เคอ หยวน พยายามฟื้นธุรกิจ แต่เจอด่านหินในตลาดเหล็กไทย",
-            "summary": "โรงงานเหล็กทุนจีน ซิน เคอ หยวน เผชิญอุปสรรคหนักในการกลับมายึดส่วนแบ่งตลาดเหล็กไทย หลังเจอการแข่งขันตัดราคาและการตรวจเข้มจากภาครัฐ",
-            "why": "แรงกดดันด้านมาร์จิ้นในอุตสาหกรรมเหล็กเพิ่มความเสี่ยงด้านเครดิต แต่บีบให้โรงงานแปรรูปเหล็กต้องมองหาใบตัดและใบเจียรที่ช่วยลดต้นทุน",
-            "action": "คุมเข้มเครดิตเทอมกลุ่มโรงเหล็ก พร้อมนำเสนอใบเจียรและใบตัด MK ที่คุ้มราคาเพื่อเจาะกลุ่มผู้แปรรูปโครงสร้างเหล็ก"
+            "title": "ส.อ.ท. หนุนรัฐคุมเข้มนำเข้าเศษเหล็ก-อะลูมิเนียม 4.1 ล้านตัน สกัดขยะพิษ",
+            "summary": "ไทยนำเข้าเศษเหล็กและอะลูมิเนียมสูงถึง 4.1 ล้านตันต่อปี ส่งผลให้ ส.อ.ท. เรียกร้องให้รัฐตรวจเข้มสกัดกั้นสิ่งปนเปื้อนพิษ เพื่อสนับสนุนโรงหลอมและรีไซเคิลโลหะที่ได้มาตรฐาน",
+            "why": "การจัดระเบียบอุตสาหกรรมโลหะช่วยดันโรงหลอมและโรงแปรรูปที่ได้มาตรฐานให้เติบโต ซึ่งกลุ่มนี้เป็นผู้ใช้วัสดุขัด เจียร และตัดเกรดพรีเมียมอย่างสม่ำเสมอ",
+            "action": "เจาะกลุ่มโรงหลอมและโรงแปรรูปอะลูมิเนียม/เหล็กมาตรฐาน เพื่อนำเสนอใบเจียรหนาและใบตัดเกรดอุตสาหกรรมหนักของ MK"
           }
         }
       ],
