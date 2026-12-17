@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-17",
-      "summary": "Today's briefing highlights global shifts in metal surface finishing, steel trade policies, and advanced abrasive applications in China and North America, offering critical clues for industrial demand.",
-      "directCount": 3,
+      "summary": "Today's briefing features 3 key global trends focusing on the 200B+ coatings market expansion, U.S. paint market forecasts, and structural shifts in automotive manufacturing supply chains.",
+      "directCount": 2,
       "th": {
-        "summary": "สรุปข้อมูลวันนี้เน้นการเปลี่ยนแปลงระดับโลกในการตกแต่งพื้นผิวโลหะ นโยบายการค้าเหล็ก และการประยุกต์ใช้วัสดุขัดถูขั้นสูงในจีนและอเมริกา ซึ่งเป็นเบาะแสสำคัญต่ออุปสงค์ในภาคอุตสาหกรรม"
+        "summary": "สรุปข่าวสารประจำวันนี้มี 3 เทรนด์สำคัญระดับโลก ที่เน้นการเติบโตของตลาดสีและสารเคลือบมูลค่ากว่า 2.0 แสนล้านดอลลาร์, การคาดการณ์ตลาดสีทาในสหรัฐฯ และการเปลี่ยนแปลงเชิงโครงสร้างในห่วงโซ่อุปทานการผลิตยานยนต์"
       },
       "items": [
         {
           "id": "20261217-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Detroit Free Press",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A comprehensive ranking and comparison of top global metal surface finishing suppliers, revealing key competitive benchmarks in the industry.",
-          "why": "Helps us benchmark global competitors in surface treatment, giving insight into high-end finishing standards and customer expectations.",
-          "action": "Review how top global players package their surface finishing solutions and identify potential gaps in our local B2B offering.",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "StartUs Insights",
+          "date": "2026-02-07",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNWRORUY5MEFQT2VreS11dDNnYmo1R3psOVlxMHNDWFA2NGJ0elhET0dtUDF1Mm00ZlV2YUhUZU1HTUQ1Ukc0NzliVnFUOWlDdEpueGhFZk1uVzB5TVNXd3gxNTM0cEpMcFhaTDBVYk5STGJqbzJaeTI0ckZPWWt1OWt3bzFTb2gyZnROdGdaT3RsckNubXBaS3NyT2NPbDFjWHlrVnRxM1FTNDN6?oc=5",
+          "title": "Global Paint and Coatings Industry Market Analysis Report [2026]: Navigating a USD 200B+ Market",
+          "summary": "The global paint and coatings industry has surpassed USD 200 billion, driven by rising demand across manufacturing, construction, and automotive sectors.",
+          "why": "Higher paint and coatings production directly correlates with increased demand for surface preparation, sanding, and finishing abrasives before and after coating applications.",
+          "action": "Monitor coating sector growth to align our industrial sandpaper and surface prep product inventory with painting contractors and manufacturers.",
           "th": {
-            "title": "ซัพพลายเออร์ผู้ให้บริการตกแต่งพื้นผิวโลหะ: การเปรียบเทียบจัดอันดับ 10 ผู้เล่นระดับโลก",
-            "summary": "การจัดอันดับและเปรียบเทียบซัพพลายเออร์ด้านการตกแต่งพื้นผิวโลหะชั้นนำระดับโลก เผยเกณฑ์มาตรฐานการแข่งขันที่สำคัญในอุตสาหกรรม",
-            "why": "ช่วยให้เราเทียบเคียงคู่แข่งระดับโลกด้านการจัดการพื้นผิว ให้ข้อมูลเชิงลึกเกี่ยวกับมาตรฐานงานขัดผิวระดับสูงและความคาดหวังของลูกค้า",
-            "action": "ศึกษาว่าผู้เล่นระดับโลกนำเสนอโซลูชันงานขัดอย่างไร และหาช่องว่างในตลาด B2B ของเราเอง"
+            "title": "รายงานวิเคราะห์ตลาดอุตสาหกรรมสีและสารเคลือบโลก [2026]: ท่องตลาดมูลค่ากว่า 2.0 แสนล้านดอลลาร์",
+            "summary": "อุตสาหกรรมสีและสารเคลือบระดับโลกมีมูลค่าทะลุ 2.0 แสนล้านดอลลาร์สหรัฐ ขับเคลื่อนโดยความต้องการที่เพิ่มขึ้นในภาคการผลิต การก่อสร้าง และยานยนต์",
+            "why": "การผลิตสีและสารเคลือบที่สูงขึ้นมีความสัมพันธ์โดยตรงกับความต้องการกระดาษทรายและผลิตภัณฑ์ขัดผิวสำเร็จที่เพิ่มขึ้น ทั้งก่อนและหลังการพ่นเคลือบ",
+            "action": "ติดตามการเติบโตของภาคส่วนสารเคลือบเพื่อปรับสต็อกสินค้ากระดาษทรายและอุปกรณ์เตรียมพื้นผิวให้สอดคล้องกับกลุ่มผู้รับเหมาพ่นสีและผู้ผลิต"
           }
         },
         {
           "id": "20261217-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Tallahassee Democrat",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR19UM09VaFFHRlBhaEZfQUV6cUV3ejN1U1FuR01EVVVNN2lnenBpTU1ORWhsUUh5UzA2RGg3WlRhVkVHOEc1YXFGRmdEcTJZVm9QRi0xRXlCdWRNNjVrOUNVVkxKOHh5OVNiWlBfTVVEOEtVSlpBZjY5amcyQVQ5RnFhdGRsUHhiRkM5Y1BteHI0VXN0NkE0M2paZkpXLW8zM2xyN3dDWjhMZy1IcVpuYW9wem5VVVlHelFSNFZudTdEVHVPQW1LRElEems?oc=5",
-          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
-          "summary": "An analysis focusing on the top 5 metal surface finishing solution providers in the Chinese manufacturing market.",
-          "why": "China remains a dominant manufacturing and supply hub for abrasives and finishing tech; tracking their tier-1 players reveals cost and quality trends.",
-          "action": "Monitor Chinese manufacturing capabilities to anticipate imported product price pressures and technological shifts.",
+          "tag": "coating",
+          "rating": "white",
+          "source": "Market Data Forecast",
+          "date": "2026-07-28",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92d0pzNjl1SHU5T1pxWGFKZWt1MEdVTEhQZDdxdFh6b05MOVlGVTFSYlItRnJZVlNUdmtvYnJmTWJFc3JnNk02QWdtVWVfeFVxRUt2WngwcFJRVWkzOHlqVG5yelNEUkVTZ1QzZUFHMXltU3c?oc=5",
+          "title": "U.S. Paint Market Size, Share & Growth Forecast to 2034",
+          "summary": "A comprehensive forecast highlights steady growth in the U.S. paint market through 2034, influenced by architectural and industrial refurbishments.",
+          "why": "Growth in industrial and architectural paint applications points to steady requirements for sanding, smoothing, and surface profiling tools.",
+          "action": "Keep an eye on architectural and DIY paint trends for potential crossover demand in hand-sanding tools.",
           "th": {
-            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งพื้นผิวโลหะในจีน: การเปรียบเทียบจัดอันดับ",
-            "summary": "บทวิเคราะห์ที่มุ่งเน้นไปที่ผู้ให้บริการโซลูชันการตกแต่งพื้นผิวโลหะชั้นนำ 5 อันดับแรกในตลาดการผลิตของจีน",
-            "why": "จีนยังคงเป็นฐานการผลิตและซัพพลายหลักของวัสดุขัดและเทคโนโลยีขัดผิว การติดตามผู้เล่นระดับท็อปช่วยให้เห็นแนวโน้มด้านต้นทุนและคุณภาพ",
-            "action": "ติดตามความสามารถในการผลิตของจีนเพื่อคาดการณ์แรงกดดันด้านราคาสินค้าและเทคโนโลยีที่นำเข้า"
+            "title": "ขนาด ส่วนแบ่ง และการคาดการณ์การเติบโตของตลาดสีในสหรัฐฯ ถึงปี 2034",
+            "summary": "การคาดการณ์ที่ครอบคลุมเน้นย้ำถึงการเติบโตอย่างต่อเนื่องของตลาดสีในสหรัฐฯ จนถึงปี 2034 ซึ่งได้รับอิทธิพลจากการรีโนเวทสถาปัตยกรรมและงานอุตสาหกรรม",
+            "why": "การเติบโตของการใช้งานสีอุตสาหกรรมและสถาปัตยกรรมบ่งชี้ถึงความต้องการเครื่องมือขัดกระดาษทรายและปรับผิวเรียบอย่างต่อเนื่อง",
+            "action": "จับตาดูเทรนด์สีสำหรับงานสถาปัตยกรรมและ DIY เพื่อมองหาโอกาสความต้องการสินค้ากลุ่มเครื่องมือขัดด้วยมือเพิ่มเติม"
           }
         },
         {
           "id": "20261217-w3",
-          "tag": "steel",
+          "tag": "auto",
           "rating": "amber",
-          "source": "S&P Global",
-          "date": "2026-08-26",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
-          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
-          "summary": "Metal industry stakeholders raise alarms regarding surging costs and market instability driven by Canada-US trade friction.",
-          "why": "Trade disputes directly impact metal pricing, raw material availability, and downstream fabrication activity, which affects abrasive consumption.",
-          "action": "Keep an eye on North American metal trade policies as a leading indicator of global metal processing costs.",
+          "source": "Morgan Lewis",
+          "date": "2025-10-13",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWi15TTlmY01BYmhJUl80Z3FIMF84TFBWWFBieThqMERGZ3lkaFBpamJNeHVsd1RmLV9yaVpHZGVsWC1jWFJERUhuNHotNEE2WVhtNEREMm9GMHhjQmtMeERieG1iV25uOFktdlJ5QUVDZ1NWUE1LTmlyOVVHRHUzeXRnRnlHNjY2VndyWDFnTkNpQQ?oc=5",
+          "title": "International Trends in the Automotive Industry",
+          "summary": "Global automotive manufacturing continues to face structural shifts regarding supply chains, regionalization, and emerging EV production tech.",
+          "why": "Automotive manufacturing is a core consumer of coated and bonded abrasives for body stamping, weld blending, and paint prep.",
+          "action": "Acknowledge the shift in global automotive supply chains when planning long-term B2B abrasive stock for Tier-1 and Tier-2 auto parts makers.",
           "th": {
-            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดาและสหรัฐฯ",
-            "summary": "ผู้มีส่วนเกี่ยวข้องในอุตสาหกรรมโลหะแสดงความกังวลเกี่ยวกับต้นทุนที่พุ่งสูงขึ้นและความไร้เสถียรภาพของตลาดอันเนื่องมาจากความขัดแย้งทางการค้าระหว่างแคนาดาและสหรัฐฯ",
-            "why": "ข้อพิพาททางการค้าส่งผลโดยตรงต่อราคาทีโลหะ ความพร้อมของวัตถุดิบ และกิจกรรมการแปรรูป ซึ่งกระทบต่อการใช้วัสดุขัด",
-            "action": "ติดตามนโยบายการค้าโลหะของอเมริกาเหนือเพื่อใช้เป็นสัญญาณเตือนล่วงหน้าเกี่ยวกับต้นทุนการแปรรูปโลหะทั่วโลก"
+            "title": "เทรนด์ระหว่างประเทศในอุตสาหกรรมยานยนต์",
+            "summary": "การผลิตยานยนต์ระดับโลกยังคงเผชิญกับการเปลี่ยนแปลงเชิงโครงสร้าง ทั้งในด้านห่วงโซ่อุปทาน การกระจายตัวระดับภูมิภาค และเทคโนโลยีการผลิต EV ใหม่ๆ",
+            "why": "การผลิตยานยนต์คือลูกค้าหลักของกลุ่มผลิตภัณฑ์กระดาษทรายขัดสายพานและแผ่นขัดสำหรับงานปั๊มขึ้นรูปตัวถัง การเก็บรอยเชื่อม และเตรียมพื้นผิวก่อนพ่นสี",
+            "action": "คำนึงถึงการเปลี่ยนแปลงในห่วงโซ่อุปทานยานยนต์โลกเมื่อวางแผนสต็อกสินค้าขัด B2B ระยะยาวสำหรับผู้ผลิตชิ้นส่วนยานยนต์ Tier-1 และ Tier-2"
           }
         }
       ]
