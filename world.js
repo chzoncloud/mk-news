@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "days": [
+    {
+      "date": "2026-12-18",
+      "summary": "Today's briefing focuses on global manufacturing shifts, including smart factory adoption realities in automotive and regional metal finishing supply chain rankings, offering critical insights for surface prep and abrasives demand.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปประเด็นข่าววันนี้เน้นการเปลี่ยนแปลงของภาคการผลิตระดับโลก รวมถึงความเป็นจริงในการปรับใช้โรงงานอัจฉริยะในอุตสาหกรรมยานยนต์และการจัดอันดับห่วงโซ่อุปทานการตกแต่งผิวโลหะ ซึ่งให้ข้อมูลเชิงลึกที่สำคัญต่อความต้องการวัสดุกัดและขัด"
+      },
+      "items": [
+        {
+          "id": "20261218-w1",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
+          "summary": "Automotive manufacturers are facing practical limits and reality checks in their smart factory and automation ambitions as they head toward 2027.",
+          "why": "Slower or more pragmatic factory automation means manual and semi-automated surface preparation, deburring, and finishing stations will remain essential in automotive component plants longer than expected.",
+          "action": "Maintain strong support and stock levels for durable manual and semi-automated grinding tools rather than over-pivoting solely on automated robotic abrasives.",
+          "th": {
+            "title": "ความทะเยอทะยานของโรงงานอัจฉริยะในอุตสาหกรรมยานยนต์เผชิญกับความเป็นจริงสำหรับปี 2027",
+            "summary": "ผู้ผลิตยานยนต์กำลังเผชิญกับข้อจำกัดทางปฏิบัติและความจริงในการดำเนินงานโรงงานอัจฉริยะและระบบอัตโนมัติมุ่งสู่ปี 2027",
+            "why": "ระบบอัตโนมัติในโรงงานที่ช้าลงหรือมีความสมจริงมากขึ้น หมายความว่ากระบวนการเตรียมผิว การลบคม และการขัดแบบใช้แรงงานคนและกึ่งอัตโนมัติจะยังคงมีความสำคัญในโรงงานผลิตชิ้นส่วนยานยนต์นานกว่าที่คาดไว้",
+            "action": "รักษาระดับการสนับสนุนและสต็อกสินค้าสำหรับเครื่องมือขัดแบบใช้มือและกึ่งอัตโนมัติที่มีความทนทาน แทนที่จะมุ่งเน้นไปที่วัสดุกัดสำหรับหุ่นยนต์อัตโนมัติเพียงอย่างเดียว"
+          }
+        },
+        {
+          "id": "20261218-w2",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Lansing State Journal",
+          "date": "2026-11-17",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUl9lTmo2TkJ0TDhtQ1pVZllJTGwzYlp1UzZzVHpDb1dKU0RKX3lFNjlLdVpwaWcyNTlQdE1NWDI1bGNuVnRJMF83d2wteXU5RllXWHdWbDRYdzhjODFNU0p6UHd2Wm84ZGF5NE5VZmYyZ3J0UF9mRkxlV3hfbTVQWTRydnZyMHZublBnMVJGcUxyMl9id1RsMjlCNkdUSXNBQS1BN05FM2g1Z1ZrTFIzbHhkVjJvcnQ5VlZkYUgzRWQ2VF9OU1s4ZGt6bkhfQkNWdWZwRTF4dlQ?oc=5",
+          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
+          "summary": "A new comparative ranking highlights top metal surface finishing solutions suppliers in China, emphasizing competitive shifts in global metal processing.",
+          "why": "China remains a dominant force in metal surface treatment equipment and consumables, influencing regional price competition and technology benchmarks for our industry.",
+          "action": "Monitor Chinese surface finishing innovations and pricing trends to stay competitive against imported finishing alternatives.",
+          "th": {
+            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะชั้นนำในจีน: การเปรียบเทียบจัดอันดับ",
+            "summary": "การจัดอันดับเชิงเปรียบเทียบใหม่เน้นย้ำถึงซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะชั้นนำในประเทศจีน โดยเน้นการเปลี่ยนแปลงด้านการแข่งขันในการแปรรูปโลหะระดับโลก",
+            "why": "ประเทศจีนยังคงเป็นกำลังสำคัญในด้านอุปกรณ์และวัสดุสิ้นเปลืองสำหรับการบำบัดผิวโลหะ ซึ่งมีอิทธิพลต่อการแข่งขันด้านราคาระดับภูมิภาคและเกณฑ์มาตรฐานเทคโนโลยีสำหรับอุตสาหกรรมของเรา",
+            "action": "ติดตามนวัตกรรมการตกแต่งผิวและแนวโน้มราคาจากจีนเพื่อรักษาความสามารถในการแข่งขันกับทางเลือกการขัดผิวคู่นำเข้า"
+          }
+        },
+        {
+          "id": "20261218-w3",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Detroit Free Press",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "An analysis comparing ten major global metal surface finishing players provides benchmarks on industrial competitiveness and capabilities.",
+          "why": "Understanding how top global players position their finishing solutions helps benchmark product quality, coating durability, and customer expectations in metal fabrication.",
+          "action": "Use global competitor standards to evaluate our abrasive product portfolio for metal grinding and deburring.",
+          "th": {
+            "title": "ซัพพลายเออร์การตกแต่งผิวโลหะ: การเปรียบเทียบจัดอันดับผู้เล่นระดับโลกสิบราย",
+            "summary": "การวิเคราะห์เปรียบเทียบผู้เล่นรายใหญ่ด้านการตกแต่งผิวโลหะระดับโลก 10 ราย ให้เกณฑ์มาตรฐานด้านความสามารถในการแข่งขันและขีดความสามารถทางอุตสาหกรรม",
+            "why": "การทำความเข้าใจว่าผู้เล่นระดับโลกชั้นนำวางตำแหน่งโซลูชันการตกแต่งผิวอย่างไร ช่วยเป็นบรรทัดฐานในการประเมินคุณภาพสินค้า ความทนทานของสารเคลือบ และความคาดหวังของลูกค้าในการผลิตโลหะ",
+            "action": "ใช้มาตรฐานของคู่แข่งระดับโลกเพื่อประเมินกลุ่มผลิตภัณฑ์วัสดุกัดและขัดโลหะของเรา"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "summary": "Today's briefing highlights shifts in metal surface finishing suppliers, evolving steel and aluminum trade policies, and diamond tool segmentation for hard materials, offering direct operational insights for MK's B2B abrasive lines.",
@@ -848,88 +912,6 @@ window.WORLD_ARCHIVE = {
             "summary": "การผลิตเหล็กด้วยเตาหลอมไฟฟ้า (EAF) พิสูจน์ให้เห็นถึงความคุ้มค่าด้านต้นทุนและความสามารถในการทำกำไรผ่านกลยุทธ์การบูรณาการธุรกิจ",
             "why": "โรงงานเหล็ก EAF ผลิตเหล็กรูปพรรณและแผ่นโลหะที่ต้องใช้แผ่นเจียร รอยเชื่อม ใบตัด และผลิตภัณฑ์ลบคมจำนวนมาก",
             "action": "มุ่งเน้นการตลาดไปที่ผู้แปรรูปโลหะและโรงงานในท้องถิ่นที่ใช้เหล็กจากเตา EAF สำหรับงานโครงสร้าง"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "summary": "Today's global briefing highlights key developments in pyrometallurgical furnaces, green steel trade regulations, and international market forecasts for abrasives, signaling shifting demands in metalworking and heavy manufacturing.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปข่าวประจำวันนี้เน้นการพัฒนาเตาถลุงโลหะด้วยความร้อน กฎระเบียบการค้าเหล็กสีเขียว และการคาดการณ์ตลาดวัสดุขัดถูระดับโลก ซึ่งบ่งชี้ถึงความต้องการที่เปลี่ยนไปในอุตสาหกรรมโลหะและการผลิต"
-      },
-      "items": [
-        {
-          "id": "20261204-w1",
-          "tag": "steel",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-12-04",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQl9paGxMenI4RHNvTmRhcXM2aUNHTEhkMWljRlBraWdDRW9NS0Y1dU9fU1ZlTHVQS1U5Y1dCM1NKTlNqY1Vic1NrNWlpTG1MWTZsdWh3bHlQSWVPdXhOcWZiTUJINnh4YkNFak1Bb1ZCVkhvR2VmUF96SGg1eVhYVTlrSVlGYlZYNXJPS2dpenpRWkE2UlBzQ19fdVJMVTRGa2pPMVNXdGVpQ01jLVk4RkROeVRDa2Z4SVdOR2tQcjNxcXdwcFlFdHpjbUdoc1oxSnpTdERYX1Y0YThUaVNaMQ?oc=5",
-          "title": "Pyrometallurgical Furnaces Market To 2035: Electrification and Recycling Drive Demand",
-          "summary": "The pyrometallurgical furnaces market is expanding through 2035, significantly driven by industry-wide electrification and metal recycling demands.",
-          "why": "Furnace upgrades and metal recycling require heavy surface preparation, weld cleanup, and finishing, directly impacting the consumption of grinding and cutting tools in heavy industry.",
-          "action": "Monitor growth in metal recycling and foundry sectors for new opportunities in heavy-duty grinding consumables.",
-          "th": {
-            "title": "ตลาดเตาถลุงโลหะ (Pyrometallurgical Furnaces) ถึงปี 2035: การใช้ไฟฟ้าและการรีไซเคิลขับเคลื่อนความต้องการ",
-            "summary": "ตลาดเตาถลุงโลหะกำลังขยายตัวจนถึงปี 2035 โดยได้รับแรงหนุนสำคัญจากการเปลี่ยนผ่านสู่ระบบไฟฟ้าและการรีไซเคิลโลหะทั่วอุตสาหกรรม",
-            "why": "การอัปเกรดเตาหลอมและการรีไซเคิลโลหะจำเป็นต้องมีการเตรียมผิว การทำความสะอาดรอยเชื่อม และการตกแต่งผิว ซึ่งส่งผลโดยตรงต่อการใช้อุปกรณ์เจียรและตัดในอุตสาหกรรมหนัก",
-            "action": "ติดตามการเติบโตของภาคส่วนการรีไซเคิลโลหะและโรงหล่อ เพื่อหาโอกาสใหม่ๆ ในกลุ่มผลิตภัณฑ์สิ้นเปลืองสำหรับงานเจียรหนัก"
-          }
-        },
-        {
-          "id": "20261204-w2",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Nature",
-          "date": "2025-10-13",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4YldqdkFIbTZfOWpXd25tY0JNUlJvRzA5dmpKUS1lY0lBa1M1MU5rakdKNXJhMGtGWXJGZkpLc0lSbUNMXzlFRE5yc1pKYmpaX1hXa2NWSDJHTDZZNms4?oc=5",
-          "title": "Emerging green steel markets surrounding the EU emissions trading system and carbon border adjustment mechanism",
-          "summary": "Green steel markets are emerging around the EU emissions trading system and the Carbon Border Adjustment Mechanism (CBAM), transforming production standards.",
-          "why": "Stricter carbon and environmental standards affect how steel mills process, treat, and finish metal, pushing them to adopt advanced finishing and energy-efficient surface prep methods.",
-          "action": "Keep informed on green steel regulations as export-oriented metal fabricators adapt their finishing specifications to meet European standards.",
-          "th": {
-            "title": "ตลาดเหล็กสีเขียวเกิดใหม่รอบระบบซื้อขายสิทธิ์การปล่อยC02ของสหภาพยุโรปและกลไกการปรับคาร์บอนก่อนข้ามพรมแดน",
-            "summary": "ตลาดเหล็กสีเขียวเกิดขึ้นรอบระบบการซื้อขายการปล่อยก๊าซเรือนกระจกของ EU และกลไก CBAM ซึ่งกำลังพลิกโฉมมาตรฐานการผลิต",
-            "why": "มาตรฐานคาร์บอนและสิ่งแวดล้อมที่เข้มงวดขึ้น ส่งผลต่อวิธีที่โรงงานเหล็กแปรรูปและตกแต่งโลหะ ผลักดันให้พวกเขาต้องนำวิธีเตรียมผิวที่มีประสิทธิภาพสูงมาใช้",
-            "action": "ติดตามกฎระเบียบเหล็กสีเขียวอย่างใกล้ชิด เนื่องจากผู้ผลิตโลหะส่งออกต้องปรับข้อกำหนดการตกแต่งผิวให้สอดคล้องกับมาตรฐานยุโรป"
-          }
-        },
-        {
-          "id": "20261204-w3",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWGlJWVFyS1pnSDkzTUx0RXFUeVJJM3ZraFBqUWFydUpBeVVmNEE3RmRiTl94a0pDQkxnSWhuNGZza2F3d3NoU3ZkdldzY3N3bkhSNzRpUDhsaFdxOVQzYmY5dlNBanFqZVR3REJwa3BXeEFJQ0YwbFZsdkdTcV9uNDl3cU54RzFfNmJqY0RxZWJBbTU1MkcwOFZfWXE5QnJUTUx6NWpn?oc=5",
-          "title": "Abrasives Market in Spain: Size, Trends and Forecast to 2035",
-          "summary": "A new industry report outlines the size, trends, and long-term forecast for the abrasives market in Spain through 2035.",
-          "why": "Regional market forecasts provide global benchmarks for industrial consumption, pricing trends, and technological adoption rates across European manufacturing hubs.",
-          "action": "Use European regional demand patterns as a reference point for premium abrasive grade adoption in international markets.",
-          "th": {
-            "title": "ตลาดวัสดุขัดถูในสเปน: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
-            "summary": "รายงานอุตสาหกรรมฉบับใหม่สรุปขนาด แนวโน้ม และการคาดการณ์ระยะยาวสำหรับตลาดวัสดุขัดถูในประเทศสเปนจนถึงปี 2035",
-            "why": "การคาดการณ์ตลาดระดับภูมิภาคช่วยให้เห็นภาพอ้างอิงระดับโลกสำหรับการบริโภคในภาคอุตสาหกรรม แนวโน้มราคา และอัตราการยอมรับเทคโนโลยีในฐานการผลิตของยุโรป",
-            "action": "ใช้รูปแบบความต้องการในภูมิภาคยุโรปเป็นจุดอ้างอิงสำหรับการนำเกรดวัสดุขัดถูพรีเมียมมาใช้ในตลาดต่างประเทศ"
-          }
-        },
-        {
-          "id": "20261204-w4",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbnI1bUd3RTZfMzE4TGJFcXdrQkRvS3A3RVRvNTF3N1N4LVJLSUk0a29fNGo1M0dWTVd1cjVOeDRYZGYwNFg2cDF2bUJOSE1vWUxvTk42bi1qSmo0bEFwZ1BxVGxqUVNKX1FPeDR3VHRoQmVwZlhqTjdzb3JkZlAyT2VReHVZNzUwRjB3SjlwbW9UdVhqN2FuRTQ1eHFFWGhDYXdvVmtoMGY4bDVOakE?oc=5",
-          "title": "Abrasives Market in South Korea: Size, Trends and Forecast to 2035",
-          "summary": "Analysis of South Korea's abrasives market highlights projected growth and structural demand shifts up to 2035.",
-          "why": "South Korea is a major hub for advanced automotive, electronics, and heavy shipbuilding, representing key high-end demand for precision abrasives.",
-          "action": "Observe South Korean manufacturing requirements for high-precision finishing, especially in electronics and auto-components, to guide future product stocking.",
-          "th": {
-            "title": "ตลาดวัสดุขัดถูในเกาหลีใต้: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
-            "summary": "การวิเคราะห์ตลาดวัสดุขัดถูของเกาหลีใต้เน้นย้ำถึงการเติบโตที่คาดการณ์ไว้และการเปลี่ยนแปลงความต้องการเชิงโครงสร้างจนถึงปี 2035",
-            "why": "เกาหลีใต้เป็นศูนย์กลางสำคัญสำหรับอุตสาหกรรมยานยนต์ขั้นสูง อิเล็กทรอนิกส์ และการต่อเรือขนาดใหญ่ ซึ่งสะท้อนถึงความต้องการวัสดุขัดถูที่มีความแม่นยำสูง",
-            "action": "สังเกตข้อกำหนดการผลิตของเกาหลีใต้สำหรับการขัดผิวความแม่นยำสูง โดยเฉพาะในอุตสาหกรรมอิเล็กทรอนิกส์และชิ้นส่วนยานยนต์ เพื่อเป็นแนวทางในการสต็อกสินค้าในอนาคต"
           }
         }
       ]
