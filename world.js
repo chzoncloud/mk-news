@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-17",
-      "summary": "Today's briefing features 3 key global trends focusing on the 200B+ coatings market expansion, U.S. paint market forecasts, and structural shifts in automotive manufacturing supply chains.",
-      "directCount": 2,
+      "summary": "Today's briefing highlights shifts in metal surface finishing suppliers, evolving steel and aluminum trade policies, and diamond tool segmentation for hard materials, offering direct operational insights for MK's B2B abrasive lines.",
+      "directCount": 3,
       "th": {
-        "summary": "สรุปข่าวสารประจำวันนี้มี 3 เทรนด์สำคัญระดับโลก ที่เน้นการเติบโตของตลาดสีและสารเคลือบมูลค่ากว่า 2.0 แสนล้านดอลลาร์, การคาดการณ์ตลาดสีทาในสหรัฐฯ และการเปลี่ยนแปลงเชิงโครงสร้างในห่วงโซ่อุปทานการผลิตยานยนต์"
+        "summary": "สรุปทิศทางโลกวันนี้เน้นการแข่งขันของซัพพลายเออร์งานขัดผิวโลหะ นโยบายการค้าราคาเหล็กและอลูมิเนียม และตลาดเครื่องมือเพชรสำหรับวัสดุแข็ง ซึ่งเป็นข้อมูลสำคัญสำหรับธุรกิจวัสดุขัดของ MK"
       },
       "items": [
         {
           "id": "20261217-w1",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "StartUs Insights",
-          "date": "2026-02-07",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNWRORUY5MEFQT2VreS11dDNnYmo1R3psOVlxMHNDWFA2NGJ0elhET0dtUDF1Mm00ZlV2YUhUZU1HTUQ1Ukc0NzliVnFUOWlDdEpueGhFZk1uVzB5TVNXd3gxNTM0cEpMcFhaTDBVYk5STGJqbzJaeTI0ckZPWWt1OWt3bzFTb2gyZnROdGdaT3RsckNubXBaS3NyT2NPbDFjWHlrVnRxM1FTNDN6?oc=5",
-          "title": "Global Paint and Coatings Industry Market Analysis Report [2026]: Navigating a USD 200B+ Market",
-          "summary": "The global paint and coatings industry has surpassed USD 200 billion, driven by rising demand across manufacturing, construction, and automotive sectors.",
-          "why": "Higher paint and coatings production directly correlates with increased demand for surface preparation, sanding, and finishing abrasives before and after coating applications.",
-          "action": "Monitor coating sector growth to align our industrial sandpaper and surface prep product inventory with painting contractors and manufacturers.",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Detroit Free Press",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "A comprehensive ranking compares ten global metal surface finishing suppliers, mapping competitive strengths across key industrial sectors.",
+          "why": "Helps MK understand what global benchmark standards look like for surface finishing quality and competitor positioning.",
+          "action": "Review our product positioning against top international finishing suppliers.",
           "th": {
-            "title": "รายงานวิเคราะห์ตลาดอุตสาหกรรมสีและสารเคลือบโลก [2026]: ท่องตลาดมูลค่ากว่า 2.0 แสนล้านดอลลาร์",
-            "summary": "อุตสาหกรรมสีและสารเคลือบระดับโลกมีมูลค่าทะลุ 2.0 แสนล้านดอลลาร์สหรัฐ ขับเคลื่อนโดยความต้องการที่เพิ่มขึ้นในภาคการผลิต การก่อสร้าง และยานยนต์",
-            "why": "การผลิตสีและสารเคลือบที่สูงขึ้นมีความสัมพันธ์โดยตรงกับความต้องการกระดาษทรายและผลิตภัณฑ์ขัดผิวสำเร็จที่เพิ่มขึ้น ทั้งก่อนและหลังการพ่นเคลือบ",
-            "action": "ติดตามการเติบโตของภาคส่วนสารเคลือบเพื่อปรับสต็อกสินค้ากระดาษทรายและอุปกรณ์เตรียมพื้นผิวให้สอดคล้องกับกลุ่มผู้รับเหมาพ่นสีและผู้ผลิต"
+            "title": "การจัดอันดับซัพพลายเออร์งานตกแต่งพื้นผิวโลหะระดับโลก 10 อันดับแรก",
+            "summary": "บทความเปรียบเทียบและจัดอันดับซัพพลายเออร์งานตกแต่งพื้นผิวโลหะชั้นนำ 10 รายทั่วโลก เพื่อดูจุดแข็งในภาคอุตสาหกรรม",
+            "why": "ช่วยให้ MK เข้าใจมาตรฐานระดับโลกในด้านคุณภาพงานขัดและตำแหน่งทางการตลาดของคู่แข่ง",
+            "action": "ทบทวนตำแหน่งผลิตภัณฑ์ของเราเทียบกับซัพพลายเออร์ระดับสากล"
           }
         },
         {
           "id": "20261217-w2",
-          "tag": "coating",
-          "rating": "white",
-          "source": "Market Data Forecast",
-          "date": "2026-07-28",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92d0pzNjl1SHU5T1pxWGFKZWt1MEdVTEhQZDdxdFh6b05MOVlGVTFSYlItRnJZVlNUdmtvYnJmTWJFc3JnNk02QWdtVWVfeFVxRUt2WngwcFJRVWkzOHlqVG5yelNEUkVTZ1QzZUFHMXltU3c?oc=5",
-          "title": "U.S. Paint Market Size, Share & Growth Forecast to 2034",
-          "summary": "A comprehensive forecast highlights steady growth in the U.S. paint market through 2034, influenced by architectural and industrial refurbishments.",
-          "why": "Growth in industrial and architectural paint applications points to steady requirements for sanding, smoothing, and surface profiling tools.",
-          "action": "Keep an eye on architectural and DIY paint trends for potential crossover demand in hand-sanding tools.",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Ventura County Star",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLWhKMW1SYUpwbnlCR1dDVjJXRnB3bWtqaTJtbmM0VGpsbVBEZ0Qzc0MwVml0NkFRamdybER1Ukd1LTl0akwxT1JaR20zNVZIUzhReVhheW52TGxpRVZzbThhU1g1TXdKd294STAzVHBHV0pmd1hwYno0LDZtYTBOMGR3SGg1b1RxYV9IV3JtM1JpcHdKTzlxTFdUakxCdDFTbWFYaFp0RWZRdzFyaHYzOElKZkJ3X3o3LThLRw?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "An industry ranking highlights top suppliers of diamond flap discs tailored for demanding hard materials like stone, glass, and ceramics.",
+          "why": "Highlights growth in specialized diamond abrasives for non-metal and hard surface grinding applications.",
+          "action": "Evaluate potential demand for diamond abrasive lines in specialized industrial segments.",
           "th": {
-            "title": "ขนาด ส่วนแบ่ง และการคาดการณ์การเติบโตของตลาดสีในสหรัฐฯ ถึงปี 2034",
-            "summary": "การคาดการณ์ที่ครอบคลุมเน้นย้ำถึงการเติบโตอย่างต่อเนื่องของตลาดสีในสหรัฐฯ จนถึงปี 2034 ซึ่งได้รับอิทธิพลจากการรีโนเวทสถาปัตยกรรมและงานอุตสาหกรรม",
-            "why": "การเติบโตของการใช้งานสีอุตสาหกรรมและสถาปัตยกรรมบ่งชี้ถึงความต้องการเครื่องมือขัดกระดาษทรายและปรับผิวเรียบอย่างต่อเนื่อง",
-            "action": "จับตาดูเทรนด์สีสำหรับงานสถาปัตยกรรมและ DIY เพื่อมองหาโอกาสความต้องการสินค้ากลุ่มเครื่องมือขัดด้วยมือเพิ่มเติม"
+            "title": "10 อันดับซัพพลายเออร์แผ่นเจียรเพชร (Diamond Flap Disc) สำหรับหิน กระจก และเซรามิก",
+            "summary": "รายงานจัดอันดับซัพพลายเออร์ชั้นนำของแผ่นเจียรเพชรที่ออกแบบมาสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
+            "why": "สะท้อนการเติบโตของกลุ่มสินค้าวัสดุขัดเพชรเฉพาะทางสำหรับงานพื้นผิวแข็งที่ไม่ใช่โลหะ",
+            "action": "ประเมินโอกาสทำตลาดสินค้ากลุ่มแผ่นเจียรเพชรในกลุ่มอุตสาหกรรมเฉพาะทาง"
           }
         },
         {
           "id": "20261217-w3",
-          "tag": "auto",
+          "tag": "steel",
           "rating": "amber",
-          "source": "Morgan Lewis",
-          "date": "2025-10-13",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWi15TTlmY01BYmhJUl80Z3FIMF84TFBWWFBieThqMERGZ3lkaFBpamJNeHVsd1RmLV9yaVpHZGVsWC1jWFJERUhuNHotNEE2WVhtNEREMm9GMHhjQmtMeERieG1iV25uOFktdlJ5QUVDZ1NWUE1LTmlyOVVHRHUzeXRnRnlHNjY2VndyWDFnTkNpQQ?oc=5",
-          "title": "International Trends in the Automotive Industry",
-          "summary": "Global automotive manufacturing continues to face structural shifts regarding supply chains, regionalization, and emerging EV production tech.",
-          "why": "Automotive manufacturing is a core consumer of coated and bonded abrasives for body stamping, weld blending, and paint prep.",
-          "action": "Acknowledge the shift in global automotive supply chains when planning long-term B2B abrasive stock for Tier-1 and Tier-2 auto parts makers.",
+          "source": "Reuters",
+          "date": "2026-04-02",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzdNYWRYM3hzTlpYRzJnQTBxYXBwbXlJdUthcER3X0pHWFBiTW5FQjVoS3lmWWZia19tZ2V0TzJ1SG5sZEdvejlMTnBDX0R1eUNpdHhma1ZtdlJWWFpJcWR1aTFsNUdETUo1UDZfR0R6RHpjX2pMOVRXNkJ3SHdIdG1xdWlnYktSWDZ1VDJvR1htTmlnczgyZlRONjBzQkhXY0tzSndnTUNXLTN4VEoxNA?oc=5",
+          "title": "Trump cuts US duty rates on steel, aluminum and copper derivative products",
+          "summary": "Recent trade adjustments show lowered U.S. duty rates on specific steel, aluminum, and copper derivative items, impacting global metals trade flow.",
+          "why": "Metal import tariff changes directly influence raw material costs and manufacturing output for our B2B metalworking customers.",
+          "action": "Monitor how steel and metal price adjustments affect local fabrication activity.",
           "th": {
-            "title": "เทรนด์ระหว่างประเทศในอุตสาหกรรมยานยนต์",
-            "summary": "การผลิตยานยนต์ระดับโลกยังคงเผชิญกับการเปลี่ยนแปลงเชิงโครงสร้าง ทั้งในด้านห่วงโซ่อุปทาน การกระจายตัวระดับภูมิภาค และเทคโนโลยีการผลิต EV ใหม่ๆ",
-            "why": "การผลิตยานยนต์คือลูกค้าหลักของกลุ่มผลิตภัณฑ์กระดาษทรายขัดสายพานและแผ่นขัดสำหรับงานปั๊มขึ้นรูปตัวถัง การเก็บรอยเชื่อม และเตรียมพื้นผิวก่อนพ่นสี",
-            "action": "คำนึงถึงการเปลี่ยนแปลงในห่วงโซ่อุปทานยานยนต์โลกเมื่อวางแผนสต็อกสินค้าขัด B2B ระยะยาวสำหรับผู้ผลิตชิ้นส่วนยานยนต์ Tier-1 และ Tier-2"
+            "title": "สหรัฐฯ ปรับลดอัตราภาษีนำเข้าผลิตภัณฑ์เหล็ก อลูมิเนียม และทองแดง",
+            "summary": "การปรับนโยบายการค้าล่าสุดเผยให้เห็นการลดภาษีนำเข้าสำหรับสินค้าแปรรูปจากเหล็ก อลูมิเนียม และทองแดง ซึ่งส่งผลต่อการไหลเวียนของโลหะโลก",
+            "why": "การเปลี่ยนแปลงภาษีโลหะส่งผลโดยตรงต่อต้นทุนวัตถุดิบและปริมาณการผลิตของลูกค้ากลุ่มแปรรูปโลหะ B2B ของเรา",
+            "action": "ติดตามผลกระทบจากความผันผวนของราคาเหล็กและโลหะที่มีต่อกิจกรรมการผลิตในประเทศ"
           }
         }
       ]
