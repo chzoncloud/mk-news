@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "days": [
+    {
+      "date": "2026-12-17",
+      "summary": "Today's briefing highlights global shifts in metal surface finishing, steel trade policies, and advanced abrasive applications in China and North America, offering critical clues for industrial demand.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปข้อมูลวันนี้เน้นการเปลี่ยนแปลงระดับโลกในการตกแต่งพื้นผิวโลหะ นโยบายการค้าเหล็ก และการประยุกต์ใช้วัสดุขัดถูขั้นสูงในจีนและอเมริกา ซึ่งเป็นเบาะแสสำคัญต่ออุปสงค์ในภาคอุตสาหกรรม"
+      },
+      "items": [
+        {
+          "id": "20261217-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Detroit Free Press",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "A comprehensive ranking and comparison of top global metal surface finishing suppliers, revealing key competitive benchmarks in the industry.",
+          "why": "Helps us benchmark global competitors in surface treatment, giving insight into high-end finishing standards and customer expectations.",
+          "action": "Review how top global players package their surface finishing solutions and identify potential gaps in our local B2B offering.",
+          "th": {
+            "title": "ซัพพลายเออร์ผู้ให้บริการตกแต่งพื้นผิวโลหะ: การเปรียบเทียบจัดอันดับ 10 ผู้เล่นระดับโลก",
+            "summary": "การจัดอันดับและเปรียบเทียบซัพพลายเออร์ด้านการตกแต่งพื้นผิวโลหะชั้นนำระดับโลก เผยเกณฑ์มาตรฐานการแข่งขันที่สำคัญในอุตสาหกรรม",
+            "why": "ช่วยให้เราเทียบเคียงคู่แข่งระดับโลกด้านการจัดการพื้นผิว ให้ข้อมูลเชิงลึกเกี่ยวกับมาตรฐานงานขัดผิวระดับสูงและความคาดหวังของลูกค้า",
+            "action": "ศึกษาว่าผู้เล่นระดับโลกนำเสนอโซลูชันงานขัดอย่างไร และหาช่องว่างในตลาด B2B ของเราเอง"
+          }
+        },
+        {
+          "id": "20261217-w2",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Tallahassee Democrat",
+          "date": "2026-11-17",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR19UM09VaFFHRlBhaEZfQUV6cUV3ejN1U1FuR01EVVVNN2lnenBpTU1ORWhsUUh5UzA2RGg3WlRhVkVHOEc1YXFGRmdEcTJZVm9QRi0xRXlCdWRNNjVrOUNVVkxKOHh5OVNiWlBfTVVEOEtVSlpBZjY5amcyQVQ5RnFhdGRsUHhiRkM5Y1BteHI0VXN0NkE0M2paZkpXLW8zM2xyN3dDWjhMZy1IcVpuYW9wem5VVVlHelFSNFZudTdEVHVPQW1LRElEems?oc=5",
+          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
+          "summary": "An analysis focusing on the top 5 metal surface finishing solution providers in the Chinese manufacturing market.",
+          "why": "China remains a dominant manufacturing and supply hub for abrasives and finishing tech; tracking their tier-1 players reveals cost and quality trends.",
+          "action": "Monitor Chinese manufacturing capabilities to anticipate imported product price pressures and technological shifts.",
+          "th": {
+            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งพื้นผิวโลหะในจีน: การเปรียบเทียบจัดอันดับ",
+            "summary": "บทวิเคราะห์ที่มุ่งเน้นไปที่ผู้ให้บริการโซลูชันการตกแต่งพื้นผิวโลหะชั้นนำ 5 อันดับแรกในตลาดการผลิตของจีน",
+            "why": "จีนยังคงเป็นฐานการผลิตและซัพพลายหลักของวัสดุขัดและเทคโนโลยีขัดผิว การติดตามผู้เล่นระดับท็อปช่วยให้เห็นแนวโน้มด้านต้นทุนและคุณภาพ",
+            "action": "ติดตามความสามารถในการผลิตของจีนเพื่อคาดการณ์แรงกดดันด้านราคาสินค้าและเทคโนโลยีที่นำเข้า"
+          }
+        },
+        {
+          "id": "20261217-w3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "S&P Global",
+          "date": "2026-08-26",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
+          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
+          "summary": "Metal industry stakeholders raise alarms regarding surging costs and market instability driven by Canada-US trade friction.",
+          "why": "Trade disputes directly impact metal pricing, raw material availability, and downstream fabrication activity, which affects abrasive consumption.",
+          "action": "Keep an eye on North American metal trade policies as a leading indicator of global metal processing costs.",
+          "th": {
+            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดาและสหรัฐฯ",
+            "summary": "ผู้มีส่วนเกี่ยวข้องในอุตสาหกรรมโลหะแสดงความกังวลเกี่ยวกับต้นทุนที่พุ่งสูงขึ้นและความไร้เสถียรภาพของตลาดอันเนื่องมาจากความขัดแย้งทางการค้าระหว่างแคนาดาและสหรัฐฯ",
+            "why": "ข้อพิพาททางการค้าส่งผลโดยตรงต่อราคาทีโลหะ ความพร้อมของวัตถุดิบ และกิจกรรมการแปรรูป ซึ่งกระทบต่อการใช้วัสดุขัด",
+            "action": "ติดตามนโยบายการค้าโลหะของอเมริกาเหนือเพื่อใช้เป็นสัญญาณเตือนล่วงหน้าเกี่ยวกับต้นทุนการแปรรูปโลหะทั่วโลก"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "summary": "Today's briefing focuses on global manufacturing shifts, specialized diamond tool applications, and coating additive developments affecting metal and material surface preparation.",
@@ -866,70 +930,6 @@ window.WORLD_ARCHIVE = {
             "summary": "การวิเคราะห์ตลาดวัสดุขัดถูของเกาหลีใต้เน้นย้ำถึงการเติบโตที่คาดการณ์ไว้และการเปลี่ยนแปลงความต้องการเชิงโครงสร้างจนถึงปี 2035",
             "why": "เกาหลีใต้เป็นศูนย์กลางสำคัญสำหรับอุตสาหกรรมยานยนต์ขั้นสูง อิเล็กทรอนิกส์ และการต่อเรือขนาดใหญ่ ซึ่งสะท้อนถึงความต้องการวัสดุขัดถูที่มีความแม่นยำสูง",
             "action": "สังเกตข้อกำหนดการผลิตของเกาหลีใต้สำหรับการขัดผิวความแม่นยำสูง โดยเฉพาะในอุตสาหกรรมอิเล็กทรอนิกส์และชิ้นส่วนยานยนต์ เพื่อเป็นแนวทางในการสต็อกสินค้าในอนาคต"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "summary": "Today's global intelligence briefing highlights emerging industrial coating innovations, shifts in EV battery manufacturing, and competitive metal surface finishing supplier landscapes. These trends signal continuous evolution in surface preparation demands for automotive and metal fabrication sectors.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปข่าวกรองระดับโลกประจำวันนี้เน้นย้ำถึงนวัตกรรมเคลือบผิวอุตสาหกรรมที่กำลังเกิดขึ้น การเปลี่ยนแปลงในการผลิตแบตเตอรี่ EV และภูมิทัศน์การแข่งขันของผู้ให้บริการตกแต่งพื้นผิวโลหะ ซึ่งแนวโน้มเหล่านี้บ่งชี้ถึงการพัฒนาอย่างต่อเนื่องในด้านความต้องการเตรียมพื้นผิวสำหรับภาคยานยนต์และการผลิตโลหะ"
-      },
-      "items": [
-        {
-          "id": "20261203-w1",
-          "tag": "coating",
-          "rating": "green",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "The industrial coatings sector is rapidly advancing through digital integration, sustainable material formulations, and next-generation application technologies.",
-          "why": "Advanced coatings often require specialized surface preparation, pre-treatment, and precision sanding before and after application, directly affecting abrasive consumption patterns.",
-          "action": "Monitor new coating technologies to anticipate changes in substrate preparation and roughness requirements.",
-          "th": {
-            "title": "กำหนดอนาคตยุคใหม่แห่งการเคลือบผิว: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
-            "summary": "อุตสาหกรรมการเคลือบผิวอุตสาหกรรมกำลังก้าวหน้าอย่างรวดเร็วผ่านการบูรณาการดิจิทัล การคิดค้นสูตรวัสดุที่ยั่งยืน และเทคโนโลยีการพ่นเคลือบรุ่นต่อไป",
-            "why": "การเคลือบผิวขั้นสูงมักต้องอาศัยการเตรียมพื้นผิว การปรับสภาพ และการขัดด้วยความละเอียดสูงทั้งก่อนและหลังการเคลือบ ซึ่งส่งผลโดยตรงต่อรูปแบบการใช้วัสดุขัด",
-            "action": "ติดตามเทคโนโลยีการเคลือบใหม่ๆ เพื่อคาดการณ์การเปลี่ยนแปลงในการเตรียมพื้นผิวและความต้องการความหยาบของชิ้นงาน"
-          }
-        },
-        {
-          "id": "20261203-w2",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "IEA - International Energy Agency",
-          "date": "2026-05-20",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmhMdjBTMHNNQVA3WnI0QWx2dnlrZDVLUklVdE1XNmsxeEVPZ2tUN0pVUkstbzBOYXZsbFVjcVhpWk8wUXlvRGhUcVR4alN2TmQyQ1Y0SnVhMUVoeEtna2V2R0ZSdGVoR2hTQVZBaFdqdG5INHdoVzUzNW93TkxfNVUxVQ?oc=5",
-          "title": "Electric vehicle batteries - Global EV Outlook 2026",
-          "summary": "The IEA's Global EV Outlook highlights ongoing manufacturing scale-ups and material supply chain adjustments for electric vehicle batteries worldwide.",
-          "why": "EV battery production involves extensive precision machining, metal stamping, and component deburring where specialized abrasives and grinding tools are vital.",
-          "action": "Keep track of EV supply chain manufacturing hubs to identify growth areas for industrial consumables.",
-          "th": {
-            "title": "แบตเตอรี่รถยนต์ไฟฟ้า - แนวโน้ม EV โลกปี 2026",
-            "summary": "รายงานแนวโน้ม EV โลกของ IEA เน้นย้ำถึงการขยายขนาดการผลิตและการปรับเปลี่ยนห่วงโซ่อุปทานวัสดุสำหรับแบตเตอรี่รถยนต์ไฟฟ้าทั่วโลก",
-            "why": "การผลิตแบตเตอรี่ EV เกี่ยวข้องกับการตัดเฉือนที่มีความแม่นยำสูง การปั๊มโลหะ และการลบคมชิ้นส่วน ซึ่งวัสดุขัดและเครื่องมือเจียรเฉพาะทางมีความสำคัญอย่างยิ่ง",
-            "action": "ติดตามศูนย์กลางการผลิตในห่วงโซ่อุปทาน EV เพื่อระบุพื้นที่เติบโตสำหรับวัสดุสิ้นเปลืองในภาคอุตสาหกรรม"
-          }
-        },
-        {
-          "id": "20261203-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "The Detroit News",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOV2NSZkoweU9KLXZTdElkem9ZNTN5dVlkajVoZ2FTSGNzd0pEalFya0Z3NlBuTUNxUmoxUFB5elI0ZU5iYUtXUDNjbHFLdU4wZHFzLXFmN0hCNlp3VzRkdlNhLVVZbWJUcWFhTjlUZHZ4X0R3SUZOOGxCcmdPS2lZd0lHRk9sRF94YjZNSlktSHhJQ0Vycm5EZ1lzZlRwZ2Z1dGdZc1ItTzRyT0tQSklhV1luRmdvbDdLUkRidGN0a1FVQkRIZ0R2cklmUQ?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A comprehensive comparison outlines the leading global suppliers of metal surface finishing solutions, detailing their technological capabilities and market reach.",
-          "why": "Benchmarking top global metal finishing players helps us understand competitive standards, emerging customer expectations, and potential product benchmarks.",
-          "action": "Review competitor service offerings and technical standards to maintain our competitive edge in surface finishing solutions.",
-          "th": {
-            "title": "ผู้ให้บริการตกแต่งพื้นผิวโลหะ: การเปรียบเทียบอันดับผู้เล่นระดับโลกสิบราย",
-            "summary": "การเปรียบเทียบเชิงลึกแสดงให้เห็นถึงผู้ให้บริการโซลูชันการตกแต่งพื้นผิวโลหะชั้นนำระดับโลก พร้อมรายละเอียดความสามารถทางเทคโนโลยีและการเข้าถึงตลาด",
-            "why": "การเทียบเคียงกับผู้ให้บริการตกแต่งพื้นผิวโลหะระดับโลกช่วยให้เราเข้าใจมาตรฐานการแข่งขัน ความคาดหวังของลูกค้าที่เปลี่ยนไป และเกณฑ์มาตรฐานของผลิตภัณฑ์",
-            "action": "ตรวจสอบการบริการและมาตรฐานทางเทคนิคของคู่แข่งเพื่อรักษาความได้เปรียบในการแข่งขันด้านโซลูชันการตกแต่งพื้นผิว"
           }
         }
       ]
