@@ -3,64 +3,64 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-18",
-      "summary": "Today has limited new developments as major automotive trade and metal tariff policies were covered earlier this week. Key highlights focus on automakers reaffirming Thai factory investments, EECO courting private airlines for U-Tapao MRO facilities, and ongoing enforcement against substandard steel mills.",
-      "directCount": 0,
+      "summary": "Today has limited new developments; key highlights center on a major 50% scrap metal export duty to retain industrial feedstock and long-term Japanese automotive commitments strengthening domestic supply chains.",
+      "directCount": 2,
       "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มากเนื่องจากมาตรการภาษียานยนต์และนโยบายควบคุมเศษโลหะหลักได้ถูกรายงานไปแล้วก่อนหน้านี้ โดยมีประเด็นน่าสนใจคือค่ายรถยนต์ยืนยันเดินหน้าฐานผลิตในไทย, อีอีซีผลักดันการร่วมทุนศูนย์ซ่อม MRO อู่ตะเภากับสายการบินเอกชน, และกระทรวงอุตสาหกรรมเดินหน้ากวาดล้างโรงเหล็กไม่ได้มาตรฐาน"
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยมีประเด็นสำคัญคือ ครม. เคาะเก็บอากรส่งออกเศษโลหะ 50% เพื่อรักษาวัตถุดิบในประเทศ และความเชื่อมั่นจากค่ายรถยนต์ญี่ปุ่นที่เตรียมอัดฉีดงบลงทุนระยะยาวเชื่อมซัพพลายเชนไทย"
       },
       "items": [
         {
           "id": "20261218-1",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Thai PBS",
-          "date": "2026-11-22",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UYnRiY0FyMWtsaHVMLUFKRnRBcmhyWVlKQXVqa0NRS3B4eGZVYTN0T0J0aDdoRGxQV0FmeFZHMXM4Q2psV1l2VmhfV2ZIRC10clg2eHBFNm4?oc=5",
-          "title": "Japanese and Chinese Automakers Reaffirm Thai Manufacturing Commitments",
-          "summary": "Both Japanese and Chinese car manufacturers have confirmed continuous production and investment in Thailand while urging the government to accelerate EV charging network rollout.",
-          "why": "Sustained factory utilization among Japanese OEMs stabilizes baseline consumable abrasive demand across automotive stamping, welding, and metal finishing lines.",
-          "action": "Maintain regular sales touchpoints with tier-1 Japanese automotive parts fabricators to defend existing abrasive consumable volume.",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Facebook",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi4AZBVV95cUxPYVZaeWxWVlpRRWRnQ0NrTGs3TEJnYjRVWUp3TUt3bjNmdjVYUVY5cE5SZ0dGR0k3QnFBTG1QUXhqT1RDUUpBS09Odnc1amxlZ09TVl9UU1M1VGlMamRPS1FnRVZIS0hpdlFHLUswWE10MGVnbzBSV2thSkRyMllJRzM2ZlR3V2UyZUUxaUhPRGZVMElSZmZxbmhacEdsY2p5WENlSGgxUFV2dy1UeUZvTlNZTGRGZFJKRm83OFBQcmFBME55LWtOZGt5XzNVX3pkMWlFc2xDSW1aQ1pSMnhBMk9fd3BERUdzMXRidVF0VGl6QjQ1aE5qT01zT1JBVFZBazJBV3VKZms5djV2Rl8tRnI5b1J1WUJzZFp5WUpWdXo4OUYtY1NwWFBqQ3JyYjNZRmUxamN6Y3RXQnJNU2hfS1Y4ZTR3cURqRzdSNTdhYVJGdjAxU0l2WWYzVjc5aUZlYlluY2kybHEtUnJyQXd3RGRhVWNpak96SHVGbEY1LUdSRzRRcGVyZWc3X2lGX3hYdlJyZ0t6eVcyX2E3RnlCczZOOVQ4YUhob24xRFRNbkFKYzh4MUw2TkIwNE02U0lYYVNWdy1tR2Z3Vl93Y09ZZktoVzYxNUdKR1NRcm1uR3R6SF9vSktEblZBUVl1Z2hWVURfYjJRaG5VQjJQdWZIdkxybks2TGxtN3F6S0x3QjUtblJxLUVtcXlOV0pmMUt2RW41YkdKQzFNV3FpWTBHNU11aGpqbnFNeWZWLWJVSzVHVmx2RFJqZ2ZkN1dnT3pBekhLVFlFSm9uQnFoVGFrdEl1bHhEQl9ub3BRby1sWE1lRERsb0c0aXhvdHFSbDU0ZlV0R2RxYmJKSlpCclBkb3ctT2pJYVc4cEVQRlJQNkRubUloTXAtY05LWUxsWTNXeEtSVnBrOF9tZUlGSkxWSm5WWUFZc1AyOERQejMyMnk4ME9IR1ROakV2Z1JLUF9nNlBFRGRQWVd3dUF4dHJWcWRoN201WmdYQ0VYOWdXWUMyeE9HcDQwTWo5dElwZHQtMzBwRHB0MlhiRXNPaGdFVDA5ekthLXZxTkFNay1LMk1uQlVkNE1vUk9LR1hCZUJOTjdZVy02Q2ExRnFtUFFiWE5JWDRyblZRbnA5cmJlXzk?oc=5",
+          "title": "Cabinet Imposes 50% Export Duty on Scrap Metals to Secure Domestic Raw Materials",
+          "summary": "The Thai Cabinet approved a maximum 50% export tariff on scrap iron, copper, and aluminium for one year. This intervention seeks to halt the outflow of 1.42 million tons of metal scrap annually and supply local smelters facing severe shortages.",
+          "why": "Keeping metal scrap onshore guarantees higher domestic foundry smelting and rolling throughput, spurring abrasive cutting and grinding tool consumption.",
+          "action": "Target domestic metal recyclers, foundries, and ingot producers with high-durability heavy grinding and cutting discs.",
           "th": {
-            "title": "ค่ายรถยนต์ญี่ปุ่นและจีนยืนยันเดินหน้าลงทุนฐานการผลิตในไทยต่อเนื่อง",
-            "summary": "ผู้ผลิตรถยนต์ทั้งค่ายญี่ปุ่นและจีนยืนยันเดินหน้าสายการผลิตและลงทุนในไทยอย่างต่อเนื่อง พร้อมแนะภาครัฐเร่งขยายโครงข่ายสถานีชาร์จ EV",
-            "why": "การเดินหน้าผลิตอย่างต่อเนื่องของค่ายรถยนต์ญี่ปุ่นช่วยรักษาฐานความต้องการใช้วัสดุขัดของ MK ในไลน์ปั๊มขึ้นรูป เชื่อมประกอบ และขัดแต่งผิวโลหะ",
-            "action": "เข้าพบและรักษาความสัมพันธ์กับซัพพลายเออร์ชิ้นส่วนยานยนต์ Tier-1 สัญชาติญี่ปุ่นอย่างสม่ำเสมอเพื่อปกป้องยอดขายวัสดุขัดเดิม"
+            "title": "ครม. เคาะเก็บอากรขาออกเศษโลหะ 3 กลุ่ม 50% ดึงวัตถุดิบป้อนโรงหลอมในประเทศ",
+            "summary": "คณะรัฐมนตรีเห็นชอบจัดเก็บภาษีส่งออกเศษเหล็ก ทองแดง และอะลูมิเนียม เต็มเพดาน 50% เป็นเวลา 1 ปี เพื่อสกัดการไหลออกของเศษโลหะกว่า 1.42 ล้านตันต่อปี และแก้ปัญหาโรงงานในประเทศขาดแคลนวัตถุดิบ",
+            "why": "การล็อกเศษโลหะไว้ในประเทศช่วยให้โรงหลอมและโรงรีดโลหะไทยมีวัตถุดิบเดินเครื่องผลิตต่อเนื่อง ส่งผลบวกโดยตรงต่อความต้องการใบตัดและหินเจียรหนัก",
+            "action": "เร่งเข้าพบกลุ่มโรงหล่อ โรงหลอม และแปรรูปเศษโลหะ เพื่อนำเสนอจานขัดหยาบและใบตัดเกรดอุตสาหกรรมหนัก"
           }
         },
         {
           "id": "20261218-2",
-          "tag": "aero",
-          "rating": "amber",
-          "source": "thansettakij",
-          "date": "2026-06-16",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pbFFnQlhiSG5UMVBfTjVmMUZtNXc4ZkYyOFljMVFtQlQwalZ5WUpidFlzX3prejlBWGoydDYzUUZXMlY4bE56VFUwZnZrLVJfWlRtV2t0Wi0xOWkzeVFLTUFJOVIwUQ?oc=5",
-          "title": "EECO Explores U-Tapao Aircraft MRO Hub Collaboration with Vietjet",
-          "summary": "The EEC Office continues pushing the U-Tapao aviation maintenance hub, awaiting feasibility studies and investment proposals from Vietjet to expand commercial MRO capacity.",
-          "why": "Broadening the MRO operator base beyond Thai Airways will expand the long-term addressable market for aviation-grade abrasives and precision deburring discs.",
-          "action": "Track hangar construction timelines and prepare certified aerospace surface conditioning catalogs for upcoming MRO technical contractors.",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Forbes Thailand",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTy1UUGJ0Z0ZFQzc2bmxFcmtJUnRFUnFXeFptaTE0Z3VJTmgyWjl0c19DNWF2bXZZbkozMENZQWZzNmJEdXRadk1YVkRCRnJtZnE3bmNNUnJTV3lhaGktcHhZelZHazJkazV5YndvTzVSMHI3ZW1ucmowR3JMQnczSVlUUDQ0ME40OWFSM0ZNM3lDUnBNRmEzdi1kdmNYZmlTLXc?oc=5",
+          "title": "Six Japanese Carmakers Pledge 134 Billion Baht Investment in Thailand Over Five Years",
+          "summary": "Major Japanese automakers announced a collective 134-billion-baht investment plan in Thailand over the next five years. The funding aims to upgrade existing manufacturing lines, expand exports, and integrate local suppliers into new hybrid and electric vehicle ecosystems.",
+          "why": "Long-term capex by our core Japanese OEM segment secures sustained assembly operations and steady abrasive demand for metal finishing and body weld grinding.",
+          "action": "Strengthen technical sales engagement with Japanese Tier-1 auto parts suppliers to audit and optimize their robotic and manual polishing lines.",
           "th": {
-            "title": "อีอีซีเดินหน้าศูนย์ซ่อม MRO อู่ตะเภา เล็งดึงเวียตเจ็ทศึกษาแผนลงทุน",
-            "summary": "สำนักงาน อีอีซี เร่งขับเคลื่อนโครงการศูนย์ซ่อมอากาศยานอู่ตะเภา โดยรอผลการศึกษาและแผนลงทุนจากสายการบินเวียตเจ็ทเพื่อขยายขีดความสามารถงานซ่อมบำรุง",
-            "why": "การขยายฐานผู้ประกอบการศูนย์ซ่อมมากกว่าแค่การบินไทย จะช่วยเพิ่มกลุ่มเป้าหมายในอนาคตสำหรับวัสดุขัดเกรดการบินและงานลบคมความเที่ยงตรงสูง",
-            "action": "ติดตามความคืบหน้าการก่อสร้างโรงซ่อม พร้อมจัดทำแคตตาล็อกวัสดุขัดมาตรฐานการบินเตรียมเสนอผู้รับเหมาและทีมช่างเทคนิค"
+            "title": "6 ค่ายรถยนต์ญี่ปุ่นประกาศทุ่มงบ 1.34 แสนล้านบาท ปักหมุดลงทุนไทย 5 ปี",
+            "summary": "กลุ่มผู้ผลิตรถยนต์ญี่ปุ่นรายใหญ่ประกาศแผนลงทุนรวมกว่า 1.34 แสนล้านบาทในไทยช่วง 5 ปีข้างหน้า เพื่อปรับปรุงสายการผลิต รองรับการส่งออก และเชื่อมโยงซัพพลายเชนในประเทศเข้าสู่ยานยนต์ไฟฟ้าและไฮบริด",
+            "why": "เม็ดเงินลงทุนระยะยาวจากค่ายญี่ปุ่นซึ่งเป็นลูกค้าหลัก ช่วยรับประกันความต่อเนื่องของงานขัดแต่งรอยเชื่อม ตัวถัง และชิ้นส่วนโครงสร้างโลหะ",
+            "action": "เพิ่มการเข้าพบโรงงานชิ้นส่วนยานยนต์ญี่ปุ่น Tier-1 นำเสนอโซลูชันกระดาษทรายสายพานและจานขัดเพื่อเพิ่มประสิทธิภาพการเตรียมผิวก่อนทำสี"
           }
         },
         {
           "id": "20261218-3",
-          "tag": "steel",
+          "tag": "auto",
           "rating": "amber",
-          "source": "thairath.co.th",
-          "date": "2026-05-22",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yOEdKVkRNRnBpc1dWRGRuNzNtN1NHR09mSlc3eHpQem1iLUg4TVY0bkN2eDF4bWhhZ3JfTU5idGxKN2trZUJfS1hRMlkxZHQ5T29sTVBMdU5fTHR0V09GQ2h0c19ZSGRrVU9oaTI3eVQydWc?oc=5",
-          "title": "Steel Alliances Commend Industry Ministry Crackdown on Substandard Mills",
-          "summary": "Ten local steel associations commended the Ministry of Industry for aggressive inspections and strict legal action against non-compliant mills and substandard induction furnaces.",
-          "why": "Enforcement against illegal operations protects legitimate domestic steel fabricators and metal workshops, safeguarding consistent demand for industrial cutting and grinding abrasives.",
-          "action": "Target marketing and premium abrasive trials toward certified, TISI-compliant structural steel fabricators and metal service centers.",
+          "source": "THE BETTER",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzWHlURFdGYnJHeV9hQkQ3WXItd2dycUdpQTJ1aHJiSzNQaUxnLURIZnk5OFp6S1lXMGFNRWFjcF95d0hRVDg5SHI5emxGRmNqSVBOcTE4b3MxdW8?oc=5",
+          "title": "80% of Thai Auto Parts Makers Capable of Supplying Global EV Supply Chains",
+          "summary": "Industry studies reveal that approximately 80% of Thailand's auto parts manufacturers have existing capabilities to transition into electric vehicle parts production. Government agencies are accelerating matchmaking to plug local suppliers into international EV supply chains.",
+          "why": "The component transition shifts finishing requirements from heavy engine machining to lightweight aluminium castings and battery enclosures, which require precision deburring and fine finishing abrasives.",
+          "action": "Promote non-woven abrasive wheels, flap wheels, and fine-grit sanding discs tailored for precision aluminium and alloy component deburring.",
           "th": {
-            "title": "10 สมาคมเหล็กชื่นชมกระทรวงอุตสาหกรรม ลุยปราบโรงงานเหล็กไม่ได้มาตรฐาน",
-            "summary": "กลุ่ม 10 สมาคมผู้ผลิตเหล็กแสดงความพอใจที่กระทรวงอุตสาหกรรมเข้มงวดตรวจสอบและดำเนินการทางกฎหมายกับโรงงานเหล็กและเตาหลอมที่ไม่ผ่านเกณฑ์มาตรฐาน มอก.",
-            "why": "การปราบปรามโรงงานผิดกฎหมายช่วยรักษาเสถียรภาพให้แก่โรงแปรรูปและโครงสร้างเหล็กที่ได้มาตรฐาน ซึ่งเป็นผู้ใช้งานใบตัดและจานเจียรคุณภาพสูงเป็นประจำ",
-            "action": "มุ่งขยายยอดขายและนำเสนอสินค้าทดลองเกรดพรีเมียมแก่โรงงานแปรรูปเหล็กโครงสร้างและศูนย์บริการโลหะที่ผ่านมาตรฐาน มอก."
+            "title": "เผยชิ้นส่วนยานยนต์ไทย 80% มีศักยภาพพร้อมต่อยอดสู่ห่วงโซ่อุปทาน EV โลก",
+            "summary": "ข้อมูลชี้ผู้ผลิตชิ้นส่วนยานยนต์ไทยกว่า 80% มีความพร้อมในการปรับตัวเข้าสู่การผลิตชิ้นส่วน EV ขณะที่ภาครัฐเร่งเชื่อมโยงซัพพลายเชนไทยเข้าสู่เวทีโลก",
+            "why": "การเปลี่ยนผ่านชิ้นส่วนยานยนต์ทำให้รูปแบบการขัดเปลี่ยนจากเครื่องยนต์สันดาปไปสู่ชิ้นงานอะลูมิเนียมน้ำหนักเบาและเคสแบตเตอรี่ ซึ่งต้องการงานลบครีบละเอียดและการขัดผิวเฉพาะทาง",
+            "action": "นำเสนอผลิตภัณฑ์ลูกขัดใยสังเคราะห์และผ้าทรายเบอร์ละเอียดสำหรับงานลบคมและเก็บผิวชิ้นส่วนอะลูมิเนียมแก่โรงงานชิ้นส่วนที่เริ่มปรับไลน์ผลิต"
           }
         }
       ],
