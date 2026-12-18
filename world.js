@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-18",
-      "summary": "Today's briefing focuses on global manufacturing shifts, including smart factory adoption realities in automotive and regional metal finishing supply chain rankings, offering critical insights for surface prep and abrasives demand.",
+      "summary": "Today's briefing highlights shifting global trends in coatings innovation, steel market dynamics, and automotive manufacturing realities for 2027.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปประเด็นข่าววันนี้เน้นการเปลี่ยนแปลงของภาคการผลิตระดับโลก รวมถึงความเป็นจริงในการปรับใช้โรงงานอัจฉริยะในอุตสาหกรรมยานยนต์และการจัดอันดับห่วงโซ่อุปทานการตกแต่งผิวโลหะ ซึ่งให้ข้อมูลเชิงลึกที่สำคัญต่อความต้องการวัสดุกัดและขัด"
+        "summary": "สรุปข่าวสารประจำวันนี้เน้นย้ำแนวโน้มระดับโลกเกี่ยวกับการพัฒนานวัตกรรมสีและสารเคลือบ พลวัตของตลาดเหล็ก และความเป็นจริงในการผลิตยานยนต์สำหรับปี 2027"
       },
       "items": [
         {
           "id": "20261218-w1",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
-          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
-          "summary": "Automotive manufacturers are facing practical limits and reality checks in their smart factory and automation ambitions as they head toward 2027.",
-          "why": "Slower or more pragmatic factory automation means manual and semi-automated surface preparation, deburring, and finishing stations will remain essential in automotive component plants longer than expected.",
-          "action": "Maintain strong support and stock levels for durable manual and semi-automated grinding tools rather than over-pivoting solely on automated robotic abrasives.",
+          "tag": "coating",
+          "rating": "green",
+          "source": "European Coatings",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
+          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
+          "summary": "The European coatings industry focuses on digital transformation, sustainability, and next-generation product innovation.",
+          "why": "New coating formulations and sustainability standards directly impact surface preparation and sanding requirements.",
+          "action": "Monitor eco-friendly coating trends to align our abrasive surface prep solutions with modern finishing demands.",
           "th": {
-            "title": "ความทะเยอทะยานของโรงงานอัจฉริยะในอุตสาหกรรมยานยนต์เผชิญกับความเป็นจริงสำหรับปี 2027",
-            "summary": "ผู้ผลิตยานยนต์กำลังเผชิญกับข้อจำกัดทางปฏิบัติและความจริงในการดำเนินงานโรงงานอัจฉริยะและระบบอัตโนมัติมุ่งสู่ปี 2027",
-            "why": "ระบบอัตโนมัติในโรงงานที่ช้าลงหรือมีความสมจริงมากขึ้น หมายความว่ากระบวนการเตรียมผิว การลบคม และการขัดแบบใช้แรงงานคนและกึ่งอัตโนมัติจะยังคงมีความสำคัญในโรงงานผลิตชิ้นส่วนยานยนต์นานกว่าที่คาดไว้",
-            "action": "รักษาระดับการสนับสนุนและสต็อกสินค้าสำหรับเครื่องมือขัดแบบใช้มือและกึ่งอัตโนมัติที่มีความทนทาน แทนที่จะมุ่งเน้นไปที่วัสดุกัดสำหรับหุ่นยนต์อัตโนมัติเพียงอย่างเดียว"
+            "title": "กำหนดอนาคตใหม่แห่งวงการเคลือบผิว: นวัตกรรม ความยั่งยืน และพลังดิจิทัล",
+            "summary": "อุตสาหกรรมสีและสารเคลือบในยุโรปมุ่งเน้นการเปลี่ยนแปลงทางดิจิทัล ความยั่งยืน และนวัตกรรมผลิตภัณฑ์รุ่นใหม่",
+            "why": "สูตรสารเคลือบใหม่และมาตรฐานความยั่งยืนส่งผลโดยตรงต่อข้อกำหนดในการเตรียมพื้นผิวและการขัดกระดาษทราย",
+            "action": "ติดตามแนวโน้มสารเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมเพื่อปรับโซลูชันการเตรียมพื้นผิวของเราให้สอดคล้องกับความต้องการในการขัดที่ทันสมัย"
           }
         },
         {
           "id": "20261218-w2",
           "tag": "steel",
-          "rating": "green",
-          "source": "Lansing State Journal",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUl9lTmo2TkJ0TDhtQ1pVZllJTGwzYlp1UzZzVHpDb1dKU0RKX3lFNjlLdVpwaWcyNTlQdE1NWDI1bGNuVnRJMF83d2wteXU5RllXWHdWbDRYdzhjODFNU0p6UHd2Wm84ZGF5NE5VZmYyZ3J0UF9mRkxlV3hfbTVQWTRydnZyMHZublBnMVJGcUxyMl9id1RsMjlCNkdUSXNBQS1BN05FM2g1Z1ZrTFIzbHhkVjJvcnQ5VlZkYUgzRWQ2VF9OU1s4ZGt6bkhfQkNWdWZwRTF4dlQ?oc=5",
-          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
-          "summary": "A new comparative ranking highlights top metal surface finishing solutions suppliers in China, emphasizing competitive shifts in global metal processing.",
-          "why": "China remains a dominant force in metal surface treatment equipment and consumables, influencing regional price competition and technology benchmarks for our industry.",
-          "action": "Monitor Chinese surface finishing innovations and pricing trends to stay competitive against imported finishing alternatives.",
+          "rating": "amber",
+          "source": "World Economic Forum",
+          "date": "2026-04-21",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3hudkhpWE9BVTdWSk5BQWV2SWpBNHZxOUFfY2Rxcy0weW4tc2c2UFE1blAwRjVvYzRFcE9TdW1iVTdfYXBSVGk0UER5ZDVFQkZybG51bEY2QmhYemE3anRJbERYRW9KUkZHcHZ2eHZCMTRSMWlYMklYTDNPdzZGYzZZOFQtblNBMktoS2RNSndvX1dDRlZQSlBUT1pVdE1FN0ozOFZibUxlaHFGT1FjNUpZWEEyZGFrMTJUTXhPNA?oc=5",
+          "title": "How the Iran war is disrupting India's steel production amid fuel shortages and rising costs",
+          "summary": "Geopolitical conflicts and fuel shortages are causing cost pressures and supply chain disruptions for steel production in major regions.",
+          "why": "Steel production costs and output fluctuations directly affect metal fabrication activity and our industrial abrasive sales.",
+          "action": "Keep an eye on metal market cost volatility and adjust inventory pricing strategies for industrial clients.",
           "th": {
-            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะชั้นนำในจีน: การเปรียบเทียบจัดอันดับ",
-            "summary": "การจัดอันดับเชิงเปรียบเทียบใหม่เน้นย้ำถึงซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะชั้นนำในประเทศจีน โดยเน้นการเปลี่ยนแปลงด้านการแข่งขันในการแปรรูปโลหะระดับโลก",
-            "why": "ประเทศจีนยังคงเป็นกำลังสำคัญในด้านอุปกรณ์และวัสดุสิ้นเปลืองสำหรับการบำบัดผิวโลหะ ซึ่งมีอิทธิพลต่อการแข่งขันด้านราคาระดับภูมิภาคและเกณฑ์มาตรฐานเทคโนโลยีสำหรับอุตสาหกรรมของเรา",
-            "action": "ติดตามนวัตกรรมการตกแต่งผิวและแนวโน้มราคาจากจีนเพื่อรักษาความสามารถในการแข่งขันกับทางเลือกการขัดผิวคู่นำเข้า"
+            "title": "สงครามอิหร่านส่งผลกระทบต่อการผลิตเหล็กของอินเดียท่ามกลางภาวะขาดแคลนเชื้อเพลิงและต้นทุนที่สูงขึ้น",
+            "summary": "ความขัดแย้งทางภูมิรัฐศาสตร์และการขาดแคลนเชื้อเพลิงกำลังสร้างแรงกดดันด้านต้นทุนและความปั่นป่วนในห่วงโซ่อุปทานการผลิตเหล็กในภูมิภาคหลัก",
+            "why": "ต้นทุนการผลิตเหล็กและความผันผวนของผลผลิตส่งผลโดยตรงต่อกิจกรรมการแปรรูปโลหะและยอดขายวัสดุขัดอุตสาหกรรมของเรา",
+            "action": "จับตาความผันผวนของต้นทุนตลาดโลหะและปรับกลยุทธ์การกำหนดราคาสต็อกสินค้าสำหรับลูกค้ากลุ่มอุตสาหกรรม"
           }
         },
         {
           "id": "20261218-w3",
-          "tag": "steel",
+          "tag": "auto",
           "rating": "green",
-          "source": "Detroit Free Press",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "An analysis comparing ten major global metal surface finishing players provides benchmarks on industrial competitiveness and capabilities.",
-          "why": "Understanding how top global players position their finishing solutions helps benchmark product quality, coating durability, and customer expectations in metal fabrication.",
-          "action": "Use global competitor standards to evaluate our abrasive product portfolio for metal grinding and deburring.",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
+          "summary": "Automotive manufacturers are facing practical challenges in scaling smart factory ambitions heading into 2027, balancing automation with workforce realities.",
+          "why": "Slower or cautious smart factory automation means plants will continue relying on skilled manual or semi-automated grinding and finishing processes.",
+          "action": "Maintain focus on high-durability coated abrasives that perform well in both automated robotic cells and manual metal finishing.",
           "th": {
-            "title": "ซัพพลายเออร์การตกแต่งผิวโลหะ: การเปรียบเทียบจัดอันดับผู้เล่นระดับโลกสิบราย",
-            "summary": "การวิเคราะห์เปรียบเทียบผู้เล่นรายใหญ่ด้านการตกแต่งผิวโลหะระดับโลก 10 ราย ให้เกณฑ์มาตรฐานด้านความสามารถในการแข่งขันและขีดความสามารถทางอุตสาหกรรม",
-            "why": "การทำความเข้าใจว่าผู้เล่นระดับโลกชั้นนำวางตำแหน่งโซลูชันการตกแต่งผิวอย่างไร ช่วยเป็นบรรทัดฐานในการประเมินคุณภาพสินค้า ความทนทานของสารเคลือบ และความคาดหวังของลูกค้าในการผลิตโลหะ",
-            "action": "ใช้มาตรฐานของคู่แข่งระดับโลกเพื่อประเมินกลุ่มผลิตภัณฑ์วัสดุกัดและขัดโลหะของเรา"
+            "title": "กลไกมนุษย์: ความทะเยอทะยานด้านโรงงานอัจฉริยะของยานยนต์เผชิญหน้ากับความเป็นจริงสำหรับปี 2027",
+            "summary": "ผู้ผลิตยานยนต์กำลังเผชิญกับความท้าทายในทางปฏิบัติในการขยายขนาดโรงงานอัจฉริยะมุ่งสู่ปี 2027 โดยต้องสร้างความสมดุลระหว่างระบบอัตโนมัติและความเป็นจริงของแรงงาน",
+            "why": "การเปลี่ยนผ่านสู่โรงงานอัจฉริยะที่ระมัดระวังขึ้นหมายความว่าโรงงานยังคงต้องพึ่งพากระบวนการขัดและตกแต่งผิวด้วยมือหรือกึ่งอัตโนมัติที่มีทักษะ",
+            "action": "มุ่งเน้นกระดาษทรายและผ้าทรายความทนทานสูงที่ใช้งานได้ดีทั้งในเซลล์หุ่นยนต์อัตโนมัติและงานตกแต่งโลหะด้วยมือ"
           }
         }
       ]
