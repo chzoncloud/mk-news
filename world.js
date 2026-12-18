@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-18",
-      "summary": "Today's briefing highlights shifting global trends in coatings innovation, steel market dynamics, and automotive manufacturing realities for 2027.",
-      "directCount": 3,
+      "summary": "Today's briefing features 3 selected stories focusing on global EV battery manufacturing trends, Chinese automotive consolidation, and regional growth forecasts for bonded abrasives, helping you track shifts in metalwork demand.",
+      "directCount": 1,
       "th": {
-        "summary": "สรุปข่าวสารประจำวันนี้เน้นย้ำแนวโน้มระดับโลกเกี่ยวกับการพัฒนานวัตกรรมสีและสารเคลือบ พลวัตของตลาดเหล็ก และความเป็นจริงในการผลิตยานยนต์สำหรับปี 2027"
+        "summary": "สรุปข้อมูลประจำวันคัดเลือกข่าวสำคัญ 3 เรื่องที่เน้นแนวโน้มการผลิตแบตเตอรี่ EV ระดับโลก การควบรวมกิจการยานยนต์ของจีน และการคาดการณ์ตลาดวัสดุขัดถูแบบมีกาวประสาน ช่วยให้คุณติดตามความต้องการในงานโลหะได้ดีขึ้น"
       },
       "items": [
         {
           "id": "20261218-w1",
-          "tag": "coating",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "The European coatings industry focuses on digital transformation, sustainability, and next-generation product innovation.",
-          "why": "New coating formulations and sustainability standards directly impact surface preparation and sanding requirements.",
-          "action": "Monitor eco-friendly coating trends to align our abrasive surface prep solutions with modern finishing demands.",
+          "source": "IndexBox",
+          "date": "2026-12-11",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVnIwb2lIM0t0WUFDZXFUc1VmN2JDdVpwTTRrOEV2M29RWTdIVS1SYTNxMGtQWWpJSXV2ai1IeTdBQUdtTk43akdURWgzdk5ZQXZGSFFONmNrV2NxZy1oRjNnTDlCcGFlQ1RsYnhOTFlBc0tkXzFxWDQxTHFLVVN6WmdRUDFoWTRyMXBrTktOYU5ob0tfRmlJd3RaZXptWGhlc2NPZnJ4a1FfWlk?oc=5",
+          "title": "Bonded Abrasives Market in Australia: Size, Trends and Forecast to 2035",
+          "summary": "A comprehensive market size and growth forecast report analyzing bonded abrasives demand in Australia through 2035.",
+          "why": "Provides regional growth indicators for grinding wheels and heavy-duty bonded abrasive products used in metal fabrication.",
+          "action": "Monitor long-term demand projections for bonded products in heavy industrial sectors.",
           "th": {
-            "title": "กำหนดอนาคตใหม่แห่งวงการเคลือบผิว: นวัตกรรม ความยั่งยืน และพลังดิจิทัล",
-            "summary": "อุตสาหกรรมสีและสารเคลือบในยุโรปมุ่งเน้นการเปลี่ยนแปลงทางดิจิทัล ความยั่งยืน และนวัตกรรมผลิตภัณฑ์รุ่นใหม่",
-            "why": "สูตรสารเคลือบใหม่และมาตรฐานความยั่งยืนส่งผลโดยตรงต่อข้อกำหนดในการเตรียมพื้นผิวและการขัดกระดาษทราย",
-            "action": "ติดตามแนวโน้มสารเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมเพื่อปรับโซลูชันการเตรียมพื้นผิวของเราให้สอดคล้องกับความต้องการในการขัดที่ทันสมัย"
+            "title": "ตลาดวัสดุขัดถูแบบมีกาวประสานในออสเตรเลีย: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
+            "summary": "รายงานการวิเคราะห์ขนาดตลาดและการเติบโตของความต้องการวัสดุขัดถูแบบมีกาวประสานในออสเตรเลียจนถึงปี 2035",
+            "why": "ให้ตัวชี้วัดการเติบโตระดับภูมิภาคสำหรับล้อเจียรและผลิตภัณฑ์วัสดุขัดถูแบบมีกาวประสานงานหนักที่ใช้ในอุตสาหกรรมแปรรูปโลหะ",
+            "action": "ติดตามแนวโน้มความต้องการระยะยาวสำหรับผลิตภัณฑ์กลุ่มงานหนักในภาคอุตสาหกรรม"
           }
         },
         {
           "id": "20261218-w2",
-          "tag": "steel",
+          "tag": "auto",
           "rating": "amber",
-          "source": "World Economic Forum",
-          "date": "2026-04-21",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3hudkhpWE9BVTdWSk5BQWV2SWpBNHZxOUFfY2Rxcy0weW4tc2c2UFE1blAwRjVvYzRFcE9TdW1iVTdfYXBSVGk0UER5ZDVFQkZybG51bEY2QmhYemE3anRJbERYRW9KUkZHcHZ2eHZCMTRSMWlYMklYTDNPdzZGYzZZOFQtblNBMktoS2RNSndvX1dDRlZQSlBUT1pVdE1FN0ozOFZibUxlaHFGT1FjNUpZWEEyZGFrMTJUTXhPNA?oc=5",
-          "title": "How the Iran war is disrupting India's steel production amid fuel shortages and rising costs",
-          "summary": "Geopolitical conflicts and fuel shortages are causing cost pressures and supply chain disruptions for steel production in major regions.",
-          "why": "Steel production costs and output fluctuations directly affect metal fabrication activity and our industrial abrasive sales.",
-          "action": "Keep an eye on metal market cost volatility and adjust inventory pricing strategies for industrial clients.",
+          "source": "IEA - International Energy Agency",
+          "date": "2026-05-20",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmhMdjBTMHNNQVA3WnI0QWx2dnlrZDVLUklVdE1XNmsxeEVPZ2tUN0pVUkstbzBOYXZsbFVjcVhpWk8wUXlvRGhUcVR4alN2TmQyQ1Y0SnVhMUVoeEtna2V2R0ZSdGVoR2hTQVZBaFdqdG5INHdoVzUzNW93TkxfNVUxVQ?oc=5",
+          "title": "Electric vehicle batteries - Global EV Outlook 2026",
+          "summary": "An in-depth IEA report detailing the global supply chains, manufacturing capacities, and material trends for EV batteries.",
+          "why": "EV battery casing and structural components require precise metal surface prep, deburring, and welding cleanup.",
+          "action": "Keep an eye on EV battery structural design changes that impact metal finishing requirements.",
           "th": {
-            "title": "สงครามอิหร่านส่งผลกระทบต่อการผลิตเหล็กของอินเดียท่ามกลางภาวะขาดแคลนเชื้อเพลิงและต้นทุนที่สูงขึ้น",
-            "summary": "ความขัดแย้งทางภูมิรัฐศาสตร์และการขาดแคลนเชื้อเพลิงกำลังสร้างแรงกดดันด้านต้นทุนและความปั่นป่วนในห่วงโซ่อุปทานการผลิตเหล็กในภูมิภาคหลัก",
-            "why": "ต้นทุนการผลิตเหล็กและความผันผวนของผลผลิตส่งผลโดยตรงต่อกิจกรรมการแปรรูปโลหะและยอดขายวัสดุขัดอุตสาหกรรมของเรา",
-            "action": "จับตาความผันผวนของต้นทุนตลาดโลหะและปรับกลยุทธ์การกำหนดราคาสต็อกสินค้าสำหรับลูกค้ากลุ่มอุตสาหกรรม"
+            "title": "แบตเตอรี่รถยนต์ไฟฟ้า - แนวโน้มยานยนต์ไฟฟ้าโลกปี 2026",
+            "summary": "รายงานเชิงลึกจาก IEA ที่ระบุถึงห่วงโซ่อุปทานระดับโลก กำลังการผลิต และแนวโน้มวัสดุสำหรับแบตเตอรี่ EV",
+            "why": "โครงสร้างและเปลือกหุ้มแบตเตอรี่ EV ต้องผ่านกระบวนการเตรียมผิวโลหะ การลบคม และการทำความสะอาดแนวเชื่อมที่แม่นยำ",
+            "action": "จับตาดูการเปลี่ยนแปลงการออกแบบโครงสร้างแบตเตอรี่ EV ที่ส่งผลต่อความต้องการงานขัดผิวโลหะ"
           }
         },
         {
           "id": "20261218-w3",
           "tag": "auto",
-          "rating": "green",
+          "rating": "amber",
           "source": "Automotive Manufacturing Solutions",
-          "date": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
-          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
-          "summary": "Automotive manufacturers are facing practical challenges in scaling smart factory ambitions heading into 2027, balancing automation with workforce realities.",
-          "why": "Slower or cautious smart factory automation means plants will continue relying on skilled manual or semi-automated grinding and finishing processes.",
-          "action": "Maintain focus on high-durability coated abrasives that perform well in both automated robotic cells and manual metal finishing.",
+          "date": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMExMd0h3VTZZUGVhTmVoNENZT0RDYkZhOFlTUzZUd3RmT0RNRGJKVjlQVTBmRnkwa21iZEl6ZlNJYmIzVTjjQzU1eGhrcTFPOHhNQWRlSWVWaDlwR2FIVGZmSWJlQk00ZmNRUE5oc1owOGtPSzM2QzNCY0R4YXJNdjdwWExHVzNDM1JXSGRpMnNTdHQ1QXdnWlk2MFlFc21GRXd5QjVVYVItalFMN2hjZmZqZi1nd2I5aVBhYlRhbTQ?oc=5",
+          "title": "China's car industry consolidation begins: who will survive?",
+          "summary": "Analysis of the ongoing market consolidation among Chinese automotive manufacturers and what it means for global competitiveness.",
+          "why": "Automotive market shifts in China directly influence regional tier-1 component manufacturing output and surface finishing supply needs.",
+          "action": "Evaluate how Chinese automotive supply chain realignments affect regional manufacturing parts demand.",
           "th": {
-            "title": "กลไกมนุษย์: ความทะเยอทะยานด้านโรงงานอัจฉริยะของยานยนต์เผชิญหน้ากับความเป็นจริงสำหรับปี 2027",
-            "summary": "ผู้ผลิตยานยนต์กำลังเผชิญกับความท้าทายในทางปฏิบัติในการขยายขนาดโรงงานอัจฉริยะมุ่งสู่ปี 2027 โดยต้องสร้างความสมดุลระหว่างระบบอัตโนมัติและความเป็นจริงของแรงงาน",
-            "why": "การเปลี่ยนผ่านสู่โรงงานอัจฉริยะที่ระมัดระวังขึ้นหมายความว่าโรงงานยังคงต้องพึ่งพากระบวนการขัดและตกแต่งผิวด้วยมือหรือกึ่งอัตโนมัติที่มีทักษะ",
-            "action": "มุ่งเน้นกระดาษทรายและผ้าทรายความทนทานสูงที่ใช้งานได้ดีทั้งในเซลล์หุ่นยนต์อัตโนมัติและงานตกแต่งโลหะด้วยมือ"
+            "title": "การเริ่มต้นควบรวมอุตสาหกรรมยานยนต์ของจีน: ใครจะอยู่รอด?",
+            "summary": "วิเคราะห์การควบรวมตลาดที่กำลังดำเนินอยู่ท่ามกลางผู้ผลิตรถยนต์ของจีนและผลกระทบต่อความสามารถในการแข่งขันระดับโลก",
+            "why": "ความเปลี่ยนแปลงในตลาดรถยนต์จีนส่งผลโดยตรงต่อปริมาณการผลิตชิ้นส่วนยานยนต์ Tier-1 และความต้องการใช้วัสดุขัดผิว",
+            "action": "ประเมินว่าการปรับโครงสร้างห่วงโซ่อุปทานยานยนต์จีนส่งผลต่อความต้องการชิ้นส่วนการผลิตในภูมิภาคอย่างไร"
           }
         }
       ]
