@@ -2,6 +2,71 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-19",
+      "summary": "There are relatively few new news items today. The ongoing government initiative to strengthen local automotive supply chains remains a primary growth catalyst for metal finishing and abrasive consumption.",
+      "directCount": 1,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มากนัก โดยประเด็นหลักยังคงอยู่ที่ภาครัฐเร่งดึงดูดการลงทุนเพื่อเสริมความแข็งแกร่งให้ซัพพลายเชนชิ้นส่วนยานยนต์ในประเทศ ซึ่งเป็นปัจจัยบวกหลักต่อความต้องการใช้วัสดุขัดแต่งผิวโลหะ"
+      },
+      "items": [
+        {
+          "id": "20261219-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "thansettakij",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EV3dhVFp4TWp5S3J3TU16RllWanV2cGd6a0Q1QVpCaW1VR2tDRFV6eURSdWNBVG8ybXlZeU5ZWi1BNmxxU0tNeUFBYzNsN1pXODZ6REhQOE5Rd0k?oc=5",
+          "title": "Thai Government Accelerates Automotive Push to Draw Global Tech into Local Supply Chain",
+          "summary": "The government is intensifying efforts to attract global technology and automotive investments, aiming to integrate domestic part makers into international supply chains.",
+          "why": "Expansion of local automotive component manufacturing directly creates higher shop-floor demand for surface preparation, deburring, and polishing abrasives.",
+          "action": "Approach Tier 1 and Tier 2 auto part manufacturers to audit their current grinding processes and propose cost-effective abrasive solutions.",
+          "th": {
+            "title": "รัฐบาลเร่งเครื่องอุตฯ ยานยนต์ ดึงทุนเทคโนโลยีโลกปั้นซัพพลายเชนไทย",
+            "summary": "รัฐบาลเดินหน้าผลักดันนโยบายดึงดูดการลงทุนด้านเทคโนโลยีและยานยนต์ระดับโลก มุ่งเสริมแกร่งและเชื่อมโยงผู้ผลิตชิ้นส่วนในประเทศเข้าสู่ห่วงโซ่อุปทานสากล",
+            "why": "การขยายตัวของการผลิตชิ้นส่วนในประเทศช่วยเพิ่มไลน์การผลิตที่ต้องใช้วัสดุขัดแต่งผิว เจียร และลบครีบชิ้นงานโลหะโดยตรง",
+            "action": "เร่งเข้าพบผู้ผลิตชิ้นส่วนยานยนต์ Tier 1 และ Tier 2 เพื่อตรวจสอบกระบวนการขัดผิวและนำเสนอวัสดุขัดคุณภาพสูงที่คุ้มค่ากว่า"
+          }
+        },
+        {
+          "id": "20261219-2",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "thansettakij",
+          "date": "2026-06-16",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pbFFnQlhiSG5UMVBfTjVmMUZtNXc4ZkYyOFljMVFtQlQwalZ5WUpidFlzX3prejlBWGoydDYzUUZXMlY4bE56VFUwZnZrLVJfWlRtV2t0Wi0xOWkzeVFLTUFJOVIwUQ?oc=5",
+          "title": "EECO Eyes U-Tapao MRO Hub as VietJet Studies Aircraft Maintenance Investment",
+          "summary": "EECO reported that budget carrier VietJet is exploring an investment plan to establish an aircraft maintenance facility at U-Tapao airport.",
+          "why": "Attracting multiple airline MRO centers to U-Tapao signals long-term domestic expansion for aerospace-grade certified abrasives and precision surface prep products.",
+          "action": "Track U-Tapao facility developments and prepare product compliance documentation for aerospace MRO abrasive requirements.",
+          "th": {
+            "title": "EECO ปักหมุดศูนย์ซ่อมฯ อู่ตะเภา รอ ‘เวียตเจ็ท’ ศึกษาชงแผนลงทุน",
+            "summary": "สกพอ. เผยสายการบินเวียตเจ็ทกำลังศึกษาแผนการลงทุนจัดตั้งศูนย์ซ่อมบำรุงอากาศยาน (MRO) ในพื้นที่สนามบินอู่ตะเภา",
+            "why": "การมีสายการบินหลายแห่งสนใจตั้งศูนย์ซ่อมที่อู่ตะเภาสะท้อนถึงโอกาสระยะยาวสำหรับตลาดวัสดุขัดเกรดการบินและงานเตรียมผิวเฉพาะทางในไทย",
+            "action": "ติดตามความคืบหน้าของโครงการที่อู่ตะเภา และเตรียมความพร้อมด้านเอกสารรับรองมาตรฐานสินค้าสำหรับงานซ่อมบำรุงอากาศยาน"
+          }
+        },
+        {
+          "id": "20261219-3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "www.thairath.co.th",
+          "date": "2026-05-22",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yOEdKVkRNRnBpc1dWRGRuNzNtN1NHR09mSlc3eHpQem1iLUg4TVY0bkN2eDF4bWhhZ3JfTU5idGxKN2trZUJfS1hRMlkxZHQ5T29sTVBMdU5fTHR0V09GQ2h0c19ZSGRrVU9oaTI3eVQydWc?oc=5",
+          "title": "Steel Associations Praise Industry Ministry for Crackdown on Substandard Mills",
+          "summary": "Ten Thai steel associations expressed support for the Ministry of Industry's strict enforcement against non-compliant factories and substandard induction furnace operators.",
+          "why": "Curtailing substandard production supports legitimate, standardized steel and metal fabricators who maintain consistent production cycles and consumable abrasive demand.",
+          "action": "Target certified steel mills and structural metal fabricators with high-durability cutting and heavy grinding wheel offerings.",
+          "th": {
+            "title": "10 สมาคมเหล็กปลื้มกระทรวงอุตสาหกรรม กล้าชนผู้กระทำผิด เชือดโรงงานผลิตเหล็กไม่ได้มาตรฐาน",
+            "summary": "10 สมาคมเหล็กในไทยแสดงความพอใจที่กระทรวงอุตสาหกรรมบังคับใช้กฎหมายเข้มงวด จัดการโรงงานผลิตเหล็กไม่ได้มาตรฐานและเตาหลอมที่ผิดกฎระเบียบ",
+            "why": "การกวาดล้างโรงงานไร้มาตรฐานช่วยหนุนให้โรงงานเหล็กและแปรรูปโลหะมาตรฐานเดินเครื่องผลิตต่อเนื่อง ส่งผลให้ความต้องการใช้วัสดุขัดและใบเจียรมีเสถียรภาพ",
+            "action": "ขยายการเข้าพบโรงงานผลิตเหล็กและโครงสร้างโลหะมาตรฐาน เพื่อนำเสนอใบเจียรและใบตัดสำหรับงานหนักที่ทนทานและปลอดภัย"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-18",
       "summary": "Today has limited new developments; key highlights center on a major 50% scrap metal export duty to retain industrial feedstock and long-term Japanese automotive commitments strengthening domestic supply chains.",
       "directCount": 2,
@@ -937,5 +1002,5 @@ window.NEWS_ARCHIVE = {
       "terms": {}
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 };
