@@ -1,7 +1,89 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "days": [
+    {
+      "date": "2026-12-20",
+      "summary": "Today's briefing focuses on niche surface finishing technologies, orbital sander equipment growth, and global manufacturing shifts affecting automotive and steel sectors.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปข่าวประจำวันนี้เน้นไปที่เทคโนโลยีการตกแต่งพื้นผิวเฉพาะกลุ่ม การเติบโตของอุปกรณ์ขัดกระดาษทรายแบบทรูกลม และการเปลี่ยนแปลงการผลิตระดับโลกที่ส่งผลต่ออุตสาหกรรมยานยนต์และเหล็ก"
+      },
+      "items": [
+        {
+          "id": "20261220-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "IndexBox",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb2tzMXlaSDdlel8ydlBnX0JTLUVDMDF5bjBFWGNxRWJ2Q1loaFZOMDdIOEZvaXJxSXFRV09NVW9QQlFMUWVkV2pQRlZuN2Z2WVFVT2p6SXRZN2hvUG9YblhSLWJfSnJIMFF2bUpRSXN0RC1QRDZaSE1vN2ljR3FRTDMzZnJTQWQteHpUREVscjRmZ1g0Z01hbkhpaHA2bENndWFjSE1mVkpORzM3V2dnbV8xWUpZV1BYVzdV?oc=5",
+          "title": "Orbital Sander Set Market Demand Advances Toward 2035 as Renovation and E-Commerce Expand",
+          "summary": "The global market demand for orbital sander sets is expanding steadily through 2035, driven by DIY home renovations and booming e-commerce distribution channels.",
+          "why": "Higher sales of orbital sanders directly stimulate the recurring demand for hook-and-loop sanding discs and abrasive sheets.",
+          "action": "Ensure steady stock of backing pads and abrasive discs compatible with popular orbital sander sizes.",
+          "th": {
+            "title": "ความต้องการตลาดชุดเครื่องขัดกระดาษทรายแบบสั่นเติบโตถึงปี 2035 ตามการขยายตัวของการซ่อมแซมบ้านและอีคอมเมิร์ซ",
+            "summary": "ความต้องการตลาดโลกสำหรับชุดเครื่องขัดกระดาษทรายแบบสั่นกำลังเติบโตอย่างต่อเนื่องถึงปี 2035 โดยได้รับแรงหนุนจากการซ่อมแซมบ้านด้วยตนเองและช่องทางการจัดจำหน่ายอีคอมเมิร์ซที่เติบโต",
+            "why": "ยอดขายเครื่องขัดกระดาษทรายแบบสั่นที่สูงขึ้นช่วยกระตุ้นความต้องการกระดาษทรายกลมและแผ่นขัดแบบหนามเตยอย่างต่อเนื่อง",
+            "action": "รักษาสต็อกแป้นรองขัดและกระดาษทรายให้เพียงพอและรองรับขนาดเครื่องขัดยอดนิยม"
+          }
+        },
+        {
+          "id": "20261220-w2",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "IndexBox",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN3oxX3lNanVEZEFMenFuTjZPS2ZwSzRmNG02RGx4bVd5WWhBT19lMThwcVloX1g5aDlJcjV6MlVyQTR6T1BSZ3Z2VEJ6aFVHRGxCbEdlZUx5WExuQm9wOVp5X0dnSmo4YjlUMHk4S2p5NUFtcThpVXA5LXBBZDJiVUNKTWxNSWtBYW1VYTZraVNDRXVadkx4ZnUwOVZHbVEzQy1iMw?oc=5",
+          "title": "Polishing Media Market in Spain: Size, Trends and Forecast to 2035",
+          "summary": "A comprehensive analysis highlights regional trends and long-term forecasts for polishing media and surface finishing compounds in Europe.",
+          "why": "Polishing media go hand-in-hand with abrasive products in mass finishing and deburring workflows for metal parts.",
+          "action": "Monitor European formulation standards for polishing compounds to benchmark high-end surface finish requirements.",
+          "th": {
+            "title": "ตลาดสื่อขัดเงาในสเปน: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
+            "summary": "การวิเคราะห์เชิงลึกเน้นย้ำถึงแนวโน้มระดับภูมิภาคและการคาดการณ์ระยะยาวสำหรับสื่อขัดเงาและสารขัดผิวในยุโรป",
+            "why": "สื่อขัดเงาเป็นผลิตภัณฑ์ที่ใช้งานควบคู่กับวัสดุกัดกร่อนในกระบวนการขัดลบครีบและขัดเงาชิ้นส่วนโลหะ",
+            "action": "ติดตามมาตรฐานสูตรผลิตภัณฑ์ขัดเงาของยุโรปเพื่อใช้เป็นเกณฑ์มาตรฐานสำหรับความต้องการพื้นผิวคุณภาพสูง"
+          }
+        },
+        {
+          "id": "20261220-w3",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
+          "summary": "Automotive manufacturers are scaling back overly ambitious fully automated factory plans, blending robotics with skilled human operators for greater manufacturing flexibility.",
+          "why": "Manual finishing, sanding, and deburring stations remain critical in automotive body shops where rigid automation falls short.",
+          "action": "Target marketing toward Tier-1 auto parts suppliers balancing automation with skilled manual finishing labor.",
+          "th": {
+            "title": "ความทะเยอทะยานด้านโรงงานอัจฉริยะของอุตสาหกรรมยานยนต์เผชิญหน้ากับความเป็นจริงในปี 2027",
+            "summary": "ผู้ผลิตยานยนต์กำลังลดแผนโรงงานอัตโนมัติเต็มรูปแบบที่เกินความจำเป็นลง โดยหันมาผสมผสานระหว่างหุ่นยนต์และพนักงานที่มีทักษะเพื่อให้เกิดความยืดหยุ่นในการผลิตมากขึ้น",
+            "why": "สถานีขัดผิว ขัดกระดาษทราย และลบครีบแบบใช้แรงงานคนยังคงมีความสำคัญอย่างยิ่งในสายการผลิตรถยนต์ที่ระบบอัตโนมัติยังทำได้ไม่สมบูรณ์",
+            "action": "มุ่งเน้นการทำตลาดไปยังผู้ผลิตชิ้นส่วนยานยนต์ระดับ Tier-1 ที่ผสมผสานระบบอัตโนมัติเข้ากับแรงงานขัดแต่งฝีมือ"
+          }
+        },
+        {
+          "id": "20261220-w4",
+          "tag": "steel",
+          "rating": "white",
+          "source": "Progressive Policy Institute",
+          "date": "2026-09-23",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
+          "title": "American Industry Is Using Less Steel",
+          "summary": "Recent economic shifts indicate that domestic manufacturing industries in the US are consuming lower absolute volumes of raw steel.",
+          "why": "Changes in raw steel consumption patterns signal shifts in heavy industry output and metal fabrication demand.",
+          "action": "Keep this as macro background context; local industrial demand in Southeast Asia remains driven by different infrastructure cycles.",
+          "th": {
+            "title": "อุตสาหกรรมอเมริกันกำลังใช้เหล็กน้อยลง",
+            "summary": "การเปลี่ยนแปลงทางเศรษฐกิจล่าสุดบ่งชี้ว่าอุตสาหกรรมการผลิตภายในสหรัฐฯ กำลังบริโภคปริมาณเหล็กดิบโดยรวมลดลง",
+            "why": "การเปลี่ยนแปลงรูปแบบการบริโภคเหล็กดิบสะท้อนถึงการเปลี่ยนแปลงของผลผลิตอุตสาหกรรมหนักและความต้องการแปรรูปโลหะ",
+            "action": "เก็บไว้เป็นข้อมูลภาพรวมมหภาค ความต้องการอุตสาหกรรมในเอเชียตะวันออกเฉียงใต้ยังคงขับเคลื่อนด้วยวัฏจักรโครงสร้างพื้นฐานที่แตกต่างกัน"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "summary": "Today's briefing highlights global shifts in metal surface finishing, steel industry headwinds with surplus supply and protectionism, and new technological trajectories in industrial coatings and smart manufacturing.",
@@ -848,70 +930,6 @@ window.WORLD_ARCHIVE = {
             "summary": "อุตสาหกรรมโลหะแสดงความกังวลเกี่ยวกับต้นทุนที่สูงขึ้นและความไม่แน่นอนของตลาดอันเนื่องมาจากความตึงเครียดทางการค้าระหว่างแคนาดาและสหรัฐอเมริกา",
             "why": "ข้อพิพาททางการค้าและความผันผวนของต้นทุนโลหะส่งผลกระทบต่อผู้ผลิตชิ้นส่วนและแปรรูปโลหะ ซึ่งกระทบโดยตรงต่อการซื้อวัสดุสิ้นเปลืองสำหรับงานเจียรและลบคม",
             "action": "ติดตามความเคลื่อนไหวของต้นทุนวัตถุดิบโลหะเนื่องจากมักส่งผลให้ลูกค้ากลุ่มแปรรูปโลหะปรับตัวเพื่อลดต้นทุน"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "summary": "Today's briefing focuses on global abrasive market expansions, advanced surface finishing technologies for niche materials, and manufacturing shifts in steel and EV sectors.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปประเด็นสำคัญวันนี้เน้นการขยายตัวของตลาดวัสดุขัดทั่วโลก เทคโนโลยีการตกแต่งพื้นผิวขั้นสูงสำหรับวัสดุเฉพาะกลุ่ม และการเปลี่ยนแปลงการผลิตในภาคส่วนเหล็กและยานยนต์ไฟฟ้า"
-      },
-      "items": [
-        {
-          "id": "20261206-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Montgomery Advertiser",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlY5ejk0V1ZpcnJZRWVCNVV0UDdLVEdiR0duNFBzcklEYzhMb0dLdzJsSGVodTN2ZGNJa3J5N09oVjBBRF91bk5hbEMxTUJXc0tEa0tRZXFMLWNZSGhQcXZ1UXk1WmlsdHQtSVhLcUg3QTlUaUllZzJJeXpnbEx5em1qeTJGbm82RGNZZDkyTlQzZUgtUnBCRVh4WWlLeXIxLWFMcWhWbWxBdmtldkk0WGc3VThqWktrMzlMWkFkSHNwWXVmMTcxSmZLSE50aXM?oc=5",
-          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
-          "summary": "A new industry ranking highlights leading suppliers of diamond flap discs tailored for hard materials like stone, glass, and ceramic.",
-          "why": "Highlights growing demand and supplier benchmarks for high-performance diamond abrasives used in hard-surface processing.",
-          "action": "Evaluate our current product lineup for diamond flap discs and explore sourcing high-durability options for hard materials.",
-          "th": {
-            "title": "การจัดอันดับ 10 ผู้จำหน่ายแผ่นขัดเพชร (Diamond Flap Disc) ชั้นนำสำหรับหิน กระจก และเซรามิก",
-            "summary": "การจัดอันดับอุตสาหกรรมใหม่เน้นย้ำถึงผู้ผลิตชั้นนำของแผ่นขัดเพชรที่ออกแบบมาสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
-            "why": "เน้นย้ำถึงความต้องการที่เพิ่มขึ้นและเกณฑ์มาตรฐานของผู้จัดจำหน่ายสำหรับวัสดุขัดเพชรประสิทธิภาพสูงที่ใช้ในการแปรรูปพื้นผิวแข็ง",
-            "action": "ประเมินกลุ่มผลิตภัณฑ์แผ่นขัดเพชรปัจจุบันของเราและสำรวจการจัดหาทางเลือกที่มีความทนทานสูงสำหรับวัสดุแข็ง"
-          }
-        },
-        {
-          "id": "20261206-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-10-26",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSUVpR3RLNWM2TnM5ZXduSlBMalQ5bERWaUVKdUZ1MjBpeU4xTl95bFhJZ3diblhIeHRLem9FMkxNVGRHckVLaEZZZ1ZqcURJdUxxbEdhQkhnR3NmTkZKT0JBTV9mU05Sb1JhMTNGekdheHdzcktwTTZGbWVvSDBqRFNGR3ZOQWRoOE8yd1BRQ3dOd0EydUZtOHptMTBIZkVSbk1ZUXNTNFhRN1pRNndpNjhEYw?oc=5",
-          "title": "Sandpaper Abrasive Sheet Market in Germany: Size, Trends and Forecast to 2035",
-          "summary": "Market analysis projects steady growth for sandpaper and abrasive sheets in Germany through 2035, driven by industrial and manufacturing sectors.",
-          "why": "Provides a reliable baseline of mature European market demand and forecasting for standard coated abrasive sheets.",
-          "action": "Use European demand stability as a benchmark to secure long-term stock for standard sandpaper sheets.",
-          "th": {
-            "title": "ตลาดแผ่นกระดาษทรายในเยอรมนี: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
-            "summary": "การวิเคราะห์ตลาดคาดการณ์การเติบโตอย่างต่อเนื่องสำหรับกระดาษทรายและแผ่นขัดในเยอรมนีจนถึงปี 2035 ขับเคลื่อนโดยภาคอุตสาหกรรมการผลิต",
-            "why": "ให้ข้อมูลพื้นฐานที่เชื่อถือได้เกี่ยวกับอุปสงค์ในตลาดผู้ใหญ่ของยุโรปและการคาดการณ์สำหรับแผ่นกระดาษทรายเคลือบมาตรฐาน",
-            "action": "ใช้เสถียรภาพอุปสงค์ของยุโรปเป็นเกณฑ์มาตรฐานในการรักษาความปลอดภัยของสต็อกระยะยาวสำหรับกระดาษทรายแผ่นมาตรฐาน"
-          }
-        },
-        {
-          "id": "20261206-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Recent data indicates a structural shift in American manufacturing resulting in lower overall steel consumption.",
-          "why": "Shifts in metal usage volume directly impact the aggregate demand for metal deburring and surface conditioning abrasives.",
-          "action": "Monitor lightweighting and alternative material adoption trends among local metal fabricators.",
-          "th": {
-            "title": "อุตสาหกรรมอเมริกันใช้เหล็กน้อยลง",
-            "summary": "ข้อมูลล่าสุดบ่งชี้ถึงการเปลี่ยนแปลงเชิงโครงสร้างในการผลิตของออเมริกัน ส่งผลให้การบริโภคเหล็กโดยรวมลดลง",
-            "why": "การเปลี่ยนแปลงปริมาณการใช้โลหะส่งผลโดยตรงต่อความต้องการรวมสำหรับวัสดุขัดลบคมและเตรียมพื้นผิวโลหะ",
-            "action": "ติดตามแนวโน้มการใช้วัสดุน้ำหนักเบาและวัสดุทางเลือกในกลุ่มผู้ผลิตโลหะในท้องถิ่น"
           }
         }
       ]
