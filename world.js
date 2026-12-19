@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-19",
-      "summary": "Today's briefing focuses on global automotive smart factory reality checks, regional automotive EV shifts, and steel and metals market dynamics following Middle East disruptions and policy changes.",
-      "directCount": 3,
+      "summary": "Today's briefing highlights global shifts in metal surface finishing, steel industry headwinds with surplus supply and protectionism, and new technological trajectories in industrial coatings and smart manufacturing.",
+      "directCount": 2,
       "th": {
-        "summary": "สรุปประเด็นข่าววันนี้เน้นไปที่ความเป็นจริงของสมาร์ทแฟคทอรีในอุตสาหกรรมยานยนต์ การเปลี่ยนแปลงของรถยนต์ EV และทิศทางตลาดเหล็กและโลหะจากผลกระทบความขัดแย้งในตะวันออกกลางและนโยบายการค้า"
+        "summary": "สรุปทิศทางโลกวันนี้เน้นการเปลี่ยนแปลงของการตกแต่งพื้นผิวโลหะ อุตสาหกรรมเหล็กที่เผชิญภาวะล้นตลาดและมาตรการกีดกันทางการค้า รวมถึงเทคโนโลยีใหม่ๆ ในอุตสาหกรรมสีเคลือบและการผลิตอัจฉริยะ"
       },
       "items": [
         {
           "id": "20261219-w1",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
-          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
-          "summary": "Automotive manufacturers are re-evaluating their smart factory and automation ambitions as they face practical production realities heading into 2027.",
-          "why": "Automotive production lines are major consumers of robotic grinding, deburring, and surface finishing consumables. Changes in factory automation directly impact how abrasives are applied.",
-          "action": "Monitor how automotive plants adjust automation speeds and robot-mounted abrasive tooling needs.",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Lansing State Journal",
+          "date": "2026-11-17",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUl9lTmo2TkJ0TDhtQ1pVZllJTGwzYlp1UzZzVHpDb1dKU0RKX3lFNjlLdVpwaWcyNTlQdE1NWDI1bGNuVnRJMF83d2wteXU5RllXWHdWbDRYdzhjODFNU0p6UHd2Wm84ZGF5NE5VZmYyZ3J0UF9mRkxlV3hfbTVQWTRydnZyMHZublBnMVJGcUxyMl9id1RsMjlCNkdUSXNBQS1BN05FM2g1Z1ZrTFIzbHhkVjJvcnQ5VlZkYUgzRWQ2VF9OU19sZGt6bkhfQkNWdWZwRTF4dlQ?oc=5",
+          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
+          "summary": "A comprehensive analysis ranking top metal surface finishing solution suppliers in China, providing insight into competitive regional capabilities.",
+          "why": "Understanding Chinese surface finishing competitors helps us benchmark product quality and supply chain dynamics in our sector.",
+          "action": "Review competitor offerings and pricing benchmarks from key Asian finishing suppliers.",
           "th": {
-            "title": "ความจริงในโรงงานอัจฉริยะของอุตสาหกรรมยานยนต์ปี 2027",
-            "summary": "ผู้ผลิตยานยนต์กำลังประเมินเป้าหมายโรงงานอัจฉริยะและระบบอัตโนมัติใหม่ท่ามกลางความเป็นจริงในการผลิตปี 2027",
-            "why": "สายการผลิตรถยนต์ใช้หุ่นยนต์ขัด ลบคม และวัสดุสิ้นเปลืองขัดผิวจำนวนมาก การเปลี่ยนแปลงระบบอัตโนมัติจึงกระทบต่อการใช้งานวัสดุกัดกร่อนโดยตรง",
-            "action": "ติดตามการปรับเปลี่ยนความเร็วระบบอัตโนมัติและความต้องการเครื่องมือขัดผิวด้วยหุ่นยนต์ของโรงงานยานยนต์"
+            "title": "5 อันดับซัพพลายเออร์โซリューションการตกแต่งพื้นผิวโลหะในจีน: การจัดอันดับและเปรียบเทียบ",
+            "summary": "การวิเคราะห์และจัดอันดับซัพพลายเออร์โซリューションการตกแต่งพื้นผิวโลหะชั้นนำในจีน เพื่อให้เห็นภาพความสามารถในการแข่งขันระดับภูมิภาค",
+            "why": "การทำความเข้าใจคู่แข่งด้านการตกแต่งพื้นผิวจากจีนช่วยให้เราเปรียบเทียบคุณภาพสินค้าและพลวัตของห่วงโซ่อุปทานในตลาดได้ดียิ่งขึ้น",
+            "action": "ตรวจสอบข้อเสนอและเกณฑ์ราคาของซัพพลายเออร์งานขัดและตกแต่งพื้นผิวหลักจากเอเชีย"
           }
         },
         {
           "id": "20261219-w2",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive News",
-          "date": "2026-10-27",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUJfVkZHR05MSjFfSVpWeWRYbTJydDU4dW85TFNpWENDc1hOVk9MY1RzZzk1Q2lOTk9Vd1pZa2lLZmtsMEdxSFpBbnNIdk4wcFNfUHlpaUU3Q25UUUdqOG91Y3RTeW5Pc2hIdDluQW40SEUtbnZ1MmJyZ3VJOVVsbDNHRldrQQ?oc=5",
-          "title": "How the U.S. is becoming an outlier in the global EV race",
-          "summary": "The United States is showing unique trends and slower transitions compared to other regions in the global electric vehicle adoption race.",
-          "why": "Different regional speeds in EV adoption mean varied demands for specialized lightweight metals, battery casings, and traditional versus EV powertrain component finishing.",
-          "action": "Keep track of regional automotive manufacturing trends to anticipate shifts in metal preparation requirements.",
+          "tag": "steel",
+          "rating": "green",
+          "source": "S&P Global",
+          "date": "2026-01-12",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2dWZXlTOFZfOHJFLXpFNlJrbExESXByZC1xMjZWUmdKWHI2MXdYemRLcVpjc0psLVRDZkVWb3ZkczVSeVBqZTNGYmkyTjZ2V3kzdk85WlNra3ZzVTFTT0JRbmVZNzByVWF2RHpXUHVsNEoycFJfVzRCYXVWYkN4cm1VN3IzcmN2d3RaaHVER1d6dE1BVkx3Q19uSWhFUVdpekZHWWNWV3IzVDNuQVl5RjZHcWhRa1ltLVZvUWk2bHg5S3Z1bkZONVNaR3F4Zw?oc=5",
+          "title": "Global steel industry battles surplus supply, protectionism",
+          "summary": "The global steel sector faces persistent surplus supply issues alongside rising protectionist trade policies across major markets.",
+          "why": "Steel production volumes directly dictate local metal fabrication activity and the baseline demand for industrial grinding and deburring products.",
+          "action": "Monitor local steel mill utilization rates to anticipate shifts in abrasive consumable demand.",
           "th": {
-            "title": "สหรัฐอเมริกากลายเป็นประเทศนอกกลุ่มในการแข่งขัน EV โลกอย่างไร",
-            "summary": "สหรัฐฯ แสดงแนวโน้มที่แตกต่างและมีการเปลี่ยนผ่านที่ช้ากว่าภูมิภาคอื่นในการแข่งขันปรับใช้รถยนต์ไฟฟ้า",
-            "why": "ความเร็วในการปรับใช้ EV ที่แตกต่างกันในแต่ละภูมิภาค ส่งผลให้ความต้องการโลหะน้ำหนักเบาและชิ้นส่วนประกอบเปลี่ยนไป",
-            "action": "ติดตามแนวโน้มการผลิตยานยนต์ระดับภูมิภาคเพื่อคาดการณ์ความต้องการเตรียมพื้นผิวโลหะที่เปลี่ยนไป"
+            "title": "อุตสาหกรรมเหล็กโลกเผชิญศึกหนักจากภาวะล้นตลาดและลัทธิคุ้มครองทางการค้า",
+            "summary": "ภาคอุตสาหกรรมเหล็กทั่วโลกกำลังเผชิญกับปัญหาส่วนเกินกำลังการผลิตและนโยบายการค้ากีดกันที่เพิ่มขึ้นในตลาดหลัก",
+            "why": "ปริมาณการผลิตเหล็กส่งผลโดยตรงต่อกิจกรรมการแปรรูปโลหะในท้องถิ่น และเป็นตัวกำหนดความต้องการพื้นฐานสำหรับผลิตภัณฑ์เจียรและลบคม",
+            "action": "ติดตามอัตราการใช้กำลังการผลิตของโรงงานเหล็กในประเทศเพื่อคาดการณ์การเปลี่ยนแปลงความต้องการวัสดุสิ้นเปลืองในงานขัด"
           }
         },
         {
           "id": "20261219-w3",
-          "tag": "steel",
+          "tag": "coating",
           "rating": "amber",
-          "source": "Wood Mackenzie",
-          "date": "2026-03-16",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUpBdEFYZlpaOUdabGVaMjJFR1pVcXdlb0JZaUtmTm9JRk8tZFhuWS0xTUdCSnkwRkZQVy1QdTJPRlRfSm1jTGlfZnV1X0lSamU1WGxEZ3UwMEZScTc1dVdBbkhzUnlfMTI3Mi1TX1N4YjhtZXJrQVhVWUpydkFlMG56SFdxMV9xeW9IZGR2TlhwRzRqaEtKd2R3?oc=5",
-          "title": "How the Middle East conflict is affecting metals markets",
-          "summary": "Geopolitical conflict in the Middle East continues to create supply chain ripples, fuel shortages, and cost pressures across global metals markets.",
-          "why": "Metal production costs and output fluctuations directly affect metal fabrication activity, steel mills, and overall demand for industrial grinding and deburring products.",
-          "action": "Factor potential metal cost volatility and regional supply adjustments into inventory and customer demand forecasts.",
+          "source": "European Coatings",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
+          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
+          "summary": "Industry leaders discuss how innovation, green sustainability standards, and digital tools are redefining the future of industrial coatings.",
+          "why": "Advanced surface coatings often require specialized pre-treatment and sanding media to ensure superior adhesion and finish quality.",
+          "action": "Keep an eye on eco-friendly surface preparation techniques demanded by high-end coating lines.",
           "th": {
-            "title": "ความขัดแย้งในตะวันออกกลางส่งผลกระทบต่อตลาดโลหะอย่างไร",
-            "summary": "ความขัดแย้งทางภูมิรัฐศาสตร์ในตะวันออกกลางสร้างความผันผวนต่อห่วงโซ่อุปทาน ต้นทุนเชื้อเพลิง และต้นทุนในตลาดโลหะโลก",
-            "why": "ต้นทุนการผลิตโลหะและความผันผวนของผลผลิตส่งผลโดยตรงต่อโรงงานแปรรูปโลหะและอุตสาหกรรมเหล็ก รวมถึงความต้องการสินค้าประเภทขัดและลบคม",
-            "action": "นำความผันผวนของต้นทุนโลหะและการปรับตัวของอุปทานมาประกอบการวางแผนสต็อกสินค้าและการคาดการณ์ความต้องการ"
+            "title": "กำหนดอนาคตยุคใหม่ของสีเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
+            "summary": "ผู้นำอุตสาหกรรมหารือถึงวิธีที่นวัตกรรม มาตรฐานความยั่งยืนสีเขียว และเครื่องมือดิจิทัลกำลังนิยามอนาคตของสีเคลือบอุตสาหกรรมใหม่",
+            "why": "งานเคลือบพื้นผิวขั้นสูงมักต้องอาศัยการเตรียมพื้นผิวและวัสดุกระดาษทรายที่จำเพาะ เพื่อให้มั่นใจเรื่องการยึดเกาะและคุณภาพผิวงานที่ดีเยี่ยม",
+            "action": "ติดตามเทคนิคการเตรียมพื้นผิวที่เป็นมิตรต่อสิ่งแวดล้อมซึ่งกำลังเป็นที่ต้องการของสายการเคลือบระดับไฮเอนด์"
           }
         }
       ]
