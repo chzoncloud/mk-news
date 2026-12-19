@@ -3,64 +3,64 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-20",
-      "summary": "Today has limited fresh industry news, but government commitments requiring 50% local auto parts content highlight ongoing demand for metal fabrication abrasives, while crackdowns on illegal smelting protect legitimate industrial operations.",
-      "directCount": 1,
+      "summary": "Today there are very few new updates across mainstream media. Strategic focus remains centered on long-term aviation MRO infrastructure commitments and regulatory crackdowns protecting compliant domestic steel manufacturers.",
+      "directCount": 0,
       "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มากนัก แต่การที่รัฐบาลยืนยันเงื่อนไขใช้ชิ้นส่วนในประเทศเกิน 50% จะส่งผลดีโดยตรงต่อยอดใช้วัสดุขัดแต่งผิวโลหะ ขณะที่การกวาดล้างโรงหลอมเถื่อนช่วยปกป้องตลาดของผู้ผลิตโลหะมาตรฐานที่เป็นลูกค้าหลัก"
+        "summary": "วันนี้มีข่าวใหม่ไม่มากนักในหน้าสื่อ ทิศทางหลักยังคงเป็นการติดตามการลงทุนระยะยาวในศูนย์ซ่อมบำรุงอากาศยาน (MRO) และการบังคับใช้กฎหมายกวาดล้างโรงงานเหล็กที่ไม่ได้มาตรฐาน"
       },
       "items": [
         {
           "id": "20261220-1",
-          "tag": "auto",
-          "rating": "green",
-          "source": "Facebook",
-          "date": "2026-12-05",
-          "url": "https://news.google.com/rss/articles/CBMihwhBVV95cUxOZm45dnI4RFowR25VM05fRkplN0tHUW43bjFBQ0g3cWFqVWJLWklsV2tGUDI4eldGSkZTQzVBaE5GTFYxZTc5eWtVQTF5OVc3UU1IZEk0TFJiN1ZMaEw1OGdwWFAyTElycWJjTV8tODE5SE10S0pBWHVMTkE2VWpBdlhJQnh1dnVFQXBYQ2FGZEJIR2tqN2hQckRUNjNPcVhhY3RYZV9GdzRSRHI3MS1zMEQ0SUpseVRQWndxaS1IU2U4NFZmU1NuT0VZaURsTkl4S2g1aFFGTU5RSHN1R3Vfdk9FTGQ0RF9UMnBRZW82X2RyYld5ajVxYjZlaDBYNUpMZEEyUS1nLXdMaUZtaVFXTnJmQS1CNVNfUS1PM3F6d21LNHItS09WRDZ3TXR4UEI1NmdlWVNJbkZJNUVPWnZsWnJLYVNlXzRaaXZfVmhNb1lUejBGNS1IT1J0dUNycnhWVDJkZGJ0QVBoSVp0UE9rd09iSWdWZm5yZ0pKMU5POUhab0JWYncyNjlFT0I4X0FWMW5yMEp2X3BPWGFaeElZTUhvS0MyTnEyZDZjR1paUE5VM0lqNGpvWUZUS0Z1TmNHTkJKSnVrTlhiRzRaZDFKM00wSzZRTFZOVVI1akNlQnRwbGZlaEZybXZKdXhRQU82N0w1dkU5VU4yeThTQVdjYmI0bTZEaGtJd2xQSmJXOWwzVFZ5NE44YlEtY3AzQzhDeDVPMUpRTlFRT0tiV3MxS19sRlNCZVladVhndXA3QlpEV245ZkM4aW05blU2V1M4UVZSTjR1bUlyN2E1dnlxbDV3OXVwZ1V5WUhOT3RXMHEydmFya1hzZzltd2U4aUFZSThIQWFXRUl4VDNPNWtaaVdFTmNNTm9VNTJwT3pmRGlva3pHWDFfQ0VRTlFRNE5BOWtEbjF6NlNpcDVuVkF6Vm9WSFQ3QTdDeHNBSElXS0E1Z0R4VDZCTFVaMVQ0RlFoNlJnSXlNQkN1Tnp5T0w5aXNhVXFWN1hvT3Nhazk1dGZnYTN4UmtVZDdKaVN3aFJyQlNRZ1Q0amxJRFVEWGhaYnAxajFrcGJENGNUVkNUdVFJQXdVQnFYc3hpaXhwZk50M2hYUUxrdXpaZzJETlRMN3RJSkFuT05CNmFsNl8xcElOSWVxZ1BvbXhtR0NqX1ZEYTZPVmtrbkFHaFI1QnBZRFllM0RTczlxcGpHN2ZEa1l3dVRZWEgwU2tuT1hhTXl0QlpfcGxpc3FpSTZaeFM2NkJKN3JqNjBvLTg5ZkF2eTBDNE9QVXBCNXc2WXhrSjJOMXZJT2dwWWk1ZjkwOFA2UFVlMWhaMmF3bVNySmp4Q3FGRk5DU2swY2kyeE9Ld3VTZmM5em5oNA?oc=5",
-          "title": "Government Pushes 50% Local Content Rule as Global Automakers Expand Thai Plants",
-          "summary": "Prime Minister Anutin confirmed global carmakers like Ford are expanding investments rather than exiting, backed by a policy enforcing over 50% domestic parts content.",
-          "why": "Mandating 50% local content forces automakers to produce more components domestically, directly boosting machining and surface grinding consumables demand.",
-          "action": "Target Ford supply chain vendors and local Tier-1 metal stamping plants to pitch heavy-duty deburring belts and flap discs.",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "ผู้จัดการออนไลน์",
+          "date": "2026-10-06",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIazdnNjc2TVdpRWNOSTNQS2tlaWFWdl9KbE5OaEdlLWlZX0RaWERWWjhJV1l0MjdTejNaSHVhOEMwSThnWmtFaUJMWVAydHIxVkFKTktiQ0pXb09KVVRLWg?oc=5",
+          "title": "EEC and Thai Airways Formalize 10-Billion-Baht U-Tapao Aviation MRO Hub Deal",
+          "summary": "The EEC Office and Thai Airways signed a contract to construct a 10-billion-baht aircraft maintenance, repair, and overhaul (MRO) facility at U-Tapao, scheduled to break ground in 2027 and open in 2030.",
+          "why": "Long-term establishment of domestic commercial aircraft overhaul capacity will generate recurring demand for specialized aerospace-grade precision abrasives and surface finishing tools.",
+          "action": "Study aerospace abrasive certification standards and initiate early technical dialogues with Thai Airways' newly formed MRO business units.",
           "th": {
-            "title": "รัฐบาลดันเกณฑ์ชิ้นส่วนในประเทศ 50% ยืนยันค่ายรถยนต์ระดับโลกขยายฐานผลิตในไทย",
-            "summary": "นายกฯ อนุทิน ยืนยันค่ายรถยนต์ระดับโลกอย่างฟอร์ดเดินหน้าขยายการลงทุนเพิ่ม ไม่มีการย้ายฐาน พร้อมผลักดันเงื่อนไขใช้ชิ้นส่วนในประเทศเกิน 50%",
-            "why": "เกณฑ์ชิ้นส่วนในประเทศ 50% บังคับให้เกิดการผลิตชิ้นงานโลหะในไทยมากขึ้น ส่งผลให้ความต้องการใช้วัสดุขัดลบครีบและเตรียมผิวงานพุ่งขึ้นโดยตรง",
-            "action": "เข้าเจาะกลุ่มโรงงานซัพพลายเออร์ของฟอร์ดและโรงปั๊มขึ้นรูปโลหะ Tier-1 เพื่อเสนอขายสายพานขัดและจานทรายซ้อนสำหรับงานลบครีบหนัก"
+            "title": "เซ็นแล้ว! ‘EEC - การบินไทย’ ลุยศูนย์ซ่อม MRO อู่ตะเภาหมื่นล้าน ตอกเข็มปี 70 เปิดปี 73",
+            "summary": "อีอีซีและ บมจ.การบินไทย ลงนามสัญญาเช่าพื้นที่ลงทุนศูนย์ซ่อมบำรุงอากาศยาน (MRO) มูลค่า 10,000 ล้านบาทที่อู่ตะเภา เตรียมเริ่มก่อสร้างปี 2570 และเปิดบริการปี 2573",
+            "why": "การเกิดขึ้นของศูนย์ซ่อมอากาศยานขนาดใหญ่ในประเทศจะสร้างดีมานด์ระยะยาวสำหรับวัสดุขัดเกรดการบินและงานเตรียมผิวความเที่ยงตรงสูง",
+            "action": "ศึกษามาตรฐานและใบรับรองวัสดุขัดสำหรับงานซ่อมบำรุงอากาศยาน พร้อมเริ่มติดต่อแนะนำตัวกับหน่วยธุรกิจ MRO ของการบินไทยล่วงหน้า"
           }
         },
         {
           "id": "20261220-2",
           "tag": "steel",
           "rating": "amber",
-          "source": "Facebook",
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMi_wdBVV95cUxNTlBUSDc5Y290a2pyZ202TmFmR3V0ZElVX0Yzd2RPNi1feURsQnNjUUdxRWdtSC15YktqaEljT0tFU29tU0xNdkxlck14SC1ZMkc3a1c5VzlINlpxRHZkNDJRUElldU14OVdKT05jdG9XdUU0UzQ2QzB0VzJzam1JXzFzN3JPTHNqZVpzcnBFNmZTeG14TjI0emx1bEJ5bDViYmRBVThmUjN6WW5pU0R3V0p3LTRQeW81RXhrVnZZZExqN2Q5cXFHSmxxckdSaFBjUlNzWVA4RUVfS0lRYTFDRjBvdGlmLW55aTNha1NFYUQ0RkRLam5CZnIycjV1Rk5yNXZTY3FBOWtMZ2prUm5Zc1BtUFVwMDByQ2RHMF9TN013SkwyZDJ1d3hKSm9Ed0hteHIzb05IdGlxTEFISzNJWTZnNEc3U1d0OWxnelZlSmtVOTMzQWlXWlFzVXRWWGFOcUJDUEFHOHQ1MVlEZEo0T1RLWmF4OU1KRlNaWTlMSVZYR0F0Y1ROdHFvUmZBZDNWNm8wS0ZLZGwwc2Q0S0k1SkNWR2ZLTG56dXpJMHprSk9tRndHSEo5aWVPTGlOU3lyaEV6SXJ0YnRJUzNKUThWT3c4VWl4LXN0SmhJQWpkRkN4WEhYR0xlaF9VT1Z2REFzWXJ4d0swLUlybVNma201dXBqMHJLR2VoWE9aUERXX1JSc0IxWkY2Z2xxbVpSb1lmaGdld1ppUXM5Mzl0UG1jZXdrNlJaRFVFUDAzWU5vakpmLUZUeDVTeWlzSERhU25mczlPcmpMbDlNNllnZU1DUThwcEozZFlPZlFxM0hKZ096c25faG92WjJjaU53SGh5dHh5VXZ2SG1LNGIxQjlzYjdsMTM2eDljVW52Qmk3Nkk5UUgxWGpOcnYxY0lTWUtMUG1YY2hVVkkzM1dhN0RiY3U4U3l4VklyNlZobDhxcmJiLWNhT3hfQnRiSDNnS0l6R1NKVjB3SFM2b3U5R2w3dC1NckRrU3EtLXN1cTZvcGVRREx2UU1JSHdXTm9vVHpmOFRVQ0ZheHhBdldaRjJ2ZXB6Ni14ZW9kV3BWcXN0QmVsRnl6Unpyblh2UUVUQ3NxYVNiZElNSmdWREdhbUd2ZGFwYlR4c2VDQVIwVlkwaGY0LWRRQWJ0cXBUb3ItNnFzdmFOSzVhdHhKcVMzM1pjYlJVbERoRmlKYzg2Sk9DM3AwcFRKQVNobGVoOExoZFh2TjJjVG1jaTljZHAwandXcVdDNW1CZFRlVnROSTJud3ZiTnhGYnJIQTRDbU1hbV9wbWY3SVpxMkxRZlZjcjAxX3JNWnc4eXhfaW9kcHBmMms5a3F6d1dqLV8yQVY4T28?oc=5",
-          "title": "Scrutiny Mounts on Illicit Scrap Metal Recycling and Smelting Plants in Eastern Thailand",
-          "summary": "Investigations in Chachoengsao revealed unlicensed foreign-backed plants recycling electronic waste and melting metal scraps into commercial supply chains.",
-          "why": "Strict crackdowns eliminate substandard metal dumpers, protecting legal foundries and quality metal fabrication plants that rely on high-grade abrasives.",
-          "action": "Audit current metalworking clients to ensure MK prioritizes fully compliant, high-standard foundries and fabrication shops.",
+          "source": "Thairath.co.th",
+          "date": "2026-05-22",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yOEdKVkRNRnBpc1dWRGRuNzNtN1NHR09mSlc3eHpQem1iLUg4TVY0bkN2eDF4bWhhZ3JfTU5idGxKN2trZUJfS1hRMlkxZHQ5T29sTVBMdU5fTHR0V09GQ2h0c19ZSGRrVU9oaTI3eVQydWc?oc=5",
+          "title": "Industry Ministry Cracks Down on Substandard Induction Furnace Steel Mills",
+          "summary": "Domestic steel associations commended the Ministry of Industry for intensifying legal enforcement and shutting down non-compliant induction furnace (IF) steel facilities.",
+          "why": "Phasing out substandard, dumped steel supports legitimate metal fabricators and structural steel processors, protecting MK's core customer base for heavy-duty grinding discs.",
+          "action": "Focus sales efforts on formal, certified steel fabricators that prioritize high-performance abrasives and consistent workplace safety standards.",
           "th": {
-            "title": "ตรวจเข้มขบวนการโรงงานรีไซเคิลและหลอมโลหะเถื่อนทุนต่างชาติในแถบภาคตะวันออก",
-            "summary": "การตรวจสอบใน จ.ฉะเชิงเทรา พบโรงงานทุนต่างชาติลักลอบคัดแยกขยะพิษควบคู่การหลอมโลหะป้อนสู่ตลาดโดยไม่ได้รับอนุญาตอย่างถูกต้อง",
-            "why": "การกวาดล้างโรงหลอมเถื่อนช่วยจัดระเบียบตลาดและลดการทุ่มตลาดโลหะด้อยคุณภาพ ส่งผลดีต่อโรงหล่อและโรงงานแปรรูปโลหะมาตรฐานที่เป็นผู้ใช้วัสดุขัดของ MK",
-            "action": "เน้นดูแลและรักษาฐานลูกค้ากลุ่มโรงหลอมและโรงงานแปรรูปโลหะที่ดำเนินกิจการถูกต้องตามกฎหมายและเน้นมาตรฐานคุณภาพสูง"
+            "title": "10 สมาคมเหล็กหนุน ก.อุตสาหกรรม ลุยปิดโรงงานเหล็กไม่ได้มาตรฐานจากเตา IF",
+            "summary": "สมาคมผู้ผลิตเหล็กในประเทศแสดงความยินดีที่กระทรวงอุตสาหกรรมเดินหน้าบังคับใช้กฎหมายอย่างจริงจัง ปราบปรามโรงงานเหล็กเตาอินดักชั่น (IF) ที่ไม่ได้มาตรฐาน",
+            "why": "การกำจัดโรงงานเหล็กด้อยคุณภาพช่วยปกป้องผู้ประกอบการแปรรูปเหล็กและโครงสร้างโลหะที่ได้มาตรฐาน ซึ่งเป็นกลุ่มลูกค้าหลักที่ใช้วัสดุขัดและใบเจียรของ MK",
+            "action": "เน้นขยายตลาดไปยังกลุ่มโรงงานแปรรูปเหล็กรายใหญ่ที่ได้มาตรฐาน มอก. ซึ่งให้ความสำคัญกับความปลอดภัยและประสิทธิภาพของจานขัดคุณภาพสูง"
           }
         },
         {
           "id": "20261220-3",
-          "tag": "furniture",
+          "tag": "auto",
           "rating": "amber",
-          "source": "เดลินิวส์",
-          "date": "2026-09-03",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQOG53VVJYRkd4MUZabFczX0FkeTVGTGNFYmZGUUxkTnJ6VjNmeklDTUZEYXlVRkpjS1gzeUxQczJHMXJRS3c1dEdWSk14eVVqczJN?oc=5",
-          "title": "TIWF 2026 Promotes Advanced Woodworking Machinery to Elevate Furniture Manufacturing",
-          "summary": "Industry organizers are preparing TIWF 2026 to showcase modern woodworking machinery and surface finishing technologies across ASEAN.",
-          "why": "Adoption of automated woodworking equipment increases factory demand for wide sanding belts and precision orbital sanding discs.",
-          "action": "Develop targeted product packages for wide sanding belts and finish sanding discs for wood processing and furniture makers.",
+          "source": "Thai PBS",
+          "date": "2026-11-22",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UYnRiY0FyMWtsaHVMLUFKRnRBcmhyWVlKQXVqa0NRS3B4eGZVYTN0T0J0aDdoRGxQV0FmeFZHMXM4Q2psV1l2VmhfV2ZIRC10clg2eHBFNm4?oc=5",
+          "title": "Japanese and Chinese Automakers Reaffirm Thai Investments While Calling for Faster Charging Rollout",
+          "summary": "Carmakers from Japan and China confirmed their ongoing manufacturing presence in Thailand, urging the government to accelerate public charging infrastructure.",
+          "why": "Continued factory operations from both Japanese OEMs and new EV assemblers safeguard overall component fabrication volume and abrasive disc consumption.",
+          "action": "Reinforce supply contracts with Japanese Tier-1 part makers while pitching precision finishing abrasives to newly arriving EV component lines.",
           "th": {
-            "title": "TIWF 2026 เดินหน้ายกระดับเครื่องจักรงานไม้และอุตสาหกรรมเฟอร์นิเจอร์สู่ระดับภูมิภาค",
-            "summary": "ผู้จัดงาน TIWF 2026 ประกาศความพร้อมจัดแสดงเทคโนโลยีเครื่องจักรงานไม้และนวัตกรรมการขัดแต่งผิวเพื่อเพิ่มขีดความสามารถการแข่งขันในอาเซียน",
-            "why": "การยกระดับเครื่องจักรแปรรูปไม้ช่วยกระตุ้นการใช้กระดาษทรายสายพานหน้ากว้าง (wide belt) และจานขัดกลมสำหรับงานขัดละเอียดในโรงงานเฟอร์นิเจอร์",
-            "action": "จัดทำแพ็กเกจสินค้าสายพานขัดไม้หน้ากว้างและจานขัดกลมเพื่อเตรียมนำเสนอโรงงานผลิตเฟอร์นิเจอร์และงานไม้แปรรูป"
+            "title": "ค่ายรถญี่ปุ่น-จีน ยืนยันลงทุนไทยต่อเนื่อง พร้อมขอรัฐเร่งขยายสถานีชาร์จ EV",
+            "summary": "ผู้ผลิตรถยนต์ทั้งค่ายญี่ปุ่นและจีนยืนยันเดินหน้าลงทุนฐานการผลิตในไทยอย่างต่อเนื่อง พร้อมเสนอให้ภาครัฐเร่งขยายโครงสร้างพื้นฐานสถานีชาร์จ",
+            "why": "การรักษาฐานผลิตของทั้งค่ายญี่ปุ่นเดิมและค่าย EV ใหม่ ช่วยพยุงยอดการผลิตชิ้นส่วนโลหะและปริมาณการใช้งานกระดาษทราย/ผ้าทรายขัดผิวในสายการผลิต",
+            "action": "รักษาฐานลูกค้าซัพพลายเออร์ชิ้นส่วนค่ายญี่ปุ่นอย่างใกล้ชิด พร้อมนำเสนอโซลูชันขัดแต่งผิวความแม่นยำสูงแก่โรงงานชิ้นส่วน EV รายใหม่"
           }
         }
       ],
