@@ -4,100 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-19",
-      "summary": "Today's briefing features 5 key global updates focusing on surface finishing solutions in China, European coatings innovation, regional paint market forecasts, and global steel industry surplus challenges.",
+      "summary": "Today's briefing focuses on global automotive smart factory reality checks, regional automotive EV shifts, and steel and metals market dynamics following Middle East disruptions and policy changes.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข่าวสารประจำวันนี้มีประเด็นสำคัญ 5 เรื่องเกี่ยวกับโซลูชันการตกแต่งพื้นผิวในจีน นวัตกรรมสารเคลือบในยุโรป แนวโน้มตลาดสีระดับภูมิภาค และความท้าทายเรื่องอุปทานส่วนเกินในอุตสาหกรรมเหล็กโลก"
+        "summary": "สรุปประเด็นข่าววันนี้เน้นไปที่ความเป็นจริงของสมาร์ทแฟคทอรีในอุตสาหกรรมยานยนต์ การเปลี่ยนแปลงของรถยนต์ EV และทิศทางตลาดเหล็กและโลหะจากผลกระทบความขัดแย้งในตะวันออกกลางและนโยบายการค้า"
       },
       "items": [
         {
           "id": "20261219-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Lansing State Journal",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUl9lTmo2TkJ0TDhtQ1pVZllJTGwzYlp1UzZzVHpDb1dKU0RKX3lFNjlLdVpwaWcyNTlQdE1NWDI1bGNuVnRJMF83d2wteXU5RllXWHdWbDRYdzhjODFNU0p6UHd2Wm84ZGF5NE5VZmYyZ3J0UF9mRkxlV3hfbTVQWTRydnZyMHZublBnMVJGcUxyMl9id1RsMjlCNkdUSXNBQS1BN05FM2g1Z1ZrTFIzbHhkVjJvcnQ5VlZkYUgzRWQ2VF9OU19sZGt6bkhfQkNWdWZwRTF4dlQ?oc=5",
-          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
-          "summary": "A comparative market review ranks the top suppliers of metal surface finishing and abrasive solutions across China.",
-          "why": "China remains a dominant manufacturing hub and competitor for industrial abrasives, influencing global pricing and product availability.",
-          "action": "Monitor Chinese manufacturing strategies and pricing pressure in surface finishing to stay competitive.",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
+          "summary": "Automotive manufacturers are re-evaluating their smart factory and automation ambitions as they face practical production realities heading into 2027.",
+          "why": "Automotive production lines are major consumers of robotic grinding, deburring, and surface finishing consumables. Changes in factory automation directly impact how abrasives are applied.",
+          "action": "Monitor how automotive plants adjust automation speeds and robot-mounted abrasive tooling needs.",
           "th": {
-            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งพื้นผิวโลหะในจีน: การจัดอันดับเปรียบเทียบ",
-            "summary": "บทวิจารณ์ตลาดเปรียบเทียบอันดับซัพพลายเออร์ชั้นนำด้านการตกแต่งพื้นผิวโลหะและโซลูชันสารขัดถูทั่วประเทศจีน",
-            "why": "ประเทศจีนยังคงเป็นศูนย์กลางการผลิตและคู่แข่งสำคัญสำหรับผลิตภัณฑ์วัสดุขัดถูอุตสาหกรรม ซึ่งส่งผลต่อราคาและความพร้อมของสินค้าในตลาดโลก",
-            "action": "ติดตามกลยุทธ์การผลิตและแรงกดดันด้านราคาจากจีนในกลุ่มผลิตภัณฑ์ตกแต่งพื้นผิวเพื่อรักษาความสามารถในการแข่งขัน"
+            "title": "ความจริงในโรงงานอัจฉริยะของอุตสาหกรรมยานยนต์ปี 2027",
+            "summary": "ผู้ผลิตยานยนต์กำลังประเมินเป้าหมายโรงงานอัจฉริยะและระบบอัตโนมัติใหม่ท่ามกลางความเป็นจริงในการผลิตปี 2027",
+            "why": "สายการผลิตรถยนต์ใช้หุ่นยนต์ขัด ลบคม และวัสดุสิ้นเปลืองขัดผิวจำนวนมาก การเปลี่ยนแปลงระบบอัตโนมัติจึงกระทบต่อการใช้งานวัสดุกัดกร่อนโดยตรง",
+            "action": "ติดตามการปรับเปลี่ยนความเร็วระบบอัตโนมัติและความต้องการเครื่องมือขัดผิวด้วยหุ่นยนต์ของโรงงานยานยนต์"
           }
         },
         {
           "id": "20261219-w2",
-          "tag": "coating",
-          "rating": "green",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "Industry experts discuss how digital tools, eco-friendly materials, and advanced technologies are defining the future of industrial coatings.",
-          "why": "Surface prep and abrasive requirements change alongside new coating formulations and sustainable manufacturing standards.",
-          "action": "Keep an eye on eco-friendly coating trends that require specialized surface preparation and sanding profiles.",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive News",
+          "date": "2026-10-27",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUJfVkZHR05MSjFfSVpWeWRYbTJydDU4dW85TFNpWENDc1hOVk9MY1RzZzk1Q2lOTk9Vd1pZa2lLZmtsMEdxSFpBbnNIdk4wcFNfUHlpaUU3Q25UUUdqOG91Y3RTeW5Pc2hIdDluQW40SEUtbnZ1MmJyZ3VJOVVsbDNHRldrQQ?oc=5",
+          "title": "How the U.S. is becoming an outlier in the global EV race",
+          "summary": "The United States is showing unique trends and slower transitions compared to other regions in the global electric vehicle adoption race.",
+          "why": "Different regional speeds in EV adoption mean varied demands for specialized lightweight metals, battery casings, and traditional versus EV powertrain component finishing.",
+          "action": "Keep track of regional automotive manufacturing trends to anticipate shifts in metal preparation requirements.",
           "th": {
-            "title": "กำหนดอนาคตใหม่แห่งสารเคลือบ: น่องวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
-            "summary": "ผู้เชี่ยวชาญในอุตสาหกรรมหารือถึงวิธีที่เครื่องมือดิจิทัล วัสดุที่เป็นมิตรต่อสิ่งแวดล้อม และเทคโนโลยีขั้นสูงกำลังกำหนดอนาคตของสารเคลือบอุตสาหกรรม",
-            "why": "ข้อกำหนดด้านการเตรียมพื้นผิวและวัสดุขัดเปลี่ยนแปรงไปตามสูตรสารเคลือบใหม่ๆ และมาตรฐานการผลิตที่ยั่งยืน",
-            "action": "ติดตามเทรนด์สารเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมซึ่งต้องใช้กระบวนการเตรียมพื้นผิวและรูปแบบการขัดที่เฉพาะเจาะจง"
+            "title": "สหรัฐอเมริกากลายเป็นประเทศนอกกลุ่มในการแข่งขัน EV โลกอย่างไร",
+            "summary": "สหรัฐฯ แสดงแนวโน้มที่แตกต่างและมีการเปลี่ยนผ่านที่ช้ากว่าภูมิภาคอื่นในการแข่งขันปรับใช้รถยนต์ไฟฟ้า",
+            "why": "ความเร็วในการปรับใช้ EV ที่แตกต่างกันในแต่ละภูมิภาค ส่งผลให้ความต้องการโลหะน้ำหนักเบาและชิ้นส่วนประกอบเปลี่ยนไป",
+            "action": "ติดตามแนวโน้มการผลิตยานยนต์ระดับภูมิภาคเพื่อคาดการณ์ความต้องการเตรียมพื้นผิวโลหะที่เปลี่ยนไป"
           }
         },
         {
           "id": "20261219-w3",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "Grand View Research",
-          "date": "2026-10-21",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVFFmNzdYeUVNNDNtN3ZwWmZGWDVHVzJZRzBKaUxZWGZvS1d3cWNZRW5NV2ItT19Pb00ya28wdWJCTUUtSGZLNWZuWU9aUm5rMFM2MWlzWXZicFg1aW1ibDVNeUhwQTFkNlNiQlZNUHVqbTdUeXVLUFJTZVZZck5LOG5ScXg?oc=5",
-          "title": "Spray Paints Market Size, Share & Trends Report 2026-2033",
-          "summary": "A comprehensive market report outlines the growth trajectory and application trends for spray paints through 2033.",
-          "why": "Spray paint application and automotive/wood finishing markets closely parallel the demand for sanding and surface smoothing supplies.",
-          "action": "Use spray paint market expansion as an indirect indicator of future demand for post-painting polish and prep abrasives.",
-          "th": {
-            "title": "รายงานขนาด ส่วนแบ่ง และแนวโน้มตลาดสีสเปรย์ ปี 2026-2033",
-            "summary": "รายงานตลาดฉบับสมบูรณ์ระบุถึงทิศทางการเติบโตและแนวโน้มการใช้งานสีสเปรย์จนถึงปี 2033",
-            "why": "ตลาดการพ่นสีและการตกแต่งพื้นผิวรถยนต์/ไม้มีความเชื่อมโยงอย่างใกล้ชิดกับความต้องการใช้วัสดุกระดาษทรายและอุปกรณ์ปรับเรียบพื้นผิว",
-            "action": "ใช้การเติบโตของตลาดสีสเปรย์เป็นดัชนีชี้วัดทางอ้อมสำหรับความต้องการวัสดุขัดและเตรียมพื้นผิวหลังการพ่นสีในอนาคต"
-          }
-        },
-        {
-          "id": "20261219-w4",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "MarketsandMarkets",
-          "date": "2026-08-23",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNemtIMHFiZUJnSkx6VkNqNjlnbndvRjh4WUNDbHNESmhLYVRnc0R4a1EzRW1YQUxvLXZ4Q3V6djlKQnRYczZyUFFybUEzemVSNjhzZ2pMa3h1Um1yWFQ4eDY0QUxvdF8tSG90QmFET1MzUzkxWkxwU2I1eGtrNjJfSjYyYmg0NjBhcTBDcA?oc=5",
-          "title": "US Powder Coatings Market Size, Share, Trends, Growth Analysis Report, 2031",
-          "summary": "An in-depth look at growth drivers and regional market shares within the US powder coatings sector up to 2031.",
-          "why": "Powder coating requires extensive metal pre-treatment, deburring, and surface preparation using industrial abrasives.",
-          "action": "Target metal fabrication shops shifting toward powder coating with proper surface preparation and deburring product lines.",
-          "th": {
-            "title": "รายงานการวิเคราะห์ขนาด ส่วนแบ่ง แนวโน้ม และการเติบโตของตลาดสีฝุ่นในสหรัฐอเมริกา ปี 2031",
-            "summary": "เจาะลึกปัจจัยขับเคลื่อนการเติบโตและส่วนแบ่งการตลาดภูมิภาคในกลุ่มสีฝุ่นของสหรัฐอเมริกาจนถึงปี 2031",
-            "why": "กระบวนการเคลือบสีฝุ่นจำเป็นต้องมีการเตรียมผิวโลหะ การลบคม และการเตรียมพื้นผิวอย่างละเอียดโดยใช้วัสดุขัดอุตสาหกรรม",
-            "action": "เจาะกลุ่มโรงงานแปรรูปโลหะที่เปลี่ยนมาใช้ระบบสีฝุ่น พร้อมนำเสนอผลิตภัณฑ์เตรียมพื้นผิวและลบคมที่เหมาะสม"
-          }
-        },
-        {
-          "id": "20261219-w5",
           "tag": "steel",
           "rating": "amber",
-          "source": "S&P Global",
-          "date": "2026-01-12",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2dWZXlTOFZfOHJFLXpFNlJrbExESXByZC1xMjZWUmdKWHI2MXdYemRLcVpjc0psLVRDZkVWb3ZkczVSeVBqZTNGYmkyTjZ2V3kzdk85WlNra3ZzVTFTT0JRbmVZNzByVWF2RHpXUHVsNEoycFJfVzRCYXVWYkN4cm1VN3IzcmN2d3RaaHVER1d6dE1BVkx3Q19uSWhFUVdpekZHWWNWV3IzVDNuQVl5RjZHcWhRa1ltLVZvUWk2bHg5S3Z1bkZONVNaR3F4Zw?oc=5",
-          "title": "Global steel industry battles surplus supply, protectionism",
-          "summary": "The global steel market faces persistent surplus production capacities alongside rising international trade protectionism.",
-          "why": "Steel fabrication output directly drives demand for heavy-duty grinding wheels, cutting discs, and metal-finishing abrasives.",
-          "action": "Track steel mill activity and local metal manufacturing utilization rates to forecast commercial abrasive demand.",
+          "source": "Wood Mackenzie",
+          "date": "2026-03-16",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUpBdEFYZlpaOUdabGVaMjJFR1pVcXdlb0JZaUtmTm9JRk8tZFhuWS0xTUdCSnkwRkZQVy1QdTJPRlRfSm1jTGlfZnV1X0lSamU1WGxEZ3UwMEZScTc1dVdBbkhzUnlfMTI3Mi1TX1N4YjhtZXJrQVhVWUpydkFlMG56SFdxMV9xeW9IZGR2TlhwRzRqaEtKd2R3?oc=5",
+          "title": "How the Middle East conflict is affecting metals markets",
+          "summary": "Geopolitical conflict in the Middle East continues to create supply chain ripples, fuel shortages, and cost pressures across global metals markets.",
+          "why": "Metal production costs and output fluctuations directly affect metal fabrication activity, steel mills, and overall demand for industrial grinding and deburring products.",
+          "action": "Factor potential metal cost volatility and regional supply adjustments into inventory and customer demand forecasts.",
           "th": {
-            "title": "อุตสาหกรรมเหล็กโลกต่อสู้กับภาวะอุปทานส่วนเกินและลัทธิคุ้มครองทางการค้า",
-            "summary": "ตลาดเหล็กโลกเผชิญกับกำลังการผลิตส่วนเกินที่ยืดเยื้อควบคู่ไปกับลัทธิคุ้มครองการค้าระหว่างประเทศที่เพิ่มขึ้น",
-            "why": "ปริมาณการผลิตแปรรูปเหล็กส่งผลโดยตรงต่อความต้องการล้อเจียรเพชร ใบตัด และวัสดุขัดตกแต่งผิวโลหะสำหรับงานหนัก",
-            "action": "ติดตามกิจกรรมของโรงงานเหล็กและอัตราการใช้กำลังการผลิตโลหะในท้องถิ่นเพื่อคาดการณ์ความต้องการวัสดุขัด"
+            "title": "ความขัดแย้งในตะวันออกกลางส่งผลกระทบต่อตลาดโลหะอย่างไร",
+            "summary": "ความขัดแย้งทางภูมิรัฐศาสตร์ในตะวันออกกลางสร้างความผันผวนต่อห่วงโซ่อุปทาน ต้นทุนเชื้อเพลิง และต้นทุนในตลาดโลหะโลก",
+            "why": "ต้นทุนการผลิตโลหะและความผันผวนของผลผลิตส่งผลโดยตรงต่อโรงงานแปรรูปโลหะและอุตสาหกรรมเหล็ก รวมถึงความต้องการสินค้าประเภทขัดและลบคม",
+            "action": "นำความผันผวนของต้นทุนโลหะและการปรับตัวของอุปทานมาประกอบการวางแผนสต็อกสินค้าและการคาดการณ์ความต้องการ"
           }
         }
       ]
