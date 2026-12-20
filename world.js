@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "days": [
+    {
+      "date": "2026-12-21",
+      "summary": "Today's briefing highlights tightening precision demands in semiconductor manufacturing driven by ceramic abrasive grains, alongside global shifts in steel trade policies and EV manufacturing realities.",
+      "directCount": 2,
+      "th": {
+        "summary": "สรุปข่าววันนี้เน้นย้ำถึงความต้องการความแม่นยำที่สูงขึ้นในการผลิตเซมิคอนดักเตอร์ ซึ่งขับเคลื่อนโดยเม็ดทรายขัดเซรามิก ควบคู่ไปกับการเปลี่ยนแปลงระดับโลกในด้านนโยบายการค้าเหล็กและอุตสาหกรรม EV"
+      },
+      "items": [
+        {
+          "id": "20261221-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "IndexBox",
+          "date": "2026-12-20",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOWQ3Q2NHTkNnakwxam5TcXZaVHhnWEZ5OEhIZm1HRE9UaVAwYURfdzBUcUQ2VUdGNm5jZXZjTTZRMTB0MTZPLTFpQnFybUdhVFE5S0lRaTU4RS0yUUdPVU5kWHYyNndES0otcmRSUFZJS05kOWZBZ0Q3R1RtSWhycmhfV1Y5RXU3aWVPVERwd3VVaS1PTncxYV9BNUowSHZLTU5GTjFWWWpiX19ocWFOV1E1SHFWN1FJUEVrdV9sWFpDM3o0Y1EybHloN2tUQQ?oc=5",
+          "title": "Ceramic Abrasive Grains Market Demand Rises Toward 2035 as Semiconductor Precision Requirements Tighten",
+          "summary": "The demand for ceramic abrasive grains is growing through 2035 due to stricter surface precision requirements in semiconductor and electronics manufacturing.",
+          "why": "High-end ceramic abrasives represent premium, high-margin products. As precision standards rise, we should evaluate our portfolio for advanced ceramic grain products.",
+          "action": "Explore sourcing higher-grade ceramic abrasive materials for precision industrial applications.",
+          "th": {
+            "title": "ตลาดเม็ดทรายขัดเซรามิกเติบโตขึ้นถึงปี 2035 ตามข้อกำหนดความแม่นยำของเซมิคอนดักเตอร์ที่เข้มงวดขึ้น",
+            "summary": "ความต้องการเม็ดทรายขัดเซรามิกกำลังเติบโตจนถึงปี 2035 เนื่องจากข้อกำหนดด้านความแม่นยำของพื้นผิวที่เข้มงวดขึ้นในการผลิตเซมิคอนดักเตอร์และอิเล็กทรอนิกส์",
+            "why": "วัสดุขัดเซรามิกเกรดสูงเป็นผลิตภัณฑ์พรีเมียมที่มีกำไรดี เมื่อมาตรฐานความสูงขึ้น เราควรประเมินกลุ่มผลิตภัณฑ์สำหรับสินค้าประเภทเม็ดเซรามิกขั้นสูง",
+            "action": "สำรวจหาแหล่งวัตถุดิบเม็ดทรายขัดเซรามิกเกรดสูงสำหรับการใช้งานอุตสาหกรรมที่มีความแม่นยำ"
+          }
+        },
+        {
+          "id": "20261221-w2",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "The American Action Forum",
+          "date": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWJGdlVBWU54VE1ZdVlmTTFTRkV5SEl5YXhVSTI3UmdLMkxZYVZKTGZMcEtnaF95Slh2OVZEcXkyQUtYVnFCSVlVTTBya1dfWktUOWNDeVJ0Y1ZiLXlYMXBZVngwZm5PUjlseG9rQTljakd2bVM3QUswbHNLWC1Hb1lWd1R4X24yZnVYTjR4bjJmQXc4Y25MVkJ0Q2ZjcnZx?oc=5",
+          "title": "President Trump’s Steel and Aluminum Tariffs: 1.0 vs. 2.0",
+          "summary": "An analysis of ongoing steel and aluminum tariff policies highlights fluctuating metal costs and trade shifts impacting global manufacturing supply chains.",
+          "why": "Steel and metal prices directly influence fabrication activity. Tariff changes affect our industrial customers' production costs and their demand for metal-finishing abrasives.",
+          "action": "Monitor metal market cost fluctuations to anticipate customer purchasing volume changes in the metal sector.",
+          "th": {
+            "title": "ภาษีศุลกากรเหล็กและอลูมิเนียมของประธานาธิบดีทรัมป์: 1.0 เทียบกับ 2.0",
+            "summary": "การวิเคราะห์นโยบายภาษีเหล็กและอลูมิเนียมเน้นย้ำถึงต้นทุนโลหะที่ผันผวนและการเปลี่ยนแปลงทางการค้าที่ส่งผลกระทบต่อห่วงโซ่อุปทานการผลิตทั่วโลก",
+            "why": "ราคาเหล็กและโลหะมีผลโดยตรงต่อกิจกรรมการผลิต การเปลี่ยนแปลงของภาษีส่งผลต่อต้นทุนการผลิตของลูกค้าอุตสาหกรรมและความต้องการใช้วัสดุขัดตกแต่งโลหะ",
+            "action": "ติดตามความผันผวนของต้นทุนในตลาดโลหะเพื่อคาดการณ์การเปลี่ยนแปลงปริมาณการซื้อของลูกค้าในกลุ่มอุตสาหกรรมโลหะ"
+          }
+        },
+        {
+          "id": "20261221-w3",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Zl9jZ0hoOVBMakU?oc=5",
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
+          "summary": "Automotive smart factory adoption is facing realistic operational adjustments, balancing automation goals with workforce capabilities heading into 2027.",
+          "why": "Automotive plants are key users of robotic and automated sanding/deburring solutions. Smart factory bottlenecks can shift how quickly automated surface prep tools are adopted.",
+          "action": "Keep an eye on automation integration trends in automotive manufacturing plants.",
+          "th": {
+            "title": "ความทะเยอทะยานด้านโรงงานอัจฉริยะของอุตสาหกรรมยานยนต์เผชิญกับการตรวจสอบความเป็นจริงในปี 2027",
+            "summary": "การนำโรงงานอัจฉริยะมาใช้ในอุตสาหกรรมยานยนต์กำลังเผชิญกับการปรับเปลี่ยนการดำเนินงาน เพื่อสร้างสมดุลระหว่างเป้าหมายระบบอัตโนมัติและขีดความสามารถของแรงงานในปี 2027",
+            "why": "โรงงานยานยนต์เป็นผู้ใช้หลักของโซลูชันการขัดและลบคมอัตโนมัติ การชะลอตัวของโรงงานอัจฉริยะอาจส่งผลต่อความเร็วในการนำเครื่องมือเตรียมพื้นผิวอัตโนมัติมาใช้",
+            "action": "ติดตามแนวโน้มการบูรณาการระบบอัตโนมัติในโรงงานผลิตยานยนต์"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "summary": "Today's briefing features 3 fresh signals focusing on surface finishing, metal processing supply chains, and consumer renovation tool demands.",
@@ -848,70 +912,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ภาคการผลิตยานยนต์และอุตสาหกรรมกำลังนำ AI ระบบอัตโนมัติที่มีความยืดหยุ่น และแนวคิดโรงงานอัจฉริยะมาใช้เพิ่มมากขึ้นเพื่อยกระดับประสิทธิภาพ",
             "why": "โรงงานอัจฉริยะต้องการเครื่องมือลบคมและเตรียมผิวที่มีความสม่ำเสมอสูง ซึ่งสามารถทำงานร่วมกับระบบหุ่นยนต์ได้อย่างราบรื่น",
             "action": "สำรวจว่ากลุ่มผลิตภัณฑ์วัสดุขัดของเราสามารถปรับใช้กับกระบวนการขัดและตกแต่งผิวด้วยหุ่นยนต์อัตโนมัติได้อย่างไร"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "summary": "Today's briefing highlights global market expansion in abrasives driven by precision finishing demand, alongside ongoing shifts in automotive OEM coatings and metal supply chain dynamics.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปสถานการณ์ประจำวันนี้เน้นย้ำการเติบโตของตลาดวัสดุขัดถูทั่วโลกที่ขับเคลื่อนด้วยความต้องการงานขัดผิวความแม่นยำสูง ควบคู่กับการเปลี่ยนแปลงของตลาดสีเคลือบยานยนต์และห่วงโซ่อุปทานโลหะ"
-      },
-      "items": [
-        {
-          "id": "20261207-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "EIN News",
-          "date": "2026-10-19",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaXF6OEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg?oc=5",
-          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
-          "summary": "The global abrasives market is projected to reach $72.2 billion by 2030, supported by a 7.6% CAGR fueled by rising demand for high-precision surface finishing in manufacturing.",
-          "why": "Confirms strong global macro growth for our core industry, signaling robust long-term demand for coated and bonded abrasives.",
-          "action": "Align future inventory planning with the growing global demand for high-precision finishing products.",
-          "th": {
-            "title": "ตลาดวัสดุขัดถูทั่วโลกมีมูลค่าแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 โต 7.6% ต่อปี จากความต้องการงานขัดผิวความแม่นยำสูง",
-            "summary": "ตลาดวัสดุขัดถูทั่วโลกคาดว่าจะเติบโตถึง 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 หนุนโดยอัตราการเติบโตเฉลี่ย 7.6% ต่อปีจากความต้องการงานตกแต่งพื้นผิวที่มีความแม่นยำสูงในภาคการผลิต",
-            "why": "ยืนยันแนวโน้มการเติบโตในภาพรวมของอุตสาหกรรมหลัก ซึ่งบ่งชี้ถึงความต้องการกระดาษทรายและหินเจียรในระยะยาวที่ยังคงแข็งแกร่ง",
-            "action": "เตรียมวางแผนสต็อกสินค้าล่วงหน้าให้สอดคล้องกับความต้องการผลิตภัณฑ์กลุ่มขัดผิวความแม่นยำสูงที่กำลังเติบโต"
-          }
-        },
-        {
-          "id": "20261207-w2",
-          "tag": "coating",
-          "rating": "green",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-16",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
-          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
-          "summary": "A comprehensive report forecasts the long-term trajectory and market size for automotive OEM coatings up to 2034.",
-          "why": "Automotive manufacturing and painting processes directly correlate with body shop preparation, sanding, and surface finishing needs.",
-          "action": "Monitor paint and coating technology trends to anticipate changes in automotive prep and sanding techniques.",
-          "th": {
-            "title": "รายงานขนาดตลาดสีเคลือบ OEM ยานยนต์ถึงปี 2034",
-            "summary": "รายงานฉบับสมบูรณ์คาดการณ์ทิศทางระยะยาวและขนาดตลาดสีเคลือบสำหรับโรงงานผลิตยานยนต์ (OEM) จนถึงปี 2034",
-            "why": "กระบวนการผลิตและการพ่นสีรถยนต์มีความเชื่อมโยงโดยตรงกับงานเตรียมพื้นผิว การขัดกระดาษทราย และความต้องการเก็บงานในอุตสาหกรรมยานยนต์",
-            "action": "ติดตามแนวโน้มเทคโนโลยีสีเคลือบเพื่อคาดการณ์การเปลี่ยนแปลงในเทคนิคการเตรียมพื้นผิวและขัดผิวรถยนต์"
-          }
-        },
-        {
-          "id": "20261207-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "S&P Global",
-          "date": "2026-08-26",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
-          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
-          "summary": "The metal industry is voicing concerns over rising costs and market uncertainties driven by potential trade tensions between Canada and the US.",
-          "why": "Trade disputes and metal cost fluctuations impact steel and metal fabricators, directly affecting their spending on grinding and deburring consumables.",
-          "action": "Keep an eye on raw material metal costs as they often trigger cost-saving adjustments by metal fabrication customers.",
-          "th": {
-            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดาและสหรัฐฯ",
-            "summary": "อุตสาหกรรมโลหะแสดงความกังวลเกี่ยวกับต้นทุนที่สูงขึ้นและความไม่แน่นอนของตลาดอันเนื่องมาจากความตึงเครียดทางการค้าระหว่างแคนาดาและสหรัฐอเมริกา",
-            "why": "ข้อพิพาททางการค้าและความผันผวนของต้นทุนโลหะส่งผลกระทบต่อผู้ผลิตชิ้นส่วนและแปรรูปโลหะ ซึ่งกระทบโดยตรงต่อการซื้อวัสดุสิ้นเปลืองสำหรับงานเจียรและลบคม",
-            "action": "ติดตามความเคลื่อนไหวของต้นทุนวัตถุดิบโลหะเนื่องจากมักส่งผลให้ลูกค้ากลุ่มแปรรูปโลหะปรับตัวเพื่อลดต้นทุน"
           }
         }
       ]
