@@ -4,82 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-20",
-      "summary": "Today's briefing features 4 new global trend signals spanning spray paint and powder coating markets, automotive OEM coatings, and global metal/steel geopolitical impacts. These shifts offer critical insights into surface preparation and finishing demand.",
-      "directCount": 2,
+      "summary": "Today's briefing features 3 fresh signals focusing on surface finishing, metal processing supply chains, and consumer renovation tool demands.",
+      "directCount": 3,
       "th": {
-        "summary": "สรุปข้อมูลแนวโน้มโลกประจำวันนี้มี 4 ข่าวใหม่ ครอบคลุมตลาดสีสเปรย์และสีฝุ่น สีเคลือบยานยนต์ OEM และผลกระทบด้านภูมิรัฐศาสตร์ต่ออุตสาหกรรมเหล็กและโลหะ ซึ่งช่วยให้เห็นทิศทางความต้องการงานเตรียมพื้นผิวและขัดเงา"
+        "summary": "สรุปประเด็นข่าววันนี้ 3 ประเด็นสำคัญ เน้นเรื่องการตกแต่งพื้นผิว ห่วงโซ่อุปทานโลหะ และความต้องการเครื่องมือขัดผิวในตลาดรีโนเวท"
       },
       "items": [
         {
           "id": "20261220-w1",
-          "tag": "coating",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "Grand View Research",
-          "date": "2026-10-21",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVFFmNzdYeUVNNDNtN3ZwWmZGWDVHVzJZRzBKaUxZWGZvS1d3cWNZRW5NV2ItT19Pb00ya28wdWJCTUUtSGZLNWZuWU9aUm5rMFM2MWlzWXZicFg1aW1ibDVNeUhwQTFkNlNiQlZNUHVqbTdUeXVLUFJTZVZZck5LOG5ScXg?oc=5",
-          "title": "Spray Paints Market Size, Share & Trends Report 2026-2033",
-          "summary": "The global spray paints market continues to expand through 2033, driven by DIY, industrial maintenance, and localized touch-up applications requiring rigorous surface preparation.",
-          "why": "Spray paint growth directly correlates with pre-painting surface sanding and post-painting polishing needs, signaling steady demand for fine abrasives.",
-          "action": "Monitor growth in DIY and localized surface finishing segments for sandpaper and masking-adjacent abrasive accessories.",
+          "source": "IndexBox",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb2tzMXlaSDdlel8ydlBnX0JTLUVDMDF5bjBFWGNxRWJ2Q1loaFZOMDdIOEZvaXJxSXFRV09NVW9QQlFMUWVkV2pQRlZuN2Z2WVFVT2p6SXRZN2hvUG9YblhSLWJfSnJIMFF2bUpRSXN0RC1QRDZaSE1vN2ljR3FRTDMzZnJTQWQteHpUREVscjRmZ1g0Z01hbkhpaHA2bENndWFjSE1mVkpORzM3V2dnbV8xWUpZV1BYVzdV?oc=5",
+          "title": "Orbital Sander Set Market Demand Advances Toward 2035 as Renovation and E-Commerce Expand",
+          "summary": "The global market for orbital sander sets is seeing steady demand growth through 2035, driven by home renovations and online retail expansion.",
+          "why": "Higher demand for orbital sanders directly pulls up the consumption of matching abrasive sandpaper discs and sheets.",
+          "action": "Ensure steady stock of sanding discs compatible with orbital sanders for retail and DIY channels.",
           "th": {
-            "title": "รายงานขนาด ส่วนแบ่ง และแนวโน้มตลาดสีสเปรย์ ปี 2026-2033",
-            "summary": "ตลาดสีสเปรย์ทั่วโลกยังคงขยายตัวอย่างต่อเนื่องถึงปี 2033 ขับเคลื่อนโดยกลุ่มงาน DIY การบำรุงรักษาอุตสาหกรรม และการซ่อมแซมเฉพาะจุดที่ต้องอาศัยการเตรียมพื้นผิวอย่างละเอียด",
-            "why": "การเติบโตของสีสเปรย์เชื่อมโยงโดยตรงกับความต้องการขัดเตรียมพื้นผิวก่อนพ่นและงานขัดแต่งหลังพ่น ซึ่งสะท้อนถึงความต้องการกระดาษทรายละเอียดที่มั่นคง",
-            "action": "ติดตามการเติบโตในกลุ่มงาน DIY และการตกแต่งพื้นผิวเฉพาะจุด สำหรับผลิตภัณฑ์กระดาษทรายและอุปกรณ์เสริมที่เกี่ยวข้องกับการพ่นสี"
+            "title": "ตลาดชุดเครื่องขัดกระดาษทรายกลมเติบโตรับกระแสรีโนเวทและอีคอมเมิร์ซถึงปี 2035",
+            "summary": "ความต้องการชุดเครื่องขัดกระดาษทรายกลมทั่วโลกเติบโตอย่างต่อเนื่องจนถึงปี 2035 ขับเคลื่อนโดยการรีโนเวทบ้านและการขยายตัวของช่อง 1 ทางออนไลน์",
+            "why": "ความต้องการเครื่องขัดที่สูงขึ้นจะช่วยเพิ่มการบริโภคแผ่นกระดาษทรายและแผ่นขัดที่ใช้งานร่วมกันโดยตรง",
+            "action": "เตรียมสต็อกแผ่นกระดาษทรายกลมที่ใช้กับเครื่องขัดแบบสั่นให้เพียงพอสำหรับตลาดค้าปลีกและกลุ่ม DIY"
           }
         },
         {
           "id": "20261220-w2",
-          "tag": "coating",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "MarketsandMarkets",
-          "date": "2026-08-23",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNemtIMHFiZUJnSkx6VkNqNjlnbndvRjh4WUNDbHNESmhLYVRnc0R4a1EzRW1YQUxvLXZ4Q3V6djlKQnRYczZyUFFybUEzemVSNjhzZ2pMa3h1Um1yWFQ4eDY0QUxvdF8tSG90QmFET1MzUzkxWkxwU2I1eGtrNjJfSjYyYmg0NjBhcTBDcA?oc=5",
-          "title": "US Powder Coatings Market Size, Share, Trends, Growth Analysis Report, 2031",
-          "summary": "The US powder coatings market report highlights steady growth projections through 2031, emphasizing durability and metal surface protection in manufacturing.",
-          "why": "Powder coating requires extensive metal pre-treatment, deburring, and surface profiling before application to ensure proper adhesion.",
-          "action": "Ensure our heavy-duty abrasive lines (discs, wheels) align with the surface profile requirements of metal fabricators using powder coating.",
+          "source": "IndexBox",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN3oxX3lNanVEZEFMenFuTjZPS2ZwSzRmNG02RGx4bVd5WWhBT19lMThwcVloX1g5aDlJcjV6MlVyQTR6T1BSZ3Z2VEJ6aFVHRGxCbEdlZUx5WExuQm9wOVp5X0dnSmo4YjlUMHk4S2p5NUFtcThpVXA5LXBBZDJiVUNKTWxNSWtBYW1VYTZraVNDRXVadkx4ZnUwOVZHbVEzQy1iMw?oc=5",
+          "title": "Polishing Media Market in Spain: Size, Trends and Forecast to 2035",
+          "summary": "Spain's polishing media market analysis highlights stable long-term growth trends for surface finishing consumables heading into 2035.",
+          "why": "Polishing media is a core consumable alongside bonded and coated abrasives for industrial finishing.",
+          "action": "Monitor European finishing trends to identify advanced polishing compounds and media types for future portfolio expansion.",
           "th": {
-            "title": "รายงานขนาด ส่วนแบ่ง แนวโน้ม และการวิเคราะห์การเติบโตของตลาดสีฝุ่นในสหรัฐอเมริกา ปี 2031",
-            "summary": "รายงานตลาดสีฝุ่นของสหรัฐฯ ระบุถึงการเติบโตอย่างมั่นคงจนถึงปี 2031 โดยเน้นย้ำเรื่องความทนทานและการปกป้องพื้นผิวโลหะในภาคการผลิต",
-            "why": "กระบวนการเคลือบสีฝุ่นจำเป็นต้องมีการเตรียมผิวโลหะ การลบคม (debuffing) และการสร้างความหยาบพื้นผิวก่อนพ่น เพื่อให้สีเกาะติดได้อย่างสมบูรณ์แบบ",
-            "action": "ตรวจสอบให้แน่ใจว่ากลุ่มผลิตภัณฑ์กระดาษทรายและใบเจียรสำหรับงานหนักของเรา ตอบโจทย์ความต้องการเตรียมพื้นผิวของโรงงานผลิตที่ใช้สีฝุ่น"
+            "title": "ตลาดวัสดุขัดเงาในสเปน: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
+            "summary": "การวิเคราะห์ตลาดวัสดุขัดเงาของสเปนบ่งชี้แนวโน้มการเติบโตในระยะยาวสำหรับวัสดุสิ้นเปลืองด้านการตกแต่งพื้นผิวจนถึงปี 2035",
+            "why": "วัสดุขัดเงาเป็นสินค้าสิ้นเปลืองหลักคู่กับกระดาษทรายและหินเจียรในงานอุตสาหกรรม",
+            "action": "ติดตามแนวโน้มการตกแต่งพื้นผิวในยุโรปเพื่อค้นหาน้ำยาและวัสดุขัดเงาขั้นสูงสำหรับขยายกลุ่มสินค้าในอนาคต"
           }
         },
         {
           "id": "20261220-w3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
-          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
-          "summary": "The global automotive OEM coatings market is forecasted through 2034, reflecting evolving vehicle body materials and strict finish standards.",
-          "why": "Automotive manufacturing is a core consumer of coated and bonded abrasives for body-in-white prep, sanding primers, and defect correction.",
-          "action": "Keep an eye on shifting automotive body materials (aluminum, lightweight steels) that demand specialized fine-grit finishing solutions.",
-          "th": {
-            "title": "ขนาดตลาดและรายงานอุตสาหกรรมสีเคลือบ OEM ยานยนต์ ถึงปี 2034",
-            "summary": "ตลาดสีเคลือบ OEM ยานยนต์ทั่วโลกมีแนวโน้มเติบโตยาวนานถึงปี 2034 สะท้อนถึงวัสดุตัวถังรถยนต์ที่เปลี่ยนไปและมาตรฐานความเงางามที่เข้มงวด",
-            "why": "อุตสาหกรรมการผลิตรถยนต์เป็นลูกค้ารายใหญ่ที่ใช้กระดาษทรายและผลิตภัณฑ์ขัดเงา สำหรับเตรียมผิวตัวถังรถ ขัดรองพื้น และแก้ไขข้อบกพร่องผิวเคลือบ",
-            "action": "ติดตามการเปลี่ยนแปลงของวัสดุตัวถังรถยนต์ (เช่น อลูมิเนียมและเหล็กน้ำหนักเบา) ซึ่งต้องการโซลูชันการขัดละเอียดเฉพาะทาง"
-          }
-        },
-        {
-          "id": "20261220-w4",
           "tag": "steel",
           "rating": "amber",
-          "source": "Wood Mackenzie",
-          "date": "2026-03-16",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUpBdEFYZlpaOUdabGVaMjJFR1pVcXdlb0JZaUtmTm9JRk8tZFhuWS0xTUdCSnkwRkZQVy1QdTJPRlRfSm1jTGlfZnV1R0lSamU1WGxEZ3UwMEZScTc1dVdBbkhzUnlfMTI3Mi1TX1N4YjhtZXJrQVhVWUpydkFlMG56SFdxMV9xeW9IZGR2TlhwRzRqaEtKd2R3?oc=5",
-          "title": "How the Middle East conflict is affecting metals markets",
-          "summary": "Geopolitical conflicts in the Middle East continue to cause volatility in energy costs and supply chains for global metal markets.",
-          "why": "Metal fabrication output and steel mill operations are directly impacted by energy price fluctuations, which can alter regional grinding consumable demand.",
-          "action": "Maintain flexible inventory levels to buffer against potential raw material cost fluctuations affecting industrial abrasives manufacturing.",
+          "source": "S&P Global",
+          "date": "2026-01-12",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2dWZXlTOFZfOHJFLXpFNlJrbExESXByZC1xMjZWUmdKWHI2MXdYemRLcVpjc0psLVRDZkVWb3ZkczVSeVBqZTNGYmkyTjZ2V3kzdk85WlNra3ZzVTFTT0JRbmVZNzByVWF2RHpXUHVsNEoycFJfVzRCYXVWYkN4cm1VN3IzcmN2d3RaaHVER1d6dE1BVkx3Q19uSWhFUVdpekZHWWNWV3IzVDNuQVl5RjZHcWhRa1ltLVZvUWk2bHg5S3Z1bkZONVNaR3F4Zw?oc=5",
+          "title": "Global steel industry battles surplus supply, protectionism",
+          "summary": "The global steel sector continues to face oversupply challenges and rising trade protectionism measures across key regions.",
+          "why": "Steel production volume and mill operating rates dictate the local demand for heavy-duty grinding wheels and cutting discs.",
+          "action": "Keep a close eye on local steel mill output to adjust our industrial abrasive inventory levels accordingly.",
           "th": {
-            "title": "ความขัดแย้งในตะวันออกกลางส่งผลกระทบต่อตลาดโลหะอย่างไร",
-            "summary": "ความขัดแย้งทางภูมิรัฐศาสตร์ในตะวันออกกลางยังคงสร้างความผันผวนต่อต้นทุนพลังงานและห่วงโซ่อุปทานในตลาดโลหะโลก",
-            "why": "ปริมาณการผลิตโลหะและการดำเนินงานของโรงงานเหล็กได้รับผลกระทบโดยตรงจากความผันผวนของราคาพลังงาน ซึ่งอาจส่งผลต่อความต้องการใช้อุปกรณ์ขัดในภูมิภาค",
-            "action": "รักษาระดับสต็อกสินค้าให้มีความยืดหยุ่น เพื่อรับมือกับความผันผวนของต้นทุนวัตถุดิบที่อาจส่งผลต่อการผลิตสินค้ากลุ่มอุตสาหกรรมขัด"
+            "title": "อุตสาหกรรมเหล็กโลกเผชิญศึกภาวะล้นตลาดและมาตรการกีดกันทางการค้า",
+            "summary": "ภาคอุตสาหกรรมเหล็กทั่วโลกยังคงเผชิญกับความท้าทายจากภาวะอุปทานส่วนเกินและมาตรการปกป้องทางการค้าที่เพิ่มขึ้นในหลายภูมิภาค",
+            "why": "ปริมาณการผลิตเหล็กและอัตราการเดินเครื่องของโรงงานส่งผลโดยตรงต่อความต้องการใบตัดและใบเจียรโลหะในตลาด",
+            "action": "ติดตามปริมาณการผลิตของโรงงานเหล็กในประเทศอย่างใกล้ชิดเพื่อปรับระดับสต็อกสินค้ากลุ่มอุตสาหกรรมให้สอดคล้องกัน"
           }
         }
       ]
