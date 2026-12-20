@@ -2,6 +2,71 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-21",
+      "summary": "There are limited fresh news items today; key developments focus on long-term aerospace MRO commitments and continued investment from major carmakers in Thailand.",
+      "directCount": 1,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก ประเด็นสำคัญเน้นไปที่ความคืบหน้าสัญญาศูนย์ซ่อมบำรุงอากาศยาน (MRO) ระยะยาว และคำยืนยันการเดินหน้าลงทุนต่อเนื่องของค่ายรถยนต์หลักในไทย"
+      },
+      "items": [
+        {
+          "id": "20261221-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Thai PBS",
+          "date": "2026-11-22",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UYnRiY0FyMWtsaHVMLUFKRnRBcmhyWVlKQXVqa0NRS3B4eGZVYTN0T0J0aDdoRGxQV0FmeFZHMXM4Q2psV1l2VmhfV2ZIRC10clg2eHBFNm4?oc=5",
+          "title": "Japanese and Chinese Automakers Affirm Continued Thai Investments and Push for EV Infrastructure",
+          "summary": "Both Japanese and Chinese car manufacturers have reconfirmed their commitment to keep producing vehicles in Thailand while urging the government to expand public EV charging infrastructure. This ensures stable production volumes across both traditional assembly plants and new EV facilities.",
+          "why": "Sustained local vehicle assembly directly safeguards continuous factory consumption of our sanding discs and belts for body prep and deburring.",
+          "action": "Maintain close monthly vendor reviews with Japanese Tier-1 metal stamping and body-in-white suppliers to secure long-term purchase orders.",
+          "th": {
+            "title": "ค่ายรถญี่ปุ่น-จีน ยืนยันปักหมุดลงทุนไทยต่อเนื่อง พร้อมจี้รัฐเร่งขยายสถานีชาร์จ EV",
+            "summary": "ผู้ผลิตยานยนต์ทั้งฝั่งญี่ปุ่นและจีนยืนยันความพร้อมในการเดินหน้าสายการผลิตในประเทศไทยอย่างต่อเนื่อง พร้อมเรียกร้องให้รัฐบาลเร่งโครงสร้างพื้นฐานสถานีชาร์จ ส่งผลให้กำลังการผลิตในประเทศยังคงมีเสถียรภาพ",
+            "why": "การรักษาฐานการผลิตรถยนต์ในไทยส่งผลดีโดยตรงต่อปริมาณการใช้วัสดุขัด จานขัด และสายพานขัดในกระบวนการเตรียมผิวตัวถังและชิ้นส่วนโลหะ",
+            "action": "เร่งเข้าพบฝ่ายจัดซื้อของโรงงาน Tier-1 ญี่ปุ่นกลุ่มปั๊มขึ้นรูปและเตรียมผิวตัวถังเพื่อเจรจาสัญญาจัดส่งสินค้าระยะยาว"
+          }
+        },
+        {
+          "id": "20261221-2",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "ผู้จัดการออนไลน์",
+          "date": "2026-10-06",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIazdnNjc2TVdpRWNOSTNQS2tlaWFWdl9KbE5OaEdlLWlZX0RaWERWWjhJV1l0MjdTejNaSHVhOEMwSThnWmtFaUJMWVAydHIxVkFKTktiQ0pXb09KVVRLWg?oc=5",
+          "title": "EEC and Thai Airways Sign 10-Billion-Baht U-Tapao Aviation MRO Hub Agreement",
+          "summary": "The EEC Policy Committee and Thai Airways officially signed a deal to develop a 10-billion-baht aircraft maintenance, repair, and overhaul (MRO) facility at U-Tapao, targeting construction by 2027 and operations by 2030.",
+          "why": "Long-term establishment of large-scale MRO hangars will dramatically expand domestic demand for certified aerospace-grade abrasives and specialized surface conditioning tools.",
+          "action": "Begin screening aerospace-compliant abrasive certifications (EN9100 / OEM approvals) to prepare MK for future hangar procurement cycles.",
+          "th": {
+            "title": "เซ็นทางการ! EEC ร่วมมือการบินไทย ทุ่มหมื่นล้านปั้นศูนย์ซ่อม MRO อู่ตะเภา",
+            "summary": "คณะกรรมการอีอีซีและ บมจ.การบินไทย ลงนามสัญญาพัฒนาศูนย์ซ่อมบำรุงอากาศยาน (MRO) มูลค่าหมื่นล้านบาท ณ สนามบินอู่ตะเภา โดยมีแผนเริ่มก่อสร้างปี 2570 และเปิดบริการปี 2573",
+            "why": "ศูนย์ซ่อมบำรุงขนาดใหญ่จะสร้างดีมานด์มหาศาลในระยะยาวสำหรับกระดาษทรายและวัสดุขัดเกรดอากาศยานเพื่อใช้ในงานขัดลอกสีและซ่อมบำรุงผิวโครงสร้าง",
+            "action": "เริ่มตรวจสอบข้อกำหนดและมาตรฐานสากลของวัสดุขัดงานการบิน เพื่อเตรียมความพร้อมของไลน์สินค้า MK ล่วงหน้าก่อนเปิดบริการ"
+          }
+        },
+        {
+          "id": "20261221-3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Thairath.co.th",
+          "date": "2026-05-22",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yOEdKVkRNRnBpc1dWRGRuNzNtN1NHR09mSlc3eHpQem1iLUg4TVY0bkN2eDF4bWhhZ3JfTU5idGxKN2trZUJfS1hRMlkxZHQ5T29sTVBMdU5fTHR0V09GQ2h0c19ZSGRrVU9oaTI3eVQydWc?oc=5",
+          "title": "Steel Industry Associations Applaud Crackdown on Substandard Melting Mills",
+          "summary": "Ten domestic steel associations commended the Ministry of Industry for taking strict legal actions against substandard induction furnace (IF) plants and non-compliant operators in Thailand.",
+          "why": "Weeding out illicit and substandard steel operators protects compliant, high-spec domestic steel fabricators who form the backbone of our premium grinding wheel and abrasive disc customer base.",
+          "action": "Focus sales efforts on verified, certified domestic steel structure and processing plants that value high-safety, certified abrasive products.",
+          "th": {
+            "title": "10 สมาคมเหล็กหนุนกระทรวงอุตสาหกรรม ลุยปราบโรงงานเตาหลอมเหล็กไม่ได้มาตรฐาน",
+            "summary": "กลุ่มสมาคมผู้ผลิตเหล็กในประเทศแสดงความยินดีที่กระทรวงอุตสาหกรรมบังคับใช้กฎหมายอย่างเข้มงวดกับโรงงานเตาหลอม IF ที่ไม่ได้มาตรฐานและละเมิดกฎระเบียบ",
+            "why": "การกวาดล้างโรงงานผิดกฎหมายช่วยพยุงโรงงานแปรรูปเหล็กมาตรฐานที่เป็นฐานลูกค้าหลักในการซื้อหินเจียร ใบตัด และจานทรายซ้อนคุณภาพสูงของ MK",
+            "action": "มุ่งเน้นทำตลาดกับกลุ่มโรงงานโครงสร้างเหล็กและงานแปรรูปโลหะมาตรฐานที่ให้ความสำคัญกับความปลอดภัยและคุณภาพวัสดุขัด"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-20",
       "summary": "Today has few new updates; the highlight is the government pushing a 50% local content requirement for automakers, which supports steady demand for local metal finishing.",
       "directCount": 1,
@@ -937,5 +1002,5 @@ window.NEWS_ARCHIVE = {
       "terms": {}
     }
   ],
-  "updated": "2026-12-20"
+  "updated": "2026-12-21"
 };
