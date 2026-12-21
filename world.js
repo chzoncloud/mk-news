@@ -4,64 +4,46 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-21",
-      "summary": "Today's briefing focuses on emerging material demands in high-precision grinding, automotive OEM coating dynamics, and global metal surface finishing market shifts.",
+      "summary": "Today's global trend briefing highlights new market demand forecasts for specialty paints, regional powder coating reports, and evolving metal finishing requirements, signaling ongoing shifts in surface prep and coating applications.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปประเด็นข่าววันนี้เน้นไปที่ความต้องการวัสดุใหม่สำหรับการเจียรความละเอียดสูง แนวโน้มการเคลือบสีรถยนต์ OEM และการเปลี่ยนแปลงในตลาดตกแต่งพื้นผิวโลหะทั่วโลก"
+        "summary": "สรุปแนวโน้มโลกประจำวันนี้เน้นย้ำรายงานการคาดการณ์ความต้องการตลาดสีพิเศษ สีฝุ่นภูมิภาค และข้อกำหนดการตกแต่งผิวโลหะที่เปลี่ยนแปลงไป ซึ่งบ่งชี้ถึงการปรับตัวอย่างต่อเนื่องในงานเตรียมพื้นผิวและการเคลือบ"
       },
       "items": [
         {
           "id": "20261221-w1",
-          "tag": "abrasive",
+          "tag": "coating",
           "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOWQ3Q2NHTkNnakwxam5TcXZaVHhnWEZ5OEhIZm1HRE9UaVAwYURfdzBUcUQ2VUdGNm5jZXZjTTZRMTB0MTZPLTFpQnFybUdhVFE5S0lRaTU4RS0yUUdPVU5kWHYyNndES0otcmRSUFZJS05kOWZBZ0Q3R1RtSWhycmhfV1Y5RXU3aWVPVERwd3VVaS1PTncxYV9BNUowSHZLTU5GTjFWWWpiX19ocWFOV1E1SHFWN1FJUEVrdV9sWFpDM3o0Y1EybHloN2tUQQ?oc=5",
-          "title": "Ceramic Abrasive Grains Market Demand Rises Toward 2035 as Semiconductor Precision Requirements Tighten",
-          "summary": "Demand for ceramic abrasive grains is increasing globally through 2035, driven by tighter precision standards in semiconductor and high-tech manufacturing.",
-          "why": "Higher precision requirements in advanced sectors mean higher specification demands for ceramic abrasive grains and micro-finishing products.",
-          "action": "Monitor high-end ceramic grain suppliers and explore sourcing options for ultra-precise grinding applications.",
+          "source": "EIN News",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYWZNeE5IXzNhblo5ZnNia1pPaVVudjNGLTZoVzU1MTZtV2tNRzdyb0pHZXZJODFNR0xzYzBUZjA2VTJ2ZkdVMEhRbEV6dWIzTFJjaUpsMUM1UHNsWDR2b1hhZnNhNzBnSDFYVkFrXzlJUl92SURXOGk5T1hBY3d4UjRxcXJ5ZnBXVm10b20wR2F6VTh1cmZqNmZTMzFZTDJWRFM4RTNtZzM0QXk5QTZQZUpWa0ZyeEwteF9XSVlRaG1JbjV4VnROaWhQRXh3Z000?oc=5",
+          "title": "Specialty Paints And Coatings Market Positioned For Sustained Growth At 6.1% CAGR Through 2030",
+          "summary": "The specialty paints and coatings market is projected to achieve sustained growth at a 6.1% CAGR through 2030, driven by industrial expansion and high-performance requirements.",
+          "why": "Growth in specialty coatings directly translates to increased demand for high-precision surface preparation, sanding, and finishing abrasives before application.",
+          "action": "Monitor high-performance coating sectors to align abrasive supply offerings with specialized prep standards.",
           "th": {
-            "title": "ตลาดเม็ดทรายขัดเซรามิกเติบโตรับความต้องการความแม่นยำสูงในอุตสาหกรรมเซมิคอนดักเตอร์ถึงปี 2035",
-            "summary": "ความต้องการเม็ดทรายขัดเซรามิกทั่วโลกกำลังเพิ่มขึ้นจนถึงปี 2035 ขับเคลื่อนโดยมาตรฐานความแม่นยำที่เข้มงวดขึ้นในอุตสาหกรรมเซมิคอนดักเตอร์และการผลิตไฮเทค",
-            "why": "ข้อกำหนดด้านความแม่นยำที่สูงขึ้นในอุตสาหกรรมขั้นสูง แปลว่าความต้องการสินค้ากลุ่มเม็ดทรายเซรามิกและผลิตภัณฑ์ขัดละเอียดพิเศษจะมีสเปกที่สูงขึ้นตามไปด้วย",
-            "action": "ติดตามผู้จัดจำหน่ายเม็ดทรายเซรามิกเกรดพรีเมียม และสำรวจแหล่งจัดหาสำหรับงานเจียรที่ต้องการความละเอียดสูงเป็นพิเศษ"
+            "title": "ตลาดสีและสารเคลือบพิเศษเตรียมเติบโตอย่างต่อเนื่องที่อัตรา CAGR 6.1% จนถึงปี 2030",
+            "summary": "ตลาดสีและสารเคลือบพิเศษคาดว่าจะเติบโตอย่างต่อเนื่องด้วยอัตรา CAGR 6.1% จนถึงปี 2030 ขับเคลื่อนโดยการขยายตัวทางอุตสาหกรรมและข้อกำหนดด้านประสิทธิภาพสูง",
+            "why": "การเติบโตของสารเคลือบพิเศษส่งผลโดยตรงต่อความต้องการกระดาษทราย วัสดุขัด และการเตรียมพื้นผิวที่มีความแม่นยำสูงก่อนการพ่นเคลือบ",
+            "action": "ติดตามกลุ่มตลาดสารเคลือบประสิทธิภาพสูงเพื่อให้ผลิตภัณฑ์กลุ่มวัสดุขัดสอดคล้องกับมาตรฐานการเตรียมพื้นผิวเฉพาะทาง"
           }
         },
         {
           "id": "20261221-w2",
           "tag": "coating",
           "rating": "amber",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
-          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
-          "summary": "The automotive OEM coatings market report outlines long-term growth and shifting application techniques through 2034.",
-          "why": "Automotive painting and coating processes dictate the exact surface prep, sanding, and polishing requirements prior to final assembly finish.",
-          "action": "Keep track of new OEM paint finish technologies that might alter surface preparation and sanding steps.",
+          "source": "MarketsandMarkets",
+          "date": "2026-08-23",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNemtIMHFiZUJnSkx6VkNqNjlnbndvRjh4WUNDbHNESmhLYVRnc0R4a1EzRW1YQUxvLXZ4Q3V6djlKQnRYczZyUFFybUEzemVSNjhzZ2pMa3h1Um1yWFQ4eDY0QUxvdF8tSG90QmFET1MzUzkxWkxwU2I1eGtrNjJfJjYyYmg0NjBhcTBDcA?oc=5",
+          "title": "US Powder Coatings Market Size, Share, Trends, Growth Analysis Report, 2031",
+          "summary": "A comprehensive market analysis outlines growth trends and share dynamics for the US powder coatings industry looking ahead to 2031.",
+          "why": "Powder coating applications require rigorous metal surface pretreatment and profiling, heavily influencing the abrasives used in metal prep lines.",
+          "action": "Keep an eye on powder coating trends for insights into preparation techniques used in major export markets.",
           "th": {
-            "title": "รายงานขนาดตลาดสีเคลือบ OEM ยานยนต์ถึงปี 2034",
-            "summary": "รายงานตลาดสีเคลือบ OEM สำหรับยานยนต์เผยแนวโน้มการเติบโตในระยะยาวและการเปลี่ยนแปลงเทคนิคการพ่นเคลือบจนถึงปี 2034",
-            "why": "กระบวนการทำสีและเคลือบในอุตสาหกรรมยานยนต์เป็นตัวกำหนดความต้องการในการเตรียมพื้นผิว การขัดกระดาษทราย และการขัดเงาก่อนพ่นจริง",
-            "action": "ติดตามเทคโนโลยีสีเคลือบ OEM ใหม่ๆ ที่อาจส่งผลให้ขั้นตอนการเตรียมพื้นผิวและการขัดเปลี่ยนรูปแบบไป"
-          }
-        },
-        {
-          "id": "20261221-w3",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xQ29uWFA4NVMxMkQxdk8xRjRGWkswWmUwRU11NnNYVV9XVkRiMHpYbU4xZnVKTkd5bnRpMzVodFh2Njh2MkVEekhRVWFzMGVBTmE2VDM5ZXdlXy13U20tZUdUVUpMeEVUS3NwZ0E4SFI1TzJqWUZIRmFqVkszUEk?oc=5",
-          "title": "Metal Polish Compound Market Outlook to 2035",
-          "summary": "A comprehensive outlook on the global metal polish compound market highlights steady long-term demand growth extending toward 2035.",
-          "why": "Metal polishing compounds go hand-in-hand with abrasive belts, discs, and pads in achieving mirror and industrial finishes for metal parts.",
-          "action": "Consider bundling or expanding metal polishing compound lines alongside our existing abrasive disc and paper offerings.",
-          "th": {
-            "title": "แนวโน้มตลาดน้ำยาและวัสดุขัดเงาโลหะถึงปี 2035",
-            "summary": "ภาพรวมตลาดน้ำยาและสารขัดเงาโลหะทั่วโลกชี้ให้เห็นการเติบโตของความต้องการที่มั่นคงในระยะยาวจนถึงปี 2035",
-            "why": "สารขัดเงาโลหะเป็นผลิตภัณฑ์ที่ต้องใช้คู่กับสายพานขัด กระดาษทราย และจานขัด เพื่อให้ได้ผิวงานโลหะที่เงางามหรือได้มาตรฐานอุตสาหกรรม",
-            "action": "พิจารณาเพิ่มกลุ่มสินค้าสารขัดเงาโลหะควบคู่ไปกับสินค้ากระดาษทรายและแผ่นขัดที่มีอยู่เดิม"
+            "title": "รายงานวิเคราะห์ขนาด ส่วนแบ่ง แนวโน้ม และการเติบโตของตลาดสีฝุ่นในสหรัฐอเมริกา ปี 2031",
+            "summary": "การวิเคราะห์ตลาดเชิงลึกแสดงให้เห็นแนวโน้มการเติบโตและส่วนแบ่งตลาดของอุตสาหกรรมสีฝุ่นในสหรัฐอเมริกาเพื่อมุ่งสู่ปี 2031",
+            "why": "การทำสีฝุ่นต้องอาศัยการเตรียมและทำความสะอาดผิวโลหะอย่างเข้มข้น ซึ่งส่งผลอย่างมากต่อประเภทของวัสดุขัดที่ใช้ในสายการผลิต",
+            "action": "ติดตามแนวโน้มสีฝุ่นเพื่อเป็นข้อมูลเชิงลึกเกี่ยวกับเทคนิคการเตรียมผิวที่ใช้ในตลาดส่งออกสำคัญ"
           }
         }
       ]
