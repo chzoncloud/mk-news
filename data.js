@@ -2,6 +2,107 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-22",
+      "summary": "Today features limited new developments, focusing on industrial lobbies pushing to protect domestic automotive assembly, US tariff threats on steel exports, and long-term capital mobilization for U-Tapao MRO.",
+      "directCount": 2,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นสำคัญเน้นไปที่แรงผลักดันเชิงนโยบายเพื่อปกป้องฐานประกอบยานยนต์ในประเทศ ความเสี่ยงจากกำแพงภาษีนำเข้าเหล็กของสหรัฐฯ และการระดมทุนผลักดันศูนย์ซ่อมบำรุงอากาศยาน MRO อู่ตะเภา"
+      },
+      "items": [
+        {
+          "id": "20261222-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "efin.finance",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Rb0YwZzdZd0RHaFhpLUREX0RJMUpSMFBydmxEYWo1Unh0NWtyUVdjaUtOWVV2ZTNhVF9CdlVDRDZkbjB2VjE2c3ZCNnVpS0F0TWFYRlFoRUVYZVp2a3F1R0hB?oc=5",
+          "title": "FTI Backs Higher EV Import Tariffs and Vehicle Trade-In Scheme to Boost Domestic Parts Investment",
+          "summary": "The Federation of Thai Industries supports higher tariffs on imported EVs alongside a vehicle trade-in program to accelerate domestic high-tech auto parts manufacturing.",
+          "why": "Localized vehicle and parts production directly increases metal stamping, welding, and deburring activities requiring industrial abrasives.",
+          "action": "Target tier-1 and tier-2 auto parts suppliers gearing up for local EV supply chains with MK heavy-duty flap discs and belts.",
+          "th": {
+            "title": "ส.อ.ท. หนุนภาษี EV นำเข้า ดึงลงทุนชิ้นส่วนไฮเทค พร้อมดันโครงการรถเก่าแลกรถใหม่กระตุ้นตลาด",
+            "summary": "สภาอุตสาหกรรมแห่งประเทศไทยสนับสนุนการปรับขึ้นภาษีรถยนต์ EV นำเข้า ควบคู่กับโครงการรถเก่าแลกรถใหม่ เพื่อกระตุ้นยอดผลิตชิ้นส่วนไฮเทคในประเทศ",
+            "why": "การเร่งผลิตรถยนต์และชิ้นส่วนในประเทศส่งผลให้งานปั๊มขึ้นรูป งานเชื่อม และงานลบครีบขัดแต่งผิวโลหะเพิ่มขึ้นโดยตรง ส่งผลดีต่อความต้องการใช้วัสดุขัดเจียร",
+            "action": "เข้าพบซัพพลายเออร์ชิ้นส่วนยานยนต์ Tier 1 และ 2 เพื่อนำเสนอจานทรายซ้อนและสายพานผ้าทรายความทนทานสูงของ MK"
+          }
+        },
+        {
+          "id": "20261222-2",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Brand Inside",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3dLU1pEMDZvRXhxME5FbFY5Mkg5anlSaUxzdUJ0Z3RHWjhTN2ZvMHY2N1p4V1VmZjhvdWZUU0hvbXo5b0lyQ0Y4Qlk0UWp1TUdqbjVXLWwyZ19VNVlRRGg2RVVONDhoNG9wdGZUa2JMZDFKa1hhTHJFR05ETFhvTjBRMjgxQml0aW94UkNfd0lqWWxx?oc=5",
+          "title": "Toyota Urges Thai Government to Protect Local Manufacturing Ecosystem over Fully Imported Vehicles",
+          "summary": "Toyota calls on the Thai government to prioritize policies supporting automakers with established domestic assembly plants over completely built-up imported cars.",
+          "why": "Japanese automakers and their supply networks form MK's core customer base, making the defense of local assembly volumes vital to steady abrasive demand.",
+          "action": "Reinforce relationships with Japanese OEM assembly subcontractors and audit their surface preparation tool inventories.",
+          "th": {
+            "title": "โตโยต้า ฝากรัฐบาลไทยเร่งปกป้องฐานผลิตในประเทศ มากกว่าเปิดรับรถยนต์นำเข้าทั้งคัน",
+            "summary": "โตโยต้าเรียกร้องให้ภาครัฐให้ความสำคัญกับค่ายรถที่ลงทุนสร้างโรงงานและห่วงโซ่อุปทานในไทย แทนการสนับสนุนการนำเข้ารถยนต์สำเร็จรูปทั้งคัน",
+            "why": "โรงงานค่ายรถยนต์ญี่ปุ่นเป็นฐานลูกค้าสำคัญของ MK การปกป้องกำลังการผลิตในประเทศช่วยรักษาปริมาณการใช้วัสดุขัดแต่งผิวโลหะอย่างต่อเนื่อง",
+            "action": "กระชับความสัมพันธ์กับเครือข่ายโรงงานซับคอนแทรคเตอร์ของค่ายรถญี่ปุ่น พร้อมนำเสนอการตรวจสอบและบริหารสต็อกวัสดุขัดผิว"
+          }
+        },
+        {
+          "id": "20261222-3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "LINE TODAY",
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VcW9mb053TnRGajl1bWpjZ2Y0SG9DLWc4ZmRWQi1DZ29sRkE1T3FFcnk3SjRoVGRHMDBWMklJUFdsQVJrQzV6dEMxMDJYUVJWUld4ZVZB?oc=5",
+          "title": "Thai Steel Sector Warns of Impending US Section 301 Tariffs Reaching 18%",
+          "summary": "Thai steel groups warn that potential 18% US Section 301 tariffs across five industries could trigger market disruption and an influx of dumped metal products.",
+          "why": "Tariff headwinds on exports may squeeze margins for downstream metal fabricators, driving them to seek cost-effective abrasive alternatives.",
+          "action": "Offer MK cost-performance cutting wheels and grinding discs to structural steel and pipe fabricators managing tighter operating budgets.",
+          "th": {
+            "title": "กลุ่มเหล็กเตือนพิษภาษีสหรัฐฯ มาตรา 301 จ่อเก็บไทย 18% เสี่ยงสินค้าทะลักเข้าตลาด",
+            "summary": "กลุ่มอุตสาหกรรมเหล็กเตือนผลกระทบจากสหรัฐฯ จ่อเก็บภาษีมาตรา 301 สูงถึง 18% ใน 5 อุตสาหกรรม เสี่ยงทำสินค้าล้นตลาดและกระทบโครงสร้างราคา",
+            "why": "แรงกดดันด้านการส่งออกอาจกดดันมาร์จิ้นของโรงงานแปรรูปโลหะ ทำให้โรงงานมองหาวัสดุขัดเจียรที่คุ้มค่าต่อต้นทุนมากขึ้น",
+            "action": "นำเสนอใบตัดและใบเจียรประสิทธิภาพสูงในราคาประหยัดของ MK ให้แก่กลุ่มโรงงานโครงสร้างเหล็กและงานท่อแปรรูป"
+          }
+        },
+        {
+          "id": "20261222-4",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "bangkokbiznews",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54aURraFlyVDBKMUpOandSdDhkVGlMQTlZbnNfNFp5QWxmUkk2WW9IMVh4bjVqOThaS21mMHh1QUxMajBXVnU5Qm1CdHpoV3NETEdEVk9Gc21zUVFL?oc=5",
+          "title": "Thailand Imports 4.1 Million Tons of Scrap Metal Annually as FTI Urges Stricter Regulation",
+          "summary": "Thailand imports over 4.1 million tons of scrap steel and aluminum each year, prompting industry bodies to push for tighter enforcement against substandard smelting operations.",
+          "why": "Crackdowns on substandard smelters will consolidate volume toward compliant, modern metalworking plants that demand reliable, certified grinding consumables.",
+          "action": "Focus direct sales outreach on certified steel and aluminum fabricators that prioritize standardized abrasive specifications.",
+          "th": {
+            "title": "ไทยนำเข้าเศษเหล็ก-อะลูมิเนียม 4.1 ล้านตันต่อปี ส.อ.ท. วอนรัฐคุมเข้มสกัดขยะพิษ",
+            "summary": "ประเทศไทยนำเข้าเศษเหล็กและอะลูมิเนียมปีละกว่า 4.1 ล้านตัน ด้าน ส.อ.ท. ผลักดันภาครัฐคุมเข้มมาตรฐานสิ่งแวดล้อมและเตาหลอมที่ไม่ได้มาตรฐาน",
+            "why": "การปราบปรามโรงงานหลอมโลหะที่ไม่ได้มาตรฐานจะช่วยให้คำสั่งซื้อไหลไปสู่โรงงานที่ได้มาตรฐาน ซึ่งนิยมใช้วัสดุขัดเจียรที่มีคุณภาพและตรวจสอบได้",
+            "action": "มุ่งเน้นการขยายฐานลูกค้าโรงงานแปรรูปเหล็กและอะลูมิเนียมที่ได้มาตรฐานโรงงานอุตสาหกรรม"
+          }
+        },
+        {
+          "id": "20261222-5",
+          "tag": "aero",
+          "rating": "green",
+          "source": "posttoday",
+          "date": "2026-07-27",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lak5sZXQtNktSd3dqWTVQcmdhN2JJdGVhSEUxUzk5RFI5TUs4T3kzMzBqVDdNUnp4N2k3M2FBalNXd0UwaS1XeUxkczM4Rzg4QnVBQXJR?oc=5",
+          "title": "EECO Mobilizes Capital to Propel U-Tapao Aviation MRO Hub",
+          "summary": "The Eastern Economic Corridor Office secures funding partnerships to develop U-Tapao into a premier regional aircraft maintenance and overhaul hub.",
+          "why": "Long-term growth in aviation repair operations creates premium demand for specialized aerospace deburring tools, non-woven finishing pads, and precision sanding belts.",
+          "action": "Prepare the aerospace-grade abrasive product catalogue and map potential MRO component subcontractors in the EEC area.",
+          "th": {
+            "title": "อีอีซี เดินหน้าระดมทุน ดันอุตสาหกรรม MRO ปั้นอู่ตะเภาสู่ศูนย์กลางซ่อมอากาศยานภูมิภาค",
+            "summary": "สำนักงานอีอีซีระดมทุนผลักดันการพัฒนาศูนย์ซ่อมบำรุงอากาศยานอู่ตะเภา รองรับการเป็นศูนย์กลางงานซ่อมบำรุงระดับภูมิภาค",
+            "why": "การเติบโตของศูนย์ MRO ในระยะยาวจะสร้างความต้องการใช้วัสดุขัดแต่งผิวเกรดการบิน เช่น สก๊อตช์-ไบรต์ ล้อขัดลบครีบ และกระดาษทรายความละเอียดสูง",
+            "action": "จัดทำแคตตาล็อกวัสดุขัดผิวเกรดอุตสาหกรรมการบิน และเริ่มทำทะเบียนซัพพลายเออร์รับเหมาช่วงงาน MRO ในพื้นที่ EEC"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-21",
       "summary": "Today has limited new developments; key updates focus on the finalized EEC-Thai Airways MRO hub agreement, tightening environmental enforcement on eastern steel mills, and export trade deals for high-end wooden furniture.",
       "directCount": 1,
@@ -834,108 +935,7 @@ window.NEWS_ARCHIVE = {
         }
       ],
       "terms": {}
-    },
-    {
-      "date": "2026-12-08",
-      "summary": "A newly unveiled EV excise tax structure will penalize imported vehicles starting 2027 and enforce local content requirements, directly boosting domestic auto parts finishing demand, while newly formalized aviation MRO and woodworking developments offer targeted opportunities.",
-      "directCount": 1,
-      "th": {
-        "summary": "โครงสร้างภาษี EV ใหม่ที่เพิ่งเปิดเผยจะเริ่มเก็บภาษีรถนำเข้าสูงขึ้นในปี 2570 พร้อมบังคับใช้เกณฑ์ชิ้นส่วนในประเทศ หนุนความต้องการวัสดุขัดงานผลิตชิ้นส่วนยานยนต์โดยตรง ขณะที่สัญญา MRO การบินและอุตสาหกรรมงานไม้ช่วยเปิดโอกาสเฉพาะกลุ่ม"
-      },
-      "items": [
-        {
-          "id": "20261208-1",
-          "tag": "auto",
-          "rating": "green",
-          "source": "thestandard.co",
-          "date": "2026-12-07",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yaUgwcWRfNzRNUGdSN21UQnBJR1ZlODRDTTJOVDdYUVlZQXJGNHV2Z2xLTWE1SWJfaWRaTTZYUVI3SjY3R0JMQzNRMTRXXzVMakEtcDZody1QUzM4V0c0NjdFa1ViR0VLYWFV?oc=5",
-          "title": "Thailand Unveils New EV Tax Effective 2027: 35% Import Tariff with 3-Tier Incentive for Local Content",
-          "summary": "The government announced a revised EV tax scheme taking effect Jan 1, 2027, imposing a 35% duty on imported EVs and introducing a three-tier incentive system to compel automakers to use local parts.",
-          "why": "Automakers must localize stamping, chassis, and metal component supply chains, directly increasing metal grinding, deburring, and surface finishing operations across Tier-1 and Tier-2 factories.",
-          "action": "Target Tier-1 and Tier-2 stamping and metal fabrication plants immediately with high-durability grinding discs and deburring belts tailored for localized EV component lines.",
-          "th": {
-            "title": "กางภาษี EV ใหม่ ดีเดย์ 1 ม.ค. 2570 รถนำเข้าเสีย 35% เปิด 3 Tier จูงใจค่ายรถลงทุนผลิตในไทย ใช้ Local Content",
-            "summary": "รัฐบาลประกาศโครงสร้างภาษี EV ใหม่เริ่ม 1 ม.ค. 2570 ขึ้นภาษีรถนำเข้า 35% พร้อมเปิด 3 ระดับสิทธิประโยชน์บีบให้ค่ายรถยนต์ต้องเร่งผลิตและจัดซื้อชิ้นส่วนในประเทศ",
-            "why": "ค่ายรถต้องเร่งจัดซื้อชิ้นส่วนโครงสร้างและงานปั๊มโลหะในไทยมากขึ้น ส่งผลให้โรงงานผลิตชิ้นส่วน Tier 1-2 ต้องเจียร ลบคม และเตรียมผิวชิ้นงานโลหะเพิ่มขึ้นโดยตรง",
-            "action": "รุกติดต่อโรงงานปั๊มขึ้นรูปโลหะและชิ้นส่วนยานยนต์เพื่อเสนอใบเจียร จานทราย และสายพานผ้าทรายสำหรับรองรับไลน์ผลิตชิ้นส่วนในประเทศ"
-          }
-        },
-        {
-          "id": "20261208-2",
-          "tag": "aero",
-          "rating": "amber",
-          "source": "ผู้จัดการออนไลน์",
-          "date": "2026-10-06",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIazdnNjc2TVdpRWNOSTNQS2tlaWFWdl9KbE5OaEdlLWlZX0RaWERWWjhJV1l0MjdTejNaSHVhOEMwSThnWmtFaUJMWVAydHIxVkFKTktiQ0pXb09KVVRLWg?oc=5",
-          "title": "EECO and Thai Airways Formally Sign 10-Billion-Baht U-Tapao Aviation MRO Contract",
-          "summary": "EECO and Thai Airways have officially executed a 10-billion-baht contract to construct the U-Tapao MRO hub, targeting groundbreaking in 2027 and commercial opening in 2030.",
-          "why": "The finalized mega-hangar investment ensures long-term heavy maintenance workloads in Thailand, creating substantial downstream demand for certified aerospace abrasives.",
-          "action": "Initiate research on aerospace-grade surface finishing specifications and establish early relationships with technical procurement officers under the Thai MRO entity.",
-          "th": {
-            "title": "เซ็นแล้ว! EEC - การบินไทย ลงทุน MRO อู่ตะเภาหมื่นล้าน คาดตอกเข็มปี 70 เปิดปี 73 ปั้นรายได้ปีละ 4-6 พันล้าน",
-            "summary": "สกพอ. และการบินไทยลงนามสัญญาพัฒนาศูนย์ซ่อมอากาศยานอู่ตะเภา 10,000 ล้านบาทอย่างเป็นทางการ กำหนดเริ่มก่อสร้างปี 2570 และเปิดบริการปี 2573",
-            "why": "การลงนามสัญญาจริงยืนยันการเกิดศูนย์ซ่อมบำรุงอากาศยานขนาดใหญ่ ซึ่งจะสร้างความต้องการใช้วัสดุขัดและจานขัดเกรดการบินมูลค่าสูงในระยะยาว",
-            "action": "ศึกษาข้อกำหนดมาตรฐานวัสดุขัดสำหรับงานอากาศยาน และเริ่มสร้างสายสัมพันธ์กับทีมจัดซื้อทางเทคนิคของบริษัทร่วมทุน Thai MRO"
-          }
-        },
-        {
-          "id": "20261208-3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "เดลินิวส์",
-          "date": "2026-09-25",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4a1pPNWdwN2tnQnhGMnNoaUpZYnJJbzhLaHNWWkJQNFF6YllrakFyWDlXOC1KTFRtU01OWmdxRmRQOXVoQUNCaXNDQjF3VERtMXdr?oc=5",
-          "title": "10 Steel Associations Urge Ministry of Industry to Enforce Mandatory Standards on Rebar Imports",
-          "summary": "Ten Thai steel associations petitioned the Ministry of Industry to enforce strict mandatory industrial product standards (TISI) on structural steel and rebar to halt surging cheap imports.",
-          "why": "Effective import enforcement protects operational capacities at local rolling and fabrication mills, stabilizing factory run-rates and cutting disc consumption.",
-          "action": "Focus sales outreach on certified domestic steel fabricators who benefit from import curbs, presenting heavy-duty cutting and grinding discs with optimized wear life.",
-          "th": {
-            "title": "10 สมาคมเหล็กพบ ก.อุตฯ จี้ออก มอก. เหล็กเส้น ห่วงนำเข้าพุ่ง",
-            "summary": "กลุ่ม 10 สมาคมเหล็กในประเทศเข้ายื่นหนังสือต่อกระทรวงอุตสาหกรรม จี้บังคับใช้มาตรฐาน มอก. เหล็กเส้นและเหล็กโครงสร้างเข้มงวดเพื่อสกัดสินค้านำเข้าราคาต่ำ",
-            "why": "หากรัฐบาลควบคุมการทุ่มตลาดเหล็กนำเข้าได้ โรงรีดและโรงแปรรูปเหล็กในไทยจะรักษาอัตราการผลิตได้ต่อเนื่อง ส่งผลให้มีความต้องการหินตัดและหินเจียรอย่างสม่ำเสมอ",
-            "action": "เจาะกลุ่มโรงงานแปรรูปเหล็กโครงสร้างในประเทศที่ได้มาตรฐาน นำเสนอใบตัดและใบเจียรเกรดอุตสาหกรรมที่ช่วยประหยัดต้นทุนต่อการตัดชิ้นงาน"
-          }
-        },
-        {
-          "id": "20261208-4",
-          "tag": "furniture",
-          "rating": "amber",
-          "source": "Matichon Online",
-          "date": "2026-07-13",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tSExWNjZuc1BjdTBOM2F6OWVuN1J4bWo1R1hDUjk4VWdqelZnSy1xTjN4UllKcTFmSjRFck9HVW5NMGlJTTUyQWJ2STVJR096aXd0YnhjUHdaczA?oc=5",
-          "title": "TIWF 2026 Positioned as Premier Platform to Upgrade Woodworking and Furniture Industries",
-          "summary": "The Thailand International Woodworking & Furniture Exhibition (TIWF 2026) aims to connect ASEAN producers with advanced automation and precision wood processing technologies.",
-          "why": "Modernizing furniture factories are transitioning to automated wide-belt sanding machines, increasing the technical requirements and recurring sales for premium abrasive belts.",
-          "action": "Plan a technical sales presence at the exhibition to showcase wide sanding belts, paper discs, and anti-clogging finishing products directly to commercial woodworkers.",
-          "th": {
-            "title": "TIWF 2026 ปักหมุดงานใหญ่แห่งปี ยกระดับอุตสาหกรรมงานไม้และเฟอร์นิเจอร์สู่ภูมิภาคอาเซียน",
-            "summary": "งาน TIWF 2026 เตรียมจัดขึ้นเพื่อเป็นเวทีเชื่อมโยงผู้ผลิตเฟอร์นิเจอร์และอุตสาหกรรมไม้ในอาเซียนเข้ากับเทคโนโลยีเครื่องจักรแปรรูปและระบบอัตโนมัติขั้นสูง",
-            "why": "โรงงานเฟอร์นิเจอร์ที่ยกระดับสู่เครื่องจักรอัตโนมัติมีความต้องการกระดาษทรายสายพานหน้ากว้างและวัสดุขัดคุณภาพสูงที่มีคุณสมบัติไม่อุดตันและทนทาน",
-            "action": "เตรียมแผนส่งทีมเทคนิคเข้าร่วมงานเพื่อเจรจาธุรกิจและนำเสนอกระดาษทรายสายพานหน้ากว้างและจานขัดกลมแก่โรงงานผลิตเฟอร์นิเจอร์ส่งออก"
-          }
-        },
-        {
-          "id": "20261208-5",
-          "tag": "furniture",
-          "rating": "amber",
-          "source": "kasikornbank.com",
-          "date": "2025-10-09",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0I3LUFaeENxbzdDQVF4UDdVMFlmRWp4Y3BBdFZ6OGFQeUdZZ3Y5dHA5Q2ZxRXJIaTUtLVNVY29QM3RuSk1RMmpaeXhucHEwLWRiMFlsbkJRNEtYY3RWSDZNNXRBUXdfb0hDV0IzR1pkRW5ERC1xSkQtN21WZTVveUNtdURRYmN3QjQxUDRHS2g1dDNkSGdRVVJGU2tBNGJ3WDREcGh1N2VrdnN6MExB?oc=5",
-          "title": "Kasikorn Research Projects Thai Furniture Exports to Contract 4.5% After Front-Loaded Demand",
-          "summary": "Thai furniture shipments are projected to contract 4.5% following earlier front-loaded restocking in the US market, signaling reduced baseline factory output.",
-          "why": "A slowdown in contract export volumes could soften B2B factory orders for commodity sanding belts, underscoring the need to balance revenue through B2C woodcraft channels.",
-          "action": "Accelerate online DIY woodworking bundles on Shopee and TikTok featuring orbital sandpaper discs and hand-sanding blocks to hedge against industrial factory slowdowns.",
-          "th": {
-            "title": "ปี’ 68 ไทยส่งออกเฟอร์นิเจอร์โต 9.3% ก่อนพลิกหดตัว 4.5% ในปี’ 69 (ศูนย์วิจัยกสิกรไทย)",
-            "summary": "ศูนย์วิจัยกสิกรไทยประเมินการส่งออกเฟอร์นิเจอร์ไทยมีแนวโน้มหดตัว 4.5% หลังจากตลาดสหรัฐฯ ชะลอการสั่งซื้อล่วงหน้าเพื่อสะสมสต็อก",
-            "why": "ยอดส่งออกเฟอร์นิเจอร์โรงงานที่ลดลงอาจกระทบคำสั่งซื้อสายพานขัดไม้ขนาดใหญ่ จึงจำเป็นต้องกระจายความเสี่ยงไปสู่ตลาดงานซ่อมแซมและงานไม้ DIY",
-            "action": "เร่งจัดโปรโมชันชุดกระดาษทรายขัดไม้ จานทรายกลม และฟองน้ำขัด บน Shopee และ TikTok เพื่อดึงยอดขายจากกลุ่มช่างรายย่อยและงานฝีมือมาทดแทน"
-          }
-        }
-      ],
-      "terms": {}
     }
   ],
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
 };
