@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "days": [
+    {
+      "date": "2026-12-22",
+      "summary": "Today's briefing highlights shifts in global metal surface finishing supply chains, EV assembly scaling, and smart factory implementations affecting demand for precision grinding and prep tools.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปรายงานวันนี้เน้นการเปลี่ยนแปลงในห่วงโซ่อุปทานการตกแต่งผิวโลหะระดับโลก การเติบโตของการประกอบรถยนต์ EV และการนำโรงงานอัจฉริยะมาใช้ ซึ่งส่งผลต่อความต้องการเครื่องมือขัดและเตรียมพื้นผิวความแม่นยำสูง"
+      },
+      "items": [
+        {
+          "id": "20261222-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Ventura County Star",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLWhKMW1SYUpwbnlCR1dDVjJXRnB3bWtqaTJtbmM0VGpsbVBEZ0Qzc0MwVml0NkFRamdybER1Ukd1LTl0akwxT1JaR20zNVZIUzhReVhheW52TGxpRVZzbThhU1g1TXdKd294STAzVHBHV0pmd1hwYno0bDZtYTBOMGR3SGg1b1RxYV9IV3JtM1JpcHdKTzlxTFdUakxCdDFTbWFYaFp0RWZRdzFyaHYzOElKZkJ3X3o3LThLRw?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "A newly released ranking highlights key global suppliers of diamond flap discs tailored for hard materials like stone, glass, and ceramic.",
+          "why": "Diamond abrasives represent high-value niches. Tracking top suppliers helps us benchmark advanced superabrasive product lines for demanding applications.",
+          "action": "Review our product mix for specialized diamond tools in hard-surface grinding.",
+          "th": {
+            "title": "จัดอันดับ 10 ซัพพลายเออร์แผ่นขัดเพชร (Diamond Flap Disc) ชั้นนำสำหรับหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับล่าสุดระบุซัพพลายเออร์ระดับโลกของแผ่นขัดเพชรที่ออกแบบมาสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
+            "why": "วัสดุขัดเพชรคือกลุ่มสินค้ามูลค่าสูง การติดตามซัพพลายเออร์ชั้นนำช่วยให้เราเปรียบเทียบมาตรฐานกลุ่มสินค้าซูเปอร์อเบรสซีฟสำหรับการใช้งานที่ต้องการความแม่นยำสูงได้",
+            "action": "ทบทวนกลุ่มผลิตภัณฑ์ของเราสำหรับเครื่องมือเพชรเฉพาะทางในงานขัดพื้นผิวแข็ง"
+          }
+        },
+        {
+          "id": "20261222-w2",
+          "tag": "auto",
+          "rating": "green",
+          "source": "MarketsandMarkets",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUXhqQk54c1g4cXhycTVMTFlJY3l2bGNZYU5hWG1zdDRYZmYwM0FaUzVXOTlCTXNCR1dabXhiLTJnMllTWFl6UWt1TE9KMkFqYmxxRUNjcC1nQlFhR3ZPSng5QVNtQnZRMEZ2cGREVGhaa0VPSTVfSkg1UEtlNER4emMyYW83SUkzSGc?oc=5",
+          "title": "EV Assembly Market Report 2026-2035",
+          "summary": "A comprehensive new market report outlines the long-term growth trajectory and manufacturing shifts within global EV assembly lines up to 2035.",
+          "why": "EV manufacturing requires unique lightweight metal components, structural castings, and battery housings that demand specialized deburring, grinding, and surface preparation.",
+          "action": "Anticipate higher demand for automated deburring solutions tailored to EV structural parts.",
+          "th": {
+            "title": "รายงานตลาดการประกอบยานยนต์ไฟฟ้า (EV Assembly) ปี 2026-2035",
+            "summary": "รายงานตลาดฉบับใหม่ระบุแนวโน้มการเติบโตระยะยาวและการเปลี่ยนแปลงการผลิตในสายการประกอบ EV ทั่วโลกถึงปี 2035",
+            "why": "การผลิต EV ต้องใช้ชิ้นส่วนโลหะน้ำหนักเบา ชิ้นส่วนโครงสร้างหล่อ และกล่องแบตเตอรี่ ซึ่งต้องการกระบวนการลบคม การเจียร และการเตรียมผิวที่จำเพาะเจาะจง",
+            "action": "คาดการณ์ความต้องการที่สูงขึ้นสำหรับโซลูชันการลบคมอัตโนมัติที่ออกแบบมาเพื่อชิ้นส่วนโครงสร้าง EV"
+          }
+        },
+        {
+          "id": "20261222-w3",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
+          "summary": "Automotive manufacturers are recalibrating their smart factory timelines and automation ambitions as they confront practical operational bottlenecks.",
+          "why": "Factory floor automation directly influences how tier suppliers adopt robotic sanding, automated grinding cells, and consumable monitoring systems.",
+          "action": "Focus on offering abrasive solutions compatible with automated robotic finishing cells.",
+          "th": {
+            "title": "กลยุทธ์โรงงานอัจฉริยะในอุตสาหกรรมยานยนต์เผชิญบททดสอบความเป็นจริงในปี 2027",
+            "summary": "ผู้ผลิตรถยนต์กำลังปรับกรอบเวลาและเป้าหมายระบบอัตโนมัติในโรงงานอัจฉริยะท่ามกลางอุปสรรคทางปฏิบัติในการดำเนินงาน",
+            "why": "ระบบอัตโนมัติในโรงงานส่งผลโดยตรงต่อวิธีที่ซัพพลายเออร์ระดับล่างนำระบบขัดด้วยหุ่นยนต์ เซลล์การเจียรอัตโนมัติ และระบบติดตามวัสดุสิ้นเปลืองมาใช้",
+            "action": "มุ่งเน้นการเสนอผลิตภัณฑ์กระดาษทรายและวัสดุขัดที่รองรับงานขัดอัตโนมัติด้วยหุ่นยนต์ (Robotic finishing)"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "summary": "Today's global trend briefing highlights new market demand forecasts for specialty paints, regional powder coating reports, and evolving metal finishing requirements, signaling ongoing shifts in surface prep and coating applications.",
@@ -830,70 +894,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ภาคการผลิตยานยนต์ของจีนที่มีการแข่งขันสูงกำลังเผชิญกับการควบรวมกิจการ โดยหันมาเน้นประสิทธิภาพการดำเนินงานและความอยู่รอดทางโครงสร้าง",
             "why": "การควบรวมในอุตสาหกรรมยานยนต์เปลี่ยนพลวัตการส่งออกระดับโลก ซึ่งส่งผลต่อวิธีที่ซัพพลายเออร์ท้องถิ่นจัดซื้อเครื่องมือเตรียมผิวและขัดแต่ง",
             "action": "จับตาดูมาตรฐานการส่งออกยานยนต์ที่เปลี่ยนไปและการปรับห่วงโซ่อุปทานจากการลงทุนผลิตของจีนในเอเชียตะวันออกเฉียงใต้"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "summary": "Today's global briefing highlights high-performance diamond tooling, regional manufacturing shifts in metal finishing, and automotive smart factory trends.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปข้อมูลเชิงลึกระดับโลกในวันนี้เน้นย้ำถึงเครื่องมือเพชรประสิทธิภาพสูง การเปลี่ยนแปลงการผลิตระดับภูมิภาคในการตกแต่งผิวโลหะ และแนวโน้มโรงงานอัจฉริยะในอุตสาหกรรมยานยนต์"
-      },
-      "items": [
-        {
-          "id": "20261208-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "EIN Presswire",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSjBZUWFXZm1WVUtVQ0phVnpRaGRvWFhiUElicXRfajBxQzgwSVFxR19SY2dvOU1kYi1BLXpIeU1uRjBiQkUybVlTQmc2S1R5THZzTHNiY1JscWdiT1BoTm1lb3UxRXRhMEQtRlc4QUFiRW8yeURHZENDYlBXX0lFdHMxS05XQ0ZKNllNNmhNdGFNVWc1Slc1VFNTNTNmMnpRWnFIR0FDdVNJTlRCRTBJTWZfdFo5cWs?oc=5",
-          "title": "Top 10 Diamond Sanding Belt Manufacturers: Ranked on Verified Evidence",
-          "summary": "A new industry ranking highlights leading manufacturers of diamond sanding belts, reflecting robust demand for ultra-hard abrasive products.",
-          "why": "Diamond belts are critical for high-end grinding of hard materials like ceramics, glass, and superalloys; tracking top players reveals where advanced abrasive technology is heading.",
-          "action": "Monitor high-performance diamond abrasive technologies for potential future sourcing or technical benchmarking.",
-          "th": {
-            "title": "10 อันดับผู้ผลิตสายพานขัดเพชรยอดเยี่ยม จัดอันดับตามหลักฐานที่ตรวจสอบแล้ว",
-            "summary": "การจัดอันดับอุตสาหกรรมใหม่เน้นย้ำถึงผู้ผลิตชั้นนำด้านสายพานขัดเพชร สะท้อนถึงความต้องการที่แข็งแกร่งสำหรับผลิตภัณฑ์วัสดุขัดความแข็งสูงพิเศษ",
-            "why": "สายพานเพชรมีความสำคัญอย่างยิ่งสำหรับการเจียรวัสดุแข็งระดับไฮเอนด์ เช่น เซรามิกส์ กระจก และโลหะผสมพิเศษ การติดตามผู้เล่นรายใหญ่ช่วยให้เห็นทิศทางของเทคโนโลยีวัสดุขัดขั้นสูง",
-            "action": "ติดตามเทคโนโลยีวัสดุขัดเพชรประสิทธิภาพสูงเพื่อเป็นแนวทางในการจัดหาหรือการเทียบเคียงทางเทคนิคในอนาคต"
-          }
-        },
-        {
-          "id": "20261208-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Reno Gazette Journal",
-          "date": "2026-11-16",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcm40eG5FUzIyaHFfVHBTRk45dGk0NmNGdVlWNjgtYzFSQXcxMzl1WFVJbnZWeUxOLUpaS01KOEtteWQ5V2dBZ2FpYVBJbFltRzFhcllfS1ZNVGxtakVlNkh3cWNxeEI4ckVydDhZaXgycVNZV2ZqTG5kNUpuY09rVTJ4X0swQ28wMVRRMjVHR1B1dkdYemk5VUdmb3B5VzJlNW5DSzkyZ0dycC1KU1pubGxTSkR0Tk8teWJ0RW1tRUNZUQ?oc=5",
-          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
-          "summary": "An analysis of leading metal surface finishing suppliers in China offers insight into competitive manufacturing and supply capabilities in Asia.",
-          "why": "China remains a dominant manufacturing and supply hub for abrasives and finishing tools; understanding their competitive positioning helps us benchmark global pricing and product quality.",
-          "action": "Keep an eye on competing surface finishing solutions and pricing trends originating from Chinese manufacturers.",
-          "th": {
-            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะชั้นนำในจีน: เปรียบเทียบการจัดอันดับ",
-            "summary": "การวิเคราะห์ซัพพลายเออร์ด้านการตกแต่งผิวโลหะชั้นนำในจีนให้มุมมองเชิงลึกเกี่ยวกับความสามารถในการแข่งขันด้านการผลิตและห่วงโซ่อุปทานในเอเชีย",
-            "why": "ประเทศจีนยังคงเป็นศูนย์กลางการผลิตและอุปทานที่สำคัญสำหรับวัสดุขัดและเครื่องมือตกแต่งผิว การเข้าใจตำแหน่งทางการแข่งขันจะช่วยให้เราเทียบเคียงราคาระดับโลกและคุณภาพสินค้าได้",
-            "action": "จับตาดูโซลูชันการตกแต่งผิวและแนวโน้มราคาที่แข่งขันได้ซึ่งมาจากผู้ผลิตในจีน"
-          }
-        },
-        {
-          "id": "20261208-w3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-11-06",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPU0NJV1VEcllWeWRPU21VOHlULVpnYWR2ZXVmMk5QSHVZNHFYRC1nN2hlUnJ5VmdXNl9LWmRPTmR2X1lzRlBqcl8tOTZxdE9pNkVTRG14R2NpRHIxNTQ2S2NWcGxQeGF5bWxHdGFxWEN5em12c09Wb1piMnlUejBGc08xemxCQjZUd0llY2k4MmxfVUlkaHlIN21FQ1RPeVl2a3YyZ1BZSE4zeVhHWUVFemF6R3ZyR0lLa0lEMUY1R0k3T0ZlblpKZUFKVEFYV3ZDYlZNQTZYSDRYVjRvSjVLSkE2RTlzdl9tNEctT2JWblVNYndVZnNJeg?oc=5",
-          "title": "Register now: Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
-          "summary": "Automotive and industrial manufacturing sectors are increasingly adopting AI, flexible automation, and smart factory principles to boost efficiency.",
-          "why": "Smart factories demand high-consistency, automated deburring and surface preparation tools that integrate smoothly with robotic systems.",
-          "action": "Explore how our abrasive product lines can fit into automated robotic grinding and finishing workflows.",
-          "th": {
-            "title": "ลงทะเบียนตอนนี้: แนวโน้มโรงงานอัจฉริยะและบทเรียนสำหรับปี 2027: ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
-            "summary": "ภาคการผลิตยานยนต์และอุตสาหกรรมกำลังนำ AI ระบบอัตโนมัติที่มีความยืดหยุ่น และแนวคิดโรงงานอัจฉริยะมาใช้เพิ่มมากขึ้นเพื่อยกระดับประสิทธิภาพ",
-            "why": "โรงงานอัจฉริยะต้องการเครื่องมือลบคมและเตรียมผิวที่มีความสม่ำเสมอสูง ซึ่งสามารถทำงานร่วมกับระบบหุ่นยนต์ได้อย่างราบรื่น",
-            "action": "สำรวจว่ากลุ่มผลิตภัณฑ์วัสดุขัดของเราสามารถปรับใช้กับกระบวนการขัดและตกแต่งผิวด้วยหุ่นยนต์อัตโนมัติได้อย่างไร"
           }
         }
       ]
