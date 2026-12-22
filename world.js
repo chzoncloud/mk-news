@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-22",
-      "summary": "Today's global briefings focus on surface finishing suppliers, automotive OEM coating expansions, and international metal market shifts that impact abrasive consumption.",
-      "directCount": 3,
+      "summary": "Today's briefing focuses on niche surface finishing applications like diamond flap discs, shifting steel dynamics under US tariff policy, and smart factory trends impacting automotive production.",
+      "directCount": 2,
       "th": {
-        "summary": "สรุปทิศทางโลกวันนี้เน้นไปที่ซัพพลายเออร์งานขัดผิวโลหะ การเติบโตของสารเคลือบ OEM ยานยนต์ และความผันผวนของตลาดโลหะโลกที่มีผลต่อความต้องการวัสดุขัด"
+        "summary": "สรุปประเด็นข่าววันนี้เน้นไปที่การใช้งานพิเศษในการตกแต่งพื้นผิว เช่น แผ่นเจียรเพชร พลวัตของเหล็กภายใต้นโยบายภาษีของสหรัฐฯ และแนวโน้มโรงงานอัจฉริยะที่ส่งผลต่อการผลิตยานยนต์"
       },
       "items": [
         {
           "id": "20261222-w1",
           "tag": "abrasive",
           "rating": "green",
-          "source": "Milwaukee Journal Sentinel",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZWIxOEMyNHJXd3hoVDVmcjQ1emNoQnZyQ1ZKVUtGa0N3ZVJlYURkWlctUU5yUWJyT0ktMmFqY1pQUjZkOWxVbWVYYnc5dmVVb3JTclFSeUdRNmlEajNIek44OWo3Z0RoV3RtS2JZeGdXUWZvYUFiSWZ5UFhIMHBXYmJMaUZidmJFaFF2VWhtT1VCTVMyTGVNY0FtLV9yQWJsUGt4OVZ3QVlQeEJRRXpyeUdSdjJfWmdtVVJnam5HVUxrSmxBWnpB?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "An analysis comparing ten major global metal surface finishing suppliers, highlighting technology and market share benchmarks.",
-          "why": "Helps us benchmark our competitive position against global standards in metal finishing and surface preparation.",
-          "action": "Review the strategies of top global finishing players to identify potential product gaps in our local catalog.",
+          "source": "Ventura County Star",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLWhKMW1SYUpwbnlCR1dDVjJXRnB3bWtqaTJtbmM0VGpsbVBEZ0Qzc0MwVml0NkFRamdybER1Ukd1LTl0akwxT1JaR20zNVZIUzhReVhheW52TGxpRVZzbThhU1g1TXdKd294STAzVHBHV0pmd1hwYno0bDZtYTBOMGR3SGg1b1RxYV9IV3JtM1JpcHdKTzlxTFdUakxCdDFTbWFYaFp0RWZRdzFyaHYzOElKZkJ3X3o3LThLRw?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "A market ranking analysis highlighting top global suppliers of diamond flap discs tailored for hard materials such as stone, glass, and ceramic.",
+          "why": "Highlights growing global demand and supplier landscapes for high-performance super-abrasive tools like diamond flap discs.",
+          "action": "Evaluate our product lineup for hard material grinding to see if specialized diamond or super-abrasive tiers should be expanded.",
           "th": {
-            "title": "การเปรียบเทียบ 10 ผู้เล่นระดับโลกด้านซัพพลายเออร์งานตกแต่งผิวโลหะ",
-            "summary": "การวิเคราะห์เปรียบเทียบผู้ให้บริการงานตกแต่งผิวโลหะรายใหญ่ 10 รายทั่วโลก พร้อมเน้นย้ำมาตรฐานด้านเทคโนโลยีและส่วนแบ่งการตลาด",
-            "why": "ช่วยให้เราใช้เปรียบเทียบความสามารถในการแข่งขันกับมาตรฐานระดับโลกในด้านการเตรียมผิวโลหะ",
-            "action": "ศึกษาและทบทวนกลยุทธ์ของผู้นำตลาดโลกเพื่อหาช่องว่างของผลิตภัณฑ์ในแคตตาล็อกของเรา"
+            "title": "จัดอันดับ 10 ซัพพลายเออร์แผ่นเจียรเพชร (Diamond Flap Disc) ชั้นนำสำหรับงานหิน กระจก และเซรามิก",
+            "summary": "การวิเคราะห์จัดอันดับตลาดที่เน้นซัพพลายเออร์ระดับโลกของแผ่นเจียรเพชรที่ออกแบบมาสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
+            "why": "สะท้อนถึงความต้องการทั่วโลกและภูมิทัศน์ของซัพพลายเออร์สำหรับเครื่องมือขัดที่มีประสิทธิภาพสูง เช่น แผ่นเจียรเพชร",
+            "action": "ประเมินกลุ่มผลิตภัณฑ์สำหรับงานเจียรวัสดุแข็งของเราว่าควรขยายกลุ่มสินค้าประเภทเพชรหรือสารขัดความแข็งสูงพิเศษหรือไม่"
           }
         },
         {
           "id": "20261222-w2",
           "tag": "auto",
           "rating": "green",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
-          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
-          "summary": "The automotive OEM coatings sector continues to expand steadily with projected growth out toward 2034, driven by manufacturing output.",
-          "why": "OEM vehicle production and body painting require extensive surface preparation, sanding, and defect correction using coated abrasives.",
-          "action": "Anticipate steady demand from automotive component and body parts manufacturers for high-grade sanding sheets and discs.",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
+          "summary": "Automotive manufacturers are facing practical realities and recalibrating their smart factory and automation ambitions as they head into 2027.",
+          "why": "Automotive production lines are our major B2B customer base; changes in their manufacturing tech and automation pace directly impact tooling and surface prep consumption.",
+          "action": "Keep in touch with Tier-1 and Tier-2 auto parts makers regarding their production adjustments and automation timelines for the upcoming year.",
           "th": {
-            "title": "รายงานขนาดและอุตสาหกรรมตลาดสารเคลือบ OEM ยานยนต์ ถึงปี 2034",
-            "summary": "ภาคส่วนสารเคลือบ OEM ยานยนต์ยังคงขยายตัวอย่างต่อเนื่อง โดยคาดการณ์การเติบโตยาวไปจนถึงปี 2034 ตามปริมาณการผลิตที่เพิ่มขึ้น",
-            "why": "การผลิตและการพ่นสีตัวถังรถยนต์ต้องอาศัยการเตรียมผิว การขัดกระดาษทราย และการเก็บงานตำหนิด้วยวัสดุขัดคุณภาพสูง",
-            "action": "เตรียมรองรับความต้องการที่สม่ำเสมอจากผู้ผลิตชิ้นส่วนยานยนต์และตัวถังรถที่ต้องการกระดาษทรายและแผ่นขัดเกรดสูง"
+            "title": "กลไกมนุษย์: ความทะเยอทะยานด้านโรงงานอัจฉริยะของอุตสาหกรรมยานยนต์ต้องเผชิญกับความเป็นจริงในปี 2027",
+            "summary": "ผู้ผลิตยานยนต์กำลังเผชิญกับความเป็นจริงทางปฏิบัติและปรับปรุงเป้าหมายด้านโรงงานอัจฉริยะและระบบอัตโนมัติเพื่อรับมือปี 2027",
+            "why": "สายการผลิตรถยนต์คือฐานลูกค้า B2B หลักของเรา การเปลี่ยนแปลงด้านเทคโนโลยีการผลิตและความเร็วของระบบอัตโนมัติส่งผลโดยตรงต่อการใช้อุปกรณ์ขัดและเตรียมพื้นผิว",
+            "action": "ติดต่อประสานงานกับผู้ผลิตชิ้นส่วนยานยนต์ Tier-1 และ Tier-2 เพื่อรับทราบการปรับสายการผลิตและกำหนดเวลาการใช้ระบบอัตโนมัติสำหรับปีหน้า"
           }
         },
         {
           "id": "20261222-w3",
           "tag": "steel",
           "rating": "amber",
-          "source": "Wood Mackenzie",
-          "date": "2026-03-16",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUpBdEFYZlpaOUdabGVaMjJFR1pVcXdlb0JZaUtmTm9JRk8tZFhuWS0xTUdCSnkwRkZQVy1QdTJPRlRfSm1jTGlfZnV1X0lSamU1WGxEZ3UwMEZScTc1dVdBbkhzUnlfMTI3Mi1TX1N4YjhtZXJrQVhVWUpydkFlMG56SFdxMV9xeW9IZGR2TlhwRzRqaEtKd2R3?oc=5",
-          "title": "How the Middle East conflict is affecting metals markets",
-          "summary": "Geopolitical tensions in the Middle East are causing disruptions and cost fluctuations across global metals markets.",
-          "why": "Raw material cost shifts in metal industries directly affect the operating budgets and production volumes of our key B2B customers.",
-          "action": "Monitor metal fabrication client sentiments regarding material costs and adjust inventory forecasts accordingly.",
+          "source": "The American Action Forum",
+          "date": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWJGdlVBWU54VE1ZdVlmTTFTRkV5SEl5YXhVSTI3UmdLMkxZYVZKTGZMcEtnaF95Slh2OVZEcXkyQUtYVnFCSVlVTTBya1dfWktUOWNDeVJ0Y1ZiLXlYMXBZVngwZm5PUjlseG9rQTljakd2bVM3QUswbHNLWC1Hb1lWd1R4X24yZnVYTjR4bjJmQXc4Y25MVkJ0Q2ZjcnZx?oc=5",
+          "title": "President Trump’s Steel and Aluminum Tariffs: 1.0 vs. 2.0",
+          "summary": "An analysis comparing current and proposed steel and aluminum tariff measures and their shifting impact on industrial supply chains.",
+          "why": "Metal tariffs reshape global steel flows, affecting metal fabrication costs and output volumes in key export markets.",
+          "action": "Monitor raw material pricing trends for metal fabrication to anticipate cost pressures on our industrial end-users.",
           "th": {
-            "title": "ความขัดแย้งในตะวันออกกลางส่งผลกระทบต่อตลาดโลหะอย่างไร",
-            "summary": "ความตึงเครียดทางภูมิรัฐศาสตร์ในตะวันออกกลางกำลังสร้างความปั่นป่วนและความผันผวนด้านต้นทุนในตลาดโลหะทั่วโลก",
-            "why": "การเปลี่ยนแปลงของต้นทุนวัตถุดิบในอุตสาหกรรมโลหะส่งผลโดยตรงต่อต้นทุนการดำเนินงานและปริมาณการผลิตของลูกค้า B2B ของเรา",
-            "action": "ติดตามมุมมองของลูกค้ากลุ่มแปรรูปโลหะเกี่ยวกับต้นทุนวัตถุดิบ และปรับการคาดการณ์สินค้าคงคลังให้สอดคล้องกัน"
+            "title": "ภาษีเหล็กและอลูมิเนียมของประธานาธิบดีทรัมป์: ฉบับที่ 1.0 ปะทะ 2.0",
+            "summary": "การวิเคราะห์เปรียบเทียบมาตรการภาษีเหล็กและอลูมิเนียมทั้งในปัจจุบันและที่เสนอใหม่ รวมถึงผลกระทบที่เปลี่ยนไปต่อห่วงโซ่อุปทานอุตสาหกรรม",
+            "why": "ภาษีโลหะส่งผลต่อกระแสการค้าเหล็กทั่วโลก ส่งผลกระทบต่อต้นทุนการผลิตโลหะและปริมาณผลผลิตในตลาดส่งออกสำคัญ",
+            "action": "ติดตามแนวโน้มราคาวัตถุดิบสำหรับการแปรรูปโลหะเพื่อคาดการณ์แรงกดดันด้านต้นทุนของกลุ่มลูกค้าอุตสาหกรรมของเรา"
           }
         }
       ]
