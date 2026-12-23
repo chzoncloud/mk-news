@@ -2,6 +2,71 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-23",
+      "summary": "New industry updates are limited today; however, Thailand's planned automotive tax restructuring to curb vehicle imports and Thai Airways' 150-aircraft fleet expansion reaffirm strong long-term abrasive demand in domestic assembly and aviation MRO sectors.",
+      "directCount": 1,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก แต่แผนการปรับโครงสร้างภาษียานยนต์เพื่อสกัดการนำเข้าและแผนขยายฝูงบิน 150 ลำของการบินไทย ช่วยสร้างความมั่นใจต่อความต้องการใช้วัสดุขัดในสายการผลิตและศูนย์ซ่อมบำรุง MRO ในระยะยาว"
+      },
+      "items": [
+        {
+          "id": "20261223-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "bangkokbiznews",
+          "date": "2026-11-29",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UMUhpR1Vtb1BzTXBEUmNQMnJpT01LQkJjamtDcy1JcFJwMGI3QkhkYUNiM2RfYy0tSTNFdkRpemRkLUtxZGVYcURkcHlNUE1qNmJKT2ZoemhuMUVQ?oc=5",
+          "title": "Government Overhauls Auto Structure to Curb CBU Imports and Protect 750,000 Workers",
+          "summary": "The government is restructuring vehicle tax policies to discourage completely built-up (CBU) imports and protect over 750,000 domestic manufacturing jobs.",
+          "why": "Protecting local assembly operations prevents factory shutdowns and directly secures consumable abrasive demand in body shops and metal-finishing lines.",
+          "action": "Engage Tier-1 and Tier-2 automotive metal-stamping suppliers to pitch customized long-term abrasive consumable supply agreements.",
+          "th": {
+            "title": "ผ่าแผนรื้อโครงสร้างภาษียานยนต์ สกัดนำเข้าสำเร็จรูป เดิมพันฐานผลิตและแรงงาน 7.5 แสนคน",
+            "summary": "รัฐบาลเดินหน้ารื้อโครงสร้างภาษีรถยนต์เพื่อชะลอการนำเข้ารถยนต์สำเร็จรูปทั้งคัน (CBU) มุ่งปกป้องฐานการผลิตชิ้นส่วนและโรงงานประกอบในประเทศที่รองรับแรงงานกว่า 750,000 คน",
+            "why": "การปกป้องสายการผลิตในประเทศช่วยลดความเสี่ยงที่โรงงานจะปิดตัว และรักษาปริมาณการใช้วัสดุขัด/จานขัดในสายงานประกอบตัวถังและชิ้นส่วนโลหะยานยนต์",
+            "action": "เร่งเข้าพบกลุ่มผู้ผลิตชิ้นส่วนยานยนต์ Tier-1 และ Tier-2 เพื่อนำเสนอสัญญาจัดหาวัสดุขัดและจานขัดโลหะระยะยาว"
+          }
+        },
+        {
+          "id": "20261223-2",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "thansettakij",
+          "date": "2026-08-01",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbG91NDM0Z1ZuZmRPYUc4dlRzSXYwVXRnb1l5dGZyZUJLSDZqUXhOSnVzSXVQeTdRME04Y1c5TVB5SC0wOENDcm9VeDhaT3Fha0ZocE90aEgzNXpNOGVmYklR?oc=5",
+          "title": "Thai Airways Pushes Fleet Expansion to 150 Aircraft, Reclaiming Global Carrier Status",
+          "summary": "Thai Airways is advancing an aggressive fleet expansion targeting 150 aircraft to support its expanding international network.",
+          "why": "A substantially larger operating fleet significantly increases recurrent airframe maintenance, surface prep, and paint stripping activities across Thai hangars.",
+          "action": "Pre-qualify aviation-certified abrasive sheets and fine-finishing discs with Thai Airways MRO procurement teams.",
+          "th": {
+            "title": "การบินไทยเดินหน้าขยายฝูงบินแตะ 150 ลำ ทวงบัลลังก์สายการบินระดับโลก",
+            "summary": "การบินไทยเร่งแผนจัดหาและขยายฝูงบินสู่เป้าหมาย 150 ลำ เพื่อรองรับการเติบโตของเส้นทางบินระหว่างประเทศและศูนย์กลางการบินในภูมิภาค",
+            "why": "การเพิ่มจำนวนฝูงบินขนาดใหญ่จะช่วยเพิ่มปริมาณงานซ่อมบำรุงโครงสร้างอากาศยาน การขัดเตรียมผิวก่อนทำสี และงานบำรุงรักษาพื้นผิวโลหะในโรงซ่อม MRO",
+            "action": "เตรียมความพร้อมด้านเอกสารรับรองมาตรฐานสากลและเร่งทดสอบผลิตภัณฑ์วัสดุขัดเกรดการบินกับฝ่ายจัดซื้อของ Thai MRO"
+          }
+        },
+        {
+          "id": "20261223-3",
+          "tag": "furniture",
+          "rating": "amber",
+          "source": "posttoday",
+          "date": "2026-02-20",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxXzVZOHRNaDlMYzJBM2F6S1FPc0Vkcy1Sc2JWRnl1VklJY2ZCSEpsOUJ0RG13b0I1cHBpXzBUOUhlSHdpdV9uV1cyZGJHT2pNaF83cw?oc=5",
+          "title": "ASEAN Furniture Sector Expands as Top Four Exporters Control 90% Market Share",
+          "summary": "ASEAN's furniture manufacturing sector continues to expand, with four leading nations including Thailand capturing 90% of total regional exports.",
+          "why": "Sustained export activity from industrial wood and furniture plants generates consistent, high-volume consumption of wide sanding belts and orbital sanding discs.",
+          "action": "Promote heavy-duty wide sanding belts and orbital sanding discs directly to top-tier commercial wood and furniture export manufacturers.",
+          "th": {
+            "title": "อุตสาหกรรมเฟอร์นิเจอร์อาเซียนขยายตัว 4 ชาติหลักครองสัดส่วนส่งออก 90%",
+            "summary": "อุตสาหกรรมผลิตเฟอร์นิเจอร์ในอาเซียนขยายตัวต่อเนื่อง โดย 4 ชาติผู้ผลิตหลักรวมถึงไทยครองส่วนแบ่งการส่งออกรวมกันถึง 90% ของภูมิภาค",
+            "why": "การผลิตและส่งออกเฟอร์นิเจอร์ไม้ที่ยังเติบโตช่วยสร้างความต้องการใช้วัสดุขัดอย่างต่อเนื่อง โดยเฉพาะสายพานขัดไม้หน้ากว้างและกระดาษทรายกลมสำหรับงานขัดละเอียด",
+            "action": "นำเสนอสายพานขัดหน้ากว้างเกรดทนทานสูงและกระดาษทรายกลมสำหรับงานเตรียมผิวงบประมาณคุ้มค่าแก่โรงงานเฟอร์นิเจอร์ส่งออกชั้นนำ"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-22",
       "summary": "Today has limited fresh news; key highlights focus on industry pushback against imported EVs to protect local auto parts makers and new tariff headwinds facing Thai steel fabricators.",
       "directCount": 1,
@@ -852,72 +917,7 @@ window.NEWS_ARCHIVE = {
         }
       ],
       "terms": {}
-    },
-    {
-      "date": "2026-12-09",
-      "summary": "Today features limited new developments, highlighted by Toyota urging government safeguards for local assembly over imported vehicles and FTI demanding strict checks on scrap metal imports. These developments keep local automotive and metal supply chains stable while signaling long-term aerospace MRO growth.",
-      "directCount": 0,
-      "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นเด่นอยู่ที่โตโยต้าเรียกร้องให้รัฐปกป้องฐานการผลิตในประเทศมากกว่ารถนำเข้า และ ส.อ.ท. จี้ตรวจเข้มขยะสวมรอยเศษเหล็ก ซึ่งภาพรวมยังช่วยหนุนความต่อเนื่องของซัพพลายเชนยานยนต์และโลหะในไทย พร้อมโอกาสระยะยาวในกลุ่มศูนย์ซ่อมบำรุงอากาศยาน"
-      },
-      "items": [
-        {
-          "id": "20261209-1",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Brand Inside",
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3dLU1pEMDZvRXhxME5FbFY5Mkg5anlSaUxzdUJ0Z3RHWjhTN2ZvMHY2N1p4V1VmZjhvdWZUU0hvbXo5b0lyQ0Y4Qlk0UWp1TUdqbjVXLWwyZ19VNVlRRGg2RVVONDhoNG9wdGZUa2JMZDFKa1hhTHJFR05ETFhvTjBRMjgxQml0aW94UkNfd0lqWWxx?oc=5",
-          "title": "Toyota Urges Thai Government to Protect Local Manufacturing Over CBU Vehicle Imports",
-          "summary": "Toyota has warned the Thai government against overly favoring fully imported (CBU) vehicles, calling for policies that protect domestic manufacturing investments and the local supply chain.",
-          "why": "If imported CBU vehicles erode domestic assembly volumes, production at Japanese Tier-1 and Tier-2 component plants will contract, reducing demand for deburring and finishing abrasives.",
-          "action": "Keep close contact with Japanese auto parts customers to track production schedules and offer cost-efficient abrasive solutions to support their competitiveness.",
-          "th": {
-            "title": "โตโยต้าเตือนรัฐบาลไทยอย่ามัวต้อนรับรถนำเข้า CBU จนกระทบฐานผลิตในประเทศ",
-            "summary": "โตโยต้าเตือนภาครัฐไม่ให้สนับสนุนการนำเข้ารถยนต์สำเร็จรูป (CBU) มากเกินไป จนส่งผลกระทบต่อค่ายรถที่ลงทุนสร้างโรงงานและระบบซัพพลายเชนในประเทศมายาวนาน",
-            "why": "หากรถนำเข้ามาแย่งส่วนแบ่งตลาดในประเทศ ยอดผลิตของซัพพลายเออร์ชิ้นส่วนญี่ปุ่นจะลดลง ส่งผลลบต่อปริมาณการใช้วัสดุขัด ลบครีบ และเจียรผิวโลหะ",
-            "action": "ประสานงานกับโรงงานผลิตชิ้นส่วนยานยนต์ญี่ปุ่นอย่างใกล้ชิดเพื่อติดตามยอดการผลิต และนำเสนอวัสดุขัดที่ช่วยลดต้นทุนชิ้นงาน"
-          }
-        },
-        {
-          "id": "20261209-2",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Thansettakij",
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81NVpBc1NadHpsVUR0N1ZaUnJ4bXR2OXozNWhXSlVzODhHOUtjMnprQnBHYTJiem0xUUExOGR1NW1OVHl5WEZSMHRtSWF3VGZzNnhDOW53?oc=5",
-          "title": "FTI Demands 100% Inspection as Electronic Waste Smuggles In Disguised as Scrap Metal",
-          "summary": "The Federation of Thai Industries (FTI) has urged authorities to enforce 100% inspections after uncovering illicit shipments of electronic waste disguised as 238 tons of industrial scrap metal.",
-          "why": "Thai steel and casting mills consume around 2 million tons of scrap metal annually; tightened border inspections may create short-term logistics friction for metal smelting and fabrication plants.",
-          "action": "Monitor factory inventory levels among metal casting and foundry accounts to ensure abrasive cutting and heavy grinding wheel supplies remain uninterrupted.",
-          "th": {
-            "title": "ส.อ.ท. จี้รัฐเปิดตรวจ 100% สกัดขยะอิเล็กทรอนิกส์สวมรอยเศษเหล็กนำเข้า 238 ตัน",
-            "summary": "สภาอุตสาหกรรมแห่งประเทศไทย (ส.อ.ท.) เรียกร้องให้รัฐบาลเปิดตรวจตู้สินค้า 100% หลังพบการลักลอบนำเข้าขยะอิเล็กทรอนิกส์อันตรายโดยสำแดงเท็จเป็นเศษเหล็กสำหรับโรงงานอุตสาหกรรม",
-            "why": "โรงหลอมและแปรรูปโลหะในไทยต้องพึ่งพาเศษเหล็กนำเข้าปีละราว 2 ล้านตัน มาตรการตรวจสอบที่เข้มงวดอาจกระทบต่อความเร็วในการป้อนวัตถุดิบเข้าสู่สายการผลิตโลหะ",
-            "action": "ติดตามสต็อกและการผลิตของกลุ่มโรงหล่อและแปรรูปโลหะ เพื่อจัดสรรใบตัดและจานเจียรให้พร้อมใช้งานอย่างต่อเนื่อง"
-          }
-        },
-        {
-          "id": "20261209-3",
-          "tag": "aero",
-          "rating": "amber",
-          "source": "Thansettakij",
-          "date": "2026-08-01",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbG91NDM0Z1ZuZmRPYUc4dlRzSXYwVXRnb1l5dGZyZUJLSDZqUXhOSnVzSXVQeTdRME04Y1c5TVB5SC0wOENDcm9VeDhaT3Fha0ZocE90aEgzNXpNOGVmYklR?oc=5",
-          "title": "Thai Airways Targets 150-Aircraft Fleet, Expanding Long-Term Aerospace Maintenance Pipeline",
-          "summary": "Thai Airways is pursuing an aggressive long-term fleet expansion toward 150 aircraft, solidifying Thailand's strategic ambition to become a premier regional aviation hub.",
-          "why": "A significantly larger domestic commercial fleet will expand heavy maintenance cycles and component overhaul frequency, boosting long-term consumption of aerospace-grade surface-conditioning abrasives.",
-          "action": "Begin evaluating and qualifying aerospace-spec fine finishing and surface-prep abrasive products to prepare for upcoming MRO procurement tenders.",
-          "th": {
-            "title": "การบินไทยเดินหน้าขยายฝูงบินแตะ 150 ลำ ปูทางดีมานด์งานซ่อมบำรุงอากาศยานระยะยาว",
-            "summary": "การบินไทยวางแผนลงทุนจัดหาฝูงบินแตะ 150 ลำ เพื่อเสริมศักยภาพการแข่งขันและผลักดันให้อุตสาหกรรมการบินของไทยก้าวสู่ศูนย์กลางการบินระดับภูมิภาค",
-            "why": "ขนาดฝูงบินประจำการที่เพิ่มขึ้นอย่างมากจะเพิ่มรอบการซ่อมบำรุงเครื่องบินในประเทศ สร้างความต้องการใช้วัสดุขัดและเตรียมผิวเกรดการบินอย่างต่อเนื่อง",
-            "action": "เร่งคัดสรรและทดสอบสินค้ากลุ่มขัดละเอียดและเตรียมผิวที่ได้มาตรฐานการบิน เพื่อเตรียมความพร้อมสำหรับตลาดจัดซื้อของศูนย์ซ่อม MRO"
-          }
-        }
-      ],
-      "terms": {}
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 };
