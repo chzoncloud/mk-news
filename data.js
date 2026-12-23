@@ -3,64 +3,100 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-23",
-      "summary": "New industry updates are limited today; however, Thailand's planned automotive tax restructuring to curb vehicle imports and Thai Airways' 150-aircraft fleet expansion reaffirm strong long-term abrasive demand in domestic assembly and aviation MRO sectors.",
-      "directCount": 1,
+      "summary": "New developments today are modest, but 6 Japanese automakers committing 134 billion baht and 80% of local parts makers entering EV chains provide strong sustained demand for precision abrasives. Thai Airways has also formally established dedicated MRO subsidiaries ahead of the U-Tapao lease signing.",
+      "directCount": 3,
       "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มาก แต่แผนการปรับโครงสร้างภาษียานยนต์เพื่อสกัดการนำเข้าและแผนขยายฝูงบิน 150 ลำของการบินไทย ช่วยสร้างความมั่นใจต่อความต้องการใช้วัสดุขัดในสายการผลิตและศูนย์ซ่อมบำรุง MRO ในระยะยาว"
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก แต่สัญญาณบวกยังชัดเจนจากการที่ 6 ค่ายรถญี่ปุ่นยืนยันงบลงทุน 1.34 แสนล้านบาท และชิ้นส่วนไทย 80% พร้อมป้อนตลาด EV ซึ่งหนุนการใช้วัสดุขัดแม่นยำระยะยาว ขณะที่การบินไทยเดินหน้าตั้งบริษัทย่อยเตรียมรับศูนย์ซ่อม MRO อู่ตะเภา"
       },
       "items": [
         {
           "id": "20261223-1",
           "tag": "auto",
           "rating": "green",
-          "source": "bangkokbiznews",
-          "date": "2026-11-29",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UMUhpR1Vtb1BzTXBEUmNQMnJpT01LQkJjamtDcy1JcFJwMGI3QkhkYUNiM2RfYy0tSTNFdkRpemRkLUtxZGVYcURkcHlNUE1qNmJKT2ZoemhuMUVQ?oc=5",
-          "title": "Government Overhauls Auto Structure to Curb CBU Imports and Protect 750,000 Workers",
-          "summary": "The government is restructuring vehicle tax policies to discourage completely built-up (CBU) imports and protect over 750,000 domestic manufacturing jobs.",
-          "why": "Protecting local assembly operations prevents factory shutdowns and directly secures consumable abrasive demand in body shops and metal-finishing lines.",
-          "action": "Engage Tier-1 and Tier-2 automotive metal-stamping suppliers to pitch customized long-term abrasive consumable supply agreements.",
+          "source": "Forbes Thailand",
+          "date": "2026-11-22",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTy1UUGJ0Z0ZFQzc2bmxFcmtJUnRFUnFXeFptaTE0Z3VJTmgyWjl0c19DNWF2bXZZbkozMENZQWZzNmJEdXRadk1YVkRCRnJtZnE3bmNNUnJTV3lhaGktcHhZelZHazJkazV5YndvTzVSMHI3ZW1ucmowR3JMQnczSVlUUDQ0ME40OWFSM0ZNM3lDUnBNRmEzdi1kdmNYZmlTLXc?oc=5",
+          "title": "Six Japanese Automakers Commit 134 Billion Baht to Expand Thai Production Bases",
+          "summary": "Six leading Japanese car manufacturers announced a combined investment of 134 billion baht over the next five years to upgrade local assembly, parts supply chains, and export hubs.",
+          "why": "Japanese OEMs and their Tier-1 suppliers represent our core customer base; guaranteed production expansions directly safeguard industrial abrasive and sanding disc consumption.",
+          "action": "Target Japanese OEM procurement teams and Tier-1 stamping/body shops with long-term supply agreements for sanding discs and belts.",
           "th": {
-            "title": "ผ่าแผนรื้อโครงสร้างภาษียานยนต์ สกัดนำเข้าสำเร็จรูป เดิมพันฐานผลิตและแรงงาน 7.5 แสนคน",
-            "summary": "รัฐบาลเดินหน้ารื้อโครงสร้างภาษีรถยนต์เพื่อชะลอการนำเข้ารถยนต์สำเร็จรูปทั้งคัน (CBU) มุ่งปกป้องฐานการผลิตชิ้นส่วนและโรงงานประกอบในประเทศที่รองรับแรงงานกว่า 750,000 คน",
-            "why": "การปกป้องสายการผลิตในประเทศช่วยลดความเสี่ยงที่โรงงานจะปิดตัว และรักษาปริมาณการใช้วัสดุขัด/จานขัดในสายงานประกอบตัวถังและชิ้นส่วนโลหะยานยนต์",
-            "action": "เร่งเข้าพบกลุ่มผู้ผลิตชิ้นส่วนยานยนต์ Tier-1 และ Tier-2 เพื่อนำเสนอสัญญาจัดหาวัสดุขัดและจานขัดโลหะระยะยาว"
+            "title": "6 ค่ายรถญี่ปุ่นประกาศลงทุนในไทย รวม 1.34 แสนล้านบาท ภายใน 5 ปี",
+            "summary": "6 ค่ายรถยนต์ชั้นนำจากญี่ปุ่นประกาศแผนลงทุนรวม 1.34 แสนล้านบาทในระยะ 5 ปี เพื่อยกระดับฐานการผลิต ซัพพลายเชนชิ้นส่วน และการส่งออกของไทย",
+            "why": "โรงงานญี่ปุ่นและซัพพลายเออร์ Tier-1 คือกลุ่มลูกค้าหลักของ MK การขยายกำลังการผลิตนี้รับประกันยอดใช้วัสดุขัดและจานขัดในสายการผลิตโดยตรง",
+            "action": "เข้าพบทีมจัดซื้อโรงงานญี่ปุ่นและผู้ผลิตตัวถัง/ปั๊มขึ้นรูป Tier-1 เพื่อเสนอสัญญาคู่ค้าวัสดุขัดระยะยาว"
           }
         },
         {
           "id": "20261223-2",
-          "tag": "aero",
-          "rating": "amber",
-          "source": "thansettakij",
-          "date": "2026-08-01",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbG91NDM0Z1ZuZmRPYUc4dlRzSXYwVXRnb1l5dGZyZUJLSDZqUXhOSnVzSXVQeTdRME04Y1c5TVB5SC0wOENDcm9VeDhaT3Fha0ZocE90aEgzNXpNOGVmYklR?oc=5",
-          "title": "Thai Airways Pushes Fleet Expansion to 150 Aircraft, Reclaiming Global Carrier Status",
-          "summary": "Thai Airways is advancing an aggressive fleet expansion targeting 150 aircraft to support its expanding international network.",
-          "why": "A substantially larger operating fleet significantly increases recurrent airframe maintenance, surface prep, and paint stripping activities across Thai hangars.",
-          "action": "Pre-qualify aviation-certified abrasive sheets and fine-finishing discs with Thai Airways MRO procurement teams.",
+          "tag": "auto",
+          "rating": "green",
+          "source": "LINE TODAY",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LTmQxcF9LZTV6bVVGMTJYVHRIX3BCMnpSTGJBLTd5Y1c2dEg4ODM0SF9QbVNqYkpnUmt1eEQ2VjFUNkpNSndydFl3d2tnTjljYUMxTWZ3?oc=5",
+          "title": "80% of Thai Auto Parts Manufacturers Ready to Supply Global EV Supply Chains",
+          "summary": "Industry evaluations reveal that 80% of Thai auto parts suppliers possess the technical capabilities to transition and supply components for global electric vehicles.",
+          "why": "EV parts machining, battery enclosures, and lightweight aluminum alloys require higher-precision deburring and surface preparation abrasives.",
+          "action": "Promote non-woven abrasives, precision flap wheels, and fine-grit belts specifically formulated for aluminum and lightweight EV metal components.",
           "th": {
-            "title": "การบินไทยเดินหน้าขยายฝูงบินแตะ 150 ลำ ทวงบัลลังก์สายการบินระดับโลก",
-            "summary": "การบินไทยเร่งแผนจัดหาและขยายฝูงบินสู่เป้าหมาย 150 ลำ เพื่อรองรับการเติบโตของเส้นทางบินระหว่างประเทศและศูนย์กลางการบินในภูมิภาค",
-            "why": "การเพิ่มจำนวนฝูงบินขนาดใหญ่จะช่วยเพิ่มปริมาณงานซ่อมบำรุงโครงสร้างอากาศยาน การขัดเตรียมผิวก่อนทำสี และงานบำรุงรักษาพื้นผิวโลหะในโรงซ่อม MRO",
-            "action": "เตรียมความพร้อมด้านเอกสารรับรองมาตรฐานสากลและเร่งทดสอบผลิตภัณฑ์วัสดุขัดเกรดการบินกับฝ่ายจัดซื้อของ Thai MRO"
+            "title": "ชิ้นส่วนรถยนต์ไทย 80% มีศักยภาพป้อนตลาด EV เร่งเชื่อมซัพพลายเชนโลก",
+            "summary": "ผลสำรวจอุตสาหกรรมชี้ผู้ผลิตชิ้นส่วนยานยนต์ไทยกว่า 80% มีความพร้อมด้านเทคโนโลยีในการปรับตัวเข้าสู่ซัพพลายเชนการผลิตยานยนต์ไฟฟ้าโลก",
+            "why": "ชิ้นส่วน EV โครงสร้างแบตเตอรี่ และอะลูมิเนียมน้ำหนักเบาจำเป็นต้องใช้วัสดุขัดลบครีบและเตรียมผิวที่มีความแม่นยำสูงขึ้นมาก",
+            "action": "นำเสนอสินค้ากลุ่มล้อขัดใยสังเคราะห์และสายพานผ้าทรายความละเอียดสูงสำหรับงานขัดอลูมิเนียมและโลหะน้ำหนักเบาของชิ้นส่วน EV"
           }
         },
         {
           "id": "20261223-3",
+          "tag": "aero",
+          "rating": "green",
+          "source": "Facebook",
+          "date": "2025-11-21",
+          "url": "https://news.google.com/rss/articles/CBMipwdBVV95cUxPWVBLaXpLZnJNeVBvdnpLcHZ1S0kzMTlodXhVZjNXRTlORWFLSlgtNWVrVGQzd0txSTBpc2xHTVotalFoVTlWakNxV09HNUlJRFcwcXEwWFJ2aDJQb2EyenpLVDUyX3EzS3ZvajdCTGM2SjBqOHVpUEkzR2d1WDZRRXB0ZWN1dkxEc3FXcmoteUp0VGFxaUw0WlFaYXl0d20xSU12RF9lZnBiWHhpbU1nZ3czTEZUVkdSZ3dBSVpmVHh0QUxpaUxubGU3WDdHMEF0d2gtRmFhdDh0X0FUbmY2Q2N5ZVlDbnB1QkRwMGg4VjJncVdRUlFOWGtsWUpzWnRKS2wtdzZ4OGlFQ0FoRWI1dU9KQU90ZFpqRks1MjRLU3BtV2xFcVYwNllxeHFGUEhZUVBGSUsxbHRZX3NXeERMUXd3Ui1jc3RzOV9aVXhDcXViYXk3Q2Y1WHlwYXA2cnE1UHNIcGx0RnhVVXVJYlpxUm84SVhETzh1bW9vaE9CbnVydEhTU0ZDVzAyMmlURzJ1eUdVeGpsbmNRRjZjeWpXYWdpM0NHNVByLVpCTTJ3X1NNRGVHSHhkZ1JKYm5QZ0lRU001RWk4Z0xKQ21qWHJSR2pqZ3UxbDlRWXZfbXA3QkhxY3JQcTFQbHUwZkM4VTA1VWpEMk82YUV5OXpxNVdSTG10NTBtS0lzQjZRVzcxV3pvVEhaUGhSVVkxT0RrY0RIYldfdXRfSi1KZnNUZXNPZWtPdWYteWNzSjFEekRjSHB4eXRmVzM1UmRLM0ozaVJxSllQcTJuMFpjZWRkTUFObzR1OXEzNHo4cDc5OXdKTVFoVTJWdDRpQnRGcThJdWVhbjQ2cXBDUkVOOTA5WWlqandoeEU4UFoxeVI4M2drVUlBSnprZlJSWHF2R0d5T1NuRHNqbTA3WUlwamMwZ1lCb0FXV1ZPLWpnWTJYU2ZJcHdzRWhzbzBjQ28xeGdZUTBNdFVRbjhKNkRrQ2FmWjNENENwYUdRZzBlZ2h2OW94NWtjbmJGTk5YSnFOU3lwakg5ODUyR2lzbk5NQ1ZxOXdqOThLREhSUjFLcERJQ3hPcHhCRXF2UlgxWEh6YnpvUkZBRkdvNDBEMWFkX0NMLXJpMmhKQkFSdm1tcDN6MkpsWk5XT1FubS1xOHItdDJRY09Ud2lFQU9qcFBETGViYVoyUkgtWVRUdnZuNkNTVDZ2d3UzbzNEeGx5WUtXLTQ3eWYxNmYtaVJLWQ?oc=5",
+          "title": "Thai Airways Incorporates Two Dedicated MRO Subsidiaries for U-Tapao Aviation Project",
+          "summary": "Thai Airways has established Thai MRO Group and Thai MRO Services to manage its 10-billion-baht maintenance hub in EEC prior to lease execution.",
+          "why": "Dedicated legal entities clarify vendor registration channels for high-margin aviation-certified abrasives and surface conditioning tools.",
+          "action": "Initiate early contact with the newly registered Thai MRO procurement unit to submit aviation-grade abrasive specifications and certifications.",
+          "th": {
+            "title": "การบินไทยจัดตั้ง 2 บริษัทย่อย ลุยศูนย์ซ่อมเครื่องบิน MRO อู่ตะเภา 1 หมื่นล้าน",
+            "summary": "การบินไทยจดทะเบียนตั้ง Thai MRO Group และ Thai MRO Services เพื่อรองรับการดำเนินงานศูนย์ซ่อมอากาศยานอู่ตะเภาก่อนลงนามสัญญาเช่าพื้นที่ EEC",
+            "why": "การมีนิติบุคคลเฉพาะทางทำให้ขั้นตอนขึ้นทะเบียนคู่ค้า (Vendor) ชัดเจน เปิดทางให้เราส่งสินค้ากลุ่มขัดอากาศยานเกรดมาตรฐานสากลเข้าสู่ระบบ",
+            "action": "เริ่มประสานงานฝ่ายจัดซื้อของบริษัทย่อย Thai MRO เพื่อยื่นสเปกและใบรับรองมาตรฐานของวัสดุขัดเกรดการบินล่วงหน้า"
+          }
+        },
+        {
+          "id": "20261223-4",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "thansettakij",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81NVpBc1NadHpsVUR0N1ZaUnJ4bXR2OXozNWhXSlVzODhHOUtjMnprQnBHYTJiem0xUUExOGR1NW1OVHl5WEZSMHRtSWF3VGZzNnhDOW53?oc=5",
+          "title": "FTI Demands Full Customs Inspection as E-Waste Influx Masquerades as Scrap Metal",
+          "summary": "The Federation of Thai Industries urges stringent 100% border container checks after uncovering over 238 tons of toxic electronic waste disguised as imported scrap metal.",
+          "why": "Crackdowns on substandard and disguised scrap help legitimate Thai steel smelters and licensed metal fabricators recover operational stability.",
+          "action": "Monitor standardized steel mills and foundries in the eastern seaboard to supply heavy-duty grinding wheels and cutting discs.",
+          "th": {
+            "title": "ส.อ.ท. จี้รัฐเปิดตรวจ 100% หลังพบขยะอิเล็กทรอนิกส์สวมรอยเศษเหล็กทะลักไทย",
+            "summary": "สภาอุตสาหกรรมฯ เรียกร้องให้ภาครัฐสแกนตู้สินค้า 100% หลังพบการลักลอบนำเข้าขยะพิษกว่า 238 ตันโดยสำแดงเท็จเป็นเศษเหล็กนำเข้า",
+            "why": "การปราบปรามขยะนำเข้าผิดกฎหมายช่วยหนุนให้โรงหลอมและโรงงานแปรรูปโลหะมาตรฐานในประเทศกลับมาดำเนินการได้อย่างถูกต้องและมีเสถียรภาพ",
+            "action": "ติดตามโรงหลอมเหล็กและโรงหล่อโลหะที่ได้มาตรฐานในเขตภาคตะวันออกเพื่อนำเสนอหินเจียรและใบตัดงานหนัก"
+          }
+        },
+        {
+          "id": "20261223-5",
           "tag": "furniture",
           "rating": "amber",
-          "source": "posttoday",
-          "date": "2026-02-20",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxXzVZOHRNaDlMYzJBM2F6S1FPc0Vkcy1Sc2JWRnl1VklJY2ZCSEpsOUJ0RG13b0I1cHBpXzBUOUhlSHdpdV9uV1cyZGJHT2pNaF83cw?oc=5",
-          "title": "ASEAN Furniture Sector Expands as Top Four Exporters Control 90% Market Share",
-          "summary": "ASEAN's furniture manufacturing sector continues to expand, with four leading nations including Thailand capturing 90% of total regional exports.",
-          "why": "Sustained export activity from industrial wood and furniture plants generates consistent, high-volume consumption of wide sanding belts and orbital sanding discs.",
-          "action": "Promote heavy-duty wide sanding belts and orbital sanding discs directly to top-tier commercial wood and furniture export manufacturers.",
+          "source": "มติชนออนไลน์",
+          "date": "2026-07-13",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tSExWNjZuc1BjdTBOM2F6OWVuN1J4bWo1R1hDUjk4VWdqelZnSy1xTjN4UllKcTFmSjRFck9HVW5NMGlJTTUyQWJ2STVJR096aXd0YnhjUHdaczA?oc=5",
+          "title": "TIWF 2026 Positions Thailand as the ASEAN Woodworking and Furniture Manufacturing Hub",
+          "summary": "The Thailand International Woodworking & Furniture Exhibition 2026 focuses on modern machinery and surface finishing technology across Southeast Asia.",
+          "why": "Furniture and wood processing factories are high-volume consumers of wide sanding belts, paper rolls, and orbital sanding discs.",
+          "action": "Plan a product showcase focusing on wide sanding belts and finish-sanding discs tailored for industrial wood and furniture exporters attending TIWF.",
           "th": {
-            "title": "อุตสาหกรรมเฟอร์นิเจอร์อาเซียนขยายตัว 4 ชาติหลักครองสัดส่วนส่งออก 90%",
-            "summary": "อุตสาหกรรมผลิตเฟอร์นิเจอร์ในอาเซียนขยายตัวต่อเนื่อง โดย 4 ชาติผู้ผลิตหลักรวมถึงไทยครองส่วนแบ่งการส่งออกรวมกันถึง 90% ของภูมิภาค",
-            "why": "การผลิตและส่งออกเฟอร์นิเจอร์ไม้ที่ยังเติบโตช่วยสร้างความต้องการใช้วัสดุขัดอย่างต่อเนื่อง โดยเฉพาะสายพานขัดไม้หน้ากว้างและกระดาษทรายกลมสำหรับงานขัดละเอียด",
-            "action": "นำเสนอสายพานขัดหน้ากว้างเกรดทนทานสูงและกระดาษทรายกลมสำหรับงานเตรียมผิวงบประมาณคุ้มค่าแก่โรงงานเฟอร์นิเจอร์ส่งออกชั้นนำ"
+            "title": "TIWF 2026 ปักหมุดงานใหญ่ ยกระดับอุตสาหกรรมไม้และเฟอร์นิเจอร์สู่อาเซียน",
+            "summary": "งานแสดงสินค้าอุตสาหกรรมงานไม้และเฟอร์นิเจอร์ระดับภูมิภาค TIWF 2026 มุ่งเน้นการยกระดับเครื่องจักรและเทคโนโลยีเตรียมผิวไม้สำหรับอาเซียน",
+            "why": "โรงงานผลิตเฟอร์นิเจอร์และงานไม้ส่งออกมีการใช้กระดาษทรายสายพานหน้ากว้าง กระดาษทรายม้วน และจานขัดกลมอย่างต่อเนื่องในปริมาณสูง",
+            "action": "เตรียมแผนการตลาดนำเสนอสายพานกระดาษทรายหน้ากว้างและจานขัดงานไม้คุณภาพสูงเจาะกลุ่มผู้ส่งออกเฟอร์นิเจอร์ที่ร่วมงาน"
           }
         }
       ],
