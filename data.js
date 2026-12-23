@@ -2,6 +2,89 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-24",
+      "summary": "Today has relatively few new headlines, led by the FTI setting a 2027 vehicle production target of 1.55 million units despite auto loan and export headwinds. Thai Airways fleet expansion and domestic steel standard crackdowns provide steady mid-to-long term support for abrasive consumable demand.",
+      "directCount": 1,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นหลักคือ ส.อ.ท. ตั้งเป้าการผลิตรถยนต์ปี 2570 ไว้ที่ 1.55 ล้านคัน ท่ามกลางความท้าทายด้านสินเชื่อและมาตรฐานส่งออก ขณะที่การขยายฝูงบินของการบินไทยและการคุมมาตรฐานเหล็กในประเทศจะช่วยพยุงความต้องการใช้วัสดุขัดในระยะกลางถึงยาว"
+      },
+      "items": [
+        {
+          "id": "20261224-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "bangkokbiznews",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mZEZ2X19WQUhLV09EcWwtS1J2UlY3MGpZSVVaQUNNb00yemd6eDBZZlQzVjA0d0NkM2pBSER4dENMeHMxdGZOTmwyeW1PZjhpaFBKZUoweFB3MUlt?oc=5",
+          "title": "FTI Targets 1.55 Million Vehicle Output in 2027 amid Auto Loan and Australian NVES Headwinds",
+          "summary": "The Federation of Thai Industries aims to produce 1.55 million vehicles in 2027, recovering production volumes gradually. However, tight domestic auto loan rejections and Australia's New Vehicle Efficiency Standard (NVES) pose downside risks to assembly lines.",
+          "why": "Overall automotive assembly volume directly determines the consumption rate of abrasives used in robotic welding seam leveling, stamping deburring, and body preparation.",
+          "action": "Coordinate with Japanese Tier-1 stamping and body-in-white suppliers to secure blanket supply agreements aligned with 2027 production forecasts.",
+          "th": {
+            "title": "ส.อ.ท. ลุยเป้าผลิตรถปี 70 แตะ 1.55 ล้านคัน ห่วงสินเชื่อเข้มและเกณฑ์ NVES ออสเตรเลียฉุดยอด",
+            "summary": "ส.อ.ท. ตั้งเป้าฟื้นยอดผลิตรถยนต์ปี 2570 แตะ 1.55 ล้านคัน แต่ยังกังวลปัญหาหนี้ครัวเรือน-การปล่อยสินเชื่อตึงตัว และมาตรฐานไอเสียใหม่ของออสเตรเลียที่อาจกระทบสายการผลิต",
+            "why": "ยอดการผลิตรถยนต์ส่งผลโดยตรงต่อปริมาณการใช้วัสดุขัดในโรงงาน เช่น จานขัดรอยเชื่อม งานลบคมชิ้นส่วนปั๊มขึ้นรูป และการขัดเตรียมผิวก่อนพ่นสี",
+            "action": "เข้าพบฝ่ายจัดซื้อของโรงงานผลิตชิ้นส่วน Tier-1 ของญี่ปุ่น เพื่อวางแผนสต็อกและเสนอสัญญาจัดหาวัสดุขัดล่วงหน้าให้สอดคล้องกับแผนประกอบรถยนต์ปี 2570"
+          }
+        },
+        {
+          "id": "20261224-2",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "thansettakij",
+          "date": "2026-08-01",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbG91NDM0Z1ZuZmRPYUc4dlRzSXYwVXRnb1l5dGZyZUJLSDZqUXhOSnVzSXVQeTdRME04Y1c5TVB5SC0wOENDcm9VeDhaT3Fha0ZocE90aEgzNXpNOGVmYklR?oc=5",
+          "title": "Thai Airways Invests 100 Billion Baht to Expand Fleet to 150 Aircraft",
+          "summary": "Thai Airways plans a major capital expenditure exceeding 100 billion baht to scale its operating fleet to 150 aircraft by the end of the decade. The substantial fleet expansion creates massive recurring demand for localized line maintenance and airframe overhauls.",
+          "why": "A larger active commercial fleet significantly increases heavy maintenance cycles, driving sustained demand for precision aerospace abrasives, surface blending discs, and paint removal sheets.",
+          "action": "Connect with engineering procurement units at airline technical divisions to present aerospace-grade orbital sanding discs and non-woven surface conditioning tools.",
+          "th": {
+            "title": "การบินไทยทุ่มแสนล้าน ขยายฝูงบินแตะ 150 ลำ เสริมศักยภาพสายการบินระดับโลก",
+            "summary": "การบินไทยเตรียมทุ่มงบกว่า 1 แสนล้านบาทจัดหาเครื่องบินเพิ่มเป็น 150 ลำเพื่อรองรับการเติบโต ซึ่งจะส่งผลให้ปริมาณงานซ่อมบำรุงและตรวจเช็กสภาพอากาศยานในประเทศเพิ่มขึ้นอย่างมาก",
+            "why": "ฝูงบินที่ใหญ่ขึ้นหมายถึงรอบงานซ่อมบำรุง MRO ที่สูงขึ้นตามมา สร้างโอกาสให้สินค้าวัสดุขัดเฉพาะทางสำหรับงานลอกสี งานเตรียมผิวโลหะผสม และงานคอมโพสิตของเครื่องบิน",
+            "action": "เร่งติดต่อฝ่ายจัดซื้อช่างซ่อมบำรุงอากาศยานเพื่อแนะนำกระดาษทรายเกรดการบินและจานขัดใยสังเคราะห์สำหรับงานเตรียมผิวอากาศยาน"
+          }
+        },
+        {
+          "id": "20261224-3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "เดลินิวส์",
+          "date": "2026-09-25",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4a1pPNWdwN2tnQnhGMnNoaUpZYnJJbzhLaHNWWkJQNFF6YllrakFyWDlXOC1KTFRtU01OWmdxRmRQOXVoQUNCaXNDQjF3VERtMXdr?oc=5",
+          "title": "10 Thai Steel Associations Urge Ministry to Mandate Stricter Rebar Standards Against Import Surges",
+          "summary": "Ten domestic steel associations petitioned the Ministry of Industry to enforce mandatory Thai Industrial Standards (TIS) for deformed steel bars and rebar. This regulatory push seeks to protect compliant local mills from an influx of low-priced imported construction steel.",
+          "why": "Safeguarding domestic rolling and structural steel mills prevents local furnace shutdowns, stabilizing regular B2B factory demand for heavy snagging wheels and cutting discs.",
+          "action": "Target standard-compliant domestic structural steel rolling mills to promote high-durability heavy-grinding and cutoff wheels.",
+          "th": {
+            "title": "10 สมาคมเหล็กพบกระทรวงอุตสาหกรรม จี้บังคับ มอก. เหล็กเส้น สกัดสินค้านำเข้าท่วมตลาด",
+            "summary": "10 สมาคมอุตสาหกรรมเหล็กเข้าพบกระทรวงอุตสาหกรรม เรียกร้องให้ออกและบังคับใช้ มอก. ภาคบังคับสำหรับเหล็กเส้น เพื่อปกป้องผู้ผลิตไทยที่มีมาตรฐานจากการถูกเหล็กนำเข้าราคาถูกตีตลาด",
+            "why": "หากโรงงานผลิตและแปรรูปเหล็กในประเทศยังเดินเครื่องได้ต่อเนื่อง จะรักษาปริมาณการใช้ใบตัดและหินเจียรขนาดใหญ่ในกระบวนการตัดและเก็บผิวโลหะ",
+            "action": "เน้นทำตลาดใบเจียรหนาและใบตัดเกรดอุตสาหกรรมหนักกับกลุ่มโรงงานรีดเหล็กเส้นและโครงสร้างเหล็กที่ได้มาตรฐาน มอก."
+          }
+        },
+        {
+          "id": "20261224-4",
+          "tag": "furniture",
+          "rating": "amber",
+          "source": "posttoday",
+          "date": "2026-02-20",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxXzVZOHRNaDlMYzJBM2F6S1FPc0Vkcy1Sc2JWRnl1VklJY2ZCSEpsOUJ0RG13b0I1cHBpXzBUOUhlSHdpdV9uV1cyZGJHT2pNaF83cw?oc=5",
+          "title": "ASEAN Furniture Sector Expands as Four Key Exporters Dominate 90% Market Share",
+          "summary": "The ASEAN furniture industry continues steady regional growth, with Thailand among the four key manufacturing nations controlling over 90% of regional furniture exports. Manufacturers are modernizing factory floors to meet higher international finishing standards.",
+          "why": "High-volume wooden and metal furniture fabrication requires continuous replenishment of wide sanding belts, abrasive rolls, and fine orbital discs for finishing.",
+          "action": "Promote wide sanding belts and custom abrasive sleeves to leading export-oriented wood and metal furniture producers.",
+          "th": {
+            "title": "อุตสาหกรรมเฟอร์นิเจอร์อาเซียนขยายตัว ชี้ 4 ประเทศหลักครองสัดส่วนส่งออก 90%",
+            "summary": "อุตสาหกรรมเฟอร์นิเจอร์ในภูมิภาคอาเซียนเติบโตต่อเนื่อง โดยไทยเป็น 1 ใน 4 ผู้ส่งออกหลักที่ครองส่วนแบ่งตลาดกว่า 90% พร้อมเร่งยกระดับสายการผลิตเพื่อแข่งขันในตลาดโลก",
+            "why": "โรงงานเฟอร์นิเจอร์ส่งออกจำเป็นต้องใช้วัสดุขัดอย่างต่อเนื่อง โดยเฉพาะกระดาษทรายสายพานหน้ากว้างและจานขัดกลมสำหรับงานขัดเรียบและขัดสีย้อม",
+            "action": "นำเสนอกระดาษทรายสายพานข้อต่อพิเศษและจานขัดกระดาษทรายเบอร์ละเอียดให้กับโรงงานเฟอร์นิเจอร์ไม้และเหล็กระดับส่งออก"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-23",
       "summary": "New developments today are modest, but 6 Japanese automakers committing 134 billion baht and 80% of local parts makers entering EV chains provide strong sustained demand for precision abrasives. Thai Airways has also formally established dedicated MRO subsidiaries ahead of the U-Tapao lease signing.",
       "directCount": 3,
@@ -955,5 +1038,5 @@ window.NEWS_ARCHIVE = {
       "terms": {}
     }
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 };
