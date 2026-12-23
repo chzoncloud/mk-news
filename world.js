@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "days": [
+    {
+      "date": "2026-12-23",
+      "summary": "Today's global briefing highlights EV assembly growth, metal surface finishing competitive benchmarks, and shifts in steel usage, offering key demand signals for industrial abrasives.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปกระแสโลกประจำวันนี้เน้นการเติบโตของการประกอบรถยนต์ไฟฟ้า การเปรียบเทียบผู้ให้บริการตกแต่งพื้นผิวโลหะ และการเปลี่ยนแปลงการใช้เหล็ก ซึ่งส่งสัญญาณความต้องการผลิตภัณฑ์ขัดกระดาษทรายในอุตสาหกรรม"
+      },
+      "items": [
+        {
+          "id": "20261223-w1",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "MarketsandMarkets",
+          "date": "2026-12-18",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUXhqQk54c1g4cXhycTVMTFlJY3l2bGNZYU5hWG1zdDRYZmYwM0FaUzVXOTlCTXNCR1dabXhiLTJnMllTWFl6UWt1TE9KMkFqYmxxRUNjcC1nQlFhR3ZPSng5QVNtQnZRMEZ2cGREVGhaa0VPSTVfSkg1UEtlNER4emMyYW83SUkzSGc?oc=5",
+          "title": "EV Assembly Market Report 2026-2035 [486 Pages & 200 Tables]",
+          "summary": "The newly released EV Assembly Market Report maps out growth projections from 2026 through 2035, highlighting changing production lines and automated assembly methods.",
+          "why": "EV manufacturing requires specialized lightweight metals and precision components, altering how parts are deburred, finished, and polished compared to traditional ICE vehicles.",
+          "action": "Monitor EV structural component designs to anticipate new requirements for robotic and automated abrasive applications.",
+          "th": {
+            "title": "รายงานตลาดการประกอบรถยนต์ไฟฟ้า (EV Assembly Market) ปี 2026-2035",
+            "summary": "รายงานตลาดการประกอบรถยนต์ไฟฟ้าที่เพิ่งเปิดตัวได้คาดการณ์การเติบโตตั้งแต่ปี 2026 ถึง 2035 โดยเน้นย้ำถึงการเปลี่ยนแปลงของสายการผลิตและวิธีประกอบอัตโนมัติ",
+            "why": "การผลิต EV ต้องใช้วลหะน้ำหนักเบาและชิ้นส่วนที่มีความแม่นยำสูง ซึ่งเปลี่ยนวิธีการลบคม ตกแต่ง และขัดเงาชิ้นส่วนเมื่อเทียบกับรถยนต์เครื่องยนต์สันดาปภายในแบบดั้งเดิม",
+            "action": "ติดตามการออกแบบโครงสร้างชิ้นส่วน EV เพื่อคาดการณ์ความต้องการใหม่ๆ สำหรับงานขัดด้วยระบบอัตโนมัติและหุ่นยนต์"
+          }
+        },
+        {
+          "id": "20261223-w2",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Milwaukee Journal Sentinel",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZWIxOEMyNHJXd3hoVDVmcjQ1emNoQnZyQ1ZKVUtGa0N3ZVJlYURkWlctUU5yUWJyT0ktMmFqY1pQUjZkOWxVbWVYYnc5dmVVb3JTclFSeUdRNmlEajNIek44OWo3Z0RoV3RtS2JZeGdXUWZvYUFiSWZ5UFhIMHBXYmJMaUZidmJFaFF2VWhtT1VCTVMyTGVNY0FtLV9yQWJsUGt4OVZ3QVlQeEJRRXpyeUdSdjJfWmdtVVJnam5HVUxrSmxBWnpB?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "A recent market ranking evaluates ten leading global suppliers of metal surface finishing solutions, highlighting competitive advantages and technological capabilities.",
+          "why": "Knowing what global surface finishing leaders emphasize helps MK benchmark our product offerings and identify high-performance abrasive tech gaining international traction.",
+          "action": "Review the technical features highlighted among top global finishing players to upgrade our B2B product positioning.",
+          "th": {
+            "title": "ซัพพลายเออร์การตกแต่งพื้นผิวโลหะ: การเปรียบเทียบอันดับ 10 ผู้เล่นระดับโลก",
+            "summary": "การจัดอันดับตลาดล่าสุดได้ประเมินผู้ให้บริการโซลูชันการตกแต่งพื้นผิวโลหะชั้นนำ 10 รายทั่วโลก โดยเน้นย้ำถึงความได้เปรียบทางการแข่งขันและขีดความสามารถด้านเทคโนโลยี",
+            "why": "การรู้ว่าผู้นำด้านการตกแต่งพื้นผิวระดับโลกให้ความสำคัญกับอะไร จะช่วยให้ MK เปรียบเทียบผลิตภัณฑ์ของเราและระบุเทคโนโลยีวัสดุขัดที่มีประสิทธิภาพสูงซึ่งกำลังได้รับความนิยมในระดับสากล",
+            "action": "ทบทวนคุณสมบัติทางเทคนิคที่โดดเด่นในกลุ่มผู้ให้บริการตกแต่งพื้นผิวชั้นนำระดับโลก เพื่อยกระดับการวางตำแหน่งผลิตภัณฑ์ B2B ของเรา"
+          }
+        },
+        {
+          "id": "20261223-w3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Progressive Policy Institute",
+          "date": "2026-09-23",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
+          "title": "American Industry Is Using Less Steel",
+          "summary": "Analysis from the Progressive Policy Institute indicates shifting material usage trends where American manufacturing sectors are utilizing reduced volumes of steel.",
+          "why": "As heavy industries transition toward alternative materials or lightweight designs, industrial abrasive demand shifts from heavy steel grinding to specialized composite and alloy finishing.",
+          "action": "Diversify our abrasive stock focus to cover multi-material fabrication (aluminum, composites) rather than relying solely on traditional steel demand.",
+          "th": {
+            "title": "อุตสาหกรรมอเมริกันใช้เหล็กลดลง",
+            "summary": "บทวิเคราะห์จาก Progressive Policy Institute ระบุถึงแนวโน้มการใช้ใช้วัสดุที่เปลี่ยนไป โดยภาคการผลิตของอเมริกาใช้ปริมาณเหล็กลดลง",
+            "why": "เมื่ออุตสาหกรรมหนักเปลี่ยนไปใช้วัสดุทางเลือกหรือการออกแบบที่มีน้ำหนักเบา ความต้องการผลิตภัณฑ์ขัดจึงเปลี่ยนจากการขัดเหล็กหนาๆ ไปสู่การตกแต่งวัสดุคอมโพสิตและโลหะผสมพิเศษ",
+            "action": "กระจายความเสี่ยงและเน้นสต็อกสินค้ากลุ่มขัดวัสดุหลากหลายประเภท (อะลูมิเนียม คอมโพสิต) แทนที่จะพึ่งพาความต้องการเหล็กแบบดั้งเดิมเพียงอย่างเดียว"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "summary": "Today's briefing focuses on niche surface finishing applications like diamond flap discs, shifting steel dynamics under US tariff policy, and smart factory trends impacting automotive production.",
@@ -830,70 +894,6 @@ window.WORLD_ARCHIVE = {
             "summary": "Nucor ยักษ์ใหญ่ด้านเหล็กเน้นย้ำถึงประโยชน์ด้านการเงินและการดำเนินงานของการผลิตเหล็กด้วยเตาหลอมไฟฟ้า (EAF) 100% และการบูรณาการแนวตั้งเพื่อบริหารจัดการต้นทุน",
             "why": "กรรมวิธีผลิตเหล็กแบบ EAF และปริมาณโรงงานเหล็กที่เปลี่ยนไป ส่งผลโดยตรงต่อความต้องการใช้วัสดุสิ้นเปลืองสำหรับงานเจียรและลบคมโลหะหนัก",
             "action": "สังเกตแนวโน้มการเปลี่ยนผ่านสู่โรงงานเหล็ก EAF ซึ่งมักสร้างเงื่อนไขและคราบตะกรันที่แตกต่างจากการผลิตด้วยเตาถ่านแบบดั้งเดิม"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "summary": "Global market intelligence highlights steady growth in precision finishing demand within a $72B+ abrasives sector, alongside automotive supply chain shifts and North American steel cost pressures.",
-      "directCount": 3,
-      "th": {
-        "summary": "ข้อมูลเชิงลึกระดับโลกชี้ให้เห็นถึงความต้องการที่เติบโตอย่างต่อเนื่องในการขัดแต่งผิวความละเอียดสูงในตลาดวัสดุขัด (Abrasives) มูลค่ากว่า 7.2 หมื่นล้านดอลลาร์ พร้อมกับการเปลี่ยนแปลงในห่วงโซ่อุปทานยานยนต์และแรงกดดันด้านต้นทุนเหล็กในอเมริกาเหนือ"
-      },
-      "items": [
-        {
-          "id": "20261209-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "EIN News",
-          "date": "2026-10-19",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2VsRTlqVWR6dlpoUXpZQ04wNnJsRUNBbndKSnNQODIyUXdnTTlIT0hZMC10bGhEUUk0clZ5ZWZRN0I2eVhiVHVPVmRYd05xWUdJdDJldTBsTkZEUVNBNG5qaE9WeXdDN2dSVzJ2TzNsVFhBNVMzakhwZFR6Z0dQeFFVS0ZPa0dmWmh1dHhiYXVXWWRrbk9XS251Ul9SVS1SZ3NON0VXRWxfOWtzazlNcXhUMVBnU2liODhqaXF6OEdGb2NEYkRoaG9uNmx6MlNjMUd2N3Q0emZnUXltZk1wbg?oc=5",
-          "title": "Abrasives Market to Reach $72.2 Billion by 2030, Growing at a 7.6% CAGR Driven by Precision Finishing Demand",
-          "summary": "The global abrasives market is projected to reach $72.2 billion by 2030, expanding at a robust 7.6% compound annual growth rate driven heavily by high-precision finishing requirements across industries.",
-          "why": "This validates long-term macro growth for our core product lines, especially in high-end polishing and deburring applications.",
-          "action": "Prioritize marketing high-precision coated and bonded abrasive lines to capture expanding industrial demand.",
-          "th": {
-            "title": "ตลาดวัสดุขัด (Abrasives) จะเติบโตแตะ 7.22 หมื่นล้านดอลลาร์ภายในปี 2030 ด้วยอัตราเติบโต 7.6%",
-            "summary": "ตลาดวัสดุขัดทั่วโลกคาดว่าจะเติบโตถึง 7.22 หมื่นล้านดอลลาร์ในปี 2030 ขยายตัว 7.6% ต่อปี ขับเคลื่อนโดยความต้องการขัดแต่งผิวความแม่นยำสูงในภาคอุตสาหกรรม",
-            "why": "สิ่งนี้ยืนยันแนวโน้มการเติบโตในระยะยาวสำหรับกลุ่มผลิตภัณฑ์หลักของเรา โดยเฉพาะในงานขัดเงาและลบคมความละเอียดสูง",
-            "action": "ให้ความสำคัญกับการทำตลาดผลิตภัณฑ์กระดาษทรายและหินเจียรความละเอียดสูงเพื่อรองรับความต้องการอุตสาหกรรมที่ขยายตัว"
-          }
-        },
-        {
-          "id": "20261209-w2",
-          "tag": "steel",
-          "rating": "green",
-          "source": "S&P Global",
-          "date": "2026-08-26",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
-          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
-          "summary": "Metal industry stakeholders are voicing cost and market stability concerns as trade policy tensions impact North American metal supply chains.",
-          "why": "Metal price volatility directly affects our manufacturing and automotive/steel sector customers' operating costs and production volumes.",
-          "action": "Monitor raw material price trends closely to anticipate potential procurement adjustments from local metalworking clients.",
-          "th": {
-            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดาและสหรัฐฯ",
-            "summary": "ผู้มีส่วนเกี่ยวข้องในอุตสาหกรรมโลหะแสดงความกังวลเรื่องต้นทุนและเสถียรภาพของตลาด เนื่องจากความตึงเครียดด้านนโยบายการค้าส่งผลกระทบต่อห่วงโซ่อุปทานโลหะในอเมริกาเหนือ",
-            "why": "ความผันผวนของราคาโลหะส่งผลโดยตรงต่อต้นทุนการดำเนินงานและปริมาณการผลิตของลูกค้าในกลุ่มโลหการและยานยนต์ของเรา",
-            "action": "ติดตามแนวโน้มราคาวัตถุดิบอย่างใกล้ชิดเพื่อเตรียมรับมือกับการปรับเปลี่ยนคำสั่งซื้อของลูกค้ากลุ่มโลหะ"
-          }
-        },
-        {
-          "id": "20261209-w3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-10-28",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMExMd0h3VTZZUGVhTmVoNENZT0RDYkZhOFlTUzZUd3RmT0RNRGJKVjlQVTBmRnkwa21iZEl6ZlNJYmIzVTjjQzU1eGhrcTFPOHhNQWRlSWVWaDlwR2FIVGZmSWJlQk00ZmNRUE5oc1owOGtPSzM2QzNCY0R4YXJNdjdwWExHVzNDM1JXSGRpMnNTdHQ1QXdnWlk2MFlFc21GRXd5QjVVYVItalFMN2hjZmZqZi1nd2I5aVBhYlRhbTQ?oc=5",
-          "title": "China's car industry consolidation begins: who will survive?",
-          "summary": "China's fiercely competitive automotive manufacturing sector is undergoing consolidation, shifting focus toward operational efficiency and structural survival.",
-          "why": "Automotive manufacturing consolidation alters global export dynamics, influencing how local tier-suppliers source surface prep and finishing tools.",
-          "action": "Keep an eye on shifting automotive export standards and supply chain adjustments from Chinese manufacturing investments in Southeast Asia.",
-          "th": {
-            "title": "อุตสาหกรรมรถยนต์ของจีนเริ่มเข้าสู่กระบวนการควบรวมกิจการ: ใครจะอยู่รอด?",
-            "summary": "ภาคการผลิตยานยนต์ของจีนที่มีการแข่งขันสูงกำลังเผชิญกับการควบรวมกิจการ โดยหันมาเน้นประสิทธิภาพการดำเนินงานและความอยู่รอดทางโครงสร้าง",
-            "why": "การควบรวมในอุตสาหกรรมยานยนต์เปลี่ยนพลวัตการส่งออกระดับโลก ซึ่งส่งผลต่อวิธีที่ซัพพลายเออร์ท้องถิ่นจัดซื้อเครื่องมือเตรียมผิวและขัดแต่ง",
-            "action": "จับตาดูมาตรฐานการส่งออกยานยนต์ที่เปลี่ยนไปและการปรับห่วงโซ่อุปทานจากการลงทุนผลิตของจีนในเอเชียตะวันออกเฉียงใต้"
           }
         }
       ]
