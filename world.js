@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-23",
-      "summary": "Today's global briefing highlights EV assembly growth, metal surface finishing competitive benchmarks, and shifts in steel usage, offering key demand signals for industrial abrasives.",
+      "summary": "Today's briefing focuses on global coatings market expansions, automotive OEM dynamics, and steel sector performance metrics that directly impact surface preparation and metal finishing demand.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปกระแสโลกประจำวันนี้เน้นการเติบโตของการประกอบรถยนต์ไฟฟ้า การเปรียบเทียบผู้ให้บริการตกแต่งพื้นผิวโลหะ และการเปลี่ยนแปลงการใช้เหล็ก ซึ่งส่งสัญญาณความต้องการผลิตภัณฑ์ขัดกระดาษทรายในอุตสาหกรรม"
+        "summary": "สรุปข่าวสารประจำวันนี้เน้นไปที่การขยายตัวของตลาดเคลือบผิวระดับโลก พลวัตของอุตสาหกรรมยานยนต์ OEM และตัวชี้วัดภาคอุตสาหกรรมเหล็ก ซึ่งส่งผลกระทบโดยตรงต่อความต้องการใช้ผลิตภัณฑ์เตรียมพื้นผิวและขัดแต่ง"
       },
       "items": [
         {
           "id": "20261223-w1",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "MarketsandMarkets",
-          "date": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUXhqQk54c1g4cXhycTVMTFlJY3l2bGNZYU5hWG1zdDRYZmYwM0FaUzVXOTlCTXNCR1dabXhiLTJnMllTWFl6UWt1TE9KMkFqYmxxRUNjcC1nQlFhR3ZPSng5QVNtQnZRMEZ2cGREVGhaa0VPSTVfSkg1UEtlNER4emMyYW83SUkzSGc?oc=5",
-          "title": "EV Assembly Market Report 2026-2035 [486 Pages & 200 Tables]",
-          "summary": "The newly released EV Assembly Market Report maps out growth projections from 2026 through 2035, highlighting changing production lines and automated assembly methods.",
-          "why": "EV manufacturing requires specialized lightweight metals and precision components, altering how parts are deburred, finished, and polished compared to traditional ICE vehicles.",
-          "action": "Monitor EV structural component designs to anticipate new requirements for robotic and automated abrasive applications.",
+          "tag": "coating",
+          "rating": "green",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10TVNUVVlScmhhc1JDQ2FXMUJVUnk4Y1l0NEdHQW93bkZpVUhoSC1Ia01lYk5YRjMzanJCTklyak14NkdXSU1BeWZ6ZE5odnRtZ0NXTmUyLWV4VXRzRHd1cEJHSHplc25GV25TVkNXeXV3YW5EWXNiU3BRUQ?oc=5",
+          "title": "Coating Additives Market Size, Share & Growth Report, 2034",
+          "summary": "The global coating additives market continues to expand steadily through 2034, driven by increasing performance demands in industrial coatings and surface treatments.",
+          "why": "Growth in coating additives points to higher technical requirements for surface finishes, influencing how abrasives interact with treated metals and substrates.",
+          "action": "Monitor advanced coating formulations to understand upcoming surface preparation challenges.",
           "th": {
-            "title": "รายงานตลาดการประกอบรถยนต์ไฟฟ้า (EV Assembly Market) ปี 2026-2035",
-            "summary": "รายงานตลาดการประกอบรถยนต์ไฟฟ้าที่เพิ่งเปิดตัวได้คาดการณ์การเติบโตตั้งแต่ปี 2026 ถึง 2035 โดยเน้นย้ำถึงการเปลี่ยนแปลงของสายการผลิตและวิธีประกอบอัตโนมัติ",
-            "why": "การผลิต EV ต้องใช้วลหะน้ำหนักเบาและชิ้นส่วนที่มีความแม่นยำสูง ซึ่งเปลี่ยนวิธีการลบคม ตกแต่ง และขัดเงาชิ้นส่วนเมื่อเทียบกับรถยนต์เครื่องยนต์สันดาปภายในแบบดั้งเดิม",
-            "action": "ติดตามการออกแบบโครงสร้างชิ้นส่วน EV เพื่อคาดการณ์ความต้องการใหม่ๆ สำหรับงานขัดด้วยระบบอัตโนมัติและหุ่นยนต์"
+            "title": "รายงานขนาด ส่วนแบ่ง และการเติบโตของตลาดสารเติมแต่งสารเคลือบ ถึงปี 2034",
+            "summary": "ตลาดสารเติมแต่งสารเคลือบทั่วโลกยังคงขยายตัวอย่างต่อเนื่องจนถึงปี 2034 ขับเคลื่อนโดยความต้องการด้านประสิทธิภาพที่สูงขึ้นในการเคลือบอุตสาหกรรมและการเตรียมพื้นผิว",
+            "why": "การเติบโตของสารเติมแต่งสารเคลือบชี้ให้เห็นถึงข้อกำหนดทางเทคนิคที่สูงขึ้นสำหรับผิวสำเร็จ ซึ่งมีผลต่อวิธีที่กระดาษทรายและวัสดุขัดทำปฏิกิริยากับโลหะและวัสดุรองพื้น",
+            "action": "ติดตามสูตรสารเคลือบขั้นสูงเพื่อทำความเข้าใจความท้าทายใหม่ๆ ในการเตรียมพื้นผิว"
           }
         },
         {
           "id": "20261223-w2",
-          "tag": "abrasive",
+          "tag": "auto",
           "rating": "green",
-          "source": "Milwaukee Journal Sentinel",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZWIxOEMyNHJXd3hoVDVmcjQ1emNoQnZyQ1ZKVUtGa0N3ZVJlYURkWlctUU5yUWJyT0ktMmFqY1pQUjZkOWxVbWVYYnc5dmVVb3JTclFSeUdRNmlEajNIek44OWo3Z0RoV3RtS2JZeGdXUWZvYUFiSWZ5UFhIMHBXYmJMaUZidmJFaFF2VWhtT1VCTVMyTGVNY0FtLV9yQWJsUGt4OVZ3QVlQeEJRRXpyeUdSdjJfWmdtVVJnam5HVUxrSmxBWnpB?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A recent market ranking evaluates ten leading global suppliers of metal surface finishing solutions, highlighting competitive advantages and technological capabilities.",
-          "why": "Knowing what global surface finishing leaders emphasize helps MK benchmark our product offerings and identify high-performance abrasive tech gaining international traction.",
-          "action": "Review the technical features highlighted among top global finishing players to upgrade our B2B product positioning.",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
+          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
+          "summary": "Automotive OEM coatings demand is evolving with new manufacturing standards, impacting surface finishing specifications across global production lines.",
+          "why": "Automotive manufacturing is a core end-market for industrial abrasives, sanders, and deburring tools.",
+          "action": "Align our product offerings with higher OEM expectations for defect-free body finishing.",
           "th": {
-            "title": "ซัพพลายเออร์การตกแต่งพื้นผิวโลหะ: การเปรียบเทียบอันดับ 10 ผู้เล่นระดับโลก",
-            "summary": "การจัดอันดับตลาดล่าสุดได้ประเมินผู้ให้บริการโซลูชันการตกแต่งพื้นผิวโลหะชั้นนำ 10 รายทั่วโลก โดยเน้นย้ำถึงความได้เปรียบทางการแข่งขันและขีดความสามารถด้านเทคโนโลยี",
-            "why": "การรู้ว่าผู้นำด้านการตกแต่งพื้นผิวระดับโลกให้ความสำคัญกับอะไร จะช่วยให้ MK เปรียบเทียบผลิตภัณฑ์ของเราและระบุเทคโนโลยีวัสดุขัดที่มีประสิทธิภาพสูงซึ่งกำลังได้รับความนิยมในระดับสากล",
-            "action": "ทบทวนคุณสมบัติทางเทคนิคที่โดดเด่นในกลุ่มผู้ให้บริการตกแต่งพื้นผิวชั้นนำระดับโลก เพื่อยกระดับการวางตำแหน่งผลิตภัณฑ์ B2B ของเรา"
+            "title": "ขนาดตลาดสารเคลือบ OEM ยานยนต์ รายงานอุตสาหกรรมถึงปี 2034",
+            "summary": "ความต้องการสารเคลือบ OEM สำหรับยานยนต์กำลังพัฒนาไปตามมาตรฐานการผลิตใหม่ๆ ซึ่งส่งผลกระทบต่อข้อกำหนดการขัดแต่งพื้นผิวในสายการผลิตทั่วโลก",
+            "why": "อุตสาหกรรมการผลิตรถยนต์คือตลาดปลายทางหลักสำหรับกระดาษทรายอุตสาหกรรม เครื่องขัด และอุปกรณ์ลบคม",
+            "action": "ปรับกลุ่มผลิตภัณฑ์ของเราให้สอดคล้องกับความคาดหวังที่สูงขึ้นของ OEM สำหรับการขัดแต่งตัวถังที่ปราศจากข้อบกพร่อง"
           }
         },
         {
           "id": "20261223-w3",
           "tag": "steel",
           "rating": "amber",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Analysis from the Progressive Policy Institute indicates shifting material usage trends where American manufacturing sectors are utilizing reduced volumes of steel.",
-          "why": "As heavy industries transition toward alternative materials or lightweight designs, industrial abrasive demand shifts from heavy steel grinding to specialized composite and alloy finishing.",
-          "action": "Diversify our abrasive stock focus to cover multi-material fabrication (aluminum, composites) rather than relying solely on traditional steel demand.",
+          "source": "Press Information Bureau",
+          "date": "2026-07-24",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2SEFLWkRmMHlxOWdSbkNHRU5ncl9jYXNubFo3ZHZTdHhHNVRlQTFXZUZWVDdzenJMcG4tV3ZsaU1sVlFuUXBDU1B3d3FHVkJFVXRWVTBqcGxFVTJCdDREZXVHZ29jOVF4?oc=5",
+          "title": "India's Steel Sector Maintains Growth Momentum in Q1 FY 2026–27",
+          "summary": "India's steel sector continues to show strong production momentum, reinforcing its position as a major global metal processing hub.",
+          "why": "Steel production volume directly correlates with metal grinding, cutting, and surface conditioning consumable needs.",
+          "action": "Keep an eye on South Asian metal manufacturing hubs as potential export benchmarks for heavy-duty abrasives.",
           "th": {
-            "title": "อุตสาหกรรมอเมริกันใช้เหล็กลดลง",
-            "summary": "บทวิเคราะห์จาก Progressive Policy Institute ระบุถึงแนวโน้มการใช้ใช้วัสดุที่เปลี่ยนไป โดยภาคการผลิตของอเมริกาใช้ปริมาณเหล็กลดลง",
-            "why": "เมื่ออุตสาหกรรมหนักเปลี่ยนไปใช้วัสดุทางเลือกหรือการออกแบบที่มีน้ำหนักเบา ความต้องการผลิตภัณฑ์ขัดจึงเปลี่ยนจากการขัดเหล็กหนาๆ ไปสู่การตกแต่งวัสดุคอมโพสิตและโลหะผสมพิเศษ",
-            "action": "กระจายความเสี่ยงและเน้นสต็อกสินค้ากลุ่มขัดวัสดุหลากหลายประเภท (อะลูมิเนียม คอมโพสิต) แทนที่จะพึ่งพาความต้องการเหล็กแบบดั้งเดิมเพียงอย่างเดียว"
+            "title": "ภาคอุตสาหกรรมเหล็กของอินเดียรักษากลุ่มการเติบโตในไตรมาสที่ 1 ปีงบประมาณ 2026-27",
+            "summary": "ภาคอุตสาหกรรมเหล็กของอินเดียยังคงแสดงให้เห็นถึงการเติบโตด้านการผลิตที่แข็งแกร่ง ตอกย้ำสถานะการเป็นศูนย์กลางการแปรรูปโลหะที่สำคัญของโลก",
+            "why": "ปริมาณการผลิตเหล็กมีความเชื่อมโยงโดยตรงกับความต้องการใช้วัสดุสิ้นเปลืองสำหรับการเจียร ตัด และปรับสภาพผิวโลหะ",
+            "action": "จับตาดูศูนย์กลางการผลิตโลหะในเอเชียใต้เพื่อใช้เป็นข้อมูลอ้างอิงในการส่งออกกลุ่มผลิตภัณฑ์วัสดุขัดงานหนัก"
           }
         }
       ]
