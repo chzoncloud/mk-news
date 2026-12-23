@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-23",
-      "summary": "Today's briefing focuses on global coatings market expansions, automotive OEM dynamics, and steel sector performance metrics that directly impact surface preparation and metal finishing demand.",
+      "summary": "Today's briefing highlights global shifts in metal surface finishing rankings, diamond tool applications, and EV manufacturing trends, signaling where precision surface prep demand is heading.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข่าวสารประจำวันนี้เน้นไปที่การขยายตัวของตลาดเคลือบผิวระดับโลก พลวัตของอุตสาหกรรมยานยนต์ OEM และตัวชี้วัดภาคอุตสาหกรรมเหล็ก ซึ่งส่งผลกระทบโดยตรงต่อความต้องการใช้ผลิตภัณฑ์เตรียมพื้นผิวและขัดแต่ง"
+        "summary": "สรุปสถานการณ์ประจำวันนี้เน้นการเปลี่ยนแปลงระดับโลกในด้านการจัดอันดับการตกแต่งพื้นผิวโลหะ การประยุกต์ใช้เครื่องมือเพชร และแนวโน้มการผลิตรถยนต์ EV ซึ่งบ่งชี้ทิศทางความต้องการเตรียมพื้นผิวที่มีความแม่นยำ"
       },
       "items": [
         {
           "id": "20261223-w1",
-          "tag": "coating",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10TVNUVVlScmhhc1JDQ2FXMUJVUnk4Y1l0NEdHQW93bkZpVUhoSC1Ia01lYk5YRjMzanJCTklyak14NkdXSU1BeWZ6ZE5odnRtZ0NXTmUyLWV4VXRzRHd1cEJHSHplc25GV25TVkNXeXV3YW5EWXNiU3BRUQ?oc=5",
-          "title": "Coating Additives Market Size, Share & Growth Report, 2034",
-          "summary": "The global coating additives market continues to expand steadily through 2034, driven by increasing performance demands in industrial coatings and surface treatments.",
-          "why": "Growth in coating additives points to higher technical requirements for surface finishes, influencing how abrasives interact with treated metals and substrates.",
-          "action": "Monitor advanced coating formulations to understand upcoming surface preparation challenges.",
+          "source": "Milwaukee Journal Sentinel",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZWIxOEMyNHJXd3hoVDVmcjQ1emNoQnZyQ1ZKVUtGa0N3ZVJlYURkWlctUU5yUWJyT0ktMmFqY1pQUjZkOWxVbWVYYnc5dmVVb3JTclFSeUdRNmlEajNIek44OWo3Z0RoV3RtS2JZeGdXUWZvYUFiSWZ5UFhIMHBXYmJMaUZidmJFaFF2VWhtT1VCTVMyTGVNY0FtLV9yQWJsUGt4OVZ3QVlQeEJRRXpyeUdSdjJfWmdtVVJnam5HVUxrSmxBWnpB?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "A comprehensive market ranking compares ten major global suppliers of metal surface finishing solutions, revealing key competitive advantages.",
+          "why": "Understanding top global finishing suppliers helps us benchmark our product offerings and identify emerging technologies in metal treatment.",
+          "action": "Review how leading global players position their finishing solutions and assess our product lineup accordingly.",
           "th": {
-            "title": "รายงานขนาด ส่วนแบ่ง และการเติบโตของตลาดสารเติมแต่งสารเคลือบ ถึงปี 2034",
-            "summary": "ตลาดสารเติมแต่งสารเคลือบทั่วโลกยังคงขยายตัวอย่างต่อเนื่องจนถึงปี 2034 ขับเคลื่อนโดยความต้องการด้านประสิทธิภาพที่สูงขึ้นในการเคลือบอุตสาหกรรมและการเตรียมพื้นผิว",
-            "why": "การเติบโตของสารเติมแต่งสารเคลือบชี้ให้เห็นถึงข้อกำหนดทางเทคนิคที่สูงขึ้นสำหรับผิวสำเร็จ ซึ่งมีผลต่อวิธีที่กระดาษทรายและวัสดุขัดทำปฏิกิริยากับโลหะและวัสดุรองพื้น",
-            "action": "ติดตามสูตรสารเคลือบขั้นสูงเพื่อทำความเข้าใจความท้าทายใหม่ๆ ในการเตรียมพื้นผิว"
+            "title": "ซัพพลายเออร์การตกแต่งพื้นผิวโลหะ: การเปรียบเทียบอันดับ 10 ผู้เล่นระดับโลก",
+            "summary": "การจัดอันดับตลาดเชิงลึกเปรียบเทียบซัพพลายเออร์โซลูชันการตกแต่งพื้นผิวโลหะรายใหญ่ 10 รายทั่วโลก เผยให้เห็นจุดได้เปรียบทางการแข่งขันที่สำคัญ",
+            "why": "การทำความเข้าใจซัพพลายเออร์งานขัดระดับโลกช่วยให้เราเทียบเคียงผลิตภัณฑ์ของเราและระบุเทคโนโลยีใหม่ๆ ในการจัดการโลหะ",
+            "action": "ทบทวนวิธีที่ผู้เล่นระดับโลกวางตำแหน่งโซลูชันการขัดของตนและประเมินกลุ่มผลิตภัณฑ์ของเราให้สอดคล้องกัน"
           }
         },
         {
           "id": "20261223-w2",
-          "tag": "auto",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
-          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
-          "summary": "Automotive OEM coatings demand is evolving with new manufacturing standards, impacting surface finishing specifications across global production lines.",
-          "why": "Automotive manufacturing is a core end-market for industrial abrasives, sanders, and deburring tools.",
-          "action": "Align our product offerings with higher OEM expectations for defect-free body finishing.",
+          "source": "Ventura County Star",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLWhKMW1SYUpwbnlCR1dDVjJXRnB3bWtqaTJtbmM0VGpsbVBEZ0Qzc0MwVml0NkFRamdybER1Ukd1LTl0akwxT1JaR20zNVZIUzhReVhheW52TGxpRVZzbThhU1g1TXdKd294STAzVHBHV0pmd1hwYno0bDZtYTBOMGR3SGg1b1RxYV9IV3JtM1JpcHdKTzlxTFdUakxCdDFTbWFYaFp0RWZRdzFyaHYzOElKZkJ3X3o3LThLRw?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "Recent industry rankings highlight the top ten diamond flap disc suppliers serving hard materials like stone, glass, and ceramic.",
+          "why": "Diamond abrasives represent high-margin, high-durability segments that expand our reach beyond standard metal applications.",
+          "action": "Explore potential demand for high-performance diamond abrasive tools in specialized hard-surface sectors.",
           "th": {
-            "title": "ขนาดตลาดสารเคลือบ OEM ยานยนต์ รายงานอุตสาหกรรมถึงปี 2034",
-            "summary": "ความต้องการสารเคลือบ OEM สำหรับยานยนต์กำลังพัฒนาไปตามมาตรฐานการผลิตใหม่ๆ ซึ่งส่งผลกระทบต่อข้อกำหนดการขัดแต่งพื้นผิวในสายการผลิตทั่วโลก",
-            "why": "อุตสาหกรรมการผลิตรถยนต์คือตลาดปลายทางหลักสำหรับกระดาษทรายอุตสาหกรรม เครื่องขัด และอุปกรณ์ลบคม",
-            "action": "ปรับกลุ่มผลิตภัณฑ์ของเราให้สอดคล้องกับความคาดหวังที่สูงขึ้นของ OEM สำหรับการขัดแต่งตัวถังที่ปราศจากข้อบกพร่อง"
+            "title": "10 อันดับซัพพลายเออร์แผ่นเจียรเพชร (Diamond Flap Disc) สำหรับหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับอุตสาหกรรมล่าสุดเน้นย้ำถึงซัพพลายเออร์แผ่นเจียรเพชรชั้นนำ 10 รายที่ให้บริการวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
+            "why": "วัสดุขัดเพชรเป็นกลุ่มผลิตภัณฑ์ที่มีกำไรสูงและมีความทนทานสูง ซึ่งช่วยขยายขอบเขตการเข้าถึงของเรา นอกเหนือจากการใช้งานกับโลหะทั่วไป",
+            "action": "สำรวจความต้องการที่เป็นไปได้สำหรับเครื่องมือขัดเพชรประสิทธิภาพสูงในกลุ่มพื้นผิวแข็งเฉพาะทาง"
           }
         },
         {
           "id": "20261223-w3",
-          "tag": "steel",
+          "tag": "auto",
           "rating": "amber",
-          "source": "Press Information Bureau",
-          "date": "2026-07-24",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2SEFLWkRmMHlxOWdSbkNHRU5ncl9jYXNubFo3ZHZTdHhHNVRlQTFXZUZWVDdzenJMcG4tV3ZsaU1sVlFuUXBDU1B3d3FHVkJFVXRWVTBqcGxFVTJCdDREZXVHZ29jOVF4?oc=5",
-          "title": "India's Steel Sector Maintains Growth Momentum in Q1 FY 2026–27",
-          "summary": "India's steel sector continues to show strong production momentum, reinforcing its position as a major global metal processing hub.",
-          "why": "Steel production volume directly correlates with metal grinding, cutting, and surface conditioning consumable needs.",
-          "action": "Keep an eye on South Asian metal manufacturing hubs as potential export benchmarks for heavy-duty abrasives.",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
+          "summary": "Automotive manufacturers face practical challenges in balancing automation and human labor as they push smart factory goals toward 2027.",
+          "why": "Changes in automotive manufacturing automation directly impact the adoption rate of robotic deburring and automated surface prep systems.",
+          "action": "Monitor how car manufacturers adjust their factory floor automation to anticipate automated abrasive tooling needs.",
           "th": {
-            "title": "ภาคอุตสาหกรรมเหล็กของอินเดียรักษากลุ่มการเติบโตในไตรมาสที่ 1 ปีงบประมาณ 2026-27",
-            "summary": "ภาคอุตสาหกรรมเหล็กของอินเดียยังคงแสดงให้เห็นถึงการเติบโตด้านการผลิตที่แข็งแกร่ง ตอกย้ำสถานะการเป็นศูนย์กลางการแปรรูปโลหะที่สำคัญของโลก",
-            "why": "ปริมาณการผลิตเหล็กมีความเชื่อมโยงโดยตรงกับความต้องการใช้วัสดุสิ้นเปลืองสำหรับการเจียร ตัด และปรับสภาพผิวโลหะ",
-            "action": "จับตาดูศูนย์กลางการผลิตโลหะในเอเชียใต้เพื่อใช้เป็นข้อมูลอ้างอิงในการส่งออกกลุ่มผลิตภัณฑ์วัสดุขัดงานหนัก"
+            "title": "ความทะเยอทะยานด้านสมาร์ทแฟกทอรี่ของอุตสาหกรรมยานยนต์เผชิญกับความเป็นจริงในปี 2027",
+            "summary": "ผู้ผลิตรถยนต์เผชิญกับความท้าทายในการสร้างความสมดุลระหว่างระบบอัตโนมัติและแรงงานคน ในขณะที่ผลักดันเป้าหมายสมาร์ทแฟกทอรี่ในปี 2027",
+            "why": "การเปลี่ยนแปลงระบบอัตโนมัติในการผลิตยานยนต์ส่งผลโดยตรงต่ออัตราการใช้ระบบลบคมอัตโนมัติและระบบเตรียมพื้นผิวอัตโนมัติ",
+            "action": "ติดตามวิธีที่ผู้ผลิตรถยนต์ปรับระบบอัตโนมัติในโรงงาน เพื่อคาดการณ์ความต้องการเครื่องมือขัดแบบอัตโนมัติ"
           }
         }
       ]
