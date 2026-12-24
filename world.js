@@ -4,64 +4,46 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-24",
-      "summary": "Today's briefing highlights 3 global market and technology signals focusing on surface finishing, digital coating innovations, and steel sector pressures that impact industrial abrasives demand.",
-      "directCount": 3,
+      "summary": "Today's briefing highlights shifts in the automotive OEM coatings sector, steel market volatility driven by geopolitical tensions, and advanced surface finishing developments.",
+      "directCount": 2,
       "th": {
-        "summary": "สรุปสถานการณ์โลกประจำวันนี้เน้น 3 สัญญาณสำคัญด้านเทคโนโลยีการเคลือบผิว นวัตกรรมดิจิทัล และแรงกดดันในอุตสาหกรรมเหล็กที่ส่งผลต่อความต้องการใช้วัสดุขัดกระดาษทราย"
+        "summary": "สรุปข่าววันนี้เน้นการเปลี่ยนแปลงในกลุ่มสีเคลือบยานยนต์ OEM ความผันผวนของตลาดเหล็กจากความตึงเครียดทางภูมิรัฐศาสตร์ และการพัฒนาการขัดผิวโลหะขั้นสูง"
       },
       "items": [
         {
           "id": "20261224-w1",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "The coatings industry is accelerating its transition toward sustainable formulations and digital integration to improve surface performance and manufacturing efficiency.",
-          "why": "Surface coatings and abrasive preparation go hand-in-hand; shifts in coating formulations affect how manufacturers prepare and finish metal and wood substrates.",
-          "action": "Monitor how new sustainable coatings require different pre-treatment and sanding profiles.",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
+          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
+          "summary": "The automotive OEM coatings market is experiencing steady expansion through 2034, driven by technological advancements and strict manufacturing standards.",
+          "why": "Automotive manufacturing requires precision surface prep and sanding before and after coating applications, directly driving demand for high-end coated abrasives.",
+          "action": "Align our product catalog with automotive OEM standards to capture upcoming finishing requirements.",
           "th": {
-            "title": "กำหนดอนาคตใหม่แห่งการเคลือบผิว: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
-            "summary": "อุตสาหกรรมการเคลือบผิวเร่งเปลี่ยนผ่านสู่สูตรที่เป็นมิตรต่อสิ่งแวดล้อมและการผสานเทคโนโลยีดิจิทัล เพื่อยقประสิทธิภาพพื้นผิวและกระบวนการผลิต",
-            "why": "งานเคลือบผิวและการเตรียมพื้นผิวด้วยวัสดุขัดต้องทำควบคู่กัน การเปลี่ยนแปลงของสูตรเคลือบส่งผลต่อวิธีที่โรงงานเตรียมและขัดแต่งผิวชิ้นงาน",
-            "action": "ติดตามว่าสีและสารเคลือบสูตรใหม่ๆ ต้องใช้การเตรียมพื้นผิวหรือการขัดรูปแบบใดที่เปลี่ยนไป"
+            "title": "รายงานตลาดสีเคลือบ OEM ยานยนต์ถึงปี 2034",
+            "summary": "ตลาดสีเคลือบ OEM สำหรับยานยนต์กำลังเติบโตอย่างต่อเนื่องจนถึงปี 2034 ขับเคลื่อนด้วยความก้าวหน้าทางเทคโนโลยีและมาตรฐานการผลิตที่เข้มงวด",
+            "why": "อุตสาหกรรมยานยนต์ต้องเตรียมพื้นผิวและขัดแต่งอย่างแม่นยำทั้งก่อนและหลังการพ่นสี ซึ่งช่วยขับเคลื่อนความต้องการกระดาษทรายและวัสดุขัดเกรดพรีเมียมโดยตรง",
+            "action": "ปรับปรุงรายการสินค้าให้สอดคล้องกับมาตรฐาน OEM ยานยนต์เพื่อรองรับความต้องการงานขัดผิวที่กำลังจะมาถึง"
           }
         },
         {
           "id": "20261224-w2",
           "tag": "steel",
           "rating": "amber",
-          "source": "Dialogue Earth",
-          "date": "2026-08-05",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUJSRFExZ0s1ZG85bGJFWGt1ZG55cC1mM0pXVTY3Y2RvU1M1SkJmc3JTOVBtaEJwTC1pMUZYanI1eWdXeHRNTVppYjVRWkF0ODE3VHBWY3BzelhQcEtpanNQQkJkRVN3dVp4MjhMZzBYU0VoTC1fNkVVdjNSRkR2N3NGZ3MzZG11aGJfemFONm9jd1NaMGpTb1FEdklERVVBcUcwUjBIQ21QV01TZEVBcmZDdkRQQllZMkE?oc=5",
-          "title": "Analysis: Hopes for greener steel face reality of South Africa’s deindustrialisation",
-          "summary": "Global steel producers face operational bottlenecks and economic pressures in their transition toward low-carbon and green steel manufacturing.",
-          "why": "Steel production volume and fabrication activity directly dictate regional demand for heavy-duty grinding wheels, deburring products, and metalworking abrasives.",
-          "action": "Keep an eye on regional metal fabrication output to anticipate fluctuations in industrial abrasive orders.",
+          "source": "World Economic Forum",
+          "date": "2026-04-21",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3hudkhpWE9BVTdWSk5BQWV2SWpBNHZxOUFfY2Rxcy0weW4tc2c2UFE1blAwRjVvYzRFcE9TdW1iVTdfYXBSVGk0UER5ZDVFQkZybG51bEY2QmhYemE3anRJbERYRW9KUkZHcHZ2eHZCMTRSMWlYMklYTDNPdzZGYzZZOFQtblNBMktoS2RNSndvX1dDRlZQSlBUT1pVdE1FN0ozOFZibUxlaHFGT1FjNUpZWEEyZGFrMTJUTXhPNA?oc=5",
+          "title": "How the Iran war is disrupting India's steel production amid fuel shortages and rising costs",
+          "summary": "Geopolitical conflicts in the Middle East are causing fuel shortages and cost spikes, disrupting major steel production hubs like India.",
+          "why": "Steel production slowdowns or cost increases in key manufacturing regions can impact regional metal fabrication activity and the consumption of heavy-duty grinding tools.",
+          "action": "Monitor raw material price fluctuations and regional metal output to adjust inventory stocking strategies.",
           "th": {
-            "title": "วิเคราะห์: ความหวังเรื่องเหล็กเขียวต้องเผชิญความจริงกับภาวะลดอุตสาหกรรมในแอฟริกาใต้",
-            "summary": "ผู้ผลิตเหล็กทั่วโลกเผชิญคอขวดในการดำเนินงานและแรงกดดันทางเศรษฐกิจช่วงเปลี่ยนผ่านสู่การผลิตเหล็กคาร์บอนต่ำ",
-            "why": "ปริมาณการผลิตเหล็กและงานแปรรูปโลหะส่งผลโดยตรงต่อความต้องการใช้แผ่นเจียรและวัสดุขัดโลหะในภูมิภาค",
-            "action": "ติดตามตัวเลขการผลิตชิ้นส่วนโลหะในตลาดเพื่อคาดการณ์ความผันผวนของคำสั่งซื้อวัสดุขัดอุตสาหกรรม"
-          }
-        },
-        {
-          "id": "20261224-w3",
-          "tag": "steel",
-          "rating": "white",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Data indicates shifting material demands in US manufacturing as industries optimize designs, utilize alternative materials, and improve efficiency.",
-          "why": "Changes in raw material consumption patterns among major industrial economies eventually influence global machine design and finishing specs.",
-          "action": "Note the long-term trend of material diversification in heavy industries.",
-          "th": {
-            "title": "อุตสาหกรรมอเมริกันใช้เหล็กลดลง",
-            "summary": "ข้อมูลบ่งชี้ความต้องการใช้วัสดุที่เปลี่ยนไปในภาคการผลิตสหรัฐฯ เนื่องจากอุตสาหกรรมปรับดีไซน์ หันใช้วัสดุทางเลือก และเพิ่มประสิทธิภาพ",
-            "why": "รูปแบบการบริโภควัตถุดิบที่เปลี่ยนไปในกลุ่มอุตสาหกรรมหลัก ส่งผลต่อการออกแบบเครื่องจักรและสเปกการขัดแต่งในระดับสากล",
-            "action": "บันทึกแนวโน้มระยะยาวของการกระจายประเภทวัสดุในภาคอุตสาหกรรมหนัก"
+            "title": "สงครามอิหร่านกระทบการผลิตเหล็กในอินเดียท่ามกลางภาวะขาดแคลนเชื้อเพลิงและต้นทุนที่พุ่งสูง",
+            "summary": "ความขัดแย้งทางภูมิรัฐศาสตร์ในตะวันออกกลางส่งผลให้เกิดการขาดแคลนเชื้อเพลิงและต้นทุนพุ่งสูง ซึ่งรบกวนศูนย์กลางการผลิตเหล็กรายใหญ่เช่นอินเดีย",
+            "why": "การชะลอตัวของการผลิตเหล็กหรือต้นทุนที่เพิ่มขึ้นในภูมิภาคสำคัญอาจส่งผลต่อกิจกรรมการแปรรูปโลหะและความต้องการใช้หินเจียรและใบตัดงานหนัก",
+            "action": "ติดตามความผันผวนของราคาวัตถุดิบและผลผลิตโลหะในภูมิภาคเพื่อปรับกลยุทธ์การสต็อกสินค้า"
           }
         }
       ]
