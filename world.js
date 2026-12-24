@@ -4,82 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-24",
-      "summary": "Today's briefing focuses on global manufacturing and supply shifts across automotive coatings, EV outlooks, and structural steel trade policy. We tracked 4 key insights that impact surface preparation and metal processing demand.",
+      "summary": "Today's briefing highlights 3 global market and technology signals focusing on surface finishing, digital coating innovations, and steel sector pressures that impact industrial abrasives demand.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข่าววันนี้เน้นการเปลี่ยนแปลงด้านการผลิตและห่วงโซ่อุปทานระดับโลก ทั้งในส่วนของสีเคลือบยานยนต์ แนวโน้มรถยนต์ไฟฟ้า และนโยบายการค้าเหล็ก โดยมี 4 ประเด็นสำคัญที่ส่งผลต่อความต้องการใช้ผลิตภัณฑ์เตรียมพื้นผิวและงานโลหะ"
+        "summary": "สรุปสถานการณ์โลกประจำวันนี้เน้น 3 สัญญาณสำคัญด้านเทคโนโลยีการเคลือบผิว นวัตกรรมดิจิทัล และแรงกดดันในอุตสาหกรรมเหล็กที่ส่งผลต่อความต้องการใช้วัสดุขัดกระดาษทราย"
       },
       "items": [
         {
           "id": "20261224-w1",
           "tag": "coating",
-          "rating": "green",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10TVNUVVlScmhhc1JDQ2FXMUJVUnk4Y1l0NEdHQW93bkZpVUhoSC1Ia01lYk5YRjMzanJCTklyak14NkdXSU1BeWZ6ZE5odnRtZ0NXTmUyLWV4VXRzRHd1cEJHSHplc25GV25TVkNXeXVswYW5EWXNiU3BRUQ?oc=5",
-          "title": "Coating Additives Market Size, Share & Growth Report, 2034",
-          "summary": "The global coating additives market is expanding steadily toward 2034, driven by higher performance demands in industrial and automotive manufacturing.",
-          "why": "Advanced coating additives change how finishes adhere and cure, directly affecting pre-treatment sanding and surface preparation requirements.",
-          "action": "Monitor additive trends that create harder or more textured surfaces requiring specialized abrasive grades.",
+          "rating": "amber",
+          "source": "European Coatings",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
+          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
+          "summary": "The coatings industry is accelerating its transition toward sustainable formulations and digital integration to improve surface performance and manufacturing efficiency.",
+          "why": "Surface coatings and abrasive preparation go hand-in-hand; shifts in coating formulations affect how manufacturers prepare and finish metal and wood substrates.",
+          "action": "Monitor how new sustainable coatings require different pre-treatment and sanding profiles.",
           "th": {
-            "title": "รายงานขนาด ส่วนแบ่ง และการเติบโตของตลาดสารเติมแต่งสีเคลือบ ปี 2034",
-            "summary": "ตลาดสารเติมแต่งสีเคลือบระดับโลกเติบโตอย่างต่อเนื่องจนถึงปี 2034 ขับเคลื่อนด้วยความต้องการด้านประสิทธิภาพที่สูงขึ้นในการผลิตภาคอุตสาหกรรมและยานยนต์",
-            "why": "สารเติมแต่งเคลือบขั้นสูงส่งผลต่อการยึดเกาะและการเซ็ตตัว ซึ่งเกี่ยวข้องโดยตรงกับงานขัดเตรียมพื้นผิว",
-            "action": "ติดตามแนวโน้มสารเติมแต่งที่ทำให้พื้นผิวแข็งหรือมีพื้นผิวพิเศษ ซึ่งจำเป็นต้องใช้กระดาษทรายเกรดเฉพาะ"
+            "title": "กำหนดอนาคตใหม่แห่งการเคลือบผิว: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
+            "summary": "อุตสาหกรรมการเคลือบผิวเร่งเปลี่ยนผ่านสู่สูตรที่เป็นมิตรต่อสิ่งแวดล้อมและการผสานเทคโนโลยีดิจิทัล เพื่อยقประสิทธิภาพพื้นผิวและกระบวนการผลิต",
+            "why": "งานเคลือบผิวและการเตรียมพื้นผิวด้วยวัสดุขัดต้องทำควบคู่กัน การเปลี่ยนแปลงของสูตรเคลือบส่งผลต่อวิธีที่โรงงานเตรียมและขัดแต่งผิวชิ้นงาน",
+            "action": "ติดตามว่าสีและสารเคลือบสูตรใหม่ๆ ต้องใช้การเตรียมพื้นผิวหรือการขัดรูปแบบใดที่เปลี่ยนไป"
           }
         },
         {
           "id": "20261224-w2",
-          "tag": "auto",
-          "rating": "green",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXjJcW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
-          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
-          "summary": "The Automotive OEM Coatings Market is projecting long-term growth through 2034, reflecting ongoing automotive manufacturing cycles and finish technology updates.",
-          "why": "OEM car production is a primary volume driver for industrial sanding discs, polishing compounds, and paint-prep abrasives.",
-          "action": "Keep close ties with tier-1 automotive component suppliers who need consistent finishing supplies.",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Dialogue Earth",
+          "date": "2026-08-05",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUJSRFExZ0s1ZG85bGJFWGt1ZG55cC1mM0pXVTY3Y2RvU1M1SkJmc3JTOVBtaEJwTC1pMUZYanI1eWdXeHRNTVppYjVRWkF0ODE3VHBWY3BzelhQcEtpanNQQkJkRVN3dVp4MjhMZzBYU0VoTC1fNkVVdjNSRkR2N3NGZ3MzZG11aGJfemFONm9jd1NaMGpTb1FEdklERVVBcUcwUjBIQ21QV01TZEVBcmZDdkRQQllZMkE?oc=5",
+          "title": "Analysis: Hopes for greener steel face reality of South Africa’s deindustrialisation",
+          "summary": "Global steel producers face operational bottlenecks and economic pressures in their transition toward low-carbon and green steel manufacturing.",
+          "why": "Steel production volume and fabrication activity directly dictate regional demand for heavy-duty grinding wheels, deburring products, and metalworking abrasives.",
+          "action": "Keep an eye on regional metal fabrication output to anticipate fluctuations in industrial abrasive orders.",
           "th": {
-            "title": "ขนาดตลาดสีเคลือบ OEM ยานยนต์ และรายงานอุตสาหกรรม ปี 2034",
-            "summary": "ตลาดสีเคลือบ OEM สำหรับยานยนต์มีแนวโน้มเติบโตระยะยาวถึงปี 2034 สะท้อนถึงรอบการผลิตยานยนต์และการอัปเดตเทคโนโลยีการพ่นสี",
-            "why": "การผลิตรถยนต์ OEM คือกลุ่มลูกค้าหลักที่ใช้แผ่นขัดอุตสาหกรรม น้ำยาขัดเงา และวัสดุเตรียมพื้นผิวก่อนพ่นสี",
-            "action": "รักษาความสัมพันธ์ที่ใกล้ชิดกับผู้ผลิตชิ้นส่วนยานยนต์ Tier-1 ที่ต้องการวัสดุขัดแต่งผิวคุณภาพสม่ำเสมอ"
+            "title": "วิเคราะห์: ความหวังเรื่องเหล็กเขียวต้องเผชิญความจริงกับภาวะลดอุตสาหกรรมในแอฟริกาใต้",
+            "summary": "ผู้ผลิตเหล็กทั่วโลกเผชิญคอขวดในการดำเนินงานและแรงกดดันทางเศรษฐกิจช่วงเปลี่ยนผ่านสู่การผลิตเหล็กคาร์บอนต่ำ",
+            "why": "ปริมาณการผลิตเหล็กและงานแปรรูปโลหะส่งผลโดยตรงต่อความต้องการใช้แผ่นเจียรและวัสดุขัดโลหะในภูมิภาค",
+            "action": "ติดตามตัวเลขการผลิตชิ้นส่วนโลหะในตลาดเพื่อคาดการณ์ความผันผวนของคำสั่งซื้อวัสดุขัดอุตสาหกรรม"
           }
         },
         {
           "id": "20261224-w3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "IEA - International Energy Agency",
-          "date": "2026-05-20",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBdlRidlFWTllkZFUwX0tURmp4UmxwenFiRk5tT29WQndpN0xVbU55TV9VRGFJaFBGMm1weTZyczc5MjJ5aDZDVlhqSnh6Mk5EMV84UE0wWk1JWXFjWGpfY0EwN2JXcjZuckx0dVJ1LWFFTjU5bnpSc1lPek1SMWc?oc=5",
-          "title": "Manufacturing and trade - Global EV Outlook 2026",
-          "summary": "The IEA Global EV Outlook highlights ongoing geographic shifts and manufacturing scale-ups in electric vehicle production and supply chains.",
-          "why": "EV body frames and battery housings require unique metal deburring, welding seam blending, and specialized lightweight metal finishing.",
-          "action": "Evaluate our product lineup for EV-specific metal fabrication needs, such as aluminum and composite grinding.",
-          "th": {
-            "title": "การผลิตและการค้า - มุมมองยานยนต์ไฟฟ้าโลก ปี 2026",
-            "summary": "รายงานแนวโน้ม EV ของ IEA เน้นย้ำถึงการเปลี่ยนแปลงทางภูมิศาสตร์และการขยายขนาดการผลิตในห่วงโซ่อุปทานรถยนต์ไฟฟ้า",
-            "why": "โครงสร้างตัวถังรถ EV และกล่องแบตเตอรี่ต้องการการลบคมโลหะ การแต่งแนวเชื่อม และการขัดโลหะน้ำหนักเบาเป็นพิเศษ",
-            "action": "ประเมินกลุ่มผลิตภัณฑ์ของเราให้ตอบโจทย์งานผลิตชิ้นส่วน EV เช่น งานขัดอลูมิเนียมและวัสดุคอมโพสิต"
-          }
-        },
-        {
-          "id": "20261224-w4",
           "tag": "steel",
-          "rating": "amber",
-          "source": "Reuters",
-          "date": "2026-04-02",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzdNYWRYM3hzTlpYRzJnQTBxYXBwbXlJdUthcER3X0pHWFBiTW5FQjVoS3lmWWZia19tZ2V0TzJ1SG5sZEdvejlMTnBDX0R1eUNpdHhma1ZtdlJWWFpJcWR1aTFsNUdETUo1UDZfR0R6RHpjX2pMOVRXNkJ3SHdIdG1xdWlnYktSWDZ1VDJvR1htTmlnczgyZlRONjBzQkhXY0tzSndnTUNXLTN4VEoxNA?oc=5",
-          "title": "Trump cuts US duty rates on steel, aluminum and copper derivative products",
-          "summary": "Recent trade adjustments show targeted cuts on US import duties for steel, aluminum, and related derivative metal products.",
-          "why": "Changes in metal trade tariffs directly influence global raw material costs, trade flows, and regional metal fabrication activity.",
-          "action": "Monitor how regional metal processing plants adjust their output volumes in response to shifting import costs.",
+          "rating": "white",
+          "source": "Progressive Policy Institute",
+          "date": "2026-09-23",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
+          "title": "American Industry Is Using Less Steel",
+          "summary": "Data indicates shifting material demands in US manufacturing as industries optimize designs, utilize alternative materials, and improve efficiency.",
+          "why": "Changes in raw material consumption patterns among major industrial economies eventually influence global machine design and finishing specs.",
+          "action": "Note the long-term trend of material diversification in heavy industries.",
           "th": {
-            "title": "ทรัมป์ปรับลดอัตราภาษีนำเข้าผลิตภัณฑ์แปรรูปเหล็ก อลูมิเนียม และทองแดงของสหรัฐฯ",
-            "summary": "การปรับนโยบายการค้าล่าสุดแสดงให้เห็นถึงการลดภาษีนำเข้าสำหรับเหล็ก อลูมิเนียม และผลิตภัณฑ์โลหะแปรรูปที่เกี่ยวข้องในสหรัฐฯ",
-            "why": "การเปลี่ยนแปลงด้านภาษีศุลกากรโลหะส่งผลโดยตรงต่อต้นทุนวัตถุดิบ ทิศทางการค้า และกิจกรรมการแปรรูปโลหะในระดับภูมิภาค",
-            "action": "ติดตามว่าโรงงานแปรรูปโลหะในภูมิภาคปรับกำลังการผลิตอย่างไร เพื่อรับมือกับต้นทุนนำเข้าที่เปลี่ยนไป"
+            "title": "อุตสาหกรรมอเมริกันใช้เหล็กลดลง",
+            "summary": "ข้อมูลบ่งชี้ความต้องการใช้วัสดุที่เปลี่ยนไปในภาคการผลิตสหรัฐฯ เนื่องจากอุตสาหกรรมปรับดีไซน์ หันใช้วัสดุทางเลือก และเพิ่มประสิทธิภาพ",
+            "why": "รูปแบบการบริโภควัตถุดิบที่เปลี่ยนไปในกลุ่มอุตสาหกรรมหลัก ส่งผลต่อการออกแบบเครื่องจักรและสเปกการขัดแต่งในระดับสากล",
+            "action": "บันทึกแนวโน้มระยะยาวของการกระจายประเภทวัสดุในภาคอุตสาหกรรมหนัก"
           }
         }
       ]
