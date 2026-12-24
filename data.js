@@ -2,6 +2,89 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-25",
+      "summary": "Today offers limited new developments; the primary focus is FTI's 2027 vehicle production target of 1.55 million units amidst credit and export constraints, alongside airline fleet growth and steel protection measures.",
+      "directCount": 1,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นหลักอยู่ที่ ส.อ.ท. ตั้งเป้าผลิตรถยนต์ปี 2570 ที่ 1.55 ล้านคัน ท่ามกลางอุปสรรคด้านสินเชื่อและการส่งออก ควบคู่ไปกับแผนขยายฝูงบินพาณิชย์และการผลักดันมาตรการปกป้องอุตสาหกรรมเหล็กในประเทศ"
+      },
+      "items": [
+        {
+          "id": "20261225-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "bangkokbiznews",
+          "date": "2026-12-23",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mZEZ2X19WQUhLV09EcWwtS1J2UlY3MGpZSVVaQUNNb00yemd6eDBZZlQzVjA0d0NkM2pBSER4dENMeHMxdGZOTmwyeW1PZjhpaFBKZUoweFB3MUlt?oc=5",
+          "title": "FTI Targets 1.55 Million Vehicle Output in 2027 Amid Tight Credit and Australian NVES Risks",
+          "summary": "The Federation of Thai Industries projects 2027 auto production at 1.55 million units, warning that strict domestic loan criteria and Australia's new emissions regulations could jeopardize export momentum.",
+          "why": "Automotive build rates directly dictate abrasive consumption for body-in-white prep, weld leveling, and metal stamping across Tier 1 and OEM supply chains.",
+          "action": "Engage export-oriented pickup and parts manufacturers to introduce cost-reducing abrasive discs that help offset margin squeeze from export markets.",
+          "th": {
+            "title": "ส.อ.ท. ลุยผลิตรถปี 70 แตะ 1.55 ล้านคัน ห่วงสินเชื่อและมาตรฐาน NVES ออสเตรเลียฉุดเป้า",
+            "summary": "ส.อ.ท. คาดการณ์ยอดผลิตรถยนต์ปี 2570 แตะ 1.55 ล้านคัน แต่เตือนว่าความเข้มงวดของสินเชื่อในประเทศและเกณฑ์มาตรฐานมลพิษ NVES ของออสเตรเลียอาจเป็นอุปสรรคสำคัญต่อยอดส่งออก",
+            "why": "ยอดการผลิตรถยนต์ส่งผลโดยตรงต่ออัตราการใช้วัสดุขัดสำหรับการเตรียมพื้นผิว ขัดรอยเชื่อม และงานปั๊มขึ้นรูปในโรงงาน OEM และซัพพลายเออร์ Tier 1",
+            "action": "เข้าพบผู้ผลิตชิ้นส่วนและรถกระบะเพื่อการส่งออก เพื่อเสนอจานขัดรุ่นประหยัดต้นทุน ช่วยลูกค้าลดค่าใช้จ่ายท่ามกลางแรงกดดันในตลาดส่งออก"
+          }
+        },
+        {
+          "id": "20261225-2",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Thai PBS",
+          "date": "2026-11-22",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UYnRiY0FyMWtsaHVMLUFKRnRBcmhyWVlKQXVqa0NRS3B4eGZVYTN0T0J0aDdoRGxQV0FmeFZHMXM4Q2psV1l2VmhfV2ZIRC10clg2eHBFNm4?oc=5",
+          "title": "Japanese and Chinese Automakers Reaffirm Investments in Thailand While Calling for Faster EV Infrastructure",
+          "summary": "Car manufacturers from Japan and China confirmed their ongoing manufacturing commitments in Thailand while pressing the government to speed up EV charging infrastructure expansion.",
+          "why": "Continued presence of Japanese transplants safeguards MK's core customer base, while expanding EV lines open new abrasive applications for aluminum battery trays and lightweight chassis.",
+          "action": "Approach Tier 1 suppliers servicing both Japanese ICE and Chinese EV makers to pitch specialized non-woven and flap wheels for aluminum and alloy weld finishing.",
+          "th": {
+            "title": "ค่ายรถญี่ปุ่น-จีน ยืนยันลงทุนไทยต่อเนื่อง ขอรัฐเร่งสถานีชาร์จ EV",
+            "summary": "ผู้ผลิตรถยนต์ทั้งค่ายญี่ปุ่นและจีนยืนยันเดินหน้าลงทุนฐานการผลิตในไทยอย่างต่อเนื่อง พร้อมเรียกร้องให้รัฐบาลเร่งขยายโครงสร้างพื้นฐานสถานีชาร์จ EV",
+            "why": "การปักหลักของค่ายรถญี่ปุ่นช่วยรักษาฐานลูกค้าหลักของ MK ขณะที่การเพิ่มไลน์ผลิต EV จะสร้างความต้องการใช้วัสดุขัดสำหรับชิ้นงานอะลูมิเนียมและโครงแบตเตอรี่ใหม่ๆ",
+            "action": "เจาะกลุ่มโรงงาน Tier 1 ที่ส่งชิ้นส่วนให้ทั้งค่ายญี่ปุ่นและ EV จีน นำเสนอลูกขัดสก็อตไบร์ทและจานทรายซ้อนสำหรับงานเจียรลบรอยเชื่อมอะลูมิเนียม"
+          }
+        },
+        {
+          "id": "20261225-3",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "thansettakij",
+          "date": "2026-08-01",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbG91NDM0Z1ZuZmRPYUc4dlRzSXYwVXRnb1l5dGZyZUJLSDZqUXhOSnVzSXVQeTdRME04Y1c5TVB5SC0wOENDcm9VeDhaT3Fha0ZocE90aEgzNXpNOGVmYklR?oc=5",
+          "title": "Thai Airways Targets 150-Aircraft Fleet to Reclaim Global Airline Standing",
+          "summary": "Thai Airways is committing over 100 billion baht to expand its fleet to 150 aircraft, generating sustained requirements for long-term fleet maintenance and technical overhauls.",
+          "why": "A significantly larger national fleet directly scales up structural airframe maintenance, surface conditioning, and paint-stripping operations in domestic hangars.",
+          "action": "Begin auditing aerospace-grade abrasive certifications to prepare product portfolios for qualified aviation maintenance vendors.",
+          "th": {
+            "title": "การบินไทย ทุ่มแสนล้าน ดันฝูงบิน 150 ลำ ทวงบัลลังก์สายการบินระดับโลก",
+            "summary": "การบินไทยเดินหน้าทุ่มงบกว่าแสนล้านบาทขยายฝูงบินสู่ 150 ลำ ซึ่งจะช่วยหนุนอุปสงค์งานซ่อมบำรุงอากาศยานและการยกเครื่องในระยะยาว",
+            "why": "ฝูงบินที่ใหญ่ขึ้นจะเพิ่มปริมาณงานซ่อมบำรุงโครงสร้างอากาศยาน การลอกสี และการเตรียมผิวก่อนทำสีในศูนย์ซ่อมบำรุงภายในประเทศ",
+            "action": "เริ่มตรวจสอบมาตรฐานและเอกสารรับรองของวัสดุขัดเกรดการบิน เพื่อเตรียมความพร้อมในการเข้าเป็นคู่ค้าของผู้รับเหมาซ่อมบำรุงอากาศยาน"
+          }
+        },
+        {
+          "id": "20261225-4",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "เดลินิวส์",
+          "date": "2026-09-25",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4a1pPNWdwN2tnQnhGMnNoaUpZYnJJbzhLaHNWWkJQNFF6YllrakFyWDlXOC1KTFRtU01OWmdxRmRQOXVoQUNCaXNDQjF3VERtMXdr?oc=5",
+          "title": "10 Steel Associations Petition Ministry of Industry for Mandatory Rebar Standards Against Import Surges",
+          "summary": "Ten local steel industry groups met with the Ministry of Industry to demand strict mandatory TISI rebar standards to curb cheap, substandard imports flooding the local market.",
+          "why": "Regulatory measures protecting domestic steel rolling mills help sustain local structural steel manufacturing and fabrication plants that utilize cutting and heavy grinding abrasives.",
+          "action": "Offer high-durability, cost-effective cutting wheels and grinding discs to compliant domestic steel processors navigating tight operating margins.",
+          "th": {
+            "title": "10 สมาคมเหล็กพบ ก.อุตฯ จี้ออก มอก. เหล็กเส้น ห่วงนำเข้าพุ่ง",
+            "summary": "10 สมาคมเหล็กไทยเข้าพบกระทรวงอุตสาหกรรม จี้บังคับใช้มาตรฐาน มอก. เหล็กเส้นอย่างเข้มงวด เพื่อสกัดสินค้าราคาถูกและไม่ได้มาตรฐานจากต่างประเทศ",
+            "why": "การปกป้องโรงรีดเหล็กในประเทศช่วยพยุงการดำเนินงานของโรงงานแปรรูปโครงสร้างเหล็ก ซึ่งเป็นผู้ใช้งานใบตัดและหินเจียรขนาดใหญ่",
+            "action": "นำเสนอใบตัดและใบเจียรเหล็กเกรดพรีเมียมที่มีอายุการใช้งานยาวนานแก่โรงงานโครงสร้างเหล็กในประเทศ เพื่อช่วยควบคุมต้นทุนการแปรรูป"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-24",
       "summary": "Today has limited new developments as major stories were reported earlier. Key updates highlight government enforcement against substandard induction steel mills, initiatives to integrate global tech into the auto supply chain, and expanding MRO partnerships at U-Tapao.",
       "directCount": 1,
@@ -973,5 +1056,5 @@ window.NEWS_ARCHIVE = {
       "terms": {}
     }
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 };
