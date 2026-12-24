@@ -1,7 +1,89 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "days": [
+    {
+      "date": "2026-12-24",
+      "summary": "Today's briefing focuses on global manufacturing and supply shifts across automotive coatings, EV outlooks, and structural steel trade policy. We tracked 4 key insights that impact surface preparation and metal processing demand.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปข่าววันนี้เน้นการเปลี่ยนแปลงด้านการผลิตและห่วงโซ่อุปทานระดับโลก ทั้งในส่วนของสีเคลือบยานยนต์ แนวโน้มรถยนต์ไฟฟ้า และนโยบายการค้าเหล็ก โดยมี 4 ประเด็นสำคัญที่ส่งผลต่อความต้องการใช้ผลิตภัณฑ์เตรียมพื้นผิวและงานโลหะ"
+      },
+      "items": [
+        {
+          "id": "20261224-w1",
+          "tag": "coating",
+          "rating": "green",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10TVNUVVlScmhhc1JDQ2FXMUJVUnk4Y1l0NEdHQW93bkZpVUhoSC1Ia01lYk5YRjMzanJCTklyak14NkdXSU1BeWZ6ZE5odnRtZ0NXTmUyLWV4VXRzRHd1cEJHSHplc25GV25TVkNXeXVswYW5EWXNiU3BRUQ?oc=5",
+          "title": "Coating Additives Market Size, Share & Growth Report, 2034",
+          "summary": "The global coating additives market is expanding steadily toward 2034, driven by higher performance demands in industrial and automotive manufacturing.",
+          "why": "Advanced coating additives change how finishes adhere and cure, directly affecting pre-treatment sanding and surface preparation requirements.",
+          "action": "Monitor additive trends that create harder or more textured surfaces requiring specialized abrasive grades.",
+          "th": {
+            "title": "รายงานขนาด ส่วนแบ่ง และการเติบโตของตลาดสารเติมแต่งสีเคลือบ ปี 2034",
+            "summary": "ตลาดสารเติมแต่งสีเคลือบระดับโลกเติบโตอย่างต่อเนื่องจนถึงปี 2034 ขับเคลื่อนด้วยความต้องการด้านประสิทธิภาพที่สูงขึ้นในการผลิตภาคอุตสาหกรรมและยานยนต์",
+            "why": "สารเติมแต่งเคลือบขั้นสูงส่งผลต่อการยึดเกาะและการเซ็ตตัว ซึ่งเกี่ยวข้องโดยตรงกับงานขัดเตรียมพื้นผิว",
+            "action": "ติดตามแนวโน้มสารเติมแต่งที่ทำให้พื้นผิวแข็งหรือมีพื้นผิวพิเศษ ซึ่งจำเป็นต้องใช้กระดาษทรายเกรดเฉพาะ"
+          }
+        },
+        {
+          "id": "20261224-w2",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXjJcW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
+          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
+          "summary": "The Automotive OEM Coatings Market is projecting long-term growth through 2034, reflecting ongoing automotive manufacturing cycles and finish technology updates.",
+          "why": "OEM car production is a primary volume driver for industrial sanding discs, polishing compounds, and paint-prep abrasives.",
+          "action": "Keep close ties with tier-1 automotive component suppliers who need consistent finishing supplies.",
+          "th": {
+            "title": "ขนาดตลาดสีเคลือบ OEM ยานยนต์ และรายงานอุตสาหกรรม ปี 2034",
+            "summary": "ตลาดสีเคลือบ OEM สำหรับยานยนต์มีแนวโน้มเติบโตระยะยาวถึงปี 2034 สะท้อนถึงรอบการผลิตยานยนต์และการอัปเดตเทคโนโลยีการพ่นสี",
+            "why": "การผลิตรถยนต์ OEM คือกลุ่มลูกค้าหลักที่ใช้แผ่นขัดอุตสาหกรรม น้ำยาขัดเงา และวัสดุเตรียมพื้นผิวก่อนพ่นสี",
+            "action": "รักษาความสัมพันธ์ที่ใกล้ชิดกับผู้ผลิตชิ้นส่วนยานยนต์ Tier-1 ที่ต้องการวัสดุขัดแต่งผิวคุณภาพสม่ำเสมอ"
+          }
+        },
+        {
+          "id": "20261224-w3",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "IEA - International Energy Agency",
+          "date": "2026-05-20",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBdlRidlFWTllkZFUwX0tURmp4UmxwenFiRk5tT29WQndpN0xVbU55TV9VRGFJaFBGMm1weTZyczc5MjJ5aDZDVlhqSnh6Mk5EMV84UE0wWk1JWXFjWGpfY0EwN2JXcjZuckx0dVJ1LWFFTjU5bnpSc1lPek1SMWc?oc=5",
+          "title": "Manufacturing and trade - Global EV Outlook 2026",
+          "summary": "The IEA Global EV Outlook highlights ongoing geographic shifts and manufacturing scale-ups in electric vehicle production and supply chains.",
+          "why": "EV body frames and battery housings require unique metal deburring, welding seam blending, and specialized lightweight metal finishing.",
+          "action": "Evaluate our product lineup for EV-specific metal fabrication needs, such as aluminum and composite grinding.",
+          "th": {
+            "title": "การผลิตและการค้า - มุมมองยานยนต์ไฟฟ้าโลก ปี 2026",
+            "summary": "รายงานแนวโน้ม EV ของ IEA เน้นย้ำถึงการเปลี่ยนแปลงทางภูมิศาสตร์และการขยายขนาดการผลิตในห่วงโซ่อุปทานรถยนต์ไฟฟ้า",
+            "why": "โครงสร้างตัวถังรถ EV และกล่องแบตเตอรี่ต้องการการลบคมโลหะ การแต่งแนวเชื่อม และการขัดโลหะน้ำหนักเบาเป็นพิเศษ",
+            "action": "ประเมินกลุ่มผลิตภัณฑ์ของเราให้ตอบโจทย์งานผลิตชิ้นส่วน EV เช่น งานขัดอลูมิเนียมและวัสดุคอมโพสิต"
+          }
+        },
+        {
+          "id": "20261224-w4",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Reuters",
+          "date": "2026-04-02",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzdNYWRYM3hzTlpYRzJnQTBxYXBwbXlJdUthcER3X0pHWFBiTW5FQjVoS3lmWWZia19tZ2V0TzJ1SG5sZEdvejlMTnBDX0R1eUNpdHhma1ZtdlJWWFpJcWR1aTFsNUdETUo1UDZfR0R6RHpjX2pMOVRXNkJ3SHdIdG1xdWlnYktSWDZ1VDJvR1htTmlnczgyZlRONjBzQkhXY0tzSndnTUNXLTN4VEoxNA?oc=5",
+          "title": "Trump cuts US duty rates on steel, aluminum and copper derivative products",
+          "summary": "Recent trade adjustments show targeted cuts on US import duties for steel, aluminum, and related derivative metal products.",
+          "why": "Changes in metal trade tariffs directly influence global raw material costs, trade flows, and regional metal fabrication activity.",
+          "action": "Monitor how regional metal processing plants adjust their output volumes in response to shifting import costs.",
+          "th": {
+            "title": "ทรัมป์ปรับลดอัตราภาษีนำเข้าผลิตภัณฑ์แปรรูปเหล็ก อลูมิเนียม และทองแดงของสหรัฐฯ",
+            "summary": "การปรับนโยบายการค้าล่าสุดแสดงให้เห็นถึงการลดภาษีนำเข้าสำหรับเหล็ก อลูมิเนียม และผลิตภัณฑ์โลหะแปรรูปที่เกี่ยวข้องในสหรัฐฯ",
+            "why": "การเปลี่ยนแปลงด้านภาษีศุลกากรโลหะส่งผลโดยตรงต่อต้นทุนวัตถุดิบ ทิศทางการค้า และกิจกรรมการแปรรูปโลหะในระดับภูมิภาค",
+            "action": "ติดตามว่าโรงงานแปรรูปโลหะในภูมิภาคปรับกำลังการผลิตอย่างไร เพื่อรับมือกับต้นทุนนำเข้าที่เปลี่ยนไป"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "summary": "Today's briefing highlights global shifts in metal surface finishing rankings, diamond tool applications, and EV manufacturing trends, signaling where precision surface prep demand is heading.",
@@ -830,70 +912,6 @@ window.WORLD_ARCHIVE = {
             "summary": "รายงานการจัดอันดับตลาดเจาะลึกผู้ผลิตแผ่นเจียรเพชรชั้นนำระดับโลกที่รองรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
             "why": "เน้นย้ำถึงการเติบโตของเทคโนโลยีวัสดุขัดพิเศษ (เพชรสังเคราะห์) ที่ขยายตัวสู่วัสดุแข็งนอกเหนือจากโลหะ",
             "action": "ประเมินโอกาสในการขยายไลน์สินค้ากลุ่มแผ่นขัดเพชรเฉพาะทางสำหรับพื้นผิวแข็ง"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "summary": "Today's briefing highlights precision manufacturing in the abrasive sanding discs market, alongside key shifts in steel production and water-based coatings technology.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปข่าววันนี้เน้นการเติบโตด้านการผลิตที่มีความแม่นยำในตลาดแผ่นขัดกระดาษทราย พร้อมกับความเคลื่อนไหวสำคัญในอุตสาหกรรมเหล็กและเทคโนโลยีเคลือบสีสูตรน้ำ"
-      },
-      "items": [
-        {
-          "id": "20261210-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-12-09",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdU04Q1JpbmhrelRWZjVxTXJ3Y2UteGh3TXBDUWd0dGg5OTZhZUJSQzZYYUR2d3ZFcFV5RWNPcHFYZC1SYlItYTdJYzQ0cHBpME9WX3hFVDhtMXZsREJXeTB4cVJscjdQa2JzM2FWdW5IX09KYmJ2OVFIVHFKZ0hMckhKOHVCRDlGSERVMVBlckZ2NlFGekFJOUtGSi1rRGpOYkpPbHk0bWFQWFlrdm54dkJTVEJqVkpMZVQyc2c2STdxVlNfV1h0SXZEZHg?oc=5",
-          "title": "Abrasive Sanding Discs Market To 2035: Precision Manufacturing and Automation Fuel Growth",
-          "summary": "The global abrasive sanding discs market is projected to expand significantly towards 2035, driven by automated manufacturing and demands for high-precision surface finishing.",
-          "why": "Directly impacts demand for high-end sanding discs and automated-compatible abrasives in industrial sectors.",
-          "action": "Monitor automation trends in surface finishing to align product specifications with automated application needs.",
-          "th": {
-            "title": "ตลาดแผ่นขัดกระดาษทรายถึงปี 2035: การผลิตที่แม่นยำและระบบอัตโนมัติขับเคลื่อนการเติบโต",
-            "summary": "ตลาดแผ่นขัดกระดาษทรายทั่วโลกคาดว่าจะเติบโตอย่างมากจนถึงปี 2035 โดยได้รับแรงหนุนจากการผลิตแบบอัตโนมัติและความต้องการการขัดผิวที่มีความแม่นยำสูง",
-            "why": "ส่งผลโดยตรงต่อความต้องการแผ่นขัดคุณภาพสูงและผลิตภัณฑ์ขัดที่รองรับระบบอัตโนมัติในภาคอุตสาหกรรม",
-            "action": "ติดตามแนวโน้มระบบอัตโนมัติในการเตรียมพื้นผิว เพื่อปรับสเปกสินค้าให้สอดคล้องกับความต้องการใช้งานแบบอัตโนมัติ"
-          }
-        },
-        {
-          "id": "20261210-w2",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-16",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SdDBJYWFObzNtSHBHTGNlU044cmxmMjhZcHE5NXVnZDVoR0x0NEtLS1dQX2F5MmdRY0ROQ3VrXzdmaWJEQThlNUc4NmpJQklzMnpDMGV4Rm9MT1YxQ2EtRHdyVzJIckFuRXdUSF8yWHVEVnFtYUNDUmVEVmJrQ0U?oc=5",
-          "title": "Water Based Coatings Market Size, Share, Analysis, 2034",
-          "summary": "The water-based coatings market continues its steady climb as environmental regulations tighten across industrial and architectural applications.",
-          "why": "Coating shifts affect how surfaces are prepped, primed, and sanded before and after paint application.",
-          "action": "Keep an eye on how water-based paint transitions impact sanding grit sequences and substrate preparation requirements.",
-          "th": {
-            "title": "ขนาด ส่วนแบ่ง และการวิเคราะห์ตลาดสีเคลือบสูตรน้ำ ถึงปี 2034",
-            "summary": "ตลาดสีเคลือบสูตรน้ำยังคงเติบโตอย่างต่อเนื่อง เนื่องจากการบังคับใช้กฎระเบียบด้านสิ่งแวดล้อมที่เข้มงวดขึ้นในภาคอุตสาหกรรมและงานสถาปัตยกรรม",
-            "why": "การเปลี่ยนแปลงของประเภทสีเคลือบมีผลต่อวิธีการเตรียมพื้นผิว การรองพื้น และการขัดแต่งก่อนและหลังการพ่นสี",
-            "action": "ติดตามผลกระทบของการเปลี่ยนมาใช้สีสูตรน้ำที่มีต่อลำดับเบอร์กระดาษทรายและความต้องการในการเตรียมพื้นผิวชิ้นงาน"
-          }
-        },
-        {
-          "id": "20261210-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Shanghai Metals Market",
-          "date": "2026-11-27",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWU1SUWg5SVR1Z2tENlZqejIyLXV6Q213UzI3SnZtdHpHbnVtb1RQazNjYWxKaDZFOE94b3o1U1dXRmFLWjRYeFJ3ZkctSVJvZk93NXM4SG1MNmVkMmg3ZlphVE4wUVhfT0twbVhuVzJhdFAxU21sMjg3RnBZUFRfZFlwMm9aUlphSElGTjV4SHpZeVNBN2lYMG5Wd25wSXJmTHJ0a2lHV3FOT1BRbmg1VFE3Y29pWTJFN0VkTFpfa0Q5RjNFaHRRcUhWY25LcUhGaHlRZU14eFBsTW9jZDFmNDFkd2tFUVR6dHBMdHgtWXVYSWs5ckM4MkJJVElJbWR3d0FrYjAxbw?oc=5",
-          "title": "Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
-          "summary": "Steel giant Nucor highlights the financial and operational benefits of 100% Electric Arc Furnace (EAF) steelmaking and vertical integration to manage cost pressures.",
-          "why": "EAF steel production methods and changing steel mill volumes directly influence heavy-duty metal grinding and deburring consumable demands.",
-          "action": "Note the ongoing shift toward EAF steel mills, which often generate different scale and surface cleanup requirements compared to traditional blast furnaces.",
-          "th": {
-            "title": "Nucor: ใช้เตาหลอมไฟฟ้า (EAF) 100%, กำไรสูง และการบูรณาการแนวตั้งเพื่อลดต้นทุน",
-            "summary": "Nucor ยักษ์ใหญ่ด้านเหล็กเน้นย้ำถึงประโยชน์ด้านการเงินและการดำเนินงานของการผลิตเหล็กด้วยเตาหลอมไฟฟ้า (EAF) 100% และการบูรณาการแนวตั้งเพื่อบริหารจัดการต้นทุน",
-            "why": "กรรมวิธีผลิตเหล็กแบบ EAF และปริมาณโรงงานเหล็กที่เปลี่ยนไป ส่งผลโดยตรงต่อความต้องการใช้วัสดุสิ้นเปลืองสำหรับงานเจียรและลบคมโลหะหนัก",
-            "action": "สังเกตแนวโน้มการเปลี่ยนผ่านสู่โรงงานเหล็ก EAF ซึ่งมักสร้างเงื่อนไขและคราบตะกรันที่แตกต่างจากการผลิตด้วยเตาถ่านแบบดั้งเดิม"
           }
         }
       ]
