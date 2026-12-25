@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "days": [
+    {
+      "date": "2026-12-25",
+      "summary": "Today's briefing features 3 fresh global trends focusing on metal surface finishing supplier rankings in China, manufacturing demands in the global abrasives market, and green steel deindustrialization challenges.",
+      "directCount": 2,
+      "th": {
+        "summary": "สรุปข่าวประจำวันนี้คัดเลือก 3 เทรนด์โลกใหม่ล่าสุด โดยเน้นเรื่องการจัดอันดับซัพพลายเออร์ตกแต่งผิวโลหะในจีน ดีมานด์ตลาดวัสดุขัดถูทั่วโลก และความท้าทายในการลดคาร์บอนของอุตสาหกรรมเหล็ก"
+      },
+      "items": [
+        {
+          "id": "20261225-w1",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Montgomery Advertiser",
+          "date": "2026-11-17",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeHpFdkUzX0lxazFUaE5JcEQ5UWRieG1hSTNYbWhvei1fbWlIWVRxakVDa3dOM1pyR3ZsSmZrclJVaFZiY2pHRmNPdUlRd0xxdWhGVkhxaFg4SFVPaHdWYUZ2Z3M0alRfNHhLR3pveEdtb1VoMHZ3cmI0emZmWXJYYnRXeHZfdXF2ZWhpckFqN0NlbFVBekVlYVM4Ylp1ZXowMjJKYVVFakdDU3YydmdOa3c0dGh0Rjl1Y0xjSkhjZU5KYk1hN0FLMjJtcDlWYnNfSW5LeVJZZUc?oc=5",
+          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
+          "summary": "A newly released ranked comparison highlights the top 5 metal surface finishing solution suppliers operating in China, providing insight into competitive dynamics.",
+          "why": "China is our major sourcing hub and competitor region for abrasives and finishing tech; knowing who leads surface finishing helps us benchmark quality and supply chains.",
+          "action": "Review Chinese finishing supplier benchmarks to optimize our product sourcing and cost structure.",
+          "th": {
+            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะในจีน",
+            "summary": "รายงานการจัดอันดับซัพพลายเออร์ด้านการตกแต่งผิวโลหะชั้นนำ 5 อันดับแรกในประเทศจีน เพื่อสะท้อนภาพการแข่งขันในตลาด",
+            "why": "จีนคือแหล่งจัดซื้อและภูมิภาคคู่แข่งสำคัญของสินค้ากลุ่มกระดาษทรายและอุปกรณ์ขัด การรู้ว่าใครเป็นผู้นำช่วยให้เราเปรียบเทียบคุณภาพและต้นทุนได้ดีขึ้น",
+            "action": "ศึกษาข้อมูลซัพพลายเออร์งานผิวโลหะจากจีนเพื่อนำมาปรับปรุงการจัดซื้อและบริหารต้นทุนของร้าน"
+          }
+        },
+        {
+          "id": "20261225-w2",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Vocal",
+          "date": "2025-10-15",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMEswYmdPeklIbjNIS0g2dlR0ZDc5d3lWRi1VRlFiczNncVY2OGk5U3I5ajJCLW5hMHlDM3o5NzZacWp5Rm0xa2RWZnd1QnZRM0h0UUZTekRacmpwNUpaZGwycjBva3JyS3pIYWE2RDZqM24tSV9JQVFHUmFTeXJESEdPN3VtYXZ2TTZEZ1VQbVlNZEJiNlhEejY1b0NzV0NUYXhFVA?oc=5",
+          "title": "Abrasives Market: Rising Manufacturing Demand and Global Growth Trends 2033",
+          "summary": "Global manufacturing demand for abrasives is projected to grow steadily through 2033, driven by expanding industrial applications.",
+          "why": "Directly validates the long-term growth outlook for industrial abrasives and surface prep products across global sectors.",
+          "action": "Align long-term inventory planning with steady global demand growth for high-performance abrasives.",
+          "th": {
+            "title": "ตลาดวัสดุขัดถู: ดีมานด์การผลิตที่เพิ่มขึ้นและแนวโน้มการเติบโตทั่วโลกถึงปี 2033",
+            "summary": "ความต้องการวัสดุขัดถูทั่วโลกมีแนวโน้มเติบโตอย่างต่อเนื่องจนถึงปี 2033 ตามการขยายตัวของภาคอุตสาหกรรม",
+            "why": "เป็นข้อมูลยืนยันเทรนด์เติบโตระยะยาวของตลาดวัสดุขัดถูและผลิตภัณฑ์เตรียมพื้นผิวในภาคอุตสาหกรรม",
+            "action": "วางแผนสต็อกสินค้าในระยะยาวให้สอดคล้องกับแนวโน้มความต้องการสินค้ากลุ่มวัสดุขัดถูที่มีประสิทธิภาพสูง"
+          }
+        },
+        {
+          "id": "20261225-w3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Dialogue Earth",
+          "date": "2026-08-05",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUJSRFExZ0s1ZG85bGJFWGt1ZG55cC1mM0pXVTY3Y2RvU1M1SkJmc3JTOVBtaEJwTC1pMUZYanI1eWdXeHRNTVppYjVRWkF0ODE3VHBWY3BzelhQcEtpanNQQkJkRVN3dVp4MjhMZzBYU0VoTC1fNkVVdjNSRkR2N3NGZ3MzZG11aGJfemFONm9jd1NaMGpTb1FEdklERVVBcUcwUjBIQ21QV01TZEVBcmZDdkRQQllZMkE?oc=5",
+          "title": "Analysis: Hopes for greener steel face reality of South Africa’s deindustrialisation",
+          "summary": "Transitioning to green steel production encounters serious structural hurdles and deindustrialization risks in key supply regions like South Africa.",
+          "why": "Shifts in global steel production methods and regional industrial output directly impact metal fabrication volumes and surface finishing requirements.",
+          "action": "Monitor how green steel transitions affect regional metal processing standards and customer grinding needs.",
+          "th": {
+            "title": "บทวิเคราะห์: ความหวังเรื่องเหล็กเขียวเผชิญความจริงเรื่องการ deindustrialisation ในแอฟริกาใต้",
+            "summary": "การเปลี่ยนผ่านสู่การผลิตเหล็กสีเขียวต้องเจออุปสรรคเชิงโครงสร้างและความเสี่ยงเรื่องการลดลงของภาคอุตสาหกรรมในภูมิภาคสำคัญ",
+            "why": "การเปลี่ยนแปลงกระบวนการผลิตเหล็กส่งผลโดยตรงต่อปริมาณงานแปรรูปโลหะและความต้องการผลิตภัณฑ์ขัดผิวเหล็ก",
+            "action": "ติดตามผลกระทบจากการเปลี่ยนผ่านเหล็กสีเขียวที่มีต่อมาตรฐานการแปรรูปโลหะและความต้องการของลูกค้า"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "summary": "Today's briefing highlights shifts in the automotive OEM coatings sector, steel market volatility driven by geopolitical tensions, and advanced surface finishing developments.",
@@ -812,70 +876,6 @@ window.WORLD_ARCHIVE = {
             "summary": "การจัดอันดับล่าสุดในอุตสาหกรรมเผยให้เห็นผู้ผลิตแผ่นขัดเพชรชั้นนำระดับโลกสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
             "why": "วัสดุขัดเพชรคือเครื่องมือตกแต่งผิวที่มีมูลค่าสูงและมีประสิทธิภาพสูงสำหรับพื้นผิวแข็ง สะท้อนถึงแนวโน้มความต้องการสินค้าเชิงเทคนิคเฉพาะทาง",
             "action": "ประเมินกลุ่มผลิตภัณฑ์ของเราสำหรับงานที่ใช้เพชรและวัสดุขัดความแข็งสูงในงานวัสดุแข็ง"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "summary": "Today's briefing features 3 fresh global intelligence signals focusing on bonded abrasives in Australia, global metal surface finishing suppliers, and diamond flap disc applications for hard materials.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปข่าวประจำวันนี้มี 3 สัญญาณแนวโน้มโลกที่สำคัญ ครอบคลุมตลาดหินเจียรในออสเตรเลีย ซัพพลายเออร์งานขัดผิวโลหะระดับโลก และแผ่นเจียรเพชรสำหรับวัสดุแข็ง"
-      },
-      "items": [
-        {
-          "id": "20261211-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-12-11",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVnIwb2lIM0t0WUFDZXFUc1VmN2JDdVpwTTRrOEV2M29RWTdIVS1SYTNxMGtQWWpJSXV2ai1IeTdBQUdtTk43akdURWgzdk5ZQXZGSFFONmNrV2NxZy1oRjNnTDlCcGFlQ1RsYnhOTFlBc0tkXzFxWDQxTHFLVVN6WmdRUDFoWTRyMXBrTktOYU5ob0tfRmlJd3RaZXptWGhlc2NPZnJ4a1FfWlk?oc=5",
-          "title": "Bonded Abrasives Market in Australia: Size, Trends and Forecast to 2035",
-          "summary": "A new market report outlines the size, trends, and long-term forecast for bonded abrasives in Australia through 2035, highlighting ongoing demand in industrial applications.",
-          "why": "Helps us benchmark regional market demand patterns and long-term growth forecasts for bonded abrasive products.",
-          "action": "Review our export readiness and product specifications for heavy-duty bonded grinding wheels.",
-          "th": {
-            "title": "ตลาดหินเจียรและผลิตภัณฑ์อัดประสานในออสเตรเลีย: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
-            "summary": "รายงานตลาดใหม่ระบุขนาด แนวโน้ม และการคาดการณ์ระยะยาวของผลิตภัณฑ์หินเจียรในออสเตรเลียถึงปี 2035 สะท้อนความต้องการต่อเนื่องในภาคอุตสาหกรรม",
-            "why": "ช่วยให้เราใช้อ้างอิงรูปแบบความต้องการของตลาดภูมิภาคและการเติบโตระยะยาวของผลิตภัณฑ์กลุ่มหินเจียร",
-            "action": "ทบทวนความพร้อมในการส่งออกและสเปกสินค้าสำหรับล้อเจียรงานหนัก"
-          }
-        },
-        {
-          "id": "20261211-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Detroit Free Press",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A comprehensive comparative ranking of ten leading global metal surface finishing suppliers highlights industry benchmarks and competitive capabilities.",
-          "why": "Allows us to see what top global surface finishing solution providers are prioritizing in terms of tech and quality.",
-          "action": "Analyze how global tier-1 finishing brands position their abrasive solutions to enterprise customers.",
-          "th": {
-            "title": "ซัพพลายเออร์งานตกแต่งผิวโลหะ: การจัดอันดับเปรียบเทียบผู้เล่นระดับโลก 10 ราย",
-            "summary": "รายงานการจัดอันดับและเปรียบเทียบซัพพลายเออร์ชั้นนำด้านการตกแต่งผิวโลหะ 10 รายทั่วโลก สะท้อนมาตรฐานอุตสาหกรรมและความสามารถในการแข่งขัน",
-            "why": "ช่วยให้เราเห็นสิ่งที่ผู้ให้บริการโซลูชันการขัดผิวระดับโลกให้ความสำคัญ ทั้งด้านเทคโนโลยีและคุณภาพ",
-            "action": "วิเคราะห์วิธีที่แบรนด์ขัดผิวระดับโลกวางตำแหน่งผลิตภัณฑ์กระดาษทรายและอุปกรณ์ขัดให้กับลูกค้าองค์กร"
-          }
-        },
-        {
-          "id": "20261211-w3",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "The Detroit News",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
-          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
-          "summary": "A detailed market ranking explores top global diamond flap disc suppliers catering to demanding hard materials like stone, glass, and ceramic.",
-          "why": "Highlights advanced superabrasive applications (diamond tech) shifting beyond metal into hard non-metallic substrates.",
-          "action": "Evaluate if our product line should expand into specialized diamond abrasive tools for hard surfaces.",
-          "th": {
-            "title": "จัดอันดับ 10 ซัพพลายเออร์แผ่นเจียรเพชรชั้นนำสำหรับงานหิน กระจก และเซรามิก",
-            "summary": "รายงานการจัดอันดับตลาดเจาะลึกผู้ผลิตแผ่นเจียรเพชรชั้นนำระดับโลกที่รองรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
-            "why": "เน้นย้ำถึงการเติบโตของเทคโนโลยีวัสดุขัดพิเศษ (เพชรสังเคราะห์) ที่ขยายตัวสู่วัสดุแข็งนอกเหนือจากโลหะ",
-            "action": "ประเมินโอกาสในการขยายไลน์สินค้ากลุ่มแผ่นขัดเพชรเฉพาะทางสำหรับพื้นผิวแข็ง"
           }
         }
       ]
