@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-25",
-      "summary": "Today's briefing features 3 fresh global trends focusing on metal surface finishing supplier rankings in China, manufacturing demands in the global abrasives market, and green steel deindustrialization challenges.",
-      "directCount": 2,
+      "summary": "Today's global trend briefing focuses on manufacturing innovations in coatings, shifting EV manufacturing dynamics, and evolving global steel and metal markets.",
+      "directCount": 3,
       "th": {
-        "summary": "สรุปข่าวประจำวันนี้คัดเลือก 3 เทรนด์โลกใหม่ล่าสุด โดยเน้นเรื่องการจัดอันดับซัพพลายเออร์ตกแต่งผิวโลหะในจีน ดีมานด์ตลาดวัสดุขัดถูทั่วโลก และความท้าทายในการลดคาร์บอนของอุตสาหกรรมเหล็ก"
+        "summary": "สรุปเทรนด์โลกประจำวันนี้มุ่งเน้นไปที่นวัตกรรมการผลิตเคลือบผิว การเปลี่ยนแปลงในอุตสาหกรรมยานยนต์ EV และตลาดเหล็กและโลหะโลกที่กำลังปรับตัว"
       },
       "items": [
         {
           "id": "20261225-w1",
-          "tag": "steel",
+          "tag": "coating",
           "rating": "green",
-          "source": "Montgomery Advertiser",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeHpFdkUzX0lxazFUaE5JcEQ5UWRieG1hSTNYbWhvei1fbWlIWVRxakVDa3dOM1pyR3ZsSmZrclJVaFZiY2pHRmNPdUlRd0xxdWhGVkhxaFg4SFVPaHdWYUZ2Z3M0alRfNHhLR3pveEdtb1VoMHZ3cmI0emZmWXJYYnRXeHZfdXF2ZWhpckFqN0NlbFVBekVlYVM4Ylp1ZXowMjJKYVVFakdDU3YydmdOa3c0dGh0Rjl1Y0xjSkhjZU5KYk1hN0FLMjJtcDlWYnNfSW5LeVJZZUc?oc=5",
-          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
-          "summary": "A newly released ranked comparison highlights the top 5 metal surface finishing solution suppliers operating in China, providing insight into competitive dynamics.",
-          "why": "China is our major sourcing hub and competitor region for abrasives and finishing tech; knowing who leads surface finishing helps us benchmark quality and supply chains.",
-          "action": "Review Chinese finishing supplier benchmarks to optimize our product sourcing and cost structure.",
+          "source": "European Coatings",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
+          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
+          "summary": "The coatings industry is accelerating towards advanced sustainability, digital transformation, and next-generation surface solutions.",
+          "why": "Surface coatings and abrasive preparations go hand in hand; shifts in coating technology affect pre-treatment and sanding requirements.",
+          "action": "Monitor how eco-friendly and digitalized coating processes alter surface preparation specifications.",
           "th": {
-            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะในจีน",
-            "summary": "รายงานการจัดอันดับซัพพลายเออร์ด้านการตกแต่งผิวโลหะชั้นนำ 5 อันดับแรกในประเทศจีน เพื่อสะท้อนภาพการแข่งขันในตลาด",
-            "why": "จีนคือแหล่งจัดซื้อและภูมิภาคคู่แข่งสำคัญของสินค้ากลุ่มกระดาษทรายและอุปกรณ์ขัด การรู้ว่าใครเป็นผู้นำช่วยให้เราเปรียบเทียบคุณภาพและต้นทุนได้ดีขึ้น",
-            "action": "ศึกษาข้อมูลซัพพลายเออร์งานผิวโลหะจากจีนเพื่อนำมาปรับปรุงการจัดซื้อและบริหารต้นทุนของร้าน"
+            "title": "กำหนดอนาคตยุคใหม่แห่งอุตสาหกรรมเคลือบผิว: นวัตกรรม ความยั่งยืน และพลังดิจิทัล",
+            "summary": "อุตสาหกรรมสีและสารเคลือบกำลังเร่งไปสู่ความยั่งยืนขั้นสูง การแปลงเป็นดิจิทัล และโซลูชันพื้นผิวรุ่นใหม่",
+            "why": "งานเคลือบผิวและงานเตรียมพื้นผิวด้วยกระดาษทรายต้องทำควบคู่กัน การเปลี่ยนแปลงของเทคโนโลยีเคลือบผิวส่งผลต่อความต้องการในการขัดเตรียมพื้นผิว",
+            "action": "ติดตามว่ากระบวนการเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมและดิจิทัลส่งผลต่อข้อกำหนดในการเตรียมพื้นผิวอย่างไร"
           }
         },
         {
           "id": "20261225-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Vocal",
-          "date": "2025-10-15",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMEswYmdPeklIbjNIS0g2dlR0ZDc5d3lWRi1VRlFiczNncVY2OGk5U3I5ajJCLW5hMHlDM3o5NzZacWp5Rm0xa2RWZnd1QnZRM0h0UUZTekRacmpwNUpaZGwycjBva3JyS3pIYWE2RDZqM24tSV9JQVFHUmFTeXJESEdPN3VtYXZ2TTZEZ1VQbVlNZEJiNlhEejY1b0NzV0NUYXhFVA?oc=5",
-          "title": "Abrasives Market: Rising Manufacturing Demand and Global Growth Trends 2033",
-          "summary": "Global manufacturing demand for abrasives is projected to grow steadily through 2033, driven by expanding industrial applications.",
-          "why": "Directly validates the long-term growth outlook for industrial abrasives and surface prep products across global sectors.",
-          "action": "Align long-term inventory planning with steady global demand growth for high-performance abrasives.",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "IEA - International Energy Agency",
+          "date": "2026-05-20",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBdlRidlFWTllkZFUwX0tURmp4UmxwenFiRk5tT29WQndpN0xVbU55TV9VRGFJaFBGMm1weTZyczc5MjJ5aDZDVlhqSnh6Mk5EMV84UE0wWk1JWXFjWGpfY0EwN2JXcjZuckx0dVJ1LWFFTjU5bnpSc1lPek1SMWc?oc=5",
+          "title": "Manufacturing and trade - Global EV Outlook 2026",
+          "summary": "The latest IEA report outlines ongoing manufacturing shifts and global trade patterns for electric vehicles and battery components.",
+          "why": "Changes in EV manufacturing footprints directly shift where metal fabrication, body stamping, and component finishing occur globally.",
+          "action": "Keep an eye on emerging EV manufacturing hubs as primary targets for industrial abrasive tools.",
           "th": {
-            "title": "ตลาดวัสดุขัดถู: ดีมานด์การผลิตที่เพิ่มขึ้นและแนวโน้มการเติบโตทั่วโลกถึงปี 2033",
-            "summary": "ความต้องการวัสดุขัดถูทั่วโลกมีแนวโน้มเติบโตอย่างต่อเนื่องจนถึงปี 2033 ตามการขยายตัวของภาคอุตสาหกรรม",
-            "why": "เป็นข้อมูลยืนยันเทรนด์เติบโตระยะยาวของตลาดวัสดุขัดถูและผลิตภัณฑ์เตรียมพื้นผิวในภาคอุตสาหกรรม",
-            "action": "วางแผนสต็อกสินค้าในระยะยาวให้สอดคล้องกับแนวโน้มความต้องการสินค้ากลุ่มวัสดุขัดถูที่มีประสิทธิภาพสูง"
+            "title": "การผลิตและการค้า - แนวโน้มรถยนต์ไฟฟ้าโลกปี 2026",
+            "summary": "รายงานล่าสุดจาก IEA เผยถึงการเปลี่ยนแปลงด้านการผลิตและรูปแบบการค้าระหว่างประเทศสำหรับยานยนต์ไฟฟ้าและชิ้นส่วนแบตเตอรี่",
+            "why": "การเปลี่ยนแปลงของฐานการผลิต EV ส่งผลโดยตรงต่อพื้นที่ที่มีการขึ้นรูปโลหะ ปั๊มตัวถัง และการขัดแต่งชิ้นส่วนทั่วโลก",
+            "action": "จับตาดูศูนย์กลางการผลิต EV แห่งใหม่ในฐานะเป้าหมายหลักสำหรับเครื่องมือขัดอุตสาหกรรม"
           }
         },
         {
           "id": "20261225-w3",
           "tag": "steel",
           "rating": "amber",
-          "source": "Dialogue Earth",
-          "date": "2026-08-05",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUJSRFExZ0s1ZG85bGJFWGt1ZG55cC1mM0pXVTY3Y2RvU1M1SkJmc3JTOVBtaEJwTC1pMUZYanI1eWdXeHRNTVppYjVRWkF0ODE3VHBWY3BzelhQcEtpanNQQkJkRVN3dVp4MjhMZzBYU0VoTC1fNkVVdjNSRkR2N3NGZ3MzZG11aGJfemFONm9jd1NaMGpTb1FEdklERVVBcUcwUjBIQ21QV01TZEVBcmZDdkRQQllZMkE?oc=5",
-          "title": "Analysis: Hopes for greener steel face reality of South Africa’s deindustrialisation",
-          "summary": "Transitioning to green steel production encounters serious structural hurdles and deindustrialization risks in key supply regions like South Africa.",
-          "why": "Shifts in global steel production methods and regional industrial output directly impact metal fabrication volumes and surface finishing requirements.",
-          "action": "Monitor how green steel transitions affect regional metal processing standards and customer grinding needs.",
+          "source": "S&P Global",
+          "date": "2026-01-12",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2dWZXlTOFZfOHJFLXpFNlJrbExESXByZC1xMjZWUmdKWHI2MXdYemRLcVpjc0psLVRDZkVWb3ZkczVSeVBqZTNGYmkyTjZ2V3kzdk85WlNra3ZzVTFTT0JRbmVZNzByVWF2RHpXUHVsNEoycFJfVzRCYXVWYkN4cm1VN3IzcmN2d3RaaHVER1d6dE1BVkx3Q19uSWhFUVdpekZHWWNWV3IzVDNuQVl5RjZHcWhRa1ltLVZvUWk2bHg5S3Z1bkZONVNaR3F4Zw?oc=5",
+          "title": "Global steel industry battles surplus supply, protectionism",
+          "summary": "The global steel sector continues to face oversupply challenges alongside rising trade protectionism and shifting regional demands.",
+          "why": "Steel volume and mill activity dictate total regional demand for heavy grinding, deburring, and metal surface preparation abrasives.",
+          "action": "Assess how surplus steel supply impacts local metalworking activity and pricing pressure on raw materials.",
           "th": {
-            "title": "บทวิเคราะห์: ความหวังเรื่องเหล็กเขียวเผชิญความจริงเรื่องการ deindustrialisation ในแอฟริกาใต้",
-            "summary": "การเปลี่ยนผ่านสู่การผลิตเหล็กสีเขียวต้องเจออุปสรรคเชิงโครงสร้างและความเสี่ยงเรื่องการลดลงของภาคอุตสาหกรรมในภูมิภาคสำคัญ",
-            "why": "การเปลี่ยนแปลงกระบวนการผลิตเหล็กส่งผลโดยตรงต่อปริมาณงานแปรรูปโลหะและความต้องการผลิตภัณฑ์ขัดผิวเหล็ก",
-            "action": "ติดตามผลกระทบจากการเปลี่ยนผ่านเหล็กสีเขียวที่มีต่อมาตรฐานการแปรรูปโลหะและความต้องการของลูกค้า"
+            "title": "อุตสาหกรรมเหล็กโลกเผชิญภาวะล้นตลาดและมาตรการกีดกันทางการค้า",
+            "summary": "ภาคอุตสาหกรรมเหล็กทั่วโลกยังคงเผชิญกับความท้าทายเรื่องอุปทานส่วนเกิน ควบคู่กับลัทธิคุ้มครองทางการค้าและความต้องการระดับภูมิภาคที่เปลี่ยนไป",
+            "why": "ปริมาณเหล็กและกิจกรรมในโรงงานรีดเหล็กเป็นตัวกำหนดความต้องการรวมในภูมิภาคสำหรับงานขัดหยาบ ลบครีบ และเตรียมพื้นผิวโลหะ",
+            "action": "ประเมินว่าภาวะเหล็กล้นตลาดส่งผลอย่างไรต่อกิจกรรมงานโลหะในท้องถิ่นและแรงกดดันด้านราคาวัตถุดิบ"
           }
         }
       ]
