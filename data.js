@@ -2,6 +2,71 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-26",
+      "summary": "Today has limited new headlines; the key focus is on confirmed automotive manufacturing expansions, notably Chery's entry via OJMT and Ford's plant acquisition with a 50% local content requirement, supporting steady metal-finishing abrasive demand.",
+      "directCount": 2,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นสำคัญเน้นไปที่การขยายฐานการผลิตยานยนต์ เช่น Chery จับมือ OJMT เพื่อประกอบ EV และฟอร์ดเข้าซื้อโรงงานเพิ่มพร้อมเกณฑ์ชิ้นส่วนในประเทศ 50% ซึ่งช่วยหนุนความต้องการใช้วัสดุขัดเตรียมผิวโลหะอย่างต่อเนื่อง"
+      },
+      "items": [
+        {
+          "id": "20261226-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "LINE TODAY",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQQnd6aGpvV0FQczZhUmhDSDJhajdDQUxyNXlKdUZhbVJYNFN0NEJJSi1ESjI1TGVVMUJ5Z190aVZETWlxS0cySExleVpoY0RDVE5uSTRB?oc=5",
+          "title": "KGEN Acquires 60% of OJMT to Build Thailand Production Base for Chery EVs",
+          "summary": "KGEN completed a 60% acquisition of OJMT to set up a dedicated manufacturing base for Chery electric vehicles in Thailand. The deal accelerates local EV assembly capacity and component supply chain development.",
+          "why": "New EV assembly lines directly generate recurring demand for welding seam grinding, deburring, and body surface prep abrasives.",
+          "action": "Contact OJMT and Chery procurement teams to pitch our abrasive belts and sanding discs for their upcoming assembly tooling.",
+          "th": {
+            "title": "KGEN ปิดดีลถือหุ้น OJMT 60% รุกตั้งฐานผลิต EV เครือ Chery ในไทย",
+            "summary": "KGEN ปิดดีลเข้าถือหุ้น 60% ใน OJMT เพื่อตั้งฐานการผลิตและประกอบยานยนต์ไฟฟ้าแบรนด์ Chery ในประเทศไทย ขับเคลื่อนแผนการผลิตในประเทศและการเชื่อมโยงซัพพลายเชน",
+            "why": "ไลน์ประกอบรถยนต์ไฟฟ้าแห่งใหม่สร้างความต้องการใช้วัสดุขัด เจียรรอยเชื่อม ลบครีบคม และเตรียมผิวตัวถังโดยตรง",
+            "action": "ติดต่อฝ่ายจัดซื้อของ OJMT และ Chery เพื่อนำเสนอสายพานผ้าทรายและจานขัดสำหรับไลน์ประกอบใหม่"
+          }
+        },
+        {
+          "id": "20261226-2",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Facebook",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMihwhBVV95cUxOZm45dnI4RFowR25VM05fRkplN0tHUW43bjFBQ0g3cWFqVWJLWklsV2tGUDI4eldGSkZTQzVBaE5GTFYxZTc5eWtVQTF5OVc3UU1IZEk0TFJiN1ZMaEw1OGdwWFAyTElycWJjTV8tODE5SE10S0pBWHVMTkE2VWpBdlhJQnh1dnVFQXBYQ2FGZEJIR2tqN2hQckRUNjNPcVhhY3RYZV9GdzRSRHI3MS1zMEQ0SUpseVRQWndxaS1IU2U4NFZmU1NuT0VZaURsTkl4S2g1aFFGTU5RSHN1R3Vfdk9FTGQ0RF9UMnBRZW82X2RyYld5ajVxYjZlaDBYNUpMZEEyUS1nLXdMaUZtaVFXTnJmQS1CNVNfUS1PM3F6d21LNHItS09WRDZ3TXR4UEI1NmdlWVNJbkZJNUVPWnZsWnJLYVNlXzRaaXZfVmhNb1lUejBGNS1IT1J0dUNycnhWVDJkZGJ0QVBoSVp0UE9rd09iSWdWZm5yZ0pKMU5POUhab0JWYncyNjlFT0I4X0FWMW5yMEp2X3BPWGFaeElZTUhvS0MyTnEyZDZjR1paUE5VM0lqNGpvWUZUS0Z1TmNHTkJKSnVrTlhiRzRaZDFKM00wSzZRTFZOVVI1akNlQnRwbGZlaEZybXZKdXhRQU82N0w1dkU5VU4yeThTQVdjYmI0bTZEaGtJd2xQSmJXOWwzVFZ5NE44YlEtY3AzQzhDeDVPMUpRTlFRT0tiV3MxS19sRlNCZVladVhndXA3QlpEV245ZkM4aW05blU2V1M4UVZSTjR1bUlyN2E1dnlxbDV3OXVwZ1V5WUhOT3RXMHEydmFya1hzZzltd2U4aUFZSThIQWFXRUl4VDNPNWtaaVdFTmNNTm9VNTJwT3pmRGlva3pHWDFfQ0VRTlFRNE5BOWtEbjF6NlNpcDVuVkF6Vm9WSFQ3QTdDeHNBSElXS0E1Z0R4VDZCTFVaMVQ0RlFoNlJnSXlNQkN1Tnp5T0w5aXNhVXFWN1hvT3Nhazk1dGZnYTN4UmtVZDdKaVN3aFJyQlNRZ1Q0amxJRFVEWGhaYnAxajFrcGJENGNUVkNUdVFJQXdVQnFYc3hpaXhwZk50M2hYUUxrdXpaZzJETlRMN3RJSkFuT05CNmFsNl8xcElOSWVxZ1BvbXhtR0NqX1ZEYTZPVmtrbkFHaFI1QnBZRFllM0RTczlxcGpHN2ZEa1l3dVRZWEgwU2tuT1hhTXl0QlpfcGxpc3FpSTZaeFM2NkJKN3JqNjBvLTg5ZkF2eTBDNE9QVXBCNXc2WXhrSjJOMXZJT2dwWWk1ZjkwOFA2UFVlMWhaMmF3bVNySmp4Q3FGRk5DU2swY2kyeE9Ld3VTZmM5em5oNA?oc=5",
+          "title": "PM Reaffirms Automaker Commitments as Ford Expands Plant and Local Content Exceeds 50%",
+          "summary": "Prime Minister Anutin confirmed global carmakers continue investing in Thailand, highlighting Ford's factory acquisition and state policies enforcing over 50% domestic parts content.",
+          "why": "Ford's plant expansion coupled with the 50% local content mandate guarantees production volume for local Tier-1 and Tier-2 stamping and chassis metal parts manufacturers.",
+          "action": "Prioritize visits to stamping and fabricated metal suppliers serving Ford to lock in repeat abrasive contracts.",
+          "th": {
+            "title": "นายกฯ ยันค่ายรถโลกไม่ย้ายฐาน ฟอร์ดซื้อโรงงานขยายผลิต ดันใช้ชิ้นส่วนในประเทศเกิน 50%",
+            "summary": "นายกฯ อนุทิน ยืนยันค่ายรถยนต์ระดับโลกเดินหน้าลงทุนในไทยต่อเนื่อง เผยฟอร์ดเข้าซื้อโรงงานขนาดใหญ่เพื่อขยายการผลิต พร้อมผลักดันสัดส่วนชิ้นส่วนในประเทศเกิน 50%",
+            "why": "การขยายโรงงานของฟอร์ดและนโยบายบังคับใช้ชิ้นส่วนในประเทศเกิน 50% ช่วยรักษายอดผลิตของซัพพลายเออร์ปั๊มขึ้นรูปและชิ้นส่วนโครงสร้างโลหะที่เป็นผู้ใช้วัสดุขัดเป็นประจำ",
+            "action": "เร่งเข้าพบกลุ่มโรงงานปั๊มขึ้นรูปโลหะและชิ้นส่วนแชสซีที่ป้อนให้กับฟอร์ด เพื่อเสนอสัญญาจัดส่งวัสดุขัดต่อเนื่อง"
+          }
+        },
+        {
+          "id": "20261226-3",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Thaigov",
+          "date": "2026-09-10",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5bFRUbGJXWjBiUmNESkNibm82SDFOYUN3bmgzNTNXdXAzY1EzNGNYWXBqUlQxRDdwM05CeHhLbk1hQkhQZVRVT0VlaE93QQ?oc=5",
+          "title": "National EV Board Approves Tax Restructuring to Enforce Domestic Parts Sourcing",
+          "summary": "The National EV Policy Committee approved a revised excise tax structure designed to spur localized vehicle production and mandate the use of domestic components.",
+          "why": "Stricter local content rules tied to tax incentives compel auto parts suppliers to invest in localized metal stamping, machining, and surface-finishing lines.",
+          "action": "Target Tier-1 and Tier-2 component makers upgrading production lines to comply with EV tax rules, offering customized abrasive testing.",
+          "th": {
+            "title": "บอร์ดอีวีเคาะปรับโครงสร้างภาษี หนุนผลิตและใช้ชิ้นส่วนในประเทศ",
+            "summary": "บอร์ดอีวีเห็นชอบหลักการปรับโครงสร้างภาษีสรรพสามิตรถยนต์ไฟฟ้า เพื่อกระตุ้นการผลิตในประเทศและจูงใจให้ค่ายรถใช้ชิ้นส่วนที่ผลิตในไทยเข้าสู่ซัพพลายเชนระดับโลก",
+            "why": "เงื่อนไขภาษีที่ผูกกับชิ้นส่วนในประเทศจะกระตุ้นให้โรงงานชิ้นส่วนเร่งลงทุนในกระบวนการปั๊มขึ้นรูป กัดกลึง และขัดแต่งผิวโลหะในไทยมากขึ้น",
+            "action": "มุ่งเจาะกลุ่มโรงงานผลิตชิ้นส่วน Tier-1 และ Tier-2 ที่กำลังปรับปรุงไลน์ผลิตให้ได้ตามเกณฑ์ภาษีอีวี เพื่อส่งมอบตัวอย่างวัสดุขัดไปทดสอบ"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-25",
       "summary": "Today offers limited new developments; the primary focus is FTI's 2027 vehicle production target of 1.55 million units amidst credit and export constraints, alongside airline fleet growth and steel protection measures.",
       "directCount": 1,
@@ -971,90 +1036,7 @@ window.NEWS_ARCHIVE = {
         }
       ],
       "terms": {}
-    },
-    {
-      "date": "2026-12-11",
-      "summary": "There are few brand new headlines today as several major policy and project milestones were previously reported. However, sustained multi-year capital pledges from Japanese automakers and high EV transition readiness among local parts suppliers present clear positive growth for MK abrasives.",
-      "directCount": 2,
-      "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มากนักเนื่องจากประเด็นนโยบายหลักหลายเรื่องได้รายงานไปแล้วในรอบสัปดาห์ แต่แผนการลงทุนต่อเนื่องของค่ายรถยนต์ญี่ปุ่นและความพร้อมของโรงงานชิ้นส่วนไทยในการปรับสู่ชิ้นส่วน EV ถือเป็นโอกาสเชิงบวกที่ชัดเจนในการจำหน่ายวัสดุขัดผิวโลหะของ MK"
-      },
-      "items": [
-        {
-          "id": "20261211-1",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "posttoday",
-          "date": "2026-12-11",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oVEdERDV3bUFCd2NHWlh2aGhhci1aYmpzampuWjVMa0sxNXU2SkFlOGlGM05rMEgwem1fakF2TzF5LVYwTklKenBHQ2FKRF96LTN2SkFILWdvdXdxREQwTQ?oc=5",
-          "title": "US Tightens Restrictions on Chinese Autos, Putting Thailand's China+1 Hub at Risk",
-          "summary": "Escalating US tariff barriers on Chinese automotive exports threaten Thailand's role as a secondary export hub under the China+1 strategy. If finished vehicle export channels face trade blockades, manufacturing volume could encounter major bottlenecks.",
-          "why": "Potential export roadblocks for Thai-assembled Chinese vehicles could cap assembly run rates, softening consumption of grinding wheels and sanding belts in automated body lines.",
-          "action": "Balance commercial exposure by supporting both established Japanese Tier-1 suppliers and expanding Chinese EV assembly plants.",
-          "th": {
-            "title": "สหรัฐฯ ปิดประตูรับรถยนต์จีน สะเทือนยุทธศาสตร์ China+1 ในไทย",
-            "summary": "สหรัฐฯ เพิ่มมาตรการกีดกันทางการค้าต่อรถยนต์จีน เสี่ยงกระทบสถานะไทยในการเป็นฐานผลิตเพื่อส่งออก และอาจทำให้ยอดการผลิตในประเทศชะลอตัว",
-            "why": "ความเสี่ยงต่อการส่งออกรถยนต์จีนที่ผลิตในไทยอาจกระทบยอดการผลิตโดยรวม ซึ่งจะลดความต้องการใช้วัสดุขัดในสายการผลิต",
-            "action": "กระจายความเสี่ยงโดยรักษาฐานลูกค้าชิ้นส่วนยานยนต์ญี่ปุ่นควบคู่กับการเจาะโรงงานประกอบ EV จีน"
-          }
-        },
-        {
-          "id": "20261211-2",
-          "tag": "auto",
-          "rating": "green",
-          "source": "Forbes Thailand",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTy1UUGJ0Z0ZFQzc2bmxFcmtJUnRFUnFXeFptaTE0Z3VJTmgyWjl0c19DNWF2bXZZbkozMENZQWZzNmJEdXRadk1YVkRCRnJtZnE3bmNNUnJTV3lhaGktcHhZelZHazJkazV5YndvTzVSMHI3ZW1ucmowR3JMQnczSVlUUDQ0ME40OWFSM0ZNM3lDUnBNRmEzdi1kdmNYZmlTLXc?oc=5",
-          "title": "Six Japanese Automakers Commit 134 Billion Baht Over 5 Years to Upgrade Thai Plants",
-          "summary": "Six leading Japanese car manufacturers have pledged 134 billion Baht over five years to modernize Thai production lines and align with revised excise tax structures. The investment will reinforce local tier-1 and tier-2 supply chains for hybrid and advanced manufacturing.",
-          "why": "This major reinvestment directly solidifies production activity within MK's core ICP—Japanese automotive Tier-1 metal stamping, welding, and surface-finishing factories.",
-          "action": "Accelerate engineering sales visits to Japanese Tier-1 accounts to pitch high-durability flap discs and non-woven wheels for upgraded chassis lines.",
-          "th": {
-            "title": "6 ค่ายรถญี่ปุ่นทุ่ม 1.34 แสนล้านบาทใน 5 ปี ขยายฐานผลิตในไทย",
-            "summary": "ค่ายรถยนต์ญี่ปุ่น 6 รายประกาศเม็ดเงินลงทุนรวม 1.34 แสนล้านบาทตลอด 5 ปีข้างหน้าเพื่อยกระดับโรงงานผลิตและปรับตัวตามโครงสร้างภาษีใหม่",
-            "why": "เม็ดเงินลงทุนมหาศาลนี้ช่วยรักษาและเพิ่มกิจกรรมการผลิตของกลุ่มลูกค้าหลักของเราอย่างโรงงานชิ้นส่วนและประกอบรถยนต์ญี่ปุ่น",
-            "action": "เร่งทีมขายเชิงเทคนิคเข้าพบโรงงานชิ้นส่วนญี่ปุ่น Tier-1 เพื่อนำเสนอจานทรายซ้อนและลูกขัดใยสังเคราะห์สำหรับไลน์ผลิตที่ปรับปรุงใหม่"
-          }
-        },
-        {
-          "id": "20261211-3",
-          "tag": "auto",
-          "rating": "green",
-          "source": "THE BETTER",
-          "date": "2026-12-05",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzWHlURFdGYnJHeV9hQkQ3WXItd2dycUdpQTJ1aHJiSzNQaUxnLURIZnk5OFp6S1lXMGFNRWFjcF95d0hRVDg5SHI5emxGRmNqSVBOcTE4b3MxdW8?oc=5",
-          "title": "80% of Thai Auto Parts Suppliers Ready to Enter Global EV Supply Chains",
-          "summary": "The Ministry of Industry confirms that 80% of domestic automotive parts makers have the capability to produce components for EV platforms. The government is accelerating supply chain linkage programs to connect local machine shops with global EV builders.",
-          "why": "Fabricating lightweight EV chassis, aluminum battery enclosures, and motor housings demands extensive metal deburring, weld blending, and precision surface preparation.",
-          "action": "Target local parts makers with dedicated abrasive belts and conditioning discs optimized for non-ferrous aluminum deburring.",
-          "th": {
-            "title": "ชิ้นส่วนยานยนต์ไทย 80% มีความพร้อมเชื่อมโยงสู่ซัพพลายเชน EV ระดับโลก",
-            "summary": "กระทรวงอุตสาหกรรมชี้ผู้ผลิตชิ้นส่วนไทยกว่า 80% มีศักยภาพป้อนไลน์ผลิต EV พร้อมผลักดันการเชื่อมโยงเข้าสู่เครือข่ายยานยนต์ไฟฟ้าระดับโลก",
-            "why": "การผลิตแชสซีน้ำหนักเบา ถาดแบตเตอรี่อะลูมิเนียม และโครงมอเตอร์ EV ต้องพึ่งพาการลบครีบ ลบรอยเชื่อม และเตรียมผิวโลหะอย่างเข้มข้น",
-            "action": "เร่งทำตลาดสายพานผ้าทรายและจานขัดเตรียมผิวเฉพาะทางสำหรับงานอะลูมิเนียมไปยังกลุ่มโรงงานผลิตชิ้นส่วนที่กำลังปรับไลน์"
-          }
-        },
-        {
-          "id": "20261211-4",
-          "tag": "aero",
-          "rating": "amber",
-          "source": "posttoday",
-          "date": "2026-07-27",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lak5sZXQtNktSd3dqWTVQcmdhN2JJdGVhSEUxUzk5RFI5TUs4T3kzMzBqVDdNUnp4N2k3M2FBalNXd0UwaS1XeUxkczM4Rzg4QnVBQXJR?oc=5",
-          "title": "EECO Mobilizes Capital to Drive U-Tapao Aviation MRO Regional Hub",
-          "summary": "The Eastern Economic Corridor Office is mobilizing public and private financing to construct high-capacity MRO hangars and technical support facilities at U-Tapao. The goal is to build an international maintenance hub servicing narrow-body and wide-body commercial aircraft.",
-          "why": "Long-term growth in regional airframe and engine overhaul operations will create steady demand for aerospace-compliant, high-precision finishing abrasives.",
-          "action": "Research required aerospace material testing and certification standards to qualify MK specialty abrasives ahead of MRO hangar commissioning.",
-          "th": {
-            "title": "อีอีซีเดินหน้าแผนระดมทุน ดันอู่ตะเภาสู่ศูนย์กลาง MRO ซ่อมบำรุงอากาศยาน",
-            "summary": "สกพอ. เดินหน้าระดมทุนพัฒนาศูนย์ซ่อมบำรุงอากาศยาน (MRO) อู่ตะเภา มุ่งดึงดูดสายการบินและผู้ประกอบการระดับภูมิภาค",
-            "why": "การเติบโตระยะยาวของศูนย์ซ่อมบำรุงอากาศยานจะสร้างอุปสงค์ต่อเนื่องสำหรับวัสดุขัดผิวเกรดการบินความแม่นยำสูง",
-            "action": "ศึกษาข้อกำหนดมาตรฐานและการรับรองวัสดุขัดเกรดการบิน เพื่อเตรียมความพร้อมในการขึ้นทะเบียนคู่ค้าก่อนศูนย์ซ่อมเปิดดำเนินการ"
-          }
-        }
-      ],
-      "terms": {}
     }
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 };
