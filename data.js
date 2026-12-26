@@ -3,64 +3,64 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-26",
-      "summary": "Today has limited new headlines; the key focus is on confirmed automotive manufacturing expansions, notably Chery's entry via OJMT and Ford's plant acquisition with a 50% local content requirement, supporting steady metal-finishing abrasive demand.",
-      "directCount": 2,
+      "summary": "Today has limited new developments following extensive coverage earlier this week; key highlights focus on the formalized 10-billion-baht U-Tapao MRO contract and shifting trade trends across regional furniture and metal manufacturing.",
+      "directCount": 1,
       "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นสำคัญเน้นไปที่การขยายฐานการผลิตยานยนต์ เช่น Chery จับมือ OJMT เพื่อประกอบ EV และฟอร์ดเข้าซื้อโรงงานเพิ่มพร้อมเกณฑ์ชิ้นส่วนในประเทศ 50% ซึ่งช่วยหนุนความต้องการใช้วัสดุขัดเตรียมผิวโลหะอย่างต่อเนื่อง"
+        "summary": "วันนี้มีข่าวใหม่ไม่มากหลังจากการรายงานข่าวต่อเนื่องตลอดสัปดาห์ โดยประเด็นสำคัญอยู่ที่การบินไทยลงนามสัญญาตั้งศูนย์ซ่อม MRO อู่ตะเภาหมื่นล้านบาท รวมถึงแนวโน้มตลาดในกลุ่มส่งออกเฟอร์นิเจอร์และอุตสาหกรรมโลหะ"
       },
       "items": [
         {
           "id": "20261226-1",
-          "tag": "auto",
+          "tag": "aero",
           "rating": "green",
-          "source": "LINE TODAY",
-          "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQQnd6aGpvV0FQczZhUmhDSDJhajdDQUxyNXlKdUZhbVJYNFN0NEJJSi1ESjI1TGVVMUJ5Z190aVZETWlxS0cySExleVpoY0RDVE5uSTRB?oc=5",
-          "title": "KGEN Acquires 60% of OJMT to Build Thailand Production Base for Chery EVs",
-          "summary": "KGEN completed a 60% acquisition of OJMT to set up a dedicated manufacturing base for Chery electric vehicles in Thailand. The deal accelerates local EV assembly capacity and component supply chain development.",
-          "why": "New EV assembly lines directly generate recurring demand for welding seam grinding, deburring, and body surface prep abrasives.",
-          "action": "Contact OJMT and Chery procurement teams to pitch our abrasive belts and sanding discs for their upcoming assembly tooling.",
+          "source": "ผู้จัดการออนไลน์",
+          "date": "2026-10-06",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIazdnNjc2TVdpRWNOSTNQS2tlaWFWdl9KbE5OaEdlLWlZX0RaWERWWjhJV1l0MjdTejNaSHVhOEMwSThnWmtFaUJMWVAydHIxVkFKTktiQ0pXb09KVVRLWg?oc=5",
+          "title": "EEC and Thai Airways Formalize 10-Billion-Baht U-Tapao MRO Deal",
+          "summary": "The EEC Policy Committee and Thai Airways have signed a formal agreement to develop a 10-billion-baht aircraft MRO center at U-Tapao, targeting ground-breaking in 2027 and operations by 2030. The hub is projected to generate 4 to 6 billion baht annually from regional aircraft servicing.",
+          "why": "Aviation maintenance heavily requires certified, high-grade abrasives for paint stripping, composite surface preparation, and engine metal finishing, opening a high-margin supply market.",
+          "action": "Connect with engineering and procurement teams at Thai Airways MRO to prepare certification documents and introduce MK aerospace-grade abrasive products.",
           "th": {
-            "title": "KGEN ปิดดีลถือหุ้น OJMT 60% รุกตั้งฐานผลิต EV เครือ Chery ในไทย",
-            "summary": "KGEN ปิดดีลเข้าถือหุ้น 60% ใน OJMT เพื่อตั้งฐานการผลิตและประกอบยานยนต์ไฟฟ้าแบรนด์ Chery ในประเทศไทย ขับเคลื่อนแผนการผลิตในประเทศและการเชื่อมโยงซัพพลายเชน",
-            "why": "ไลน์ประกอบรถยนต์ไฟฟ้าแห่งใหม่สร้างความต้องการใช้วัสดุขัด เจียรรอยเชื่อม ลบครีบคม และเตรียมผิวตัวถังโดยตรง",
-            "action": "ติดต่อฝ่ายจัดซื้อของ OJMT และ Chery เพื่อนำเสนอสายพานผ้าทรายและจานขัดสำหรับไลน์ประกอบใหม่"
+            "title": "อีอีซี จับมือ การบินไทย ลงนามสัญญาศูนย์ซ่อมอากาศยาน MRO อู่ตะเภา หมื่นล้านบาท",
+            "summary": "บอร์ดอีอีซีและการบินไทยลงนามสัญญาพัฒนาศูนย์ซ่อมบำรุงอากาศยาน MRO อู่ตะเภา มูลค่า 1 หมื่นล้านบาท คาดตอกเสาเข็มปี 2570 และเปิดบริการปี 2573 ตั้งเป้าสร้างรายได้ปีละ 4-6 พันล้านบาท",
+            "why": "งานซ่อมบำรุงเครื่องบินจำเป็นต้องใช้วัสดุขัดเกรดมาตรฐานการบินสูง ทั้งงานลอกสี เตรียมผิวชิ้นส่วนโลหะ และคอมโพสิต ซึ่งเป็นโอกาสทำกำไรสูงของ MK",
+            "action": "เร่งเข้าพบฝ่ายจัดซื้อและวิศวกรรมการบินไทย เพื่อเตรียมเอกสารรับรองมาตรฐานสินค้าวัสดุขัดเกรดการบินล่วงหน้า"
           }
         },
         {
           "id": "20261226-2",
-          "tag": "auto",
-          "rating": "green",
-          "source": "Facebook",
-          "date": "2026-12-05",
-          "url": "https://news.google.com/rss/articles/CBMihwhBVV95cUxOZm45dnI4RFowR25VM05fRkplN0tHUW43bjFBQ0g3cWFqVWJLWklsV2tGUDI4eldGSkZTQzVBaE5GTFYxZTc5eWtVQTF5OVc3UU1IZEk0TFJiN1ZMaEw1OGdwWFAyTElycWJjTV8tODE5SE10S0pBWHVMTkE2VWpBdlhJQnh1dnVFQXBYQ2FGZEJIR2tqN2hQckRUNjNPcVhhY3RYZV9GdzRSRHI3MS1zMEQ0SUpseVRQWndxaS1IU2U4NFZmU1NuT0VZaURsTkl4S2g1aFFGTU5RSHN1R3Vfdk9FTGQ0RF9UMnBRZW82X2RyYld5ajVxYjZlaDBYNUpMZEEyUS1nLXdMaUZtaVFXTnJmQS1CNVNfUS1PM3F6d21LNHItS09WRDZ3TXR4UEI1NmdlWVNJbkZJNUVPWnZsWnJLYVNlXzRaaXZfVmhNb1lUejBGNS1IT1J0dUNycnhWVDJkZGJ0QVBoSVp0UE9rd09iSWdWZm5yZ0pKMU5POUhab0JWYncyNjlFT0I4X0FWMW5yMEp2X3BPWGFaeElZTUhvS0MyTnEyZDZjR1paUE5VM0lqNGpvWUZUS0Z1TmNHTkJKSnVrTlhiRzRaZDFKM00wSzZRTFZOVVI1akNlQnRwbGZlaEZybXZKdXhRQU82N0w1dkU5VU4yeThTQVdjYmI0bTZEaGtJd2xQSmJXOWwzVFZ5NE44YlEtY3AzQzhDeDVPMUpRTlFRT0tiV3MxS19sRlNCZVladVhndXA3QlpEV245ZkM4aW05blU2V1M4UVZSTjR1bUlyN2E1dnlxbDV3OXVwZ1V5WUhOT3RXMHEydmFya1hzZzltd2U4aUFZSThIQWFXRUl4VDNPNWtaaVdFTmNNTm9VNTJwT3pmRGlva3pHWDFfQ0VRTlFRNE5BOWtEbjF6NlNpcDVuVkF6Vm9WSFQ3QTdDeHNBSElXS0E1Z0R4VDZCTFVaMVQ0RlFoNlJnSXlNQkN1Tnp5T0w5aXNhVXFWN1hvT3Nhazk1dGZnYTN4UmtVZDdKaVN3aFJyQlNRZ1Q0amxJRFVEWGhaYnAxajFrcGJENGNUVkNUdVFJQXdVQnFYc3hpaXhwZk50M2hYUUxrdXpaZzJETlRMN3RJSkFuT05CNmFsNl8xcElOSWVxZ1BvbXhtR0NqX1ZEYTZPVmtrbkFHaFI1QnBZRFllM0RTczlxcGpHN2ZEa1l3dVRZWEgwU2tuT1hhTXl0QlpfcGxpc3FpSTZaeFM2NkJKN3JqNjBvLTg5ZkF2eTBDNE9QVXBCNXc2WXhrSjJOMXZJT2dwWWk1ZjkwOFA2UFVlMWhaMmF3bVNySmp4Q3FGRk5DU2swY2kyeE9Ld3VTZmM5em5oNA?oc=5",
-          "title": "PM Reaffirms Automaker Commitments as Ford Expands Plant and Local Content Exceeds 50%",
-          "summary": "Prime Minister Anutin confirmed global carmakers continue investing in Thailand, highlighting Ford's factory acquisition and state policies enforcing over 50% domestic parts content.",
-          "why": "Ford's plant expansion coupled with the 50% local content mandate guarantees production volume for local Tier-1 and Tier-2 stamping and chassis metal parts manufacturers.",
-          "action": "Prioritize visits to stamping and fabricated metal suppliers serving Ford to lock in repeat abrasive contracts.",
+          "tag": "furniture",
+          "rating": "amber",
+          "source": "posttoday",
+          "date": "2026-02-20",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxXzVZOHRNaDlMYzJBM2F6S1FPc0Vkcy1Sc2JWRnl1VklJY2ZCSEpsOUJ0RG13b0I1cHBpXzBUOUhlSHdpdV9uV1cyZGJHT2pNaF83cw?oc=5",
+          "title": "ASEAN Furniture Sector Expands as Four Hubs Control 90% of Regional Exports",
+          "summary": "The ASEAN furniture industry continues steady export growth, with Thailand, Vietnam, Malaysia, and Indonesia capturing over 90% of total regional shipments. Manufacturers are ramping up production automation and high-end surface finishing to meet global export criteria.",
+          "why": "Export-oriented furniture manufacturing consumes high volumes of wide sanding belts, orbital sanding discs, and deburring abrasives for both wood and metal frames.",
+          "action": "Pitch bulk supply agreements for wide sanding belts and finish-sanding discs directly to major Thai wooden and metal furniture export factories.",
           "th": {
-            "title": "นายกฯ ยันค่ายรถโลกไม่ย้ายฐาน ฟอร์ดซื้อโรงงานขยายผลิต ดันใช้ชิ้นส่วนในประเทศเกิน 50%",
-            "summary": "นายกฯ อนุทิน ยืนยันค่ายรถยนต์ระดับโลกเดินหน้าลงทุนในไทยต่อเนื่อง เผยฟอร์ดเข้าซื้อโรงงานขนาดใหญ่เพื่อขยายการผลิต พร้อมผลักดันสัดส่วนชิ้นส่วนในประเทศเกิน 50%",
-            "why": "การขยายโรงงานของฟอร์ดและนโยบายบังคับใช้ชิ้นส่วนในประเทศเกิน 50% ช่วยรักษายอดผลิตของซัพพลายเออร์ปั๊มขึ้นรูปและชิ้นส่วนโครงสร้างโลหะที่เป็นผู้ใช้วัสดุขัดเป็นประจำ",
-            "action": "เร่งเข้าพบกลุ่มโรงงานปั๊มขึ้นรูปโลหะและชิ้นส่วนแชสซีที่ป้อนให้กับฟอร์ด เพื่อเสนอสัญญาจัดส่งวัสดุขัดต่อเนื่อง"
+            "title": "อุตสาหกรรมเฟอร์นิเจอร์อาเซียนเติบโต 4 ประเทศหลักครองสัดส่วนส่งออกกว่า 90%",
+            "summary": "ตลาดส่งออกเฟอร์นิเจอร์อาเซียนขยายตัวต่อเนื่อง โดยมีไทย เวียดนาม มาเลเซีย และอินโดนีเซีย ครองส่วนแบ่งส่งออกถึง 90% โรงงานเร่งยกระดับคุณภาพผิวงานเพื่อตอบสนองคำสั่งซื้อต่างประเทศ",
+            "why": "โรงงานเฟอร์นิเจอร์ส่งออกใช้สายพานขัดผืนกว้าง กระดาษทรายกลม และวัสดุขัดเก็บผิวโครงสร้างไม้และเหล็กในปริมาณมากอย่างสม่ำเสมอ",
+            "action": "เสนอขายสายพานขัดผ้าทรายและกระดาษทรายขัดเนียนสำหรับสายการผลิตเฟอร์นิเจอร์ไม้และโลหะส่งออกรายใหญ่ในไทย"
           }
         },
         {
           "id": "20261226-3",
-          "tag": "auto",
+          "tag": "steel",
           "rating": "amber",
-          "source": "Thaigov",
-          "date": "2026-09-10",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5bFRUbGJXWjBiUmNESkNibm82SDFOYUN3bmgzNTNXdXAzY1EzNGNYWXBqUlQxRDdwM05CeHhLbk1hQkhQZVRVT0VlaE93QQ?oc=5",
-          "title": "National EV Board Approves Tax Restructuring to Enforce Domestic Parts Sourcing",
-          "summary": "The National EV Policy Committee approved a revised excise tax structure designed to spur localized vehicle production and mandate the use of domestic components.",
-          "why": "Stricter local content rules tied to tax incentives compel auto parts suppliers to invest in localized metal stamping, machining, and surface-finishing lines.",
-          "action": "Target Tier-1 and Tier-2 component makers upgrading production lines to comply with EV tax rules, offering customized abrasive testing.",
+          "source": "กรมส่งเสริมการค้าระหว่างประเทศ (DITP)",
+          "date": "2025-06-06",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90ZHE5Qk8yNVFBYnRlQmR6emM0aVdZZ3VLY1N0YmFLdGk5VjFiczVRNGh4dlppaDBrZzM1ZnkwZW8tb0NtMVFwSUl4MjJMemdSd0tOVmhWSThzV1pUUVJXYlh3?oc=5",
+          "title": "US Imposes 50% Import Tariffs on Steel and Aluminum Products",
+          "summary": "The United States has raised tariffs on imported steel and aluminum products to 50%, prompting international fabricators and mills to realign trade flows. Downstream metal fabricators in Southeast Asia face cost realignments and tighter margins on export supply chains.",
+          "why": "Tariff headwinds pressure metal fabricators to minimize fabrication waste and operational costs, increasing their demand for cost-effective, durable grinding and polishing media.",
+          "action": "Highlight MK abrasives' cost-per-cut and long service life to industrial metal fabrication plants seeking to reduce operational consumables expenses.",
           "th": {
-            "title": "บอร์ดอีวีเคาะปรับโครงสร้างภาษี หนุนผลิตและใช้ชิ้นส่วนในประเทศ",
-            "summary": "บอร์ดอีวีเห็นชอบหลักการปรับโครงสร้างภาษีสรรพสามิตรถยนต์ไฟฟ้า เพื่อกระตุ้นการผลิตในประเทศและจูงใจให้ค่ายรถใช้ชิ้นส่วนที่ผลิตในไทยเข้าสู่ซัพพลายเชนระดับโลก",
-            "why": "เงื่อนไขภาษีที่ผูกกับชิ้นส่วนในประเทศจะกระตุ้นให้โรงงานชิ้นส่วนเร่งลงทุนในกระบวนการปั๊มขึ้นรูป กัดกลึง และขัดแต่งผิวโลหะในไทยมากขึ้น",
-            "action": "มุ่งเจาะกลุ่มโรงงานผลิตชิ้นส่วน Tier-1 และ Tier-2 ที่กำลังปรับปรุงไลน์ผลิตให้ได้ตามเกณฑ์ภาษีอีวี เพื่อส่งมอบตัวอย่างวัสดุขัดไปทดสอบ"
+            "title": "สหรัฐฯ ประกาศปรับขึ้นภาษีนำเข้าเหล็กและอะลูมิเนียมเป็น 50%",
+            "summary": "สหรัฐฯ ประกาศปรับขึ้นภาษีนำเข้าสินค้ากลุ่มเหล็กและอะลูมิเนียมสู่ระดับ 50% ส่งผลให้ห่วงโซ่การผลิตโลหะและผู้ส่งออกในภูมิภาคต้องปรับตัวรับแรงกดดันด้านต้นทุนและส่วนต่างกำไร",
+            "why": "แรงกดดันภาษีบีบให้โรงงานแปรรูปโลหะต้องลดต้นทุนการผลิต ซึ่งเปิดโอกาสให้ MK นำเสนอจานขัดและหินเจียรที่คุ้มค่าและทนทานกว่าคู่แข่ง",
+            "action": "ชูจุดขายด้านความคุ้มค่าและอายุการใช้งานที่ยาวนานของใบเจียร/จานทราย MK ให้แก่โรงงานแปรรูปโลหะที่ต้องการคุมงบสิ้นเปลือง"
           }
         }
       ],
@@ -985,53 +985,6 @@ window.NEWS_ARCHIVE = {
             "summary": "ศูนย์วิจัยกสิกรไทยประเมินว่าการส่งออกเฟอร์นิเจอร์ไทยในปี 2569 จะพลิกกลับมาหดตัว 4.5% หลังจากที่เติบโตสูงถึง 9.3% ในปี 2568 จากผลของการเร่งตุนสต็อกสินค้าในสหรัฐฯ และตลาดอสังหาฯ ที่ชะลอตัว",
             "why": "การหดตัวของยอดส่งออกเฟอร์นิเจอร์อาจทำให้โรงงานไม้ส่งออกชะลอการสั่งซื้อสายพานขัดไม้หน้ากว้าง จึงต้องเร่งกระจายความเสี่ยงไปยังตลาดในประเทศ",
             "action": "ชดเชยยอดขาย B2B โรงงานส่งออกที่อาจชะลอตัว ด้วยการรุกโปรโมตสินค้าขัดงานไม้สำหรับช่างและ DIY ผ่าน Shopee และ TikTok"
-          }
-        }
-      ],
-      "terms": {}
-    },
-    {
-      "date": "2026-12-12",
-      "summary": "Fresh industry developments are limited today as earlier announcements regarding EV tax structures and MRO investments continue to dominate the headlines. Today's updates focus on secondary aerospace feasibility studies, steel regulatory enforcement, and regional automotive supplier attraction.",
-      "directCount": 0,
-      "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มาก เนื่องจากประเด็นโครงสร้างภาษีอีวีและการลงทุนศูนย์ซ่อม MRO ที่รายงานไปก่อนหน้านี้ยังคงเป็นประเด็นหลักในรอบสัปดาห์ สำหรับวันนี้มีข้อมูลเพิ่มเติมเกี่ยวกับการศึกษาศูนย์ซ่อมอากาศยาน การกวดขันโรงงานเหล็กที่ไม่ได้มาตรฐาน และการเจรจาดึงดูดโรงงานผลิตยางล้อยานยนต์"
-      },
-      "items": [
-        {
-          "id": "20261212-1",
-          "tag": "aero",
-          "rating": "amber",
-          "source": "thansettakij",
-          "date": "2026-06-16",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pbFFnQlhiSG5UMVBfTjVmMUZtNXc4ZkYyOFljMVFtQlQwalZ5WUpidFlzX3prejlBWGoydDYzUUZXMlY4bE56VFUwZnZrLVJfWlRtV2t0Wi0xOWkzeVFLTUFJOVIwUQ?oc=5",
-          "title": "EECO Explores U-Tapao Aviation MRO Expansion with VietJet Study",
-          "summary": "The Eastern Economic Corridor Office (EECO) is advancing plans for the U-Tapao MRO hub while awaiting feasibility and investment proposals from VietJet.",
-          "why": "VietJet potentially joining U-Tapao alongside Thai Airways broadens the future pipeline for aerospace-grade abrasives and airframe surface preparation.",
-          "action": "Track VietJet's hangar study timeline to prepare compliant aerospace abrasive product specifications for future maintenance procurement.",
-          "th": {
-            "title": "EECO เดินหน้าขยายศูนย์ซ่อม MRO อู่ตะเภา รอผลศึกษาแผนลงทุนจากเวียตเจ็ท",
-            "summary": "สำนักงาน อีอีซี เร่งผลักดันศูนย์ซ่อมบำรุงอากาศยานอู่ตะเภา โดยอยู่ระหว่างรอผลการศึกษาและข้อเสนอการลงทุนจากสายการบินเวียตเจ็ท",
-            "why": "หากเวียตเจ็ทเข้าร่วมลงทุนในฮับอู่ตะเภาเพิ่มเติมจากการบินไทย จะช่วยขยายขนาดตลาดงานซ่อมบำรุงผิวอากาศยานและวัสดุขัดเกรดการบินในระยะยาว",
-            "action": "ติดตามความคืบหน้าการพัฒนาศูนย์ซ่อมเพื่อเตรียมความพร้อมด้านสเปกวัสดุขัดสำหรับการประมูลงานซ่อมบำรุงในอนาคต"
-          }
-        },
-        {
-          "id": "20261212-2",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "thairath.co.th",
-          "date": "2026-05-22",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yOEdKVkRNRnBpc1dWRGRuNzNtN1NHR09mSlc3eHpQem1iLUg4TVY0bkN2eDF4bWhhZ3JfTU5idGxKN2trZUJfS1hRMlkxZHQ5T29sTVBMdU5fTHR0V09GQ2h0c19ZSGRrVU9oaTI3eVQydWc?oc=5",
-          "title": "Ministry of Industry Cracks Down on Substandard Induction Furnace Steel Mills",
-          "summary": "Ten Thai steel associations commended the Ministry of Industry for enforcing strict legal action and shutting down substandard induction furnace (IF) steel facilities.",
-          "why": "Enforcing standards protects compliant domestic structural steel fabricators, stabilizing local demand for grinding discs, deburring tools, and heavy abrasives.",
-          "action": "Target abrasive sales efforts toward certified domestic steel fabricators that gain market share from the regulatory purge of substandard operators.",
-          "th": {
-            "title": "10 สมาคมเหล็กหนุนกระทรวงอุตสาหกรรม เดินหน้าปราบบริษัทผลิตเหล็กเตา IF ไร้มาตรฐาน",
-            "summary": "กลุ่ม 10 สมาคมเหล็กแสดงความพอใจที่กระทรวงอุตสาหกรรมบังคับใช้กฎหมายเข้มงวดและสั่งปิดโรงงานเหล็กเตาอินดักชั่น (IF) ที่ไม่ได้มาตรฐาน",
-            "why": "การกวาดล้างผู้ผลิตไร้มาตรฐานช่วยพยุงโรงงานแปรรูปเหล็กมาตรฐานในไทย ซึ่งเป็นกลุ่มลูกค้าหลักที่ใช้วัสดุขัด เจียร และลบครีบ",
-            "action": "มุ่งเจาะกลุ่มโรงงานแปรรูปเหล็กโครงสร้างที่ได้มาตรฐาน มอก. ซึ่งจะได้รับอานิสงส์และมีปริมาณการผลิตชิ้นงานเพิ่มขึ้น"
           }
         }
       ],
