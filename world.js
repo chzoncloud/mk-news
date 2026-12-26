@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-26",
-      "summary": "Today's briefing highlights precision micro-grinding growth in semiconductor manufacturing, evolving global trade dynamics for raw steel, and automotive industry manufacturing adjustments.",
+      "summary": "Today's briefing highlights critical supply chain and market shifts in global metal finishing, surface treatment additives, and structural steel trends. These signals point to evolving demand in industrial manufacturing and surface preparation.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปทิศทางวันนี้เน้นการเติบโตของการเจียรความละเอียดสูงในอุตสาหกรรมเซมิคอนดักเตอร์ การเปลี่ยนแปลงการค้าเหล็กโลก และการปรับตัวของภาคการผลิตยานยนต์"
+        "summary": "สรุปข่าวสารประจำวันนี้เน้นการเปลี่ยนแปลงของห่วงโซ่อุปทานและตลาดโลกในด้านการตกแต่งผิวโลหะ สารเติมแต่งสำหรับการเคลือบผิว และแนวโน้มเหล็กโครงสร้าง ซึ่งบ่งชี้ถึงความต้องการที่เปลี่ยนไปในภาคการผลิตอุตสาหกรรมและการเตรียมพื้นผิว"
       },
       "items": [
         {
           "id": "20261226-w1",
-          "tag": "abrasive",
+          "tag": "steel",
           "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-12-25",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMlU2eFFzT19Vd1NYMUcwRVh1TXJvNWowTUlfa0dNUG13MHFfNEJJZjZhamJtUjBXSzZxR3gxMVZseGloUnRBR1pGOHFOOUNzby15eXJjUE9sYUFTM3VoMXpCQW05Y251Uy1wSmJuNHBwTUxPamZfbE9Vdkh1dW13WEd6N0ZrU1ZBbjBUbE9xaTFGdW1hRENYbUY3XzhqT0RHOG83MURJVjU5anZfR2dJcE8wSWlObWlJWlBZaFVTU3BlTURobDFIYl9sd1U?oc=5",
-          "title": "Vitrified Abrasive Wheels Market Expands as Semiconductor Precision Grinding Demand Rises Through 2035",
-          "summary": "The global market for vitrified abrasive wheels is expanding significantly, driven by surging precision grinding requirements in the semiconductor sector.",
-          "why": "Highlights high-value growth sectors like electronics and semiconductors that require advanced precision grinding wheels, moving beyond traditional metalworking.",
-          "action": "Monitor high-precision vitrified wheel technologies and micro-finishing applications for future product line expansion.",
+          "source": "Progressive Policy Institute",
+          "date": "2026-09-23",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
+          "title": "American Industry Is Using Less Steel",
+          "summary": "Recent data reveals a structural decrease in steel consumption across major American industrial sectors, reflecting efficiency gains and material substitution.",
+          "why": "Lower steel usage directly impacts the volume of heavy grinding, deburring, and surface prep work required in metal fabrication.",
+          "action": "Monitor metal processing output closely and diversify target segments toward industries with stable steel or alternative alloy consumption.",
           "th": {
-            "title": "ตลาดล้อหินเจียรวิตริฟายด์ขยายตัวตามความต้องการเจียรความละเอียดสูงในอุตสาหกรรมเซมิคอนดักเตอร์",
-            "summary": "ตลาดล้อหินเจียรแบบวิตริฟายด์ทั่วโลกกำลังขยายตัวอย่างมาก ขับเคลื่อนโดยความต้องการเจียรความละเอียดสูงในกลุ่มเซมิคอนดักเตอร์",
-            "why": "ชี้ให้เห็นถึงตลาดกลุ่มใหม่ที่มีมูลค่าสูง เช่น อิเล็กทรอนิกส์และเซมิคอนดักเตอร์ ซึ่งต้องการล้อหินเจียรความละเอียดสูง นอกเหนือจากงานโลหะทั่วไป",
-            "action": "ติดตามเทคโนโลยีล้อหินเจียรวิตริฟายด์ความละเอียดสูงและการใช้งานการตกแต่งผิวระดับไมโครเพื่อโอกาสในการขยายสินค้า"
+            "title": "อุตสาหกรรมอเมริกันใช้เหล็กลดลง",
+            "summary": "ข้อมูลล่าสุดเผยให้เห็นการลดลงเชิงโครงสร้างของการบริโภคเหล็กในภาคอุตสาหกรรมหลักของสหรัฐฯ ซึ่งสะท้อนถึงประสิทธิภาพที่ดีขึ้นและการใช้วัสดุอื่นทดแทน",
+            "why": "การใช้เหล็กที่ลดลงส่งผลโดยตรงต่อปริมาณงานเจียรหนัก ลบคม และงานเตรียมผิวที่จำเป็นในกระบวนการผลิตโลหะ",
+            "action": "ติดตามผลผลิตแปรรูปโลหะอย่างใกล้ชิดและกระจายกลุ่มเป้าหมายไปยังอุตสาหกรรมที่มีการบริโภคเหล็กหรือโลหะผสมอื่นๆ ที่ยังคงที่"
           }
         },
         {
           "id": "20261226-w2",
-          "tag": "steel",
-          "rating": "green",
-          "source": "Reuters",
-          "date": "2026-04-02",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzdNYWRYM3hzTlpYRzJnQTBxYXBwbXlJdUthcER3X0pHWFBiTW5FQjVoS3lmWWZia19tZ2V0TzJ1SG5sZEdvejlMTnBDX0R1eUNpdHhma1ZtdlJWWFpJcWR1aTFsNUdETUo1UDZfR0R6RHpjX2pMOVRXNkJ3SHdIdG1xdWlnYktSWDZ1VDJvR1htTmlnczgyZlRONjBzQkhXY0tzSndnTUNXLTN4VEoxNA?oc=5",
-          "title": "Trump cuts US duty rates on steel, aluminum and copper derivative products",
-          "summary": "Policy adjustments have led to reduced U.S. duty rates on imported steel, aluminum, and related derivative products, impacting global supply chains.",
-          "why": "Tariff and duty changes directly influence raw material costs, local manufacturing competitiveness, and metal fabrication activity in major export markets.",
-          "action": "Keep an eye on how steel import pricing shifts affect the production costs and purchasing power of our B2B metalworking clients.",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10TVNUVVlScmhhc1JDQ2FXMUJVUnk4Y1l0NEdHQW93bkZpVUhoSC1Ia01lYk5YRjMzanJCTklyak14NkdXSU1BeWZ6ZE5odnRtZ0NXTmUyLWV4VXRzRHd1cEJHSHplc25GV25TVkNXeXV3YW5EWXNiU3BRUQ?oc=5",
+          "title": "Coating Additives Market Size, Share & Growth Report, 2034",
+          "summary": "The global coating additives market is expanding steadily, driven by high-performance requirements in automotive and industrial applications.",
+          "why": "Advanced surface coatings often require rigorous surface preparation and sanding between layers to ensure proper adhesion.",
+          "action": "Keep an eye on high-performance coating trends to align our abrasive surface profile offerings with modern paint systems.",
           "th": {
-            "title": "ทรัมป์ปรับลดอัตราภาษีนำเข้าผลิตภัณฑ์แปรรูปเหล็ก อะลูมิเนียม และทองแดงของสหรัฐฯ",
-            "summary": "การปรับเปลี่ยนนโยบายส่งผลให้อัตราภาษีนำเข้าเหล็ก อะลูมิเนียม และผลิตภัณฑ์เกี่ยวเนื่องในสหรัฐฯ ลดลง ซึ่งส่งผลกระทบต่อห่วงโซ่อุปทานทั่วโลก",
-            "why": "การเปลี่ยนแปลงด้านภาษีส่งผลโดยตรงต่อต้นทุนวัตถุดิบ ความสามารถในการแข่งขันของการผลิตในท้องถิ่น และกิจกรรมการแปรรูปโลหะในตลาดส่งออกหลัก",
-            "action": "ติดตามว่าราคานำเข้าเหล็กที่เปลี่ยนไปส่งผลกระทบต่อต้นทุนการผลิตและกำลังซื้อของลูกค้ากลุ่มงานโลหะอย่างไร"
+            "title": "รายงานขนาด ส่วนแบ่ง และการเติบโตของตลาดสารเติมแต่งสารเคลือบ ปี 2034",
+            "summary": "ตลาดสารเติมแต่งสารเคลือบผิวทั่วโลกกำลังขยายตัวอย่างต่อเนื่อง ขับเคลื่อนด้วยความต้องการประสิทธิภาพสูงในงานยานยนต์และอุตสาหกรรม",
+            "why": "สารเคลือบผิวขั้นสูงมักต้องอาศัยการเตรียมพื้นผิวและการขัดกระดาษทรายที่เข้มงวดระหว่างชั้น เพื่อให้มั่นใจว่าการยึดเกาะสมบูรณ์",
+            "action": "ติดตามแนวโน้มสารเคลือบประสิทธิภาพสูงเพื่อให้สอดคล้องกับผลิตภัณฑ์กระดาษทรายและโปรไฟล์พื้นผิวของเรา"
           }
         },
         {
           "id": "20261226-w3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive News",
-          "date": "2026-10-27",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUJfVkZHR05MSjFfSVpWeWRYbTJydDU4dW85TFNpWENDc1hOVk9MY1RzZzk1Q2lOTk9Vd1pZa2lLZmtsMEdxSFpBbnNIdk4wcFNfUHlpaUU3Q25UUUdqOG91Y3RTeW5Pc2hIdDluQW40SEUtbnZ1MmJyZ3VJOVVsbDNHRldrQQ?oc=5",
-          "title": "How the U.S. is becoming an outlier in the global EV race",
-          "summary": "The United States is showing unique adoption patterns and manufacturing trajectories compared to Europe and China in the global electric vehicle transition.",
-          "why": "Automotive manufacturing shifts dictate future requirements for body-in-white prep, stamping deburring, and lightweight component finishing.",
-          "action": "Maintain awareness of regional automotive manufacturing trends to anticipate shifts in demand for specialized automotive abrasives.",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Montgomery Advertiser",
+          "date": "2026-11-17",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeHpFdkUzX0lxazFUaE5JcEQ5UWRieG1hSTNYbWhvei1fbWlIWVRxakVDa3dOM1pyR3ZsSmZrclJVaFZiY2pHRmNPdUlRd0xxdWhGVkhxaFg4SFVPaHdWYUZ2Z3M0alRfNHhLR3pveEdtb1VoMHZ3cmI0emZmWXJYYnRXeHZfdXF2ZWhpckFqN0NlbFVBekVlYVM4Ylp1ZXowMjJKYVVFakdDU3YydmdOa3c0dGh0Rjl1Y0xjSkhjZU5KYk1hN0FLMjJtcDlWYnNfSW5LeVJZZUc?oc=5",
+          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
+          "summary": "A new competitive ranking highlights key international players and technologies dominating the metal surface finishing supply chain in China.",
+          "why": "Understanding regional manufacturing leaders helps us benchmark competitor capabilities and material pricing in the broader Asian market.",
+          "action": "Analyze the finishing solutions and technological edges of these top suppliers to identify potential sourcing or product benchmarking opportunities.",
           "th": {
-            "title": "สหรัฐฯ กลายเป็นประเทศนอกกลุ่มในกระแสการแข่งขันรถยนต์ไฟฟ้าโลกอย่างไร",
-            "summary": "สหรัฐอเมริกาแสดงรูปแบบการเติบโตและแนวทางการผลิตที่แตกต่างจากยุโรปและจีนในการเปลี่ยนผ่านสู่ยานยนต์ไฟฟ้า",
-            "why": "การเปลี่ยนแปลงในการผลิตยานยนต์กำหนดความต้องการในอนาคตสำหรับการเตรียมผิวตัวถัง การลบคมงานปั๊ม และการขัดแต่งชิ้นส่วนน้ำหนักเบา",
-            "action": "ติดตามแนวโน้มการผลิตยานยนต์ในแต่ละภูมิภาคเพื่อคาดการณ์การเปลี่ยนแปลงความต้องการกระดาษทรายและอุปกรณ์ขัดสำหรับยานยนต์"
+            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะชั้นนำในจีน: การจัดอันดับและเปรียบเทียบ",
+            "summary": "การจัดอันดับการแข่งขันครั้งใหม่เน้นย้ำถึงผู้เล่นและเทคโนโลยีระดับนานาชาติสำคัญที่ครองตลาดห่วงโซ่อุปทานการตกแต่งผิวโลหะในประเทศจีน",
+            "why": "การทำความเข้าใจผู้นำการผลิตในภูมิภาคช่วยให้เราสามารถเปรียบเทียบศักยภาพของคู่แข่งและราคาสวัสดุในตลาดเอเชียโดยรวมได้",
+            "action": "วิเคราะห์โซลูชันการขัดแต่งและจุดได้เปรียบทางเทคโนโลยีของซัพพลายเออร์ชั้นนำเหล่านี้ เพื่อหาโอกาสในการจัดซื้อหรือเปรียบเทียบผลิตภัณฑ์"
           }
         }
       ]
