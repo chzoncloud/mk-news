@@ -4,64 +4,82 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-26",
-      "summary": "Today's briefing highlights critical supply chain and market shifts in global metal finishing, surface treatment additives, and structural steel trends. These signals point to evolving demand in industrial manufacturing and surface preparation.",
+      "summary": "Today's briefing focuses on semiconductor precision grinding advancements and the expanding global market for coated abrasives. While auto and steel sectors face consolidation, emerging high-tech applications like vitrified wheels show strong future demand.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข่าวสารประจำวันนี้เน้นการเปลี่ยนแปลงของห่วงโซ่อุปทานและตลาดโลกในด้านการตกแต่งผิวโลหะ สารเติมแต่งสำหรับการเคลือบผิว และแนวโน้มเหล็กโครงสร้าง ซึ่งบ่งชี้ถึงความต้องการที่เปลี่ยนไปในภาคการผลิตอุตสาหกรรมและการเตรียมพื้นผิว"
+        "summary": "รายงานแนวโน้มวันนี้เน้นไปที่ความก้าวหน้าของการเจียรความแม่นยำสูงสำหรับเซมิคอนดักเตอร์ และตลาดวัสดุขัดถูแบบเคลือบที่กำลังเติบโต แม้ว่าอุตสาหกรรมยานยนต์และเหล็กจะเผชิญกับการปรับโครงสร้าง แต่แอปพลิเคชันไฮเทคใหม่ๆ เช่น ล้อหินเจียรเซรามิกกำลังแสดงให้เห็นถึงความต้องการที่แข็งแกร่งในอนาคต"
       },
       "items": [
         {
           "id": "20261226-w1",
-          "tag": "steel",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Recent data reveals a structural decrease in steel consumption across major American industrial sectors, reflecting efficiency gains and material substitution.",
-          "why": "Lower steel usage directly impacts the volume of heavy grinding, deburring, and surface prep work required in metal fabrication.",
-          "action": "Monitor metal processing output closely and diversify target segments toward industries with stable steel or alternative alloy consumption.",
+          "source": "IndexBox",
+          "date": "2026-12-25",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMlU2eFFzT19Vd1NYMUcwRVh1TXJvNWowTUlfa0dNUG13MHFfNEJJZjZhamJtUjBXSzZxR3gxMVZseGloUnRBR1pGOHFOOUNzby15eXJjUE9sYUFTM3VoMXpCQW05Y251Uy1wSmJuNHBwTUxPamZfbE9Vdkh1dW13WEd6N0ZrU1ZBbjBUbE9xaTFGdW1hRENYbUY3XzhqT0RHOG83MURJVjU5anZfR2dJcE8wSWlObWlJWlBZaFVTU3BlTURobDFIYl9sd1U?oc=5",
+          "title": "Vitrified Abrasive Wheels Market Expands as Semiconductor Precision Grinding Demand Rises Through 2035",
+          "summary": "The market for vitrified abrasive wheels is experiencing growth driven by increased demand for high-precision grinding in semiconductor manufacturing.",
+          "why": "Signals strong high-margin growth in ultra-precise grinding tools, moving beyond general metalworking into electronics.",
+          "action": "Monitor high-precision vitrified grinding applications and specialized bond technologies.",
           "th": {
-            "title": "อุตสาหกรรมอเมริกันใช้เหล็กลดลง",
-            "summary": "ข้อมูลล่าสุดเผยให้เห็นการลดลงเชิงโครงสร้างของการบริโภคเหล็กในภาคอุตสาหกรรมหลักของสหรัฐฯ ซึ่งสะท้อนถึงประสิทธิภาพที่ดีขึ้นและการใช้วัสดุอื่นทดแทน",
-            "why": "การใช้เหล็กที่ลดลงส่งผลโดยตรงต่อปริมาณงานเจียรหนัก ลบคม และงานเตรียมผิวที่จำเป็นในกระบวนการผลิตโลหะ",
-            "action": "ติดตามผลผลิตแปรรูปโลหะอย่างใกล้ชิดและกระจายกลุ่มเป้าหมายไปยังอุตสาหกรรมที่มีการบริโภคเหล็กหรือโลหะผสมอื่นๆ ที่ยังคงที่"
+            "title": "ตลาดล้อหินเจียรวิต리ไฟด์ขยายตัวตามความต้องการเจียรความแม่นยำสูงในเซมิคอนดักเตอร์",
+            "summary": "ตลาดล้อหินเจียรแบบวิตรีไฟด์เติบโตขึ้นจากความต้องการที่เพิ่มขึ้นสำหรับการเจียรความแม่นยำสูงในกระบวนการผลิตเซมิคอนดักเตอร์",
+            "why": "บ่งชี้ถึงการเติบโตของเครื่องมือเจียรความแม่นยำสูงที่มีมูลค่าสูง ซึ่งก้าวข้ามงานโลหะทั่วไปสู่อุตสาหกรรมอิเล็กทรอนิกส์",
+            "action": "ติดตามการใช้งานการเจียรแบบวิตรีไฟด์ความแม่นยำสูงและเทคโนโลยีการประสานเม็ดทรายเฉพาะทาง"
           }
         },
         {
           "id": "20261226-w2",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10TVNUVVlScmhhc1JDQ2FXMUJVUnk4Y1l0NEdHQW93bkZpVUhoSC1Ia01lYk5YRjMzanJCTklyak14NkdXSU1BeWZ6ZE5odnRtZ0NXTmUyLWV4VXRzRHd1cEJHSHplc25GV25TVkNXeXV3YW5EWXNiU3BRUQ?oc=5",
-          "title": "Coating Additives Market Size, Share & Growth Report, 2034",
-          "summary": "The global coating additives market is expanding steadily, driven by high-performance requirements in automotive and industrial applications.",
-          "why": "Advanced surface coatings often require rigorous surface preparation and sanding between layers to ensure proper adhesion.",
-          "action": "Keep an eye on high-performance coating trends to align our abrasive surface profile offerings with modern paint systems.",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Future Market Insights",
+          "date": "2026-11-06",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Rakt6cUVkZDY4QlpEOTdzQlVzbEtBSUxDVFNtRDlVNnpHbno0WWJMWHRuWUpkSGJiMTZfWmd4VG03MTFuZWh4V3ZxN2VJaVMxVDFpcDRjRnotVUxFT05PREwwdVE5Z1hTMzN0aUlB?oc=5",
+          "title": "Abrasive Market Size, Share, Trends 2036",
+          "summary": "Long-term market forecasts project steady expansion for the global abrasives industry through 2036, driven by rising industrial manufacturing output.",
+          "why": "Confirms long-term macro tailwinds for our core business category.",
+          "action": "Align long-term inventory planning with steady industrial growth projections.",
           "th": {
-            "title": "รายงานขนาด ส่วนแบ่ง และการเติบโตของตลาดสารเติมแต่งสารเคลือบ ปี 2034",
-            "summary": "ตลาดสารเติมแต่งสารเคลือบผิวทั่วโลกกำลังขยายตัวอย่างต่อเนื่อง ขับเคลื่อนด้วยความต้องการประสิทธิภาพสูงในงานยานยนต์และอุตสาหกรรม",
-            "why": "สารเคลือบผิวขั้นสูงมักต้องอาศัยการเตรียมพื้นผิวและการขัดกระดาษทรายที่เข้มงวดระหว่างชั้น เพื่อให้มั่นใจว่าการยึดเกาะสมบูรณ์",
-            "action": "ติดตามแนวโน้มสารเคลือบประสิทธิภาพสูงเพื่อให้สอดคล้องกับผลิตภัณฑ์กระดาษทรายและโปรไฟล์พื้นผิวของเรา"
+            "title": "ขนาด ส่วนแบ่ง และแนวโน้มตลาดวัสดุขัดถูถึงปี 2036",
+            "summary": "การคาดการณ์ตลาดระยะยาวระบุว่าอุตสาหกรรมวัสดุขัดถูทั่วโลกจะเติบโตอย่างต่อเนื่องจนถึงปี 2036 ซึ่งขับเคลื่อนโดยผลผลิตการผลิตภาคอุตสาหกรรมที่เพิ่มขึ้น",
+            "why": "ยืนยันแนวโน้มเชิงบวกในระยะยาวสำหรับหมวดหมู่ธุรกิจหลักของเรา",
+            "action": "ปรับการวางแผนสินค้าคงคลังระยะยาวให้สอดคล้องกับการคาดการณ์การเติบโตของภาคอุตสาหกรรม"
           }
         },
         {
           "id": "20261226-w3",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Montgomery Advertiser",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeHpFdkUzX0lxazFUaE5JcEQ5UWRieG1hSTNYbWhvei1fbWlIWVRxakVDa3dOM1pyR3ZsSmZrclJVaFZiY2pHRmNPdUlRd0xxdWhGVkhxaFg4SFVPaHdWYUZ2Z3M0alRfNHhLR3pveEdtb1VoMHZ3cmI0emZmWXJYYnRXeHZfdXF2ZWhpckFqN0NlbFVBekVlYVM4Ylp1ZXowMjJKYVVFakdDU3YydmdOa3c0dGh0Rjl1Y0xjSkhjZU5KYk1hN0FLMjJtcDlWYnNfSW5LeVJZZUc?oc=5",
-          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
-          "summary": "A new competitive ranking highlights key international players and technologies dominating the metal surface finishing supply chain in China.",
-          "why": "Understanding regional manufacturing leaders helps us benchmark competitor capabilities and material pricing in the broader Asian market.",
-          "action": "Analyze the finishing solutions and technological edges of these top suppliers to identify potential sourcing or product benchmarking opportunities.",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Market Research Future",
+          "date": "2026-12-22",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mZllSOV9OY2h5RnNMTk54ZmNTQVdqcVJsR2FzMHZBUHVQZHdzVkRXUlZlU1pRVU9BU1ZzZExoT19uRmRFQllDblVySEstdXptY1U0R3pDUWRqN2pkVmg5dTF2QzJud1pMS1BwTDdxVGFXcHB2WWsxZA?oc=5",
+          "title": "Automotive Industry 2026, Size, Company, Growth, Trends 2035",
+          "summary": "The global automotive sector continues to shift production footprints and navigate supply chain adjustments heading toward the next decade.",
+          "why": "Automotive manufacturing is a major consumer of coated and bonded abrasives for body panels and powertrain finishing.",
+          "action": "Keep track of shifting automotive manufacturing hubs to anticipate regional abrasives demand.",
           "th": {
-            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะชั้นนำในจีน: การจัดอันดับและเปรียบเทียบ",
-            "summary": "การจัดอันดับการแข่งขันครั้งใหม่เน้นย้ำถึงผู้เล่นและเทคโนโลยีระดับนานาชาติสำคัญที่ครองตลาดห่วงโซ่อุปทานการตกแต่งผิวโลหะในประเทศจีน",
-            "why": "การทำความเข้าใจผู้นำการผลิตในภูมิภาคช่วยให้เราสามารถเปรียบเทียบศักยภาพของคู่แข่งและราคาสวัสดุในตลาดเอเชียโดยรวมได้",
-            "action": "วิเคราะห์โซลูชันการขัดแต่งและจุดได้เปรียบทางเทคโนโลยีของซัพพลายเออร์ชั้นนำเหล่านี้ เพื่อหาโอกาสในการจัดซื้อหรือเปรียบเทียบผลิตภัณฑ์"
+            "title": "อุตสาหกรรมยานยนต์ปี 2026: ขนาด บริษัท การเติบโต และแนวโน้มถึงปี 2035",
+            "summary": "ภาคยานยนต์ทั่วโลกยังคงปรับเปลี่ยนฐานการผลิตและรับมือกับการปรับห่วงโซ่อุปทานมุ่งสู่ทศวรรษหน้า",
+            "why": "การผลิตยานยนต์เป็นผู้บริโภครายใหญ่ของกระดาษทรายและหินเจียร สำหรับงานตกแต่งพื้นผิวตัวถังและชิ้นส่วนเครื่องยนต์",
+            "action": "ติดตามการย้ายฐานการผลิตยานยนต์เพื่อคาดการณ์ความต้องการใช้วัสดุขัดถูในแต่ละภูมิภาค"
+          }
+        },
+        {
+          "id": "20261226-w4",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Statista",
+          "date": "2026-11-26",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91ZzV2Q2l5TGtPMXlqUGk1WkJiZWdGX3l0Y0xQY09tY0RDZ280aFlBd1picUl6cS1TRk5vOkthTHRaSGlKOU9tSkxBa3djT2o0dHdFUlYtNjdWX0dlcFIzM0R3?oc=5",
+          "title": "Topic: Steel industry worldwide",
+          "summary": "Global steel market data highlights ongoing production adjustments, pricing pressures, and evolving trade regulations worldwide.",
+          "why": "Steel fabrication volume directly dictates local demand for heavy-duty grinding wheels and cutting discs.",
+          "action": "Cross-check steel stockist activity to gauge near-term industrial workshop demand for metalworking abrasives.",
+          "th": {
+            "title": "หัวข้อ: อุตสาหกรรมเหล็กทั่วโลก",
+            "summary": "ข้อมูลตลาดเหล็กทั่วโลกเน้นย้ำถึงการปรับเปลี่ยนการผลิต ความกดดันด้านราคา และกฎระเบียบการค้าที่เปลี่ยนแปลงไป",
+            "why": "ปริมาณการผลิตและแปรรูปเหล็กส่งผลโดยตรงต่อความต้องการใช้ใบตัดและใบเจียรในโรงงานอุตสาหกรรม",
+            "action": "ตรวจสอบกิจกรรมของศูนย์บริการเหล็กเพื่อประเมินความต้องการใช้วัสดุขัดถูในระยะสั้น"
           }
         }
       ]
