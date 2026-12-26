@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "days": [
+    {
+      "date": "2026-12-26",
+      "summary": "Today's briefing highlights precision micro-grinding growth in semiconductor manufacturing, evolving global trade dynamics for raw steel, and automotive industry manufacturing adjustments.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปทิศทางวันนี้เน้นการเติบโตของการเจียรความละเอียดสูงในอุตสาหกรรมเซมิคอนดักเตอร์ การเปลี่ยนแปลงการค้าเหล็กโลก และการปรับตัวของภาคการผลิตยานยนต์"
+      },
+      "items": [
+        {
+          "id": "20261226-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "IndexBox",
+          "date": "2026-12-25",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMlU2eFFzT19Vd1NYMUcwRVh1TXJvNWowTUlfa0dNUG13MHFfNEJJZjZhamJtUjBXSzZxR3gxMVZseGloUnRBR1pGOHFOOUNzby15eXJjUE9sYUFTM3VoMXpCQW05Y251Uy1wSmJuNHBwTUxPamZfbE9Vdkh1dW13WEd6N0ZrU1ZBbjBUbE9xaTFGdW1hRENYbUY3XzhqT0RHOG83MURJVjU5anZfR2dJcE8wSWlObWlJWlBZaFVTU3BlTURobDFIYl9sd1U?oc=5",
+          "title": "Vitrified Abrasive Wheels Market Expands as Semiconductor Precision Grinding Demand Rises Through 2035",
+          "summary": "The global market for vitrified abrasive wheels is expanding significantly, driven by surging precision grinding requirements in the semiconductor sector.",
+          "why": "Highlights high-value growth sectors like electronics and semiconductors that require advanced precision grinding wheels, moving beyond traditional metalworking.",
+          "action": "Monitor high-precision vitrified wheel technologies and micro-finishing applications for future product line expansion.",
+          "th": {
+            "title": "ตลาดล้อหินเจียรวิตริฟายด์ขยายตัวตามความต้องการเจียรความละเอียดสูงในอุตสาหกรรมเซมิคอนดักเตอร์",
+            "summary": "ตลาดล้อหินเจียรแบบวิตริฟายด์ทั่วโลกกำลังขยายตัวอย่างมาก ขับเคลื่อนโดยความต้องการเจียรความละเอียดสูงในกลุ่มเซมิคอนดักเตอร์",
+            "why": "ชี้ให้เห็นถึงตลาดกลุ่มใหม่ที่มีมูลค่าสูง เช่น อิเล็กทรอนิกส์และเซมิคอนดักเตอร์ ซึ่งต้องการล้อหินเจียรความละเอียดสูง นอกเหนือจากงานโลหะทั่วไป",
+            "action": "ติดตามเทคโนโลยีล้อหินเจียรวิตริฟายด์ความละเอียดสูงและการใช้งานการตกแต่งผิวระดับไมโครเพื่อโอกาสในการขยายสินค้า"
+          }
+        },
+        {
+          "id": "20261226-w2",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Reuters",
+          "date": "2026-04-02",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzdNYWRYM3hzTlpYRzJnQTBxYXBwbXlJdUthcER3X0pHWFBiTW5FQjVoS3lmWWZia19tZ2V0TzJ1SG5sZEdvejlMTnBDX0R1eUNpdHhma1ZtdlJWWFpJcWR1aTFsNUdETUo1UDZfR0R6RHpjX2pMOVRXNkJ3SHdIdG1xdWlnYktSWDZ1VDJvR1htTmlnczgyZlRONjBzQkhXY0tzSndnTUNXLTN4VEoxNA?oc=5",
+          "title": "Trump cuts US duty rates on steel, aluminum and copper derivative products",
+          "summary": "Policy adjustments have led to reduced U.S. duty rates on imported steel, aluminum, and related derivative products, impacting global supply chains.",
+          "why": "Tariff and duty changes directly influence raw material costs, local manufacturing competitiveness, and metal fabrication activity in major export markets.",
+          "action": "Keep an eye on how steel import pricing shifts affect the production costs and purchasing power of our B2B metalworking clients.",
+          "th": {
+            "title": "ทรัมป์ปรับลดอัตราภาษีนำเข้าผลิตภัณฑ์แปรรูปเหล็ก อะลูมิเนียม และทองแดงของสหรัฐฯ",
+            "summary": "การปรับเปลี่ยนนโยบายส่งผลให้อัตราภาษีนำเข้าเหล็ก อะลูมิเนียม และผลิตภัณฑ์เกี่ยวเนื่องในสหรัฐฯ ลดลง ซึ่งส่งผลกระทบต่อห่วงโซ่อุปทานทั่วโลก",
+            "why": "การเปลี่ยนแปลงด้านภาษีส่งผลโดยตรงต่อต้นทุนวัตถุดิบ ความสามารถในการแข่งขันของการผลิตในท้องถิ่น และกิจกรรมการแปรรูปโลหะในตลาดส่งออกหลัก",
+            "action": "ติดตามว่าราคานำเข้าเหล็กที่เปลี่ยนไปส่งผลกระทบต่อต้นทุนการผลิตและกำลังซื้อของลูกค้ากลุ่มงานโลหะอย่างไร"
+          }
+        },
+        {
+          "id": "20261226-w3",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive News",
+          "date": "2026-10-27",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUJfVkZHR05MSjFfSVpWeWRYbTJydDU4dW85TFNpWENDc1hOVk9MY1RzZzk1Q2lOTk9Vd1pZa2lLZmtsMEdxSFpBbnNIdk4wcFNfUHlpaUU3Q25UUUdqOG91Y3RTeW5Pc2hIdDluQW40SEUtbnZ1MmJyZ3VJOVVsbDNHRldrQQ?oc=5",
+          "title": "How the U.S. is becoming an outlier in the global EV race",
+          "summary": "The United States is showing unique adoption patterns and manufacturing trajectories compared to Europe and China in the global electric vehicle transition.",
+          "why": "Automotive manufacturing shifts dictate future requirements for body-in-white prep, stamping deburring, and lightweight component finishing.",
+          "action": "Maintain awareness of regional automotive manufacturing trends to anticipate shifts in demand for specialized automotive abrasives.",
+          "th": {
+            "title": "สหรัฐฯ กลายเป็นประเทศนอกกลุ่มในกระแสการแข่งขันรถยนต์ไฟฟ้าโลกอย่างไร",
+            "summary": "สหรัฐอเมริกาแสดงรูปแบบการเติบโตและแนวทางการผลิตที่แตกต่างจากยุโรปและจีนในการเปลี่ยนผ่านสู่ยานยนต์ไฟฟ้า",
+            "why": "การเปลี่ยนแปลงในการผลิตยานยนต์กำหนดความต้องการในอนาคตสำหรับการเตรียมผิวตัวถัง การลบคมงานปั๊ม และการขัดแต่งชิ้นส่วนน้ำหนักเบา",
+            "action": "ติดตามแนวโน้มการผลิตยานยนต์ในแต่ละภูมิภาคเพื่อคาดการณ์การเปลี่ยนแปลงความต้องการกระดาษทรายและอุปกรณ์ขัดสำหรับยานยนต์"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "summary": "Today's global trend briefing focuses on manufacturing innovations in coatings, shifting EV manufacturing dynamics, and evolving global steel and metal markets.",
@@ -812,70 +876,6 @@ window.WORLD_ARCHIVE = {
             "summary": "การวิเคราะห์การเติบโตของตลาดการหล่อโลหะทั่วโลกเน้นย้ำถึงการขยายตัวของการใช้งานในอุตสาหกรรมและการคาดการณ์ระยะยาวถึงปี 2034",
             "why": "กระบวนการหล่อโลหะทำให้เกิดครีบและผิวที่ขรุขระจำนวนมาก ซึ่งต้องพึ่งพาหินเจียร สายพานขัด และวัสดุกำจัดครีบสำหรับงานหนัก",
             "action": "ระบุโรงหล่อและอุตสาหกรรมขึ้นรูปโลหะหลักเพื่อเป็นเป้าหมายสำคัญสำหรับโซลูชันงานเจียรและลบคมงานหนัก"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-12",
-      "summary": "Today's global intelligence briefing highlights key shifts in automotive coating technologies, steel market tariff pressures, and specialized surface finishing sectors like diamond tools for hard materials.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปข้อมูลแนวโน้มโลกประจำวันนี้ เน้นการเปลี่ยนแปลงสำคัญในเทคโนโลยีสีเคลือบยานยนต์ แรงกดดันด้านภาษีในตลาดเหล็ก และกลุ่มธุรกิจเก็บผิวงานเฉพาะทาง เช่น เครื่องมือเพชรสำหรับวัสดุแข็ง"
-      },
-      "items": [
-        {
-          "id": "20261212-w1",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "The coatings industry is focusing on next-generation innovations driven by sustainability requirements and digital integration in manufacturing.",
-          "why": "Surface coatings and abrasive preparation go hand-in-hand; innovations in coating technology often require new pre-treatment and sanding methods.",
-          "action": "Monitor how eco-friendly and digitalized coating processes impact surface prep requirements.",
-          "th": {
-            "title": "กำหนดอนาคตใหม่แห่งงานเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
-            "summary": "อุตสาหกรรมสีเคลือบกำลังมุ่งเน้นนวัตกรรมยุคใหม่ที่ขับเคลื่อนด้วยข้อกำหนดด้านความยั่งยืนและการบูรณาการดิจิทัลในการผลิต",
-            "why": "งานเคลือบพื้นผิวและกระบวนการเตรียมผิวด้วยกระดาษทรายต้องทำควบคู่กัน นวัตกรรมสีเคลือบมักต้องการวิธีการเตรียมผิวและการขัดที่เปลี่ยนไป",
-            "action": "ติดตามว่ากระบวนการเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมและดิจิทัลส่งผลอย่างไรต่อความต้องการเตรียมพื้นผิว"
-          }
-        },
-        {
-          "id": "20261212-w2",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "S&P Global",
-          "date": "2026-08-26",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSTV3V2x5a3VpR2djdXk5WGRoQzBMX2RJLUEwWTlqbm96TzFQTktCeUtLcG9TamR2cy01X2lMbExCS1ZOTGcwNGEyeTNOTG5TVFFjSXR3dkg2ZXJ5NlN4RkpWdnZESnNFSkkydmZrbUFnampIRWlxRUxCWnBIUkppWlpkanpNWnNabXJNcUsxN3NDT1UzekQ3ZUYwVGgwSHpMVWExbFBRQzV2UEpWc09lTE5xRW41RmcxRmI4T0l6M3BaZURDUE9fMGdqNnlvdlZuOHhkMDR6UEw?oc=5",
-          "title": "Metal industry flags cost, market concerns over Canada-US trade war",
-          "summary": "Steel and metal producers are raising concerns over mounting costs and market volatility driven by shifting trade policies and tariffs.",
-          "why": "Metal costs directly impact fabrication, machining, and grinding volumes in local and global manufacturing supply chains.",
-          "action": "Keep an eye on metal price fluctuations as they influence customer demand for cutting and grinding consumables.",
-          "th": {
-            "title": "อุตสาหกรรมโลหะกังวลเรื่องต้นทุนและตลาดจากสงครามการค้าระหว่างแคนาดาและสหรัฐฯ",
-            "summary": "ผู้ผลิตเหล็กและโลหะแสดงความกังวลเกี่ยวกับต้นทุนที่เพิ่มขึ้นและความผันผวนของตลาดจากนโยบายการค้าและภาษีที่เปลี่ยนไป",
-            "why": "ต้นทุนโลหะส่งผลโดยตรงต่อปริมาณงานขึ้นรูป การตัดแต่ง และการเจียรในห่วงโซ่อุปทานการผลิตทั้งในและต่างประเทศ",
-            "action": "ติดตามความผันผวนของราคาโลหะ เนื่องจากมีผลต่อความต้องการใช้วัสดุสิ้นเปลืองสำหรับตัดและเจียรของลูกค้า"
-          }
-        },
-        {
-          "id": "20261212-w3",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "The Detroit News",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
-          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
-          "summary": "Recent industry benchmarking highlights top global suppliers of diamond flap discs for hard materials like stone, glass, and ceramics.",
-          "why": "Diamond abrasives represent high-value, high-performance finishing tools for hard surfaces, signaling a shift toward specialized technical products.",
-          "action": "Evaluate our product portfolio for high-end diamond and superabrasive applications in hard materials.",
-          "th": {
-            "title": "จัดอันดับ 10 ผู้ผลิตแผ่นขัดเงาเพชร (Diamond Flap Disc) ชั้นนำสำหรับหิน กระจก และเซรามิก",
-            "summary": "การจัดอันดับล่าสุดในอุตสาหกรรมเผยให้เห็นผู้ผลิตแผ่นขัดเพชรชั้นนำระดับโลกสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
-            "why": "วัสดุขัดเพชรคือเครื่องมือตกแต่งผิวที่มีมูลค่าสูงและมีประสิทธิภาพสูงสำหรับพื้นผิวแข็ง สะท้อนถึงแนวโน้มความต้องการสินค้าเชิงเทคนิคเฉพาะทาง",
-            "action": "ประเมินกลุ่มผลิตภัณฑ์ของเราสำหรับงานที่ใช้เพชรและวัสดุขัดความแข็งสูงในงานวัสดุแข็ง"
           }
         }
       ]
