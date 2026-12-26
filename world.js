@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "days": [
+    {
+      "date": "2026-12-27",
+      "summary": "Today's briefing focuses on global manufacturing shifts, including diamond tool segment analyses for specialized hard materials, evolving metal finishing supplier landscapes, and steel protectionism trends impacting raw material costs.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปข้อมูลประจำวันเน้นการเปลี่ยนแปลงด้านการผลิตระดับโลก ได้แก่ การวิเคราะห์ตลาดเครื่องมือเพชรสำหรับวัสดุแข็งพิเศษ ภูมิทัศน์ของซัพพลายเออร์งานตกแต่งผิวโลหะ และแนวโน้มมาตรการกีดกันทางการค้าเหล็กที่ส่งผลต่อต้นทุนวัตถุดิบ"
+      },
+      "items": [
+        {
+          "id": "20261227-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "The Detroit News",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "An industry ranking highlights top global suppliers specializing in diamond flap discs for demanding hard-surface materials like stone, glass, and ceramics.",
+          "why": "Highlights market leaders and product positioning in high-end diamond abrasives, which command higher margins than standard aluminum oxide.",
+          "action": "Study the material bonding and backing technologies used in high-end diamond flap discs for potential portfolio upgrading.",
+          "th": {
+            "title": "จัดอันดับ 10 ซัพพลายเออร์แผ่นขัดเพชรแบบพับ (Diamond Flap Disc) ชั้นนำสำหรับหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับอุตสาหกรรมเน้นย้ำถึงซัพพลายเออร์ระดับโลกที่เชี่ยวชาญด้านแผ่นขัดเพชรสำหรับวัสดุผิวแข็งที่มีความต้องการสูง เช่น หิน กระจก และเซรามิก",
+            "why": "เน้นย้ำถึงผู้นำตลาดและการวางตำแหน่งผลิตภัณฑ์ในกลุ่มกระดาษทรายและอุปกรณ์ขัดเพชรเกรดพรีเมียม ซึ่งให้กำไรสูงกว่าอลูมิเนียมออกไซด์ทั่วไป",
+            "action": "ศึกษาเทคโนโลยีการประสานเม็ดทรายและวัสดุด้านหลังที่ใช้ในแผ่นขัดเพชรเกรดสูง เพื่อเป็นแนวทางในการยกระดับสินค้าในอนาคต"
+          }
+        },
+        {
+          "id": "20261227-w2",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Milwaukee Journal Sentinel",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZWIxOEMyNHJXd3hoVDVmcjQ1emNoQnZyQ1ZKVUtGa0N3ZVJlYURkWlctUU5yUWJyT0ktMmFqY1pQUjZkOWxVbWVYYnc5dmVVb3JTclFSeUdRNmlEajNIek44OWo3Z0RoV3RtS2JZeGdXUWZvYUFiSWZ5UFhIMHBXYmJMaUZidmJFaFF2VWhtT1VCTVMyTGVNY0FtLV9yQWJsUGt4OVZ3QVlQeEJRRXpyeUdSdjJfWmdtVVJnam5HVUxrSmxBWnpB?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "A comprehensive comparison evaluates ten major global players supplying advanced metal surface finishing technologies and consumables.",
+          "why": "Provides a benchmark for competitor capabilities, technological focus, and market reach in industrial surface treatment.",
+          "action": "Review how top global finishing suppliers bundle abrasives with technical support services to lock in B2B clients.",
+          "th": {
+            "title": "ซัพพลายเออร์งานตกแต่งผิวโลหะ: เปรียบเทียบอันดับผู้เล่นระดับโลก 10 ราย",
+            "summary": "การเปรียบเทียบเชิงลึกประเมินผู้เล่นรายใหญ่ระดับโลก 10 รายที่จัดหาเทคโนโลยีและวัสดุสิ้นเปลืองสำหรับงานตกแต่งผิวโลหะขั้นสูง",
+            "why": "ช่วยให้เห็นเกณฑ์มาตรฐานความสามารถของคู่แข่ง ทิศทางเทคโนโลยี และส่วนแบ่งตลาดในกลุ่มผลิตภัณฑ์เตรียมผิวโลหะอุตสาหกรรม",
+            "action": "ศึกษาว่าซัพพลายเออร์งานขัดระดับโลกผนวกผลิตภัณฑ์กระดาษทรายเข้ากับบริการสนับสนุนทางเทคนิคอย่างไร เพื่อมัดใจลูกค้า B2B"
+          }
+        },
+        {
+          "id": "20261227-w3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "S&P Global",
+          "date": "2026-01-12",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2dWZXlTOFZfOHJFLXpFNlJrbExESXByZC1xMjZWUmdKWHI2MXdYemRLcVpjc0psLVRDZkVWb3ZkczVSeVBqZTNGYmkyTjZ2V3kzdk85WlNra3ZzVTFTT0JRbmVZNzByVWF2RHpXUHVsNEoycFJfVzRCYXVWYkN4cm1VN3IzcmN2d3RaaHVER1d6dE1BVkx3Q19uSWhFUVdpekZHWWNWV3IzVDNuQVl5RjZHcWhRa1ltLVZvUWk2bHg5S3Z1bkZONVNaR3F4Zw?oc=5",
+          "title": "Global steel industry battles surplus supply, protectionism",
+          "summary": "The worldwide steel sector continues to face overcapacity issues alongside rising trade protectionism and shifting regional tariffs.",
+          "why": "Steel production volume and mill operating rates directly dictate the baseline consumption of industrial grinding and deburring abrasives.",
+          "action": "Monitor steel mill capacity trends as an indicator of heavy industrial demand for heavy-duty grinding wheels and belts.",
+          "th": {
+            "title": "อุตสาหกรรมเหล็กโลกเผชิญหน้ากับภาวะล้นตลาดและลัทธิคุ้มครองทางการค้า",
+            "summary": "ภาคอุตสาหกรรมเหล็กทั่วโลกยังคงเผชิญกับปัญหาการผลิตล้นเกิน ควบคู่ไปกับการกีดกันทางการค้าที่เพิ่มขึ้นและการปรับเปลี่ยนภาษีนำเข้าตามภูมิภาค",
+            "why": "ปริมาณการผลิตเหล็กและอัตราการเดินเครื่องของโรงงานเหล็กส่งผลโดยตรงต่อปริมาณการใช้งานผลิตภัณฑ์หินเจียรและกระดาษทรายอุตสาหกรรม",
+            "action": "ติดตามแนวโน้มกำลังการผลิตของโรงงานเหล็ก เพื่อใช้เป็นดัชนีชี้วัดความต้องการใช้อุปกรณ์ขัดและเจียรในภาคอุตสาหกรรมหนัก"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "summary": "Today's briefing focuses on semiconductor precision grinding advancements and the expanding global market for coated abrasives. While auto and steel sectors face consolidation, emerging high-tech applications like vitrified wheels show strong future demand.",
@@ -830,70 +894,6 @@ window.WORLD_ARCHIVE = {
             "summary": "การวิเคราะห์ข้อมูลล่าสุดเน้นย้ำถึงการเปลี่ยนแปลงเชิงโครงสร้างในภาคการผลิตของสหรัฐฯ ซึ่งนำไปสู่แนวโน้มการบริโภคเหล็กในประเทศที่ลดลง",
             "why": "การใช้เหล็กในประเทศที่ลดลงสะท้อนถึงการเปลี่ยนแปลงทางอุตสาหกรรมในวงกว้างไปสู่วัสดุทางเลือก เช่น อลูมิเนียมและคอมโพสิต ซึ่งเปลี่ยนกระบวนการทำงานในการผลิต",
             "action": "จับตาดูแนวโน้มการใช้วัสดุแทนที่ในการผลิต เนื่องจากพฤติกรรมการเปลี่ยนจากเหล็กมาใช้อลูมิเนียมหรือคอมโพสิตต้องอาศัยเทคนิคการเจียรและการตกแต่งผิวที่แตกต่างกัน"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "summary": "Today's global trend briefing highlights a strong resurgence in disc sanders for metal fabrication, automotive OEM coatings projections through 2034, and strategic shifts in steel and metal casting industries.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปเทรนด์โลกประจำวันนี้เน้นย้ำถึงการเติบโตของเครื่องขัดกระดาษทรายกลมในงานโลหะ แนวโน้มตลาดสีพ่นรถยนต์ OEM ถึงปี 2034 และการเปลี่ยนแปลงเชิงกลยุทธ์ในอุตสาหกรรมเหล็กและการหล่อโลหะ"
-      },
-      "items": [
-        {
-          "id": "20261213-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-12-13",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN0NSb2JMT1NZRUxUUjhDeWpsYkxKMFh1QklRenl4WjVUM0didDhvZ1htSHBWT1U1cEhmLWVIV2VObFlTZU5VaEQ2WU5hM2VoVlhnX28wLW5xSy1Vd29ia2ljTldtdTNYbnN2d3lVaHNfUGR3MGlUUThhNzlqXzRFN2UwRmNCUDFMb1ZXWW8xVGtIUzJTSFVPMzJzbFlOU2FuUUJ2Z1hhbXI0TEpfZlRMMDlUSEg4MU5Nakt2VHRYY2EySEN2dTBIVU9n?oc=5",
-          "title": "Disc Sanders Market To 2035: Metal Fabrication and Auto Repair Fuel Forward Growth",
-          "summary": "The global market for disc sanders is expanding rapidly, driven by continuous demand in metal fabrication and automotive repair sectors.",
-          "why": "Direct correlation to our core abrasive consumables; higher demand for disc sanders means increased consumption of sanding discs and surface prep materials.",
-          "action": "Ensure strong stock availability and promotional focus on sanding discs compatible with popular disc sanders.",
-          "th": {
-            "title": "ตลาดเครื่องขัดกระดาษทรายกลมถึงปี 2035: การผลิตโลหะและการซ่อมรถยนต์ขับเคลื่อนการเติบโต",
-            "summary": "ตลาดโลกสำหรับเครื่องขัดกระดาษทรายกลมกำลังขยายตัวอย่างรวดเร็ว ขับเคลื่อนโดยความต้องการต่อเนื่องในกลุ่มงานผลิตโลหะและซ่อมบำรุงรถยนต์",
-            "why": "เชื่อมโยงโดยตรงกับวัสดุสิ้นเปลืองด้านการขัดของเรา ความต้องการเครื่องขัดที่สูงขึ้นหมายถึงการบริโภคแผ่นกระดาษทรายและวัสดุเตรียมผิวที่เพิ่มขึ้น",
-            "action": "ตรวจสอบสต็อกสินค้าแผ่นขัดให้พร้อมและเน้นการทำตลาดแผ่นขัดที่ใช้กับเครื่องขัดกระดาษทรายรุ่นยอดนิยม"
-          }
-        },
-        {
-          "id": "20261213-w2",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
-          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
-          "summary": "A comprehensive report outlines long-term growth and technical evolution in the automotive OEM coatings sector extending towards 2034.",
-          "why": "Coatings and surface finishing go hand-in-hand. Shifts in automotive painting and surface treatment standards dictate how parts must be prepped and sanded.",
-          "action": "Monitor coating technology trends to align our abrasive surface profile offerings with new automotive finish requirements.",
-          "th": {
-            "title": "ขนาดตลาดสีเคลือบ OEM ยานยนต์ รายงานอุตสาหกรรมถึงปี 2034",
-            "summary": "รายงานฉบับสมบูรณ์ระบุถึงการเติบโตระยะยาวและวิวัฒนาการทางเทคนิคในกลุ่มสีเคลือบ OEM ยานยนต์จนถึงปี 2034",
-            "why": "งานเคลือบสีและการเตรียมพื้นผิวเป็นของคู่กัน การเปลี่ยนแปลงในมาตรฐานการพ่นสีและเตรียมผิวรถยนต์กำหนดวิธีที่ชิ้นงานต้องผ่านการเตรียมผิวและขัด",
-            "action": "ติดตามแนวโน้มเทคโนโลยีสีเคลือบเพื่อปรับผลิตภัณฑ์กลุ่มงานเตรียมผิวให้สอดคล้องกับข้อกำหนดผิวงานยานยนต์ใหม่ๆ"
-          }
-        },
-        {
-          "id": "20261213-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYlp3TXBwdU5JVl9Gc0pFd3lJSFpjSUhLeEFGOVZVS19BbHBoTFNGb1BFOC1UNEN4c1o0c2xjdTFZYXhVdGRVb0dIeXZqakt1bTJkYy10SC0wRlh0RVVBZHZaWDFYbDk3cHdUbXBsYnRyYTlFVEE?oc=5",
-          "title": "Metal Casting Market Growth Analysis & Industry Forecast, 2034",
-          "summary": "Growth analysis of the global metal casting market highlights expanding industrial applications and long-term forecasts through 2034.",
-          "why": "Metal casting processes generate extensive burrs, flash, and rough surfaces that heavily rely on heavy-duty grinding wheels, belts, and deburring abrasives.",
-          "action": "Identify key foundries and casting plants as prime targets for heavy-duty grinding and deburring solutions.",
-          "th": {
-            "title": "การวิเคราะห์การเติบโตของตลาดการหล่อโลหะและการคาดการณ์อุตสาหกรรมถึงปี 2034",
-            "summary": "การวิเคราะห์การเติบโตของตลาดการหล่อโลหะทั่วโลกเน้นย้ำถึงการขยายตัวของการใช้งานในอุตสาหกรรมและการคาดการณ์ระยะยาวถึงปี 2034",
-            "why": "กระบวนการหล่อโลหะทำให้เกิดครีบและผิวที่ขรุขระจำนวนมาก ซึ่งต้องพึ่งพาหินเจียร สายพานขัด และวัสดุกำจัดครีบสำหรับงานหนัก",
-            "action": "ระบุโรงหล่อและอุตสาหกรรมขึ้นรูปโลหะหลักเพื่อเป็นเป้าหมายสำคัญสำหรับโซลูชันงานเจียรและลบคมงานหนัก"
           }
         }
       ]
