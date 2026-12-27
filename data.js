@@ -3,64 +3,64 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-27",
-      "summary": "Today's fresh news volume is relatively low. Automotive expansion remains the primary highlight as KGEN partners with Chery's supply base and the government enforces a 50% local content rule, both expanding direct metal finishing demand.",
-      "directCount": 2,
+      "summary": "Today features few new news developments, with policy pushes for EV part localization and capital mobilization for the U-Tapao MRO hub highlighting gradual mid-to-long term demand for industrial surface finishing.",
+      "directCount": 0,
       "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นเด่นยังอยู่ที่การขยายตัวของตลาดยานยนต์ ทั้งดีล KGEN ร่วมทุนผลิตรถยนต์ Chery และนโยบายรัฐที่ผลักดันสัดส่วนชิ้นส่วนในประเทศเกิน 50% ซึ่งช่วยหนุนความต้องการใช้วัสดุขัดแต่งผิวโลหะโดยตรง"
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยความคืบหน้านโยบายดึงดูดการผลิตชิ้นส่วน EV ในประเทศและการระดมทุนพัฒนาศูนย์ซ่อมบำรุงอากาศยาน (MRO) อู่ตะเภา ยังเป็นปัจจัยหนุนความต้องการวัสดุขัดในระยะกลางและระยะยาว"
       },
       "items": [
         {
           "id": "20261227-1",
           "tag": "auto",
-          "rating": "green",
-          "source": "LINE TODAY",
-          "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQQnd6aGpvV0FQczZhUmhDSDJhajdDQUxyNXlKdUZhbVJYNFN0NEJJSi1ESjI1TGVVMUJ5Z190aVZETWlxS0cySExleVpoY0RDVE5uSTRB?oc=5",
-          "title": "KGEN Acquires 60% Stake in OJMT to Build Chery EV Production Base in Thailand",
-          "summary": "King Gen (KGEN) finalized a 60% stake acquisition in OJMT to manufacture electric vehicles for China's Chery group in Thailand.",
-          "why": "The commissioning of new EV assembly and body stamping lines creates immediate demand for weld seam grinding, e-coat prep, and orbital sanding discs.",
-          "action": "Identify OJMT's procurement team and Tier-1 stamping suppliers to introduce MK's automotive abrasive disc line prior to factory tooling.",
+          "rating": "amber",
+          "source": "efin.finance",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Rb0YwZzdZd0RHaFhpLUREX0RJMUpSMFBydmxEYWo1Unh0NWtyUVdjaUtOWVV2ZTNhVF9CdlVDRDZkbjB2VjE2c3ZCNnVpS0F0TWFYRlFoRUVYZVp2a3F1R0hB?oc=5",
+          "title": "FTI Backs EV Import Taxes to Spur High-Tech Local Component Production and Cash-for-Clunkers Scheme",
+          "summary": "The Federation of Thai Industries urges the government to maintain tariffs on imported EVs to incentivize localized high-tech component manufacturing, while advocating a cash-for-clunkers program to revive vehicle replacement demand. Automotive manufacturers are currently awaiting definitive regulatory criteria.",
+          "why": "Encouraging domestic tier-1 and tier-2 parts manufacturing directly preserves factory grinding and deburring operations, preventing local machining lines from being hollowed out by fully built imports.",
+          "action": "Track tier-1 Japanese and local auto part makers preparing localized production lines to pitch precision grinding disks and belts.",
           "th": {
-            "title": "KGEN ปิดดีลซื้อหุ้น OJMT 60% ปักหมุดฐานผลิต EV เครือ Chery ในไทย",
-            "summary": "KGEN เข้าถือหุ้น 60% ใน OJMT เดินหน้าตั้งฐานการผลิตยานยนต์ไฟฟ้าสำหรับกลุ่ม Chery ในประเทศไทย",
-            "why": "การจัดตั้งสายการประกอบและปั๊มขึ้นรูป EV แห่งใหม่จะสร้างความต้องการใช้วัสดุขัดเจียรรอยเชื่อมและขัดเตรียมผิวกระดาษทรายทันที",
-            "action": "เร่งประสานทีมจัดซื้อของ OJMT และซัพพลายเออร์ระดับ Tier-1 เพื่อนำเสนอจานขัดและสายพานขัดสำหรับไลน์ผลิตใหม่"
+            "title": "ส.อ.ท. หนุนกำแพงภาษี EV นำเข้า ดึงการผลิตชิ้นส่วนไฮเทคในไทย พร้อมดันโครงการรถเก่าแลกรถใหม่",
+            "summary": "ส.อ.ท. สนับสนุนการเก็บภาษีนำเข้ารถยนต์ไฟฟ้าเพื่อบีบให้เกิดการลงทุนผลิตชิ้นส่วนไฮเทคในประเทศ พร้อมเสนอโครงการรถเก่าแลกรถใหม่เพื่อฟื้นกำลังซื้อ ขณะที่ค่ายรถยนต์ยังรอความชัดเจนด้านหลักเกณฑ์",
+            "why": "การบีบให้ผลิตชิ้นส่วนในประเทศช่วยรักษาโรงงานขึ้นรูปและตกแต่งผิวโลหะ ไม่ให้กำลังผลิตสูญหายไปกับการนำเข้ารถสำเร็จรูปจากจีน",
+            "action": "ติดตามโรงงานผู้ผลิตชิ้นส่วนยานยนต์ Tier 1-2 ที่เริ่มขยายไลน์ชิ้นส่วน EV เพื่อนำเสนอจานขัดและสายพานขัดโลหะความแม่นยำสูง"
           }
         },
         {
           "id": "20261227-2",
-          "tag": "auto",
-          "rating": "green",
-          "source": "Facebook",
-          "date": "2026-12-05",
-          "url": "https://news.google.com/rss/articles/CBMihwhBVV95cUxOZm45dnI4RFowR25VM05fRkplN0tHUW43bjFBQ0g3cWFqVWJLWklsV2tGUDI4eldGSkZTQzVBaE5GTFYxZTc5eWtVQTF5OVc3UU1IZEk0TFJiN1ZMaEw1OGdwWFAyTElycWJjTV8tODE5SE10S0pBWHVMTkE2VWpBdlhJQnh1dnVFQXBYQ2FGZEJIR2tqN2hQckRUNjNPcVhhY3RYZV9GdzRSRHI3MS1zMEQ0SUpseVRQWndxaS1IU2U4NFZmU1NuT0VZaURsTkl4S2g1aFFGTU5RSHN1R3Vfdk9FTGQ0RF9UMnBRZW82X2RyYld5ajVxYjZlaDBYNUpMZEEyUS1nLXdMaUZtaVFXTnJmQS1CNVNfUS1PM3F6d21LNHItS09WRDZ3TXR4UEI1NmdlWVNJbkZJNUVPWnZsWnJLYVNlXzRaaXZfVmhNb1lUejBGNS1IT1J0dUNycnhWVDJkZGJ0QVBoSVp0UE9rd09iSWdWZm5yZ0pKMU5POUhab0JWYncyNjlFT0I4X0FWMW5yMEp2X3BPWGFaeElZTUhvS0MyTnEyZDZjR1paUE5VM0lqNGpvWUZUS0Z1TmNHTkJKSnVrTlhiRzRaZDFKM00wSzZRTFZOVVI1akNlQnRwbGZlaEZybXZKdXhRQU82N0w1dkU5VU4yeThTQVdjYmI0bTZEaGtJd2xQSmJXOWwzVFZ5NE44YlEtY3AzQzhDeDVPMUpRTlFRT0tiV3MxS19sRlNCZVladVhndXA3QlpEV245ZkM4aW05blU2V1M4UVZSTjR1bUlyN2E1dnlxbDV3OXVwZ1V5WUhOT3RXMHEydmFya1hzZzltd2U4aUFZSThIQWFXRUl4VDNPNWtaaVdFTmNNTm9VNTJwT3pmRGlva3pHWDFfQ0VRTlFRNE5BOWtEbjF6NlNpcDVuVkF6Vm9WSFQ3QTdDeHNBSElXS0E1Z0R4VDZCTFVaMVQ0RlFoNlJnSXlNQkN1Tnp5T0w5aXNhVXFWN1hvT3Nhazk1dGZnYTN4UmtVZDdKaVN3aFJyQlNRZ1Q0amxJRFVEWGhaYnAxajFrcGJENGNUVkNUdVFJQXdVQnFYc3hpaXhwZk50M2hYUUxrdXpaZzJETlRMN3RJSkFuT05CNmFsNl8xcElOSWVxZ1BvbXhtR0NqX1ZEYTZPVmtrbkFHaFI1QnBZRFllM0RTczlxcGpHN2ZEa1l3dVRZWEgwU2tuT1hhTXl0QlpfcGxpc3FpSTZaeFM2NkJKN3JqNjBvLTg5ZkF2eTBDNE9QVXBCNXc2WXhrSjJOMXZJT2dwWWk1ZjkwOFA2UFVlMWhaMmF3bVNySmp4Q3FGRk5DU2swY2kyeE9Ld3VTZmM5em5oNA?oc=5",
-          "title": "Government Enforces 50% Local Content Mandate as Ford Expands Thai Plant Operations",
-          "summary": "Prime Minister Anutin confirmed global automakers are expanding rather than relocating, highlighted by Ford acquiring a large manufacturing plant and state policies mandating over 50% local parts content.",
-          "why": "The 50% local content requirement compels auto assemblers to purchase domestic stampings, machined components, and cast metal parts, directly driving factory-level abrasive usage.",
-          "action": "Target Tier-1/Tier-2 Ford suppliers and Japanese parts makers in Rayong to secure long-term abrasive consumable contracts.",
+          "tag": "aero",
+          "rating": "amber",
+          "source": "posttoday",
+          "date": "2026-07-27",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lak5sZXQtNktSd3dqWTVQcmdhN2JJdGVhSEUxUzk5RFI5TUs4T3kzMzBqVDdNUnp4N2k3M2FBalNXd0UwaS1XeUxkczM4Rzg4QnVBQXJR?oc=5",
+          "title": "EECO Mobilizes Capital to Accelerate U-Tapao Aviation MRO Regional Hub Development",
+          "summary": "The Eastern Economic Corridor Office (EECO) is stepping up fundraising and concession packaging to accelerate the development of the U-Tapao aircraft maintenance, repair, and overhaul (MRO) center. The initiative aims to capture rising post-recovery regional aviation traffic.",
+          "why": "The expansion of hangar and maintenance capacity in U-Tapao will establish regular consumption of certified aerospace-grade abrasives, surface conditioning tools, and paint stripping consumables.",
+          "action": "Map certified aerospace tooling distributors and audit required aerospace surface conditioning abrasive specifications (e.g., non-woven and specialized grit materials).",
           "th": {
-            "title": "นายกฯ ยืนยันค่ายรถโลกปักหมุดขยายฐานผลิต ดันกฎเหล็กใช้ชิ้นส่วนในประเทศเกิน 50%",
-            "summary": "นายกฯ อนุทินเผยฟอร์ดเข้าซื้อโรงงานขนาดใหญ่เพื่อขยายการผลิต พร้อมผลักดันนโยบายบังคับใช้ชิ้นส่วนภายในประเทศให้เกิน 50%",
-            "why": "เกณฑ์บังคับชิ้นส่วนในประเทศ 50% บีบให้โรงงานผลิตชิ้นส่วนโลหะและปั๊มขึ้นรูปในไทยต้องเร่งกำลังผลิต ส่งผลให้ยอดใช้วัสดุขัด ลบคม และขัดเงาเพิ่มขึ้นโดยตรง",
-            "action": "มุ่งเจาะซัพพลายเออร์ Tier-1 และ Tier-2 ของฟอร์ดและค่ายพันธมิตรในแถบระยองเพื่อเสนอขายวัสดุขัดผิวแบบสัญญาระยะยาว"
+            "title": "อีอีซี เดินหน้าจัดโครงสร้างระดมทุน ดันศูนย์ MRO อู่ตะเภาพลิกโฉมฮับซ่อมบำรุงการบินภูมิภาค",
+            "summary": "สำนักงานคณะกรรมการนโยบายเขตพัฒนาพิเศษภาคตะวันออก (สกพอ.) เร่งจัดหาเม็ดเงินลงทุนและแพ็กเกจร่วมทุน ดันศูนย์ซ่อมบำรุงอากาศยานอู่ตะเภาเพื่อรองรับการบินระดับภูมิภาค",
+            "why": "การมีศูนย์ซ่อมบำรุงอากาศยานขนาดใหญ่ใน EEC จะสร้างอุปสงค์ประจำต่อวัสดุขัดเกรดการบินสำหรับงานซ่อมผิวโลหะ โครงสร้าง และลอกสีอากาศยาน",
+            "action": "ศึกษามาตรฐานข้อกำหนดวัสดุขัดเฉพาะทางสำหรับงานอากาศยาน และเชื่อมต่อกับตัวแทนจำหน่ายเครื่องมือช่างอากาศยานเพื่อเตรียมขยายตลาด B2B"
           }
         },
         {
           "id": "20261227-3",
           "tag": "steel",
           "rating": "amber",
-          "source": "Policy Watch",
-          "date": "2026-11-10",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VWmVLbmlkZW1CRGdoLWM0OWZSaUJlU1RzT2hMR2pOYk55V3JLemhRTWlmU1pqU1l0SThEX0dLMGowSHhEd21GSVdLUDZmR2tUMjIxZkw2ZmNNVGxpdEltNEF0ZC0xVm1w?oc=5",
-          "title": "Environmental Scrutiny Intensifies Over Prachinburi Steel Mills and Hazardous Residues",
-          "summary": "Authorities and local communities have ramped up inspections and regulatory pressure on steel recycling and smelting plants in Prachinburi due to toxic dust and uncertified industrial practices.",
-          "why": "Stricter factory audits and potential shutdowns of substandard smelting facilities will shift metal volume toward compliant, large-scale Japanese and multinational steel fabricators.",
-          "action": "Concentrate credit and sales pipelines on certified ISO-standard metal fabrication plants while reducing exposure to non-compliant smelters.",
+          "source": "bangkokbiznews",
+          "date": "2026-06-09",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BZE5wSV9tN3JIMkxoeTBjenRHaWFGTThOMkNUWUgwUm4ybm02TTlNLWJ5U1RFdVFRQVBwSldqVWEyUHBIVXhfTnNiSHpzQXhoVDhUYjJoMVAyakhp?oc=5",
+          "title": "Department of Industrial Works Under Pressure Over Contested Xin Ke Yuan Steel Mill Reopening",
+          "summary": "Local steel producers have lodged strong complaints with the Department of Industrial Works regarding the relicensing of Xin Ke Yuan, a controversial Chinese-backed mill, over concerns of non-compliant induction furnace steel distorting local supply and market pricing.",
+          "why": "Aggressive price undercutting and low-grade structural steel from non-standard operators weaken compliant local electric arc furnace (EAF) mills, dampening consumable procurement and maintenance budgets across local metal fabricators.",
+          "action": "Mitigate credit risk by tightening payment terms on steel fabricators heavily exposed to commoditized rebar and shifting sales attention toward higher-spec industrial structural fabrication.",
           "th": {
-            "title": "ตรวจเข้มวิกฤตฝุ่นแดงและโรงงานเหล็กในปราจีนบุรี จ่อฟันโรงหลอมไร้มาตรฐาน",
-            "summary": "ภาครัฐและชุมชนเพิ่มการตรวจสอบโรงงานหลอมและรีไซเคิลเหล็กในพื้นที่ปราจีนบุรีอย่างเข้มงวด หลังเกิดปัญหามลพิษฝุ่นแดงและการจัดการกากอุตสาหกรรม",
-            "why": "การกวาดล้างโรงหลอมไม่ได้มาตรฐานจะผลักดันให้คำสั่งซื้อโลหะไหลกลับสู่โรงงานแปรรูปเหล็กมาตรฐานสูงและทุนต่างชาติที่มีความต้องการใช้วัสดุขัดระดับพรีเมียม",
-            "action": "คัดกรองฐานลูกค้ากลุ่มโรงงานโลหะ โดยมุ่งเน้นกลุ่มที่ได้มาตรฐาน มอก./ISO และระมัดระวังความเสี่ยงด้านเครดิตในกลุ่มโรงหลอมขนาดเล็ก"
+            "title": "ปมร้อนโรงงาน 'ซิน เคอ หยวน' เอกชนไทยจี้กรมโรงงานฯ สกัดเหล็กไม่ได้มาตรฐานฟื้นคืนชีพ",
+            "summary": "ผู้ผลิตเหล็กในประเทศร้องเรียนกรมโรงงานอุตสาหกรรมกรณีการกลับมาขออนุญาตของโรงงานเหล็กทุนจีน 'ซิน เคอ หยวน' หวั่นปัญหาเหล็กเตา IF ไร้มาตรฐานเข้าทำลายกลไกราคาและความปลอดภัยในตลาดไทย",
+            "why": "หากเหล็กราคาถูกที่ไม่ได้มาตรฐานทะลักเข้ามา จะกดดันกำไรของโรงงานเหล็กและงานโครงสร้างโลหะไทย ทำให้ลูกค้ากลุ่มนี้ตัดงบประมาณการจัดซื้อเครื่องมือขัดและเจียร",
+            "action": "เฝ้าระวังความเสี่ยงเครดิตเทอมของโรงกลึงและผู้แปรรูปเหล็กก่อสร้าง พร้อมเบนเข็มเจาะกลุ่มงานโครงสร้างโลหะเกรดอุตสาหกรรมที่เน้นมาตรฐานสูง"
           }
         }
       ],
