@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-27",
-      "summary": "Today's briefing focuses on global manufacturing shifts, including diamond tool segment analyses for specialized hard materials, evolving metal finishing supplier landscapes, and steel protectionism trends impacting raw material costs.",
-      "directCount": 3,
+      "summary": "Today's briefing features 3 selected stories focusing on the global powder coatings market, smart factory reality checks in automotive manufacturing, and shifting steel usage patterns in American industry.",
+      "directCount": 1,
       "th": {
-        "summary": "สรุปข้อมูลประจำวันเน้นการเปลี่ยนแปลงด้านการผลิตระดับโลก ได้แก่ การวิเคราะห์ตลาดเครื่องมือเพชรสำหรับวัสดุแข็งพิเศษ ภูมิทัศน์ของซัพพลายเออร์งานตกแต่งผิวโลหะ และแนวโน้มมาตรการกีดกันทางการค้าเหล็กที่ส่งผลต่อต้นทุนวัตถุดิบ"
+        "summary": "สรุปข่าววันนี้คัดเลือก 3 เรื่องสำคัญเกี่ยวกับตลาดพาวเดอร์โค้ทติ้งระดับโลก การประเมินความจริงของโรงงานอัจฉริยะในอุตสาหกรรมยานยนต์ และรูปแบบการใช้เหล็กที่เปลี่ยนไปในอุตสาหกรรมสหรัฐฯ"
       },
       "items": [
         {
           "id": "20261227-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "The Detroit News",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
-          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
-          "summary": "An industry ranking highlights top global suppliers specializing in diamond flap discs for demanding hard-surface materials like stone, glass, and ceramics.",
-          "why": "Highlights market leaders and product positioning in high-end diamond abrasives, which command higher margins than standard aluminum oxide.",
-          "action": "Study the material bonding and backing technologies used in high-end diamond flap discs for potential portfolio upgrading.",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "MarketsandMarkets",
+          "date": "2026-08-23",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNemtIMHFiZUJnSkx6VkNqNjlnbndvRjh4WUNDbHNESmhLYVRnc0R4a1EzRW1YQUxvLXZ4Q3V6djlKQnRYczZyUFFybUEzemVSNjhzZ2pMa3h1Um1yWFQ4eDY0QUxvdF8tSG90QmFET1MzUzkxWkxwU2I1eGtrNjJfSjYyYmg0NjBhcTBDcA?oc=5",
+          "title": "us Powder Coatings Market Size, Share,Trends, Growth Analysis Report, 2031",
+          "summary": "Market analysis projects steady growth for US powder coatings through 2031, driven by eco-friendly manufacturing demands and industrial coating applications.",
+          "why": "Powder coating preparation requires thorough surface pretreatment and sanding, directly impacting demand for masking, cleaning, and surface finishing consumables.",
+          "action": "Monitor powder coating prep trends and ensure surface preparation products match modern finishing standards.",
           "th": {
-            "title": "จัดอันดับ 10 ซัพพลายเออร์แผ่นขัดเพชรแบบพับ (Diamond Flap Disc) ชั้นนำสำหรับหิน กระจก และเซรามิก",
-            "summary": "การจัดอันดับอุตสาหกรรมเน้นย้ำถึงซัพพลายเออร์ระดับโลกที่เชี่ยวชาญด้านแผ่นขัดเพชรสำหรับวัสดุผิวแข็งที่มีความต้องการสูง เช่น หิน กระจก และเซรามิก",
-            "why": "เน้นย้ำถึงผู้นำตลาดและการวางตำแหน่งผลิตภัณฑ์ในกลุ่มกระดาษทรายและอุปกรณ์ขัดเพชรเกรดพรีเมียม ซึ่งให้กำไรสูงกว่าอลูมิเนียมออกไซด์ทั่วไป",
-            "action": "ศึกษาเทคโนโลยีการประสานเม็ดทรายและวัสดุด้านหลังที่ใช้ในแผ่นขัดเพชรเกรดสูง เพื่อเป็นแนวทางในการยกระดับสินค้าในอนาคต"
+            "title": "รายงานขนาด ส่วนแบ่ง และแนวโน้มตลาดพาวเดอร์โค้ทติ้งในสหรัฐฯ ถึงปี 2031",
+            "summary": "การวิเคราะห์ตลาดคาดการณ์การเติบโตอย่างต่อเนื่องของพาวเดอร์โค้ทติ้งในสหรัฐฯ จนถึงปี 2031 ขับเคลื่อนโดยความต้องการการผลิตที่เป็นมิตรต่อสิ่งแวดล้อม",
+            "why": "กระบวนการเตรียมผิวพาวเดอร์โค้ทติ้งต้องอาศัยการเตรียมผิวและการขัดที่ดี ซึ่งส่งผลโดยตรงต่อความต้องการวัสดุสิ้นเปลืองสำหรับงานขัดและตกแต่งผิว",
+            "action": "ติดตามแนวโน้มการเตรียมพื้นผิวก่อนพ่นสีฝุ่น และเตรียมผลิตภัณฑ์ขัดให้สอดคล้องกับมาตรฐานการเคลือบสมัยใหม่"
           }
         },
         {
           "id": "20261227-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Milwaukee Journal Sentinel",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZWIxOEMyNHJXd3hoVDVmcjQ1emNoQnZyQ1ZKVUtGa0N3ZVJlYURkWlctUU5yUWJyT0ktMmFqY1pQUjZkOWxVbWVYYnc5dmVVb3JTclFSeUdRNmlEajNIek44OWo3Z0RoV3RtS2JZeGdXUWZvYUFiSWZ5UFhIMHBXYmJMaUZidmJFaFF2VWhtT1VCTVMyTGVNY0FtLV9yQWJsUGt4OVZ3QVlQeEJRRXpyeUdSdjJfWmdtVVJnam5HVUxrSmxBWnpB?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A comprehensive comparison evaluates ten major global players supplying advanced metal surface finishing technologies and consumables.",
-          "why": "Provides a benchmark for competitor capabilities, technological focus, and market reach in industrial surface treatment.",
-          "action": "Review how top global finishing suppliers bundle abrasives with technical support services to lock in B2B clients.",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
+          "summary": "Automotive manufacturers are recalibrating their smart factory and automation goals for 2027, balancing high-tech ambitions with operational realities.",
+          "why": "Shifts in automotive production technology affect how assembly lines and tier suppliers manage metal component fabrication, deburring, and automated finishing cells.",
+          "action": "Keep an eye on how automotive plants adjust automation budgets, which influences demand for robotic grinding tools.",
           "th": {
-            "title": "ซัพพลายเออร์งานตกแต่งผิวโลหะ: เปรียบเทียบอันดับผู้เล่นระดับโลก 10 ราย",
-            "summary": "การเปรียบเทียบเชิงลึกประเมินผู้เล่นรายใหญ่ระดับโลก 10 รายที่จัดหาเทคโนโลยีและวัสดุสิ้นเปลืองสำหรับงานตกแต่งผิวโลหะขั้นสูง",
-            "why": "ช่วยให้เห็นเกณฑ์มาตรฐานความสามารถของคู่แข่ง ทิศทางเทคโนโลยี และส่วนแบ่งตลาดในกลุ่มผลิตภัณฑ์เตรียมผิวโลหะอุตสาหกรรม",
-            "action": "ศึกษาว่าซัพพลายเออร์งานขัดระดับโลกผนวกผลิตภัณฑ์กระดาษทรายเข้ากับบริการสนับสนุนทางเทคนิคอย่างไร เพื่อมัดใจลูกค้า B2B"
+            "title": "ความทะเยอทะยานเรื่องโรงงานอัจฉริยะในอุตสาหกรรมยานยนต์เผชิญบททดสอบความเป็นจริงในปี 2027",
+            "summary": "ผู้ผลิตยานยนต์กำลังปรับเป้าหมายระบบอัตโนมัติและโรงงานอัจฉริยะสำหรับปี 2027 โดยสร้างความสมดุลระหว่างเทคโนโลยีขั้นสูงและความเป็นจริงในการดำเนินงาน",
+            "why": "การเปลี่ยนแปลงในเทคโนโลยีการผลิตยานยนต์ส่งผลต่อวิธีที่สายการผลิตและซัพพลายเออร์จัดการกับการผลิตชิ้นส่วนโลหะ การลบคม และงานขัดอัตโนมัติ",
+            "action": "ติดตามการปรับงบประมาณระบบอัตโนมัติของโรงงานรถยนต์ ซึ่งมีผลต่อความต้องการเครื่องมือขัดแบบโรบอตติก"
           }
         },
         {
           "id": "20261227-w3",
           "tag": "steel",
           "rating": "amber",
-          "source": "S&P Global",
-          "date": "2026-01-12",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2dWZXlTOFZfOHJFLXpFNlJrbExESXByZC1xMjZWUmdKWHI2MXdYemRLcVpjc0psLVRDZkVWb3ZkczVSeVBqZTNGYmkyTjZ2V3kzdk85WlNra3ZzVTFTT0JRbmVZNzByVWF2RHpXUHVsNEoycFJfVzRCYXVWYkN4cm1VN3IzcmN2d3RaaHVER1d6dE1BVkx3Q19uSWhFUVdpekZHWWNWV3IzVDNuQVl5RjZHcWhRa1ltLVZvUWk2bHg5S3Z1bkZONVNaR3F4Zw?oc=5",
-          "title": "Global steel industry battles surplus supply, protectionism",
-          "summary": "The worldwide steel sector continues to face overcapacity issues alongside rising trade protectionism and shifting regional tariffs.",
-          "why": "Steel production volume and mill operating rates directly dictate the baseline consumption of industrial grinding and deburring abrasives.",
-          "action": "Monitor steel mill capacity trends as an indicator of heavy industrial demand for heavy-duty grinding wheels and belts.",
+          "source": "Progressive Policy Institute",
+          "date": "2026-09-23",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
+          "title": "American Industry Is Using Less Steel",
+          "summary": "Data indicates that American manufacturing industries are gradually utilizing lower volumes of steel per output, driven by lightweighting and material substitution.",
+          "why": "Changes in steel consumption directly impact the metal fabrication and heavy machinery sectors, altering their requirements for heavy-duty grinding and deburring products.",
+          "action": "Diversify product awareness toward alternative metals and lightweight materials requiring specialized surface finishing.",
           "th": {
-            "title": "อุตสาหกรรมเหล็กโลกเผชิญหน้ากับภาวะล้นตลาดและลัทธิคุ้มครองทางการค้า",
-            "summary": "ภาคอุตสาหกรรมเหล็กทั่วโลกยังคงเผชิญกับปัญหาการผลิตล้นเกิน ควบคู่ไปกับการกีดกันทางการค้าที่เพิ่มขึ้นและการปรับเปลี่ยนภาษีนำเข้าตามภูมิภาค",
-            "why": "ปริมาณการผลิตเหล็กและอัตราการเดินเครื่องของโรงงานเหล็กส่งผลโดยตรงต่อปริมาณการใช้งานผลิตภัณฑ์หินเจียรและกระดาษทรายอุตสาหกรรม",
-            "action": "ติดตามแนวโน้มกำลังการผลิตของโรงงานเหล็ก เพื่อใช้เป็นดัชนีชี้วัดความต้องการใช้อุปกรณ์ขัดและเจียรในภาคอุตสาหกรรมหนัก"
+            "title": "อุตสาหกรรมอเมริกันใช้เหล็กน้อยลง",
+            "summary": "ข้อมูลบ่งชี้ว่าภาคการผลิตของอเมริกันกำลังใช้ปริมาณเหล็กต่อหน่วยการผลิตลดลงทีละน้อย ขับเคลื่อนโดยการลดน้ำหนักชิ้นส่วนและการใช้วัสดุอื่นทดแทน",
+            "why": "การเปลี่ยนแปลงการบริโภคเหล็กส่งผลโดยตรงต่อภาคการผลิตโลหะและเครื่องจักรหนัก ซึ่งเปลี่ยนความต้องการผลิตภัณฑ์สำหรับงานขัดหยาบและลบคม",
+            "action": "กระจายความสนใจของผลิตภัณฑ์ไปยังโลหะทางเลือกและวัสดุน้ำหนักเบาที่ต้องใช้วัสดุขัดตกแต่งผิวเฉพาะทาง"
           }
         }
       ]
