@@ -2,6 +2,71 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-28",
+      "summary": "Today has limited new headlines. The primary highlight is the government's reassurance of automotive investments coupled with an aggressive 50% local parts mandate, alongside ongoing enforcement against illegal metal smelters and export pushes in furniture manufacturing.",
+      "directCount": 1,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก ประเด็นเด่นอยู่ที่รัฐบาลการันตีค่ายรถยนต์ไม่ย้ายฐานพร้อมผลักดันสัดส่วนชิ้นส่วนในประเทศเกิน 50% ควบคู่กับการตรวจจับโรงหลอมโลหะผิดกฎหมาย และการหนุนส่งออกเฟอร์นิเจอร์ดีไซน์สูง"
+      },
+      "items": [
+        {
+          "id": "20261228-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Facebook",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMihwhBVV95cUxOZm45dnI4RFowR25VM05fRkplN0tHUW43bjFBQ0g3cWFqVWJLWklsV2tGUDI4eldGSkZTQzVBaE5GTFYxZTc5eWtVQTF5OVc3UU1IZEk0TFJiN1ZMaEw1OGdwWFAyTElycWJjTV8tODE5SE10S0pBWHVMTkE2VWpBdlhJQnh1dnVFQXBYQ2FGZEJIR2tqN2hQckRUNjNPcVhhY3RYZV9GdzRSRHI3MS1zMEQ0SUpseVRQWndxaS1IU2U4NFZmU1NuT0VZaURsTkl4S2g1aFFGTU5RSHN1R3Vfdk9FTGQ0RF9UMnBRZW82X2RyYld5ajVxYjZlaDBYNUpMZEEyUS1nLXdMaUZtaVFXTnJmQS1CNVNfUS1PM3F6d21LNHItS09WRDZ3TXR4UEI1NmdlWVNJbkZJNUVPWnZsWnJLYVNlXzRaaXZfVmhNb1lUejBGNS1IT1J0dUNycnhWVDJkZGJ0QVBoSVp0UE9rd09iSWdWZm5yZ0pKMU5POUhab0JWYncyNjlFT0I4X0FWMW5yMEp2X3BPWGFaeElZTUhvS0MyTnEyZDZjR1paUE5VM0lqNGpvWUZUS0Z1TmNHTkJKSnVrTlhiRzRaZDFKM00wSzZRTFZOVVI1akNlQnRwbGZlaEZybXZKdXhRQU82N0w1dkU5VU4yeThTQVdjYmI0bTZEaGtJd2xQSmJXOWwzVFZ5NE44YlEtY3AzQzhDeDVPMUpRTlFRT0tiV3MxS19sRlNCZVladVhndXA3QlpEV245ZkM4aW05blU2V1M4UVZSTjR1bUlyN2E1dnlxbDV3OXVwZ1V5WUhOT3RXMHEydmFya1hzZzltd2U4aUFZSThIQWFXRUl4VDNPNWtaaVdFTmNNTm9VNTJwT3pmRGlva3pHWDFfQ0VRTlFRNE5BOWtEbjF6NlNpcDVuVkF6Vm9WSFQ3QTdDeHNBSElXS0E1Z0R4VDZCTFVaMVQ0RlFoNlJnSXlNQkN1Tnp5T0w5aXNhVXFWN1hvT3Nhazk1dGZnYTN4UmtVZDdKaVN3aFJyQlNRZ1Q0amxJRFVEWGhaYnAxajFrcGJENGNUVkNUdVFJQXdVQnFYc3hpaXhwZk50M2hYUUxrdXpaZzJETlRMN3RJSkFuT05CNmFsNl8xcElOSWVxZ1BvbXhtR0NqX1ZEYTZPVmtrbkFHaFI1QnBZRFllM0RTczlxcGpHN2ZEa1l3dVRZWEgwU2tuT1hhTXl0QlpfcGxpc3FpSTZaeFM2NkJKN3JqNjBvLTg5ZkF2eTBDNE9QVXBCNXc2WXhrSjJOMXZJT2dwWWk1ZjkwOFA2UFVlMWhaMmF3bVNySmp4Q3FGRk5DU2swY2kyeE9Ld3VTZmM5em5oNA?oc=5",
+          "title": "Thai PM Reassures Global Automakers Retain Bases, Mandates Over 50% Local Content",
+          "summary": "Prime Minister Anutin reaffirmed that global carmakers are not relocating but expanding in Thailand, backed by BOI incentives and a policy push requiring over 50% local content. Ford has also expanded by acquiring a large local plant.",
+          "why": "A mandatory 50% domestic content rule forces carmakers to source stamped metal and fabricated components locally, directly driving abrasive consumption for deburring and grinding in Tier-1 and Tier-2 factories.",
+          "action": "Target automotive metal stamping and welding suppliers expanding for Ford and Japanese brands to supply automated grinding discs and sanding belts.",
+          "th": {
+            "title": "นายกฯ ยืนยันค่ายรถโลกไม่ย้ายฐาน พร้อมดันเงื่อนไขชิ้นส่วนในประเทศเกิน 50%",
+            "summary": "นายกฯ อนุทิน ยืนยันค่ายรถยนต์ระดับโลกยังคงปักหลักและขยายการลงทุนในไทยต่อเนื่อง พร้อมผลักดันนโยบายใช้ชิ้นส่วนในประเทศเกิน 50% ผ่านสิทธิประโยชน์บีโอไอ โดยฟอร์ดได้เข้าซื้อโรงงานขนาดใหญ่เพื่อขยายฐานผลิต",
+            "why": "เกณฑ์สัดส่วนชิ้นส่วนในประเทศ 50% จะช่วยผลักดันให้ซัพพลายเออร์ปั๊มขึ้นรูปและเชื่อมโลหะในไทยผลิตชิ้นงานเพิ่มขึ้น ส่งผลให้ความต้องการใช้วัสดุขัดเจียรและลบรอยเชื่อมเติบโตโดยตรง",
+            "action": "เร่งเข้าพบซัพพลายเออร์ชิ้นส่วนยานยนต์ Tier-1 และ Tier-2 ที่ขยายสายการผลิตเพื่อป้อนฟอร์ดและค่ายญี่ปุ่น เพื่อนำเสนอจานขัดและสายพานขัดสำหรับงานเจียรหุ่นยนต์"
+          }
+        },
+        {
+          "id": "20261228-2",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Facebook",
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMi_wdBVV95cUxNTlBUSDc5Y290a2pyZ202TmFmR3V0ZElVX0Yzd2RPNi1feURsQnNjUUdxRWdtSC15YktqaEljT0tFU29tU0xNdkxlck14SC1ZMkc3a1c5VzlINlpxRHZkNDJRUElldU14OVdKT05jdG9XdUU0UzQ2QzB0VzJzam1JXzFzN3JPTHNqZVpzcnBFNmZTeG14TjI0emx1bEJ5bDViYmRBVThmUjN6WW5pU0R3V0p3LTRQeW81RXhrVnZZZExqN2Q5cXFHSmxxckdSaFBjUlNzWVA4RUVfS0lRYTFDRjBvdGlmLW55aTNha1NFYUQ0RkRLam5CZnIycjV1Rk5yNXZTY3FBOWtMZ2prUm5Zc1BtUFVwMDByQ2RHMF9TN013SkwyZDJ1d3hKSm9Ed0hteHIzb05IdGlxTEFISzNJWTZnNEc3U1d0OWxnelZlSmtVOTMzQWlXWlFzVXRWWGFOcUJDUEFHOHQ1MVlEZEo0T1RLWmF4OU1KRlNaWTlMSVZYR0F0Y1ROdHFvUmZBZDNWNm8wS0ZLZGwwc2Q0S0k1SkNWR2ZLTG56dXpJMHprSk9tRndHSEo5aWVPTGlOU3lyaEV6SXJ0YnRJUzNKUThWT3c4VWl4LXN0SmhJQWpkRkN4WEhYR0xlaF9VT1Z2REFzWXJ4d0swLUlybVNma201dXBqMHJLR2VoWE9aUERXX1JSc0IxWkY2Z2xxbVpSb1lmaGdld1ppUXM5Mzl0UG1jZXdrNlJaRFVFUDAzWU5vakpmLUZUeDVTeWlzSERhU25mczlPcmpMbDlNNllnZU1DUThwcEozZFlPZlFxM0hKZ096c25faG92WjJjaU53SGh5dHh5VXZ2SG1LNGIxQjlzYjdsMTM2eDljVW52Qmk3Nkk5UUgxWGpOcnYxY0lTWUtMUG1YY2hVVkkzM1dhN0RiY3U4U3l4VklyNlZobDhxcmJiLWNhT3hfQnRiSDNnS0l6R1NKVjB3SFM2b3U5R2w3dC1NckRrU3EtLXN1cTZvcGVRREx2UU1JSHdXTm9vVHpmOFRVQ0ZheHhBdldaRjJ2ZXB6Ni14ZW9kV3BWcXN0QmVsRnl6Unpyblh2UUVUQ3NxYVNiZElNSmdWREdhbUd2ZGFwYlR4c2VDQVIwVlkwaGY0LWRRQWJ0cXBUb3ItNnFzdmFOSzVhdHhKcVMzM1pjYlJVbERoRmlKYzg2Sk9DM3AwcFRKQVNobGVoOExoZFh2TjJjVG1jaTljZHAwandXcVdDNW1CZFRlVnROSTJud3ZiTnhGYnJIQTRDbU1hbV9wbWY3SVpxMkxRZlZjcjAxX3JNWnc4eXhfaW9kcHBmMms5a3F6d1dqLV8yQVY4T28?oc=5",
+          "title": "Authorities Probe Illegal Chinese Smelting and Scrap Metal Operations in Chachoengsao",
+          "summary": "An investigation exposed illicit operations in Chachoengsao where Chinese-backed recyclers sorted hazardous e-waste alongside unauthorized smelting of steel, copper, and aluminum for industrial distribution.",
+          "why": "Crackdowns on illicit secondary smelters help protect legitimate, compliant metal processing plants, securing a healthier, standardized customer base for certified industrial abrasive products.",
+          "action": "Tighten credit screening for non-certified metal workshops and concentrate sales pipelines on compliant fabricators operating within formal industrial estates.",
+          "th": {
+            "title": "ตรวจสอบพบโรงงานขยะพิษทุนจีนลักลอบหลอมโลหะป้อนตลาดใน จ.ฉะเชิงเทรา",
+            "summary": "การตรวจสอบเปิดโปงขบวนการลักลอบนำเข้าขยะอิเล็กทรอนิกส์และเปิดกิจการหลอมโลหะทั้งเหล็ก ทองแดง และอะลูมิเนียมผิดกฎหมายของทุนจีนในฉะเชิงเทรา เพื่อป้อนกลับสู่ตลาดอุตสาหกรรม",
+            "why": "การกวาดล้างโรงหลอมและแปรรูปโลหะเถื่อนช่วยปกป้องผู้ประกอบการแปรรูปโลหะมาตรฐานในประเทศ ทำให้ความต้องการวัสดุขัดเจียรเกรดอุตสาหกรรมจากโรงงานที่ถูกกฎหมายมีเสถียรภาพมากขึ้น",
+            "action": "เข้มงวดการตรวจสอบเครดิตเทอมและความมั่นคงของโรงกลึงและโรงหลอมขนาดเล็ก พร้อมโฟกัสลูกค้านิคมอุตสาหกรรมที่มีมาตรฐานโรงงานชัดเจน"
+          }
+        },
+        {
+          "id": "20261228-3",
+          "tag": "furniture",
+          "rating": "amber",
+          "source": "สภาอุตสาหกรรมแห่งประเทศไทย",
+          "date": "2026-11-26",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV0JQampXM1ZyUHlTSGNacGJpTXRMRXdFdzl0Z25WdmhJN1VMZkZVQ1RDTFFXcUJtV2RDZFZxZ21fRl9GNV9MNTVqTHRDYmFSR051WENvX0xxT1U2WFRpckpXekVkZnBvcFJjampiWXV6TTNpU0xhazMtX19wRE1UM3Rsc2VMdGdCNFZF?oc=5",
+          "title": "FTI Debuts FIND – Design Fair Asia 2026 to Elevate Furniture and Woodworking Sectors",
+          "summary": "The Federation of Thai Industries co-hosted 'FIND – Design Fair Asia 2026' in Bangkok, connecting Thai furniture, design, and woodworking manufacturers with global buyers to expand export reach.",
+          "why": "Shifting furniture production toward high-value design and export markets increases demand for fine-grit abrasives, wide sanding belts, and orbital sanding discs for premium finishing.",
+          "action": "Engage premium wood and metal furniture manufacturers participating in export fairs to pitch MK wide-belt sandpaper and orbital finishing discs.",
+          "th": {
+            "title": "ส.อ.ท. เปิดงาน FIND – Design Fair Asia 2026 หนุนอุตสาหกรรมเฟอร์นิเจอร์และงานออกแบบไทยสู่สากล",
+            "summary": "ส.อ.ท. ร่วมเปิดงาน FIND – Design Fair Asia 2026 ในกรุงเทพฯ เป็นครั้งแรก เชื่อมโยง 3 อุตสาหกรรมทั้งออกแบบ เฟอร์นิเจอร์ และงานไม้ สู่ตลาดผู้ซื้อระดับโลก",
+            "why": "การยกระดับงานเฟอร์นิเจอร์สู่ตลาดไฮเอนด์และการส่งออกจำเป็นต้องใช้กระดาษทรายขัดไม้และจานขัดละเอียดคุณภาพสูงเพื่อผิวสัมผัสที่ประณีต ถือเป็นโอกาสของกระดาษทรายสายพานหน้ากว้างของ MK",
+            "action": "ติดต่อผู้ผลิตเฟอร์นิเจอร์ไม้และโครงโลหะเกรดพรีเมียมที่เน้นตลาดส่งออก เพื่อนำเสนอสายพานขัดไม้หน้ากว้างและกระดาษทรายกลมสำหรับงานขัดผิวเนียนละเอียด"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-27",
       "summary": "Today features few new news developments, with policy pushes for EV part localization and capital mobilization for the U-Tapao MRO hub highlighting gradual mid-to-long term demand for industrial surface finishing.",
       "directCount": 0,
@@ -973,5 +1038,5 @@ window.NEWS_ARCHIVE = {
       "terms": {}
     }
   ],
-  "updated": "2026-12-27"
+  "updated": "2026-12-28"
 };
