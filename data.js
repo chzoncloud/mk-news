@@ -2,6 +2,71 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-27",
+      "summary": "Today's fresh news volume is relatively low. Automotive expansion remains the primary highlight as KGEN partners with Chery's supply base and the government enforces a 50% local content rule, both expanding direct metal finishing demand.",
+      "directCount": 2,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นเด่นยังอยู่ที่การขยายตัวของตลาดยานยนต์ ทั้งดีล KGEN ร่วมทุนผลิตรถยนต์ Chery และนโยบายรัฐที่ผลักดันสัดส่วนชิ้นส่วนในประเทศเกิน 50% ซึ่งช่วยหนุนความต้องการใช้วัสดุขัดแต่งผิวโลหะโดยตรง"
+      },
+      "items": [
+        {
+          "id": "20261227-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "LINE TODAY",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQQnd6aGpvV0FQczZhUmhDSDJhajdDQUxyNXlKdUZhbVJYNFN0NEJJSi1ESjI1TGVVMUJ5Z190aVZETWlxS0cySExleVpoY0RDVE5uSTRB?oc=5",
+          "title": "KGEN Acquires 60% Stake in OJMT to Build Chery EV Production Base in Thailand",
+          "summary": "King Gen (KGEN) finalized a 60% stake acquisition in OJMT to manufacture electric vehicles for China's Chery group in Thailand.",
+          "why": "The commissioning of new EV assembly and body stamping lines creates immediate demand for weld seam grinding, e-coat prep, and orbital sanding discs.",
+          "action": "Identify OJMT's procurement team and Tier-1 stamping suppliers to introduce MK's automotive abrasive disc line prior to factory tooling.",
+          "th": {
+            "title": "KGEN ปิดดีลซื้อหุ้น OJMT 60% ปักหมุดฐานผลิต EV เครือ Chery ในไทย",
+            "summary": "KGEN เข้าถือหุ้น 60% ใน OJMT เดินหน้าตั้งฐานการผลิตยานยนต์ไฟฟ้าสำหรับกลุ่ม Chery ในประเทศไทย",
+            "why": "การจัดตั้งสายการประกอบและปั๊มขึ้นรูป EV แห่งใหม่จะสร้างความต้องการใช้วัสดุขัดเจียรรอยเชื่อมและขัดเตรียมผิวกระดาษทรายทันที",
+            "action": "เร่งประสานทีมจัดซื้อของ OJMT และซัพพลายเออร์ระดับ Tier-1 เพื่อนำเสนอจานขัดและสายพานขัดสำหรับไลน์ผลิตใหม่"
+          }
+        },
+        {
+          "id": "20261227-2",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Facebook",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMihwhBVV95cUxOZm45dnI4RFowR25VM05fRkplN0tHUW43bjFBQ0g3cWFqVWJLWklsV2tGUDI4eldGSkZTQzVBaE5GTFYxZTc5eWtVQTF5OVc3UU1IZEk0TFJiN1ZMaEw1OGdwWFAyTElycWJjTV8tODE5SE10S0pBWHVMTkE2VWpBdlhJQnh1dnVFQXBYQ2FGZEJIR2tqN2hQckRUNjNPcVhhY3RYZV9GdzRSRHI3MS1zMEQ0SUpseVRQWndxaS1IU2U4NFZmU1NuT0VZaURsTkl4S2g1aFFGTU5RSHN1R3Vfdk9FTGQ0RF9UMnBRZW82X2RyYld5ajVxYjZlaDBYNUpMZEEyUS1nLXdMaUZtaVFXTnJmQS1CNVNfUS1PM3F6d21LNHItS09WRDZ3TXR4UEI1NmdlWVNJbkZJNUVPWnZsWnJLYVNlXzRaaXZfVmhNb1lUejBGNS1IT1J0dUNycnhWVDJkZGJ0QVBoSVp0UE9rd09iSWdWZm5yZ0pKMU5POUhab0JWYncyNjlFT0I4X0FWMW5yMEp2X3BPWGFaeElZTUhvS0MyTnEyZDZjR1paUE5VM0lqNGpvWUZUS0Z1TmNHTkJKSnVrTlhiRzRaZDFKM00wSzZRTFZOVVI1akNlQnRwbGZlaEZybXZKdXhRQU82N0w1dkU5VU4yeThTQVdjYmI0bTZEaGtJd2xQSmJXOWwzVFZ5NE44YlEtY3AzQzhDeDVPMUpRTlFRT0tiV3MxS19sRlNCZVladVhndXA3QlpEV245ZkM4aW05blU2V1M4UVZSTjR1bUlyN2E1dnlxbDV3OXVwZ1V5WUhOT3RXMHEydmFya1hzZzltd2U4aUFZSThIQWFXRUl4VDNPNWtaaVdFTmNNTm9VNTJwT3pmRGlva3pHWDFfQ0VRTlFRNE5BOWtEbjF6NlNpcDVuVkF6Vm9WSFQ3QTdDeHNBSElXS0E1Z0R4VDZCTFVaMVQ0RlFoNlJnSXlNQkN1Tnp5T0w5aXNhVXFWN1hvT3Nhazk1dGZnYTN4UmtVZDdKaVN3aFJyQlNRZ1Q0amxJRFVEWGhaYnAxajFrcGJENGNUVkNUdVFJQXdVQnFYc3hpaXhwZk50M2hYUUxrdXpaZzJETlRMN3RJSkFuT05CNmFsNl8xcElOSWVxZ1BvbXhtR0NqX1ZEYTZPVmtrbkFHaFI1QnBZRFllM0RTczlxcGpHN2ZEa1l3dVRZWEgwU2tuT1hhTXl0QlpfcGxpc3FpSTZaeFM2NkJKN3JqNjBvLTg5ZkF2eTBDNE9QVXBCNXc2WXhrSjJOMXZJT2dwWWk1ZjkwOFA2UFVlMWhaMmF3bVNySmp4Q3FGRk5DU2swY2kyeE9Ld3VTZmM5em5oNA?oc=5",
+          "title": "Government Enforces 50% Local Content Mandate as Ford Expands Thai Plant Operations",
+          "summary": "Prime Minister Anutin confirmed global automakers are expanding rather than relocating, highlighted by Ford acquiring a large manufacturing plant and state policies mandating over 50% local parts content.",
+          "why": "The 50% local content requirement compels auto assemblers to purchase domestic stampings, machined components, and cast metal parts, directly driving factory-level abrasive usage.",
+          "action": "Target Tier-1/Tier-2 Ford suppliers and Japanese parts makers in Rayong to secure long-term abrasive consumable contracts.",
+          "th": {
+            "title": "นายกฯ ยืนยันค่ายรถโลกปักหมุดขยายฐานผลิต ดันกฎเหล็กใช้ชิ้นส่วนในประเทศเกิน 50%",
+            "summary": "นายกฯ อนุทินเผยฟอร์ดเข้าซื้อโรงงานขนาดใหญ่เพื่อขยายการผลิต พร้อมผลักดันนโยบายบังคับใช้ชิ้นส่วนภายในประเทศให้เกิน 50%",
+            "why": "เกณฑ์บังคับชิ้นส่วนในประเทศ 50% บีบให้โรงงานผลิตชิ้นส่วนโลหะและปั๊มขึ้นรูปในไทยต้องเร่งกำลังผลิต ส่งผลให้ยอดใช้วัสดุขัด ลบคม และขัดเงาเพิ่มขึ้นโดยตรง",
+            "action": "มุ่งเจาะซัพพลายเออร์ Tier-1 และ Tier-2 ของฟอร์ดและค่ายพันธมิตรในแถบระยองเพื่อเสนอขายวัสดุขัดผิวแบบสัญญาระยะยาว"
+          }
+        },
+        {
+          "id": "20261227-3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Policy Watch",
+          "date": "2026-11-10",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VWmVLbmlkZW1CRGdoLWM0OWZSaUJlU1RzT2hMR2pOYk55V3JLemhRTWlmU1pqU1l0SThEX0dLMGowSHhEd21GSVdLUDZmR2tUMjIxZkw2ZmNNVGxpdEltNEF0ZC0xVm1w?oc=5",
+          "title": "Environmental Scrutiny Intensifies Over Prachinburi Steel Mills and Hazardous Residues",
+          "summary": "Authorities and local communities have ramped up inspections and regulatory pressure on steel recycling and smelting plants in Prachinburi due to toxic dust and uncertified industrial practices.",
+          "why": "Stricter factory audits and potential shutdowns of substandard smelting facilities will shift metal volume toward compliant, large-scale Japanese and multinational steel fabricators.",
+          "action": "Concentrate credit and sales pipelines on certified ISO-standard metal fabrication plants while reducing exposure to non-compliant smelters.",
+          "th": {
+            "title": "ตรวจเข้มวิกฤตฝุ่นแดงและโรงงานเหล็กในปราจีนบุรี จ่อฟันโรงหลอมไร้มาตรฐาน",
+            "summary": "ภาครัฐและชุมชนเพิ่มการตรวจสอบโรงงานหลอมและรีไซเคิลเหล็กในพื้นที่ปราจีนบุรีอย่างเข้มงวด หลังเกิดปัญหามลพิษฝุ่นแดงและการจัดการกากอุตสาหกรรม",
+            "why": "การกวาดล้างโรงหลอมไม่ได้มาตรฐานจะผลักดันให้คำสั่งซื้อโลหะไหลกลับสู่โรงงานแปรรูปเหล็กมาตรฐานสูงและทุนต่างชาติที่มีความต้องการใช้วัสดุขัดระดับพรีเมียม",
+            "action": "คัดกรองฐานลูกค้ากลุ่มโรงงานโลหะ โดยมุ่งเน้นกลุ่มที่ได้มาตรฐาน มอก./ISO และระมัดระวังความเสี่ยงด้านเครดิตในกลุ่มโรงหลอมขนาดเล็ก"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-26",
       "summary": "Today has limited new developments following extensive coverage earlier this week; key highlights focus on the formalized 10-billion-baht U-Tapao MRO contract and shifting trade trends across regional furniture and metal manufacturing.",
       "directCount": 1,
@@ -906,90 +971,7 @@ window.NEWS_ARCHIVE = {
         }
       ],
       "terms": {}
-    },
-    {
-      "date": "2026-12-13",
-      "summary": "Today has limited new developments. The standout updates are the government enforcing a >50% local parts mandate for automotive plants and regulatory pressure on substandard steel smelters, both of which support demand for compliant, high-spec abrasives.",
-      "directCount": 2,
-      "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มาก ประเด็นเด่นคือรัฐบาลดันเงื่อนไขชิ้นส่วนในประเทศเกิน 50% สำหรับค่ายรถยนต์ และการคุมเข้มโรงหลอมเหล็กที่ไม่ได้มาตรฐาน ซึ่งเป็นผลบวกต่อการใช้สินค้าวัสดุขัดเกรดมาตรฐานของ MK"
-      },
-      "items": [
-        {
-          "id": "20261213-1",
-          "tag": "auto",
-          "rating": "green",
-          "source": "Facebook",
-          "date": "2026-12-05",
-          "url": "https://news.google.com/rss/articles/CBMihwhBVV95cUxOZm45dnI4RFowR25VM05fRkplN0tHUW43bjFBQ0g3cWFqVWJLWklsV2tGUDI4eldGSkZTQzVBaE5GTFYxZTc5eWtVQTF5OVc3UU1IZEk0TFJiN1ZMaEw1OGdwWFAyTElycWJjTV8tODE5SE10S0pBWHVMTkE2VWpBdlhJQnh1dnVFQXBYQ2FGZEJIR2tqN2hQckRUNjNPcVhhY3RYZV9GdzRSRHI3MS1zMEQ0SUpseVRQWndxaS1IU2U4NFZmU1NuT0VZaURsTkl4S2g1aFFGTU5RSHN1R3Vfdk9FTGQ0RF9UMnBRZW82X2RyYld5ajVxYjZlaDBYNUpMZEEyUS1nLXdMaUZtaVFXTnJmQS1CNVNfUS1PM3F6d21LNHItS09WRDZ3TXR4UEI1NmdlWVNJbkZJNUVPWnZsWnJLYVNlXzRaaXZfVmhNb1lUejBGNS1IT1J0dUNycnhWVDJkZGJ0QVBoSVp0UE9rd09iSWdWZm5yZ0pKMU5POUhab0JWYncyNjlFT0I4X0FWMW5yMEp2X3BPWGFaeElZTUhvS0MyTnEyZDZjR1paUE5VM0lqNGpvWUZUS0Z1TmNHTkJKSnVrTlhiRzRaZDFKM00wSzZRTFZOVVI1akNlQnRwbGZlaEZybXZKdXhRQU82N0w1dkU5VU4yeThTQVdjYmI0bTZEaGtJd2xQSmJXOWwzVFZ5NE44YlEtY3AzQzhDeDVPMUpRTlFRT0tiV3MxS19sRlNCZVladVhndXA3QlpEV245ZkM4aW05blU2V1M4UVZSTjR1bUlyN2E1dnlxbDV3OXVwZ1V5WUhOT3RXMHEydmFya1hzZzltd2U4aUFZSThIQWFXRUl4VDNPNWtaaVdFTmNNTm9VNTJwT3pmRGlva3pHWDFfQ0VRTlFRNE5BOWtEbjF6NlNpcDVuVkF6Vm9WSFQ3QTdDeHNBSElXS0E1Z0R4VDZCTFVaMVQ0RlFoNlJnSXlNQkN1Tnp5T0w5aXNhVXFWN1hvT3Nhazk1dGZnYTN4UmtVZDdKaVN3aFJyQlNRZ1Q0amxJRFVEWGhaYnAxajFrcGJENGNUVkNUdVFJQXdVQnFYc3hpaXhwZk50M2hYUUxrdXpaZzJETlRMN3RJSkFuT05CNmFsNl8xcElOSWVxZ1BvbXhtR0NqX1ZEYTZPVmtrbkFHaFI1QnBZRFllM0RTczlxcGpHN2ZEa1l3dVRZWEgwU2tuT1hhTXl0QlpfcGxpc3FpSTZaeFM2NkJKN3JqNjBvLTg5ZkF2eTBDNE9QVXBCNXc2WXhrSjJOMXZJT2dwWWk1ZjkwOFA2UFVlMWhaMmF3bVNySmp4Q3FGRk5DU2swY2kyeE9Ld3VTZmM5em5oNA?oc=5",
-          "title": "PM Confirms Global Automakers Expanding in Thailand with Over 50% Local Content Requirement",
-          "summary": "Prime Minister Anutin confirmed that carmakers like Ford are not relocating but expanding in Thailand by acquiring large manufacturing facilities. The government is using BOI privileges to enforce over 50% local parts content across both ICE and EV supply chains.",
-          "why": "Mandating >50% local content directly drives production volumes in domestic Tier 1 and Tier 2 metal stamping and machining plants, increasing usage of grinding discs and deburring abrasives.",
-          "action": "Target local Tier 1/2 automotive suppliers gearing up for Ford and EV supply contracts to secure abrasive consumable agreements.",
-          "th": {
-            "title": "นายกฯ การันตีค่ายรถโลกไม่ย้ายฐาน พร้อมดันเงื่อนไขใช้ชิ้นส่วนในประเทศเกิน 50%",
-            "summary": "นายกฯ อนุทิน ยืนยันค่ายรถยนต์อย่างฟอร์ดขยายการลงทุนซื้อโรงงานใหญ่ในไทยต่อเนื่อง ไม่มีย้ายฐาน พร้อมเดินหน้าใช้บอร์ดบีโอไอบังคับสัดส่วนการใช้ชิ้นส่วนในประเทศให้เกิน 50% ทั้งกลุ่มสันดาปและ EV",
-            "why": "การบังคับใช้ชิ้นส่วนในประเทศเกิน 50% กระตุ้นยอดผลิตชิ้นส่วนโลหะและปั๊มขึ้นรูปของ Tier 1/2 ในไทยโดยตรง ส่งผลให้ความต้องการหินเจียร จานทรายซ้อน และสายพานลบคมเพิ่มขึ้น",
-            "action": "รุกเจาะโรงงานชิ้นส่วนยานยนต์ Tier 1 และ Tier 2 ที่กำลังเตรียมรับคำสั่งซื้อชิ้นส่วนในประเทศเพื่อเสนอสัญญาซัพพลายวัสดุขัด"
-          }
-        },
-        {
-          "id": "20261213-2",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Policy Watch",
-          "date": "2026-11-10",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VWmVLbmlkZW1CRGdoLWM0OWZSaUJlU1RzT2hMR2pOYk55V3JLemhRTWlmU1pqU1l0SThEX0dLMGowSHhEd21GSVdLUDZmR2tUMjIxZkw2ZmNNVGxpdEltNEF0ZC0xVm1w?oc=5",
-          "title": "Prachinburi 'Red Dust' Crisis Triggers Regulatory Scrutiny on Substandard Steel Smelters",
-          "summary": "Severe environmental issues caused by hazardous red dust and illegal industrial waste in Prachinburi have prompted intense government scrutiny of low-standard steel and scrap recycling operations.",
-          "why": "Tightening controls on substandard smelters weeds out low-grade imports and unsafe operators, funneling steel and fabrication volume back to legitimate, high-standard mills that regularly consume premium abrasives.",
-          "action": "Consolidate sales efforts around compliant structural steel and metal fabrication plants that stand to gain market share from closed substandard mills.",
-          "th": {
-            "title": "วิกฤต 'ฝุ่นแดง-ขยะพิษ' ปราจีนบุรี จุดชนวนภาครัฐเข้าตรวจเข้มโรงหลอมเหล็กไม่ได้มาตรฐาน",
-            "summary": "ปัญหาฝุ่นแดงและกากขยะพิษอุตสาหกรรมในปราจีนบุรีทำให้หน่วยงานรัฐถูกกดดันให้ตรวจสอบและสั่งปิดโรงหลอมเหล็กและโรงงานรีไซเคิลเศษโลหะที่ไม่ได้มาตรฐานสิ่งแวดล้อมอย่างเข้มงวด",
-            "why": "การปราบปรามโรงหลอมเตาไอเอฟและโรงงานไม่ได้มาตรฐานช่วยสกัดสินค้าด้อยคุณภาพ และเปิดทางให้โรงงานโครงสร้างเหล็กมาตรฐานที่มีกำลังซื้อวัสดุขัดอุตสาหกรรมเติบโต",
-            "action": "เน้นทำตลาดกับโรงงานแปรรูปเหล็กและโลหะมาตรฐานที่ได้อานิสงส์จากการปิดตัวของโรงหลอมที่ผิดกฎหมาย"
-          }
-        },
-        {
-          "id": "20261213-3",
-          "tag": "furniture",
-          "rating": "green",
-          "source": "เดลินิวส์",
-          "date": "2026-09-03",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQOG53VVJYRkd4MUZabFczX0FkeTVGTGNFYmZGUUxkTnJ6VjNmeklDTUZEYXlVRkpjS1gzeUxQczJHMXJRS3c1dEdWSk14eVVqczJN?oc=5",
-          "title": "TIWF 2026 Readies Major Exhibition to Upgrade Woodworking and Furniture Manufacturing",
-          "summary": "Organizers are preparing the TIWF 2026 trade show as a premier regional platform to connect Thai wood and furniture manufacturers with advanced processing machinery and global supply networks.",
-          "why": "Surface preparation and wood sanding are critical processes in furniture manufacturing, making industrial wood exhibitions a prime sales venue for wide sanding belts and abrasive discs.",
-          "action": "Evaluate participating or launching a direct sales campaign targeting commercial furniture manufacturers participating in TIWF.",
-          "th": {
-            "title": "TIWF 2026 ประกาศความพร้อมจัดงานใหญ่ ยกระดับอุตสาหกรรมไม้และเฟอร์นิเจอร์สู่ระดับภูมิภาค",
-            "summary": "TIWF 2026 เตรียมจัดงานแสดงเทคโนโลยีการแปรรูปไม้และเฟอร์นิเจอร์ระดับภูมิภาค เพื่อเชื่อมต่อผู้ผลิตไทยเข้ากับเทคโนโลยีเครื่องจักรทันสมัยและตลาดส่งออก",
-            "why": "งานขัดเตรียมผิวและขัดแต่งลายไม้คือหัวใจสำคัญของโรงงานเฟอร์นิเจอร์ งานแสดงสินค้านี้จึงเป็นช่องทางสำคัญในการนำเสนอกระดาษทรายสายพานผ้าทรายหน้ากว้างของ MK",
-            "action": "พิจารณาเข้าร่วมออกบูธหรือวางแผนเข้าพบกลุ่มโรงงานเฟอร์นิเจอร์และงานไม้แปรรูปที่เป็นกลุ่มเป้าหมายในงาน"
-          }
-        },
-        {
-          "id": "20261213-4",
-          "tag": "furniture",
-          "rating": "amber",
-          "source": "kasikornbank.com",
-          "date": "2025-10-09",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0I3LUFaeENxbzdDQVF4UDdVMFlmRWp4Y3BBdFZ6OGFQeUdZZ3Y5dHA5Q2ZxRXJIaTUtLVNVY29QM3RuSk1RMmpaeXhucHEwLWRiMFlsbkJRNEtYY3RWSDZNNXRBUXdfb0hDV0IzR1pkRW5ERC1xSkQtN21WZTVveUNtdURRYmN3QjQxUDRHS2g1dDNkSGdRVVJGU2tBNGJ3WDREcGh1N2VrdnN6MExB?oc=5",
-          "title": "K-Research Forecasts 4.5% Contraction in Thai Furniture Exports in 2026 Following 2025 Stockpiling",
-          "summary": "Kasikorn Research projects Thai furniture exports will contract 4.5% in 2026 after surging 9.3% in 2025, driven by high buyer inventories in the US and slowing housing activity.",
-          "why": "A projected contraction in export wooden furniture suggests lower abrasive belt turnover among export factories, emphasizing the need to offset volume through domestic and retail channels.",
-          "action": "Balance the risk of slowing B2B export furniture demand by expanding wood-sanding consumables on Shopee and TikTok for the DIY market.",
-          "th": {
-            "title": "ศูนย์วิจัยกสิกรฯ คาดส่งออกเฟอร์นิเจอร์ปี 69 หดตัว 4.5% หลังสหรัฐฯ เร่งนำเข้าตุนสต็อกไปแล้วในปีก่อน",
-            "summary": "ศูนย์วิจัยกสิกรไทยประเมินว่าการส่งออกเฟอร์นิเจอร์ไทยในปี 2569 จะพลิกกลับมาหดตัว 4.5% หลังจากที่เติบโตสูงถึง 9.3% ในปี 2568 จากผลของการเร่งตุนสต็อกสินค้าในสหรัฐฯ และตลาดอสังหาฯ ที่ชะลอตัว",
-            "why": "การหดตัวของยอดส่งออกเฟอร์นิเจอร์อาจทำให้โรงงานไม้ส่งออกชะลอการสั่งซื้อสายพานขัดไม้หน้ากว้าง จึงต้องเร่งกระจายความเสี่ยงไปยังตลาดในประเทศ",
-            "action": "ชดเชยยอดขาย B2B โรงงานส่งออกที่อาจชะลอตัว ด้วยการรุกโปรโมตสินค้าขัดงานไม้สำหรับช่างและ DIY ผ่าน Shopee และ TikTok"
-          }
-        }
-      ],
-      "terms": {}
     }
   ],
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 };
