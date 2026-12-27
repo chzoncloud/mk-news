@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "days": [
+    {
+      "date": "2026-12-28",
+      "summary": "Today's briefing focuses on global manufacturing updates, including metal casting forecasts, paint and coatings market scale analyses, and regional steel dynamics. These insights help MK track upstream industrial demand for surface finishing.",
+      "directCount": 2,
+      "th": {
+        "summary": "รายงานสรุปเทรนด์วันนี้เน้นการอัปเดตภาคการผลิตระดับโลก ได้แก่ การคาดการณ์ตลาดหล่อโลหะ ขนาดตลาดสีและสารเคลือบ รวมถึงสถานการณ์เหล็กในภูมิภาค ซึ่งช่วยให้ MK ติดตามความต้องการของอุตสาหกรรมต้นน้ำสำหรับการเตรียมพื้นผิว"
+      },
+      "items": [
+        {
+          "id": "20261228-w1",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYlp3TXBwdU5JVl9Gc0pFd3lJSFpjSUhLeEFGOVZVS19BbHBoTFNGb1BFOC1UNEN4c1o0c2xjdTFZYXhVdGRVb0dIeXZqakt1bTJkQy10SC0wRlh0RVVBZHZaWDFYbDk3cHdUbXBsYnRyYTlFVEE?oc=5",
+          "title": "Metal Casting Market Growth Analysis & Industry Forecast, 2034",
+          "summary": "A comprehensive market growth analysis highlights long-term expansion in the global metal casting sector through 2034, directly impacting foundry grinding and deburring needs.",
+          "why": "Metal casting requires heavy-duty fettling, snagging, and deburring using grinding wheels and abrasive belts.",
+          "action": "Monitor foundry sector growth to anticipate steady demand for heavy metal removal abrasives.",
+          "th": {
+            "title": "วิเคราะห์การเติบโตของตลาดการหล่อโลหะและการพยากรณ์อุตสาหกรรมถึงปี 2034",
+            "summary": "การวิเคราะห์การเติบโตของตลาดแสดงให้เห็นถึงการขยายตัวในระยะยาวของภาคการหล่อโลหะทั่วโลกจนถึงปี 2034 ซึ่งส่งผลโดยตรงต่อความต้องการในการเจียรและลบคมในโรงงานหล่อโลหะ",
+            "why": "งานหล่อโลหะจำเป็นต้องใช้กระบวนการแต่งผิว ลบครีบ และลบคมอย่างหนักหน่วงด้วยล้อเจียรและสายพานขัด",
+            "action": "ติดตามการเติบโตของภาคโรงงานหล่อโลหะเพื่อคาดการณ์ความต้องการใช้วัสดุกัดกร่อนสำหรับงานโลหะหนัก"
+          }
+        },
+        {
+          "id": "20261228-w2",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "StartUs Insights",
+          "date": "2026-02-07",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNWRORUY5MEFQT2VreS11dDNnYmo1R3psOVlxMHNDWFA2NGJ0elhET0dtUDF1Mm00ZlV2YUhUZU1HTUQ1Ukc0NzliVnFUOWlDdEpueGhFZk1uVzB5TVNXd3gxNTM0cEpMcFhaTDBVYk5STGJqbzJaeTI0ckZPWWt1OWt3bzFTb2gyZnROdGdaT3RsckNubXBaS3NyT2NPbDFjWHlrVnRxM1FTNDN6?oc=5",
+          "title": "Global Paint and Coatings Industry Market Analysis Report [2026]: Navigating a USD 200B+ Market",
+          "summary": "The global paint and coatings industry surpasses the USD 200B mark, driven by advanced surface treatments and protective finishes across multiple sectors.",
+          "why": "Surface coating applications heavily rely on prior abrasive sanding and prep work to ensure proper paint adhesion.",
+          "action": "Keep an eye on premium surface preparation trends that pair with high-value coatings.",
+          "th": {
+            "title": "รายงานวิเคราะห์ตลาดอุตสาหกรรมสีและสารเคลือบระดับโลก: มุ่งสู่ตลาดมูลค่ากว่า 2 แสนล้านดอลลาร์",
+            "summary": "อุตสาหกรรมสีและสารเคลือบระดับโลกทะยานผ่านหลัก 2 แสนล้านดอลลาร์ ขับเคลื่อนโดยการเคลือบผิวขั้นสูงและการเคลือบป้องกันในหลายภาคส่วน",
+            "why": "งานเคลือบพื้นผิวต้องพึ่งพาการขัดเตรียมพื้นผิวด้วยกระดาษทรายก่อนเสมอเพื่อให้สีเกาะติดได้อย่างมีประสิทธิภาพ",
+            "action": "จับตาดูแนวโน้มการเตรียมพื้นผิวระดับพรีเมียมที่ใช้งานร่วมกับสารเคลือบมูลค่าสูง"
+          }
+        },
+        {
+          "id": "20261228-w3",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Press Information Bureau",
+          "date": "2026-07-24",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2SEFLWkRmMHlxOWdSbkNHRU5ncl9jYXNubFo3ZHZTdHhHNVRlQTFXZUZWVDdzenJMcG4tV3ZsaU1sVlFuUXBDU1B3d3FHVkJFVXRWVTBqcGxFVTJCdDREZXVHZ29jOVF4?oc=5",
+          "title": "India's Steel Sector Maintains Growth Momentum in Q1 FY 2026–27",
+          "summary": "India's domestic steel production continues its upward trajectory, sustaining robust industrial activity and infrastructure fabrication.",
+          "why": "Steel fabrication and manufacturing plants are core consumers of cut-off wheels, grinding discs, and industrial sandpaper.",
+          "action": "Recognize emerging manufacturing hubs outside China for potential industrial abrasive supply chains.",
+          "th": {
+            "title": "ภาคอุตสาหกรรมเหล็กของอินเดียรักษากระแสการเติบโตในไตรมาส 1 ปีงบประมาณ 2026–27",
+            "summary": "การผลิตเหล็กในประเทศของอินเดียยังคงเติบโตอย่างต่อเนื่อง ซึ่งช่วยพยุงกิจการภาคอุตสาหกรรมและการผลิตโครงสร้างพื้นฐานให้แข็งแกร่ง",
+            "why": "โรงงานผลิตและประกอบโครงสร้างเหล็กเป็นผู้บริโภคหลักของใบตัด ใบเจียร และกระดาษทรายอุตสาหกรรม",
+            "action": "เล็งเห็นฐานการผลิตใหม่ๆ นอกประเทศจีนเพื่อเป็นโอกาสในห่วงโซ่อุปทานวัสดุขัดถูอุตสาหกรรม"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "summary": "Today's briefing focuses on global metal finishing suppliers, diamond abrasives for specialized hard materials, and coating innovations that impact surface prep demand.",
@@ -812,88 +876,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ผู้ผลิตเหล็กที่ใช้เตาอาร์คไฟฟ้า (EAF) ยังคงรักษาระดับประสิทธิภาพสูงและลดแรงกดดันด้านต้นทุนผ่านการบูรณาการธุรกิจในแนวดิ่ง",
             "why": "การผลิตเหล็กด้วยเตา EAF และกิจกรรมการแปรรูปโลหะมีความเกี่ยวข้องโดยตรงกับความต้องการใช้งานหินเจียร ใบตัด และผลิตภัณฑ์ลบเสี้ยนในภาคอุตสาหกรรม",
             "action": "ติดตามระดับกิจกรรมของโรงงานแปรรูปโลหะเพื่อใช้เป็นสัญญาณวัดความต้องการใช้วัสดุสิ้นเปลืองกลุ่มงานขัด"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "summary": "Today's briefing focuses on global metal finishing intelligence, shifting steel industry dynamics under tariffs, and the evolution of automotive coating standards.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปข่าวประจำวันนี้เน้นไปที่ข้อมูลเชิงลึกด้านการตกแต่งผิวโลหะระดับโลก การเปลี่ยนแปลงของอุตสาหกรรมเหล็กภายใต้มาตรการภาษี และวิวัฒนาการของมาตรฐานการเคลือบยานยนต์"
-      },
-      "items": [
-        {
-          "id": "20261214-w1",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "The American Action Forum",
-          "date": "2026-10-28",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWJGdlVBWU54VE1ZdVlmTTFTRkV5SEl5YXhVSTI3UmdLMkxZYVZKTGZMcEtnaF95Slh2OVZEcXkyQUtYVnFCSVlVTTBya1dfWktUOWNDeVJ0Y1ZiLXlYMXBZVngwZm5PUjlseG9rQTljakd2bVM3QUswbHNLWC1Hb1lWd1R4X24yZnVYTjR4bjJmQXc4Y25MVkJ0Q2ZjcnZx?oc=5",
-          "title": "President Trump’s Steel and Aluminum Tariffs: 1.0 vs. 2.0",
-          "summary": "Analysis of the evolving steel and aluminum tariff policies compares the impact of older frameworks with newer protectionist measures on global metal supply chains.",
-          "why": "Tariffs directly influence where steel is sourced and manufactured, shifting regional production hubs and affecting metal component fabricators who buy our abrasives.",
-          "action": "Monitor regional steel cost fluctuations and maintain close ties with metal-working clients adjusting to tariff impacts.",
-          "th": {
-            "title": "ภาษีเหล็กและอลูมิเนียมของประธานาธิบดีทรัมป์: เปรียบเทียบ 1.0 กับ 2.0",
-            "summary": "การวิเคราะห์นโยบายภาษีเหล็กและอลูมิเนียมที่เปลี่ยนแปลงไป โดยเปรียบเทียบผลกระทบของโครงสร้างเดิมกับมาตรการปกป้องทางการค้าใหม่ๆ ต่อห่วงโซ่อุปทานโลหะทั่วโลก",
-            "why": "มาตรการภาษีมีผลโดยตรงต่อแหล่งที่มาและการผลิตเหล็ก ซึ่งช่วยโยกย้ายฐานการผลิตระดับภูมิภาคและส่งผลกระทบต่อกลุ่มผู้ผลิตชิ้นส่วนโลหะที่ใช้กระดาษทรายและวัสดุขัดของเรา",
-            "action": "ติดตามความผันผวนของต้นทุนเหล็กในภูมิภาคและรักษาความสัมพันธ์ใกล้ชิดกับลูกค้ากลุ่มแปรรูปโลหะที่ได้รับผลกระทบจากนโยบายภาษี"
-          }
-        },
-        {
-          "id": "20261214-w2",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
-          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
-          "summary": "A comprehensive forecast report highlights market growth drivers, material advancements, and long-term expansion in automotive OEM coatings through 2034.",
-          "why": "Automotive manufacturing and surface coating processes are closely tied to pre-painting surface prep, sanding, and finishing needs.",
-          "action": "Keep track of new paint technology standards that may require finer or specialized abrasive surface preparation.",
-          "th": {
-            "title": "ขนาดตลาดสารเคลือบ OEM ยานยนต์ รายงานอุตสาหกรรม ปี 2034",
-            "summary": "รายงานคาดการณ์ตลาดฉบับสมบูรณ์เน้นย้ำถึงปัจจัยขับเคลื่อนการเติบโตของตลาด ความก้าวหน้าของวัสดุ และการขยายตัวระยะยาวในตลาดสารเคลือบ OEM ยานยนต์จนถึงปี 2034",
-            "why": "กระบวนการผลิตยานยนต์และการเคลือบผิวมีความเกี่ยวข้องอย่างใกล้ชิดกับขั้นตอนการเตรียมพื้นผิว การขัดกระดาษทราย และความต้องการเก็บงานก่อนพ่นสี",
-            "action": "ติดตามมาตรฐานเทคโนโลยีสีใหม่ๆ ที่อาจต้องใช้กระบวนการเตรียมพื้นผิวด้วยวัสดุขัดที่ละเอียดหรือมีความจำเพาะเจาะจงมากขึ้น"
-          }
-        },
-        {
-          "id": "20261214-w3",
-          "tag": "auto",
-          "rating": "green",
-          "source": "Automotive News",
-          "date": "2026-10-27",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUJfVkZHR05MSjFfSVpWeWRYbTJydDU4dW85TFNpWENDc1hOVk9MY1RzZzk1Q2lOTk9Vd1pZa2lLZmtsMEdxSFpBbnNIdk4wcFNfUHlpaUU3Q25UUUdqOG91Y3RTeW5Pc2hIdDluQW40SEUtbnZ1MmJyZ3VJOVVsbDNHRldrQQ?oc=5",
-          "title": "How the U.S. is becoming an outlier in the global EV race",
-          "summary": "An examination of shifting EV adoption rates and industrial strategies reveals why the U.S. market is charting a unique course compared to other global regions.",
-          "why": "Shifts in EV manufacturing footprints alter regional factory tooling, lightweighting requirements, and metal/composite component finishing demand.",
-          "action": "Observe how North American EV supply chains handle lightweight metals and composites, influencing future abrasive requirements.",
-          "th": {
-            "title": "สหรัฐฯ กำลังกลายเป็นประเทศนอกกลุ่มในเส้นทางรถยนต์ไฟฟ้า (EV) ระดับโลกได้อย่างไร",
-            "summary": "การตรวจสอบอัตราการยอมรับรถยนต์ EV และกลยุทธ์ทางอุตสาหกรรมที่เปลี่ยนไป เผยให้เห็นเหตุผลที่ตลาดสหรัฐฯ กำลังดำเนินไปในทิศทางที่แตกต่างจากภูมิภาคอื่นๆ ทั่วโลก",
-            "why": "การเปลี่ยนแปลงของฐานการผลิตรถยนต์ EV ส่งผลต่อเครื่องมือในโรงงาน ความต้องการวัสดุน้ำหนักเบา และความต้องการขัดแต่งชิ้นส่วนโลหะและคอมโพสิตในระดับภูมิภาค",
-            "action": "สังเกตวิธีที่ห่วงโซ่อุปทาน EV ในอเมริกาเหนือจัดการกับโลหะที่มีน้ำหนักเบาและวัสดุคอมโพสิต ซึ่งจะส่งผลต่อความต้องการวัสดุขัดในอนาคต"
-          }
-        },
-        {
-          "id": "20261214-w4",
-          "tag": "steel",
-          "rating": "white",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Recent data analysis highlights structural changes in U.S. manufacturing leading to a downward trend in domestic steel consumption.",
-          "why": "Lower domestic steel usage reflects broader industrial shifts toward alternative materials like aluminum and composites, changing fabrication workflows.",
-          "action": "Keep an eye on material substitution trends in manufacturing, as replacing steel with aluminum or composites requires different grinding and finishing techniques.",
-          "th": {
-            "title": "อุตสาหกรรมอเมริกันกำลังใช้เหล็กน้อยลง",
-            "summary": "การวิเคราะห์ข้อมูลล่าสุดเน้นย้ำถึงการเปลี่ยนแปลงเชิงโครงสร้างในภาคการผลิตของสหรัฐฯ ซึ่งนำไปสู่แนวโน้มการบริโภคเหล็กในประเทศที่ลดลง",
-            "why": "การใช้เหล็กในประเทศที่ลดลงสะท้อนถึงการเปลี่ยนแปลงทางอุตสาหกรรมในวงกว้างไปสู่วัสดุทางเลือก เช่น อลูมิเนียมและคอมโพสิต ซึ่งเปลี่ยนกระบวนการทำงานในการผลิต",
-            "action": "จับตาดูแนวโน้มการใช้วัสดุแทนที่ในการผลิต เนื่องจากพฤติกรรมการเปลี่ยนจากเหล็กมาใช้อลูมิเนียมหรือคอมโพสิตต้องอาศัยเทคนิคการเจียรและการตกแต่งผิวที่แตกต่างกัน"
           }
         }
       ]
