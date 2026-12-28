@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-28",
-      "summary": "Today's briefing focuses on global manufacturing shifts, smart factory realities, and steel/aluminum trade policy adjustments that directly impact heavy metal and automotive supply chains.",
+      "summary": "Today's briefing highlights niche abrasive and finishing market updates, including specialized diamond tools and growing metal casting forecasts, offering actionable insights for surface prep sectors.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปสถานการณ์ประจำวันนี้เน้นไปที่การเปลี่ยนแปลงการผลิตระดับโลก ความจริงเบื้องหลังสมาร์ทแฟคทอรี่ และการปรับเปลี่ยนนโยบายการค้าเหล็กและอลูมิเนียม ซึ่งส่งผลกระทบโดยตรงต่อห่วงโซ่อุปทานโลหะหนักและยานยนต์"
+        "summary": "สรุปข้อมูลวันนี้เน้นตลาดวัสดุขัดและงานตกแต่งผิวเฉพาะทาง เช่น เครื่องมือเพชรและแนวโน้มการหล่อโลหะ ซึ่งให้ข้อมูลเชิงลึกที่มีประโยชน์ต่อธุรกิจเตรียมพื้นผิว"
       },
       "items": [
         {
           "id": "20261228-w1",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
-          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
-          "summary": "Automotive manufacturers are re-evaluating their smart factory and automation timelines, balancing high-tech ambitions with practical operational realities.",
-          "why": "A slower or more cautious transition in auto manufacturing automation affects how tier suppliers plan capital expenditure on surface preparation and automated deburring cells.",
-          "action": "Monitor OEM capital spending adjustments to gauge demand for robotic sanding and automated finishing solutions.",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "St. Cloud Times",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVkZDZUU5UnpGT01qaXktZzhENndJS2RubmZwMnhqVmRVeDF0ai1UcHNqc0N5V3ZpZzZib19qbG15NVFUcWMzWlJEVzVFajFoQjM5WEp4TkpwMm11RjRRcE8zbHhtLUZVbnVjYjRIYVNYQkYxbTJ1YXBUaTNlcUZRTVNEZDZNa0lhTllwT2hmOGhlQ2xnWjk5MUpxVlJYdHdnTTBPei1Vd1RYYVZNelM3TTAycy1OSy0xZ21qMU9B",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "A recent ranking evaluates top global suppliers of diamond flap discs tailored for hard materials like stone, glass, and ceramics.",
+          "why": "Diamond abrasives represent high-margin product categories that are increasingly relevant for precision finishing beyond standard metalwork.",
+          "action": "Evaluate the growing demand for diamond-based abrasives in non-metal sectors to diversify product offerings.",
           "th": {
-            "title": "ความจริงเบื้องหลังโรงงานอัจฉริยะในอุตสาหกรรมยานยนต์ปี 2027",
-            "summary": "ผู้ผลิตรถยนต์กำลังประเมินแผนงานโรงงานอัจฉริยะและระบบอัตโนมัติใหม่ โดยสร้างสมดุลระหว่างเทคโนโลยีขั้นสูงและความเป็นจริงในการปฏิบัติงาน",
-            "why": "การเปลี่ยนผ่านสู่ระบบอัตโนมัติที่ช้าลงหรือระมัดระวังขึ้นในอุตสาหกรรมยานยนต์ ส่งผลต่อการวางแผนงบประมาณของซัพพลายเออร์สำหรับงานเตรียมผิวและระบบลบครีบอัตโนมัติ",
-            "action": "ติดตามการปรับลดงบลงทุนของค่ายรถยนต์เพื่อประเมินความต้องการเครื่องมือขัดและโซลูชันงานผิวสำเร็จอัตโนมัติ"
+            "title": "จัดอันดับ 10 ซัพพลายเออร์แผ่นเจียรเพชร (Diamond Flap Disc) ชั้นนำสำหรับหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับล่าสุดประเมินซัพพลายเออร์ระดับโลกของแผ่นเจียรเพชรที่ออกแบบมาสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
+            "why": "วัสดุขัดเพชรเป็นกลุ่มผลิตภัณฑ์ที่มีอัตรากำไรสูง ซึ่งมีความเกี่ยวข้องมากขึ้นเรื่อยๆ สำหรับการขัดแต่งความแม่นยำนอกเหนือจากงานโลหะทั่วไป",
+            "action": "ประเมินความต้องการที่เติบโตขึ้นสำหรับวัสดุขัดเพชรในกลุ่มที่ไม่ใช่โลหะ เพื่อกระจายความหลากหลายของผลิตภัณฑ์"
           }
         },
         {
           "id": "20261228-w2",
           "tag": "steel",
           "rating": "green",
-          "source": "Reuters",
-          "date": "2026-04-02",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzdNYWRYM3hzTlpYRzJnQTBxYXBwbXlJdUthcER3X0pHWFBiTW5FQjVoS3lmWWZia19tZ2V0TzJ1SG5sZEdvejlMTnBDX0R1eUNpdHhma1ZtdlJWWFpJcWR1aTFsNUdETUo1UDZfR0R6RHpjX2pMOVRXNkJ3SHdIdG1xdWlnYktSWDZ1VDJvR1htTmlnczgyZlRONjBzQkhXY0tzSndnTUNXLTN4VEoxNA?oc=5",
-          "title": "Trump cuts US duty rates on steel, aluminum and copper derivative products",
-          "summary": "The United States has implemented reductions on duty rates affecting imported steel, aluminum, and copper derivative products.",
-          "why": "Changes in metal tariffs shift global trade flows and steel pricing, directly influencing local fabrication activity and the consumption of grinding and cutting consumables.",
-          "action": "Watch how shifting metal import costs influence regional metal processing volumes and customer purchasing power.",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYlp3TXBwdU5JVl9Gc0pFd3lJSFpjSUhLeEFGOVZVS19BbHBoTFNGb1BFOC1UNEN4c1o0c2xjdTFZYXhVdGRVb0dIeXZqakt1bTJkQy10SC0wRlh0RVVBZHZaWDFYbDk3cHdUbXBsYnRyYTlFVEE",
+          "title": "Metal Casting Market Growth Analysis & Industry Forecast, 2034",
+          "summary": "The global metal casting market is projected for steady long-term growth through 2034, driven by industrial manufacturing needs.",
+          "why": "Metal casting heavily requires intensive deburring, grinding, and surface preparation using coated and bonded abrasives.",
+          "action": "Monitor casting hubs and machining sectors for upcoming demand shifts in heavy-duty grinding supplies.",
           "th": {
-            "title": "สหรัฐฯ ปรับลดอัตราภาษีนำเข้าผลิตภัณฑ์เหล็ก อلومิเนียม และทองแดง",
-            "summary": "สหรัฐอเมริกาได้ดำเนินการปรับลดอัตราภาษีสำหรับผลิตภัณฑ์แปรรูปจากเหล็ก อลูมิเนียม และทองแดงที่นำเข้า",
-            "why": "การเปลี่ยนแปลงภาษีโลหะส่งผลต่อทิศทางการค้าโลกและราคาราคาเหล็ก ซึ่งกระทบโดยตรงต่อกิจกรรมการแปรรูปโลหะในท้องถิ่นและการใช้วัสดุสิ้นเปลืองสำหรับงานขัดและตัด",
-            "action": "ติดตามว่าต้นทุนการนำเข้าโลหะที่เปลี่ยนไปส่งผลอย่างไรต่อปริมาณการแปรรูปโลหะในภูมิภาคและกำลังซื้อของลูกค้า"
+            "title": "วิเคราะห์การเติบโตของตลาดการหล่อโลหะและแนวโน้มอุตสาหกรรมถึงปี 2034",
+            "summary": "ตลาดการหล่อโลหะทั่วโลกคาดว่าจะเติบโตอย่างมั่นคงในระยะยาวจนถึงปี 2034 โดยได้รับแรงหนุนจากความต้องการด้านการผลิตอุตสาหกรรม",
+            "why": "งานหล่อโลหะมีความต้องการสูงในด้านการลบคม การเจียร และการเตรียมพื้นผิวโดยใช้วัสดุขัดทั้งแบบเคลือบและแบบอัดก้อน",
+            "action": "ติดตามกลุ่มอุตสาหกรรมการหล่อและงานขึ้นรูปเพื่อดูการเปลี่ยนแปลงความต้องการวัสดุขัดสำหรับงานหนัก"
           }
         },
         {
           "id": "20261228-w3",
-          "tag": "steel",
+          "tag": "coating",
           "rating": "amber",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Recent economic and industrial data highlights a structural decline in total steel intensity across key manufacturing sectors in the United States.",
-          "why": "A drop in domestic steel usage per unit of output signals lightweighting or substitution trends, which alter the profile of metal fabrication and surface finishing required.",
-          "action": "Analyze if local industrial customers are also shifting to alternative materials like composites or aluminum that require different abrasive techniques.",
+          "source": "Fortune Business Insights",
+          "date": "2026-11-30",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10TVNUVVlScmhhc1JDQ2FXMUJVUnk4Y1l0NEdHQW93bkZpVUhoSC1Ia01lYk5YRjMzanJCTklyak14NkdXSU1BeWZ6ZE5odnRtZ0NXTmUyLWV4VXRzRHd1cEJHSHplc25GV25TVkNXeXV3YW5EWXNiU3BRUQ",
+          "title": "Coating Additives Market Size, Share & Growth Report, 2034",
+          "summary": "The coating additives market continues to expand as industries demand higher performance, durability, and specialized surface finishes.",
+          "why": "Surface preparation and coating go hand-in-hand; abrasive pre-treatment directly impacts how well advanced coatings adhere.",
+          "action": "Keep an eye on trends in industrial coatings to understand surface profile requirements for future metal and wood parts.",
           "th": {
-            "title": "อุตสาหกรรมอเมริกันใช้งานเหล็กลดลง",
-            "summary": "ข้อมูลเศรษฐกิจและอุตสาหกรรมล่าสุดชี้ให้เห็นถึงแนวโน้มการลดลงของการใช้เหล็กในภาคการผลิตหลักของสหรัฐอเมริกา",
-            "why": "การลดลงของการใช้เหล็กต่อหน่วยการผลิตบ่งชี้ถึงแนวโน้มการใช้วัสดุน้ำหนักเบาหรือการใช้วัสดุอื่นแทน ซึ่งเปลี่ยนรูปแบบงานแปรรูปและงานเตรียมผิวที่จำเป็น",
-            "action": "วิเคราะห์ว่าลูกค้าภาคอุตสาหกรรมในท้องถิ่นกำลังเปลี่ยนไปใช้วัสดุทางเลือก เช่น วัสดุผสมหรืออลูมิเนียม ซึ่งต้องใช้เทคนิคการขัดที่แตกต่างกันหรือไม่"
+            "title": "รายงานขนาด ส่วนแบ่ง และการเติบโตของตลาดสารเติมแต่งสารเคลือบ (Coating Additives) ปี 2034",
+            "summary": "ตลาดสารเติมแต่งสารเคลือบยังคงขยายตัวตามความต้องการของอุตสาหกรรมที่ต้องการประสิทธิภาพ ความทนทาน และการตกแต่งพื้นผิวที่เฉพาะเจาะจงมากขึ้น",
+            "why": "การเตรียมพื้นผิวและการเคลือบเป็นสิ่งที่ต้องทำร่วมกัน การเตรียมผิวด้วยกระดาษทรายมีผลโดยตรงต่อการยึดเกาะของสารเคลือบขั้นสูง",
+            "action": "ติดตามแนวโน้มสารเคลือบอุตสาหกรรมเพื่อทำความเข้าใจข้อกำหนดความหยาบผิวสำหรับชิ้นงานโลหะและไม้ในอนาคต"
           }
         }
       ]
