@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-28",
-      "summary": "Today's briefing focuses on global manufacturing updates, including metal casting forecasts, paint and coatings market scale analyses, and regional steel dynamics. These insights help MK track upstream industrial demand for surface finishing.",
-      "directCount": 2,
+      "summary": "Today's briefing focuses on global manufacturing shifts, smart factory realities, and steel/aluminum trade policy adjustments that directly impact heavy metal and automotive supply chains.",
+      "directCount": 3,
       "th": {
-        "summary": "รายงานสรุปเทรนด์วันนี้เน้นการอัปเดตภาคการผลิตระดับโลก ได้แก่ การคาดการณ์ตลาดหล่อโลหะ ขนาดตลาดสีและสารเคลือบ รวมถึงสถานการณ์เหล็กในภูมิภาค ซึ่งช่วยให้ MK ติดตามความต้องการของอุตสาหกรรมต้นน้ำสำหรับการเตรียมพื้นผิว"
+        "summary": "สรุปสถานการณ์ประจำวันนี้เน้นไปที่การเปลี่ยนแปลงการผลิตระดับโลก ความจริงเบื้องหลังสมาร์ทแฟคทอรี่ และการปรับเปลี่ยนนโยบายการค้าเหล็กและอลูมิเนียม ซึ่งส่งผลกระทบโดยตรงต่อห่วงโซ่อุปทานโลหะหนักและยานยนต์"
       },
       "items": [
         {
           "id": "20261228-w1",
-          "tag": "steel",
-          "rating": "green",
-          "source": "Fortune Business Insights",
-          "date": "2026-11-30",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYlp3TXBwdU5JVl9Gc0pFd3lJSFpjSUhLeEFGOVZVS19BbHBoTFNGb1BFOC1UNEN4c1o0c2xjdTFZYXhVdGRVb0dIeXZqakt1bTJkQy10SC0wRlh0RVVBZHZaWDFYbDk3cHdUbXBsYnRyYTlFVEE?oc=5",
-          "title": "Metal Casting Market Growth Analysis & Industry Forecast, 2034",
-          "summary": "A comprehensive market growth analysis highlights long-term expansion in the global metal casting sector through 2034, directly impacting foundry grinding and deburring needs.",
-          "why": "Metal casting requires heavy-duty fettling, snagging, and deburring using grinding wheels and abrasive belts.",
-          "action": "Monitor foundry sector growth to anticipate steady demand for heavy metal removal abrasives.",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
+          "summary": "Automotive manufacturers are re-evaluating their smart factory and automation timelines, balancing high-tech ambitions with practical operational realities.",
+          "why": "A slower or more cautious transition in auto manufacturing automation affects how tier suppliers plan capital expenditure on surface preparation and automated deburring cells.",
+          "action": "Monitor OEM capital spending adjustments to gauge demand for robotic sanding and automated finishing solutions.",
           "th": {
-            "title": "วิเคราะห์การเติบโตของตลาดการหล่อโลหะและการพยากรณ์อุตสาหกรรมถึงปี 2034",
-            "summary": "การวิเคราะห์การเติบโตของตลาดแสดงให้เห็นถึงการขยายตัวในระยะยาวของภาคการหล่อโลหะทั่วโลกจนถึงปี 2034 ซึ่งส่งผลโดยตรงต่อความต้องการในการเจียรและลบคมในโรงงานหล่อโลหะ",
-            "why": "งานหล่อโลหะจำเป็นต้องใช้กระบวนการแต่งผิว ลบครีบ และลบคมอย่างหนักหน่วงด้วยล้อเจียรและสายพานขัด",
-            "action": "ติดตามการเติบโตของภาคโรงงานหล่อโลหะเพื่อคาดการณ์ความต้องการใช้วัสดุกัดกร่อนสำหรับงานโลหะหนัก"
+            "title": "ความจริงเบื้องหลังโรงงานอัจฉริยะในอุตสาหกรรมยานยนต์ปี 2027",
+            "summary": "ผู้ผลิตรถยนต์กำลังประเมินแผนงานโรงงานอัจฉริยะและระบบอัตโนมัติใหม่ โดยสร้างสมดุลระหว่างเทคโนโลยีขั้นสูงและความเป็นจริงในการปฏิบัติงาน",
+            "why": "การเปลี่ยนผ่านสู่ระบบอัตโนมัติที่ช้าลงหรือระมัดระวังขึ้นในอุตสาหกรรมยานยนต์ ส่งผลต่อการวางแผนงบประมาณของซัพพลายเออร์สำหรับงานเตรียมผิวและระบบลบครีบอัตโนมัติ",
+            "action": "ติดตามการปรับลดงบลงทุนของค่ายรถยนต์เพื่อประเมินความต้องการเครื่องมือขัดและโซลูชันงานผิวสำเร็จอัตโนมัติ"
           }
         },
         {
           "id": "20261228-w2",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "StartUs Insights",
-          "date": "2026-02-07",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNWRORUY5MEFQT2VreS11dDNnYmo1R3psOVlxMHNDWFA2NGJ0elhET0dtUDF1Mm00ZlV2YUhUZU1HTUQ1Ukc0NzliVnFUOWlDdEpueGhFZk1uVzB5TVNXd3gxNTM0cEpMcFhaTDBVYk5STGJqbzJaeTI0ckZPWWt1OWt3bzFTb2gyZnROdGdaT3RsckNubXBaS3NyT2NPbDFjWHlrVnRxM1FTNDN6?oc=5",
-          "title": "Global Paint and Coatings Industry Market Analysis Report [2026]: Navigating a USD 200B+ Market",
-          "summary": "The global paint and coatings industry surpasses the USD 200B mark, driven by advanced surface treatments and protective finishes across multiple sectors.",
-          "why": "Surface coating applications heavily rely on prior abrasive sanding and prep work to ensure proper paint adhesion.",
-          "action": "Keep an eye on premium surface preparation trends that pair with high-value coatings.",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Reuters",
+          "date": "2026-04-02",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzdNYWRYM3hzTlpYRzJnQTBxYXBwbXlJdUthcER3X0pHWFBiTW5FQjVoS3lmWWZia19tZ2V0TzJ1SG5sZEdvejlMTnBDX0R1eUNpdHhma1ZtdlJWWFpJcWR1aTFsNUdETUo1UDZfR0R6RHpjX2pMOVRXNkJ3SHdIdG1xdWlnYktSWDZ1VDJvR1htTmlnczgyZlRONjBzQkhXY0tzSndnTUNXLTN4VEoxNA?oc=5",
+          "title": "Trump cuts US duty rates on steel, aluminum and copper derivative products",
+          "summary": "The United States has implemented reductions on duty rates affecting imported steel, aluminum, and copper derivative products.",
+          "why": "Changes in metal tariffs shift global trade flows and steel pricing, directly influencing local fabrication activity and the consumption of grinding and cutting consumables.",
+          "action": "Watch how shifting metal import costs influence regional metal processing volumes and customer purchasing power.",
           "th": {
-            "title": "รายงานวิเคราะห์ตลาดอุตสาหกรรมสีและสารเคลือบระดับโลก: มุ่งสู่ตลาดมูลค่ากว่า 2 แสนล้านดอลลาร์",
-            "summary": "อุตสาหกรรมสีและสารเคลือบระดับโลกทะยานผ่านหลัก 2 แสนล้านดอลลาร์ ขับเคลื่อนโดยการเคลือบผิวขั้นสูงและการเคลือบป้องกันในหลายภาคส่วน",
-            "why": "งานเคลือบพื้นผิวต้องพึ่งพาการขัดเตรียมพื้นผิวด้วยกระดาษทรายก่อนเสมอเพื่อให้สีเกาะติดได้อย่างมีประสิทธิภาพ",
-            "action": "จับตาดูแนวโน้มการเตรียมพื้นผิวระดับพรีเมียมที่ใช้งานร่วมกับสารเคลือบมูลค่าสูง"
+            "title": "สหรัฐฯ ปรับลดอัตราภาษีนำเข้าผลิตภัณฑ์เหล็ก อلومิเนียม และทองแดง",
+            "summary": "สหรัฐอเมริกาได้ดำเนินการปรับลดอัตราภาษีสำหรับผลิตภัณฑ์แปรรูปจากเหล็ก อลูมิเนียม และทองแดงที่นำเข้า",
+            "why": "การเปลี่ยนแปลงภาษีโลหะส่งผลต่อทิศทางการค้าโลกและราคาราคาเหล็ก ซึ่งกระทบโดยตรงต่อกิจกรรมการแปรรูปโลหะในท้องถิ่นและการใช้วัสดุสิ้นเปลืองสำหรับงานขัดและตัด",
+            "action": "ติดตามว่าต้นทุนการนำเข้าโลหะที่เปลี่ยนไปส่งผลอย่างไรต่อปริมาณการแปรรูปโลหะในภูมิภาคและกำลังซื้อของลูกค้า"
           }
         },
         {
           "id": "20261228-w3",
           "tag": "steel",
-          "rating": "green",
-          "source": "Press Information Bureau",
-          "date": "2026-07-24",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2SEFLWkRmMHlxOWdSbkNHRU5ncl9jYXNubFo3ZHZTdHhHNVRlQTFXZUZWVDdzenJMcG4tV3ZsaU1sVlFuUXBDU1B3d3FHVkJFVXRWVTBqcGxFVTJCdDREZXVHZ29jOVF4?oc=5",
-          "title": "India's Steel Sector Maintains Growth Momentum in Q1 FY 2026–27",
-          "summary": "India's domestic steel production continues its upward trajectory, sustaining robust industrial activity and infrastructure fabrication.",
-          "why": "Steel fabrication and manufacturing plants are core consumers of cut-off wheels, grinding discs, and industrial sandpaper.",
-          "action": "Recognize emerging manufacturing hubs outside China for potential industrial abrasive supply chains.",
+          "rating": "amber",
+          "source": "Progressive Policy Institute",
+          "date": "2026-09-23",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
+          "title": "American Industry Is Using Less Steel",
+          "summary": "Recent economic and industrial data highlights a structural decline in total steel intensity across key manufacturing sectors in the United States.",
+          "why": "A drop in domestic steel usage per unit of output signals lightweighting or substitution trends, which alter the profile of metal fabrication and surface finishing required.",
+          "action": "Analyze if local industrial customers are also shifting to alternative materials like composites or aluminum that require different abrasive techniques.",
           "th": {
-            "title": "ภาคอุตสาหกรรมเหล็กของอินเดียรักษากระแสการเติบโตในไตรมาส 1 ปีงบประมาณ 2026–27",
-            "summary": "การผลิตเหล็กในประเทศของอินเดียยังคงเติบโตอย่างต่อเนื่อง ซึ่งช่วยพยุงกิจการภาคอุตสาหกรรมและการผลิตโครงสร้างพื้นฐานให้แข็งแกร่ง",
-            "why": "โรงงานผลิตและประกอบโครงสร้างเหล็กเป็นผู้บริโภคหลักของใบตัด ใบเจียร และกระดาษทรายอุตสาหกรรม",
-            "action": "เล็งเห็นฐานการผลิตใหม่ๆ นอกประเทศจีนเพื่อเป็นโอกาสในห่วงโซ่อุปทานวัสดุขัดถูอุตสาหกรรม"
+            "title": "อุตสาหกรรมอเมริกันใช้งานเหล็กลดลง",
+            "summary": "ข้อมูลเศรษฐกิจและอุตสาหกรรมล่าสุดชี้ให้เห็นถึงแนวโน้มการลดลงของการใช้เหล็กในภาคการผลิตหลักของสหรัฐอเมริกา",
+            "why": "การลดลงของการใช้เหล็กต่อหน่วยการผลิตบ่งชี้ถึงแนวโน้มการใช้วัสดุน้ำหนักเบาหรือการใช้วัสดุอื่นแทน ซึ่งเปลี่ยนรูปแบบงานแปรรูปและงานเตรียมผิวที่จำเป็น",
+            "action": "วิเคราะห์ว่าลูกค้าภาคอุตสาหกรรมในท้องถิ่นกำลังเปลี่ยนไปใช้วัสดุทางเลือก เช่น วัสดุผสมหรืออลูมิเนียม ซึ่งต้องใช้เทคนิคการขัดที่แตกต่างกันหรือไม่"
           }
         }
       ]
