@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "days": [
+    {
+      "date": "2026-12-29",
+      "summary": "Today's intelligence briefing highlights 3 fresh global signals focusing on nano-ceramic surface coatings, metal finishing supplier benchmarks, and smart factory trends shaping industrial manufacturing.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปข่าวกรองประจำวันนี้คัดเลือก 3 สัญญาณสำคัญระดับโลกที่เกี่ยวข้องกับเทคโนโลยีเคลือบผิวนาโนเซรามิก การจัดอันดับผู้ให้บริการขัดแต่งผิวโลหะ และแนวโน้มโรงงานอัจฉริยะในภาคการผลิตอุตสาหกรรม"
+      },
+      "items": [
+        {
+          "id": "20261229-w1",
+          "tag": "coating",
+          "rating": "green",
+          "source": "FactMR",
+          "date": "2026-03-24",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rcXJ4MUphbkZBcG45alo1UTFVT05na1kxQllsZVhHVE9wM2dKc2w0S1ExZnZXaEUxN3c4ZFk5bHlrdlJDZXJmbkRUbU5uRmNnY2taX0VncDBmTVY0NFJCUGg5Z1pEYjBWY2hPWkh3LWw?oc=5",
+          "title": "Nano Ceramic Coatings Market | Global Market Analysis Report - 2036",
+          "summary": "The global demand for nano ceramic coatings is expanding through 2036, driven by high-performance surface protection needs in industrial and automotive sectors.",
+          "why": "Advanced surface coatings often require high-precision surface preparation and ultra-fine abrasive sanding before and after application.",
+          "action": "Monitor growth in nano ceramic applications to identify upcoming requirements for finer abrasive grit sizes.",
+          "th": {
+            "title": "ตลาดสารเคลือบนาโนเซรามิก | รายงานวิเคราะห์ตลาดโลกถึงปี 2036",
+            "summary": "ความต้องการสารเคลือบนาโนเซรามิกทั่วโลกกำลังขยายตัวจนถึงปี 2036 ซึ่งขับเคลื่อนโดยความต้องการการปกป้องพื้นผิวประสิทธิภาพสูงในภาคอุตสาหกรรมและยานยนต์",
+            "why": "สารเคลือบพื้นผิวขั้นสูงมักต้องการการเตรียมพื้นผิวที่มีความแม่นยำสูงและการขัดด้วยกระดาษทรายเบอร์ละเอียดพิเศษทั้งก่อนและหลังการเคลือบ",
+            "action": "ติดตามการเติบโตของการใช้งานนาโนเซรามิกเพื่อระบุความต้องการกระดาษทรายเบอร์ละเอียดที่อาจเพิ่มขึ้นในอนาคต"
+          }
+        },
+        {
+          "id": "20261229-w2",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Milwaukee Journal Sentinel",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZWIxOEMyNHJXd3hoVDVmcjQ1emNoQnZyQ1ZKVUtGa0N3ZVJlYURkWlctUU5yUWJyT0ktMmFqY1pQUjZkOWxVbWVYYnc5dmVVb3JTclFSeUdRNmlEajNIek44OWo3Z0RoV3RtS2JZeGdXUWZvYUFiSWZ5UFhIMHBXYmJMaUZidmJFaFF2VWhtT1VCTVMyTGVNY0FtLV9yQWJsUGt4OVZ3QVlQeEJRRXpyeUdSdjJfWmdtVVJnam5HVUxrSmxBWnpB?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "A new competitive analysis compares ten leading global suppliers of metal surface finishing solutions, highlighting strategies in industrial abrasive technology.",
+          "why": "Knowing how top global players position their surface finishing products helps MK benchmark local B2B offerings against international standards.",
+          "action": "Review the product portfolios of top global finishing suppliers to identify potential gaps in our local Thai distribution catalog.",
+          "th": {
+            "title": "ผู้ให้บริการขัดแต่งผิวโลหะ: การเปรียบเทียบจัดอันดับ 10 ผู้เล่นระดับโลก",
+            "summary": "การวิเคราะห์การแข่งขันครั้งใหม่เปรียบเทียบผู้ให้บริการโซลูชันการขัดแต่งผิวโลหะชั้นนำ 10 รายทั่วโลก โดยเน้นกลยุทธ์ด้านเทคโนโลยีวัสดุขัดอุตสาหกรรม",
+            "why": "การเรียนรู้วิธีการวางตำแหน่งผลิตภัณฑ์ขัดผิวของผู้นำระดับโลกช่วยให้ MK สามารถเทียบเคียงผลิตภัณฑ์ B2B ในประเทศให้ทัดเทียมมาตรฐานสากลได้",
+            "action": "ตรวจสอบกลุ่มผลิตภัณฑ์ของผู้ให้บริการขัดผิวระดับโลกเพื่อหาช่องว่างที่อาจเกิดขึ้นในแคตตาล็อกการจัดจำหน่ายในประเทศไทย"
+          }
+        },
+        {
+          "id": "20261229-w3",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
+          "summary": "Automotive manufacturers are adjusting their smart factory automation strategies for 2027, balancing robotic integration with human-led manufacturing processes.",
+          "why": "Shifts in automotive manufacturing automation directly impact factory floor tooling, automated deburring systems, and abrasive consumption patterns.",
+          "action": "Anticipate balanced demand for both robotic abrasive heads and manual sanding tools as factories refine their automation roadmaps.",
+          "th": {
+            "title": "กลົນจักรกลมนุษย์: ความทะเยอทะยานด้านโรงงานอัจฉริยะของยานยนต์เผชิญหน้ากับความเป็นจริงในปี 2027",
+            "summary": "ผู้ผลิตยานยนต์กำลังปรับกลยุทธ์ระบบอัตโนมัติในโรงงานอัจฉริยะสำหรับปี 2027 โดยสร้างความสมดุลระหว่างการผสานรวมหุ่นยนต์และกระบวนการผลิตที่ควบคุมโดยมนุษย์",
+            "why": "การเปลี่ยนแปลงในระบบอัตโนมัติของการผลิตยานยนต์ส่งผลโดยตรงต่อเครื่องมือในโรงงาน ระบบลบคมอัตโนมัติ และรูปแบบการใช้วัสดุขัด",
+            "action": "คาดการณ์ความต้องการที่สมดุลทั้งหัวขัดอัตโนมัติสำหรับหุ่นยนต์และอุปกรณ์ขัดแบบมือถือ ขณะที่โรงงานต่างๆ ปรับปรุงแผนงานระบบอัตโนมัติ"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "summary": "Today's briefing highlights niche abrasive and finishing market updates, including specialized diamond tools and growing metal casting forecasts, offering actionable insights for surface prep sectors.",
@@ -812,70 +876,6 @@ window.WORLD_ARCHIVE = {
             "summary": "โรงงานยานยนต์และอุตสาหกรรมทั่วไปกำลังเร่งระบบอัตโนมัติในโรงงานอัจฉริยะ โดยเน้นความยืดหยุ่นในการผลิต การผสาน AI และการควบคุมต้นทุน",
             "why": "เมื่อโรงงานหันมาใช้ระบบขัดและตกแต่งผิวด้วยหุ่นยนต์อัตโนมัติ ผู้จำหน่ายวัสดุขัดต้องจัดหาผลิตภัณฑ์ที่มีขนาดสม่ำเสมอและรองรับกับเครื่องจักร เช่น สายพานและแผ่นกลม",
             "action": "เตรียมความพร้อมสนับสนุนลูกค้าอุตสาหกรรมที่เปลี่ยนไปใช้ระบบขัดอัตโนมัติ ด้วยการรักษามาตรฐานความสม่ำเสมอของมิติในกระดาษทรายม้วนและสายพานขัด"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "summary": "Today's briefing features new product launches in industrial abrasives by global players like Klingspor, alongside global EV manufacturing shifts and steel supply trends that directly impact metal fabrication and surface finishing demand.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปข่าววันนี้ประกอบด้วยการเปิดตัวผลิตภัณฑ์วัสดุขัดผิวอุตสาหกรรมใหม่จากแบรนด์ระดับโลกอย่าง Klingspor พร้อมด้วยการเปลี่ยนแปลงการผลิต EV ระดับโลกและแนวโน้มอุตสาหกรรมเหล็กที่ส่งผลโดยตรงต่อความต้องการงานแปรรูปโลหะและการเตรียมพื้นผิว"
-      },
-      "items": [
-        {
-          "id": "20261215-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "The Maritime Executive",
-          "date": "2026-09-15",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUzY2QWRmTVpKb2RFOHpPaGdrRjgwSWM0UFNwZUlRSUNqdnpXeVE5dHN1ZmxxVVZ6V1VkR0trVTZkRjgzN3NJbkdLLUdJYUlyOVA0Nkp1d2Joa2l0cnBmY1poVjRUVHhQbThNUEpOMU94RXhRRk1iUnh4T3pnNjFYeV95WGRucTRHSjZpZFo4UXJUb1pkRkJ4VXVYUzNmWkFUYUtacTRWYXRaS2RITk13?oc=5",
-          "title": "Klingspor Abrasives New Flap Disc Family with CMT, SMT & TITAN Solutions",
-          "summary": "Klingspor has launched a new lineup of flap discs featuring CMT, SMT, and TITAN solutions designed for high-performance industrial grinding and metal removal.",
-          "why": "Shows what global leaders are introducing for heavy-duty metal grinding, giving us a benchmark for high-performance coated abrasives.",
-          "action": "Examine our own heavy-duty flap disc and grinding offerings to ensure we match these performance tiers.",
-          "th": {
-            "title": "Klingspor Abrasives เปิดตัวกลุ่มผลิตภัณฑ์ใบเจียรผ้าทรายแบบซ้อนใหม่ พร้อมโซลูชัน CMT, SMT และ TITAN",
-            "summary": "Klingspor เปิดตัวผลิตภัณฑ์ใบเจียรผ้าทรายแบบซ้อนรุ่นใหม่ที่มาพร้อมโซลูชัน CMT, SMT และ TITAN สำหรับงานเจียรและขัดลบเนื้อโลหะหนักประสิทธิภาพสูง",
-            "why": "แสดงให้เห็นว่าผู้นำระดับโลกกำลังพัฒนาผลิตภัณฑ์กลุ่มงานหนักอะไรบ้าง ซึ่งช่วยให้เราใช้เป็นมาตรฐานเทียบเคียงสำหรับสินค้ากลุ่มกระดาษทรายและผ้าทรายขัดผิวประสิทธิภาพสูง",
-            "action": "ตรวจสอบสินค้ากลุ่มใบเจียรและผ้าทรายซ้อนสำหรับงานหนักของเรา เพื่อให้มั่นใจว่ามีคุณภาพเทียบเท่าระดับสากลเหล่านี้"
-          }
-        },
-        {
-          "id": "20261215-w2",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Precedence Research",
-          "date": "2026-12-01",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zaHB4QXYtb2ljaHpkaVhfMklZdHhCRS1IUExrbkNPcnl0dHdCS1Nfb21YT3g1bENHemhVc01lc2JpQl82UFV2bWlZZFltRngxdlFuNUtIVFFveDhBR3RVUFBZWnVva1ZNbHc?oc=5",
-          "title": "Electric Vehicle Market Size, Companies and Trends",
-          "summary": "The electric vehicle market continues to expand with shifting global production footprints and platform designs.",
-          "why": "EV manufacturing requires specialized body panels, chassis components, and lightweight metals that change how surface deburring and finishing are done.",
-          "action": "Track which EV components require specialized aluminum and high-strength steel finishing.",
-          "th": {
-            "title": "ขนาดตลาดรถยนต์ไฟฟ้า บริษัท และแนวโน้ม",
-            "summary": "ตลาดรถยนต์ไฟฟ้ายังคงขยายตัวอย่างต่อเนื่อง พร้อมกับการปรับเปลี่ยนฐานการผลิตระดับโลกและการออกแบบแพลตฟอร์มรถยนต์",
-            "why": "การผลิต EV ต้องใช้ชิ้นส่วนตัวถังและโครงสร้างน้ำหนักเบาแบบพิเศษ ซึ่งส่งผลต่อวิธีและกระบวนการขัดลบเสี้ยนและการเตรียมพื้นผิวโลหะ",
-            "action": "ติดตามว่าชิ้นส่วน EV ส่วนใดที่ต้องใช้วัสดุขัดพิเศษสำหรับอลูมิเนียมและเหล็กกล้าความแข็งแรงสูง"
-          }
-        },
-        {
-          "id": "20261215-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Shanghai Metals Market",
-          "date": "2026-11-27",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWU1SUWg5SVR1Z2tENlZqejIyLXV6Q213UzI3SnZtdHpHbnVtb1RQazNjYWxKaDZFOE94b3o1U1dXRmFLWjRYeFJ3ZkctSVJvZk93NXM4SG1MNmVkMmg3ZlphVE4wUVhfT0twbVhuVzJhdFAxU21sMjg3RnBZUFRfZFlwMm9aUlphSElGTjV4SHpZeVNBN2lYMG5Wd25wSXJmTHJ0a2lHV3FOT1BRbmg1VFE3Y29pWTJFN0VkTFpfa0Q5RjNFaHRRcUhWY25LcUhGaHlRZU14eFBsTW9jZDFmNDFkd2tFUVR6dHBMdHgtWXVYSWs5ckM4MkJJVElJbWR3d0FrYjAxbw?oc=5",
-          "title": "Nucor: 100% EAF, High Profits, and Vertical Integration Mitigating Costs",
-          "summary": "Steel producers utilizing Electric Arc Furnaces (EAF) are maintaining high efficiency and mitigating cost pressures through vertical integration.",
-          "why": "EAF steel production and metal fabrication activity directly correlate with regional demand for grinding wheels, cutting discs, and deburring products.",
-          "action": "Monitor metal fabrication plant activity levels as an indicator for industrial abrasive consumable consumption.",
-          "th": {
-            "title": "Nucor: เตาอาร์คไฟฟ้า 100%, กำไรสูง และการบูรณาการในแนวดิ่งเพื่อลดต้นทุน",
-            "summary": "ผู้ผลิตเหล็กที่ใช้เตาอาร์คไฟฟ้า (EAF) ยังคงรักษาระดับประสิทธิภาพสูงและลดแรงกดดันด้านต้นทุนผ่านการบูรณาการธุรกิจในแนวดิ่ง",
-            "why": "การผลิตเหล็กด้วยเตา EAF และกิจกรรมการแปรรูปโลหะมีความเกี่ยวข้องโดยตรงกับความต้องการใช้งานหินเจียร ใบตัด และผลิตภัณฑ์ลบเสี้ยนในภาคอุตสาหกรรม",
-            "action": "ติดตามระดับกิจกรรมของโรงงานแปรรูปโลหะเพื่อใช้เป็นสัญญาณวัดความต้องการใช้วัสดุสิ้นเปลืองกลุ่มงานขัด"
           }
         }
       ]
