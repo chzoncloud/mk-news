@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-29",
-      "summary": "Today's briefing features new market forecasts for coated abrasives and manufacturing insights on smart factory automation and steel trade pressures, signaling a focus on precision and efficiency.",
+      "summary": "Today's briefing focuses on regional shifts in steel protectionism, metal surface finishing competitive landscapes, and high-performance sanding solutions.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข่าววันนี้ประกอบด้วยการคาดการณ์ตลาดวัสดุขัดถูแบบเคลือบ ข้อมูลเชิงลึกด้านระบบอัตโนมัติในโรงงานอัจฉริยะ และแรงกดดันด้านการค้าเหล็ก ซึ่งบ่งชี้ถึงความสำคัญของความแม่นยำและประสิทธิภาพ"
+        "summary": "สรุปข่าววันนี้เน้นการเปลี่ยนแปลงด้านมาตรการปกป้องทางการค้าระดับภูมิภาคสำหรับเหล็ก ภูมิทัศน์การแข่งขันงานขัดแต่งผิวโลหะ และโซลูชันกระดาษทรายประสิทธิภาพสูง"
       },
       "items": [
         {
           "id": "20261229-w1",
           "tag": "abrasive",
           "rating": "green",
-          "source": "Future Market Insights",
-          "date": "2026-11-06",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Rakt6cUVkZDY4QlpEOTdzQlVzbEtBSUxDVFNtRDlVNnpHbno0WWJMWHRuWUpkSGJiMTZfWmd4VG03MTFuZWh4V3ZxN2VJaVMxVDFpcDRjRnotVUxFT05PREwwdVE5Z1hTMzN0aUlB?oc=5",
-          "title": "Abrasive Market Size, Share, Trends 2036",
-          "summary": "A comprehensive long-term outlook evaluating growth drivers, material advancements, and regional shifts in the global abrasives market through 2036.",
-          "why": "Long-term market projections help us align our product portfolio and inventory planning with growing segments.",
-          "action": "Review long-term demand forecasts to identify high-growth abrasive categories for future sourcing.",
+          "source": "Cutting Tool Engineering",
+          "date": "2026-01-22",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12eGQxRVRObktOdHpvaWFPaUVyenFvR281VG1PRXpUVTZhN3R5Y1lKWHVfQVJadjZQcGpUdU9SRUZzLWJSR3ViVE1DSnhMaFhhNUVJZDBWZFB2Rm1KcFNyQjBHanBiUQ?oc=5",
+          "title": "Quick-Step XX Sanding Disc",
+          "summary": "Introduction of advanced sanding disc technology designed to optimize aggressive material removal and surface blending.",
+          "why": "Highlights ongoing innovations in coated abrasive discs that improve lifecycle and cutting speed for metal fabrication.",
+          "action": "Evaluate high-performance quick-change disc lines for potential distribution to metalworking clients.",
           "th": {
-            "title": "ขนาด ส่วนแบ่ง และแนวโน้มตลาดวัสดุขัดถู ปี 2036",
-            "summary": "มุมมองระยะยาวที่ประเมินปัจจัยขับเคลื่อนการเติบโต การพัฒนาวัสดุ และการเปลี่ยนแปลงระดับภูมิภาคในตลาดวัสดุขัดถูโลกจนถึงปี 2036",
-            "why": "การคาดการณ์ตลาดระยะยาวช่วยให้เราปรับกลุ่มผลิตภัณฑ์และการวางแผนสินค้าคงคลังให้สอดคล้องกับกลุ่มที่กำลังเติบโต",
-            "action": "ทบทวนการคาดการณ์อุปสงค์ระยะยาวเพื่อระบุกลุ่มวัสดุขัดถูที่มีอัตราการเติบโตสูงสำหรับการจัดซื้อในอนาคต"
+            "title": "แผ่นขัดทราย Quick-Step XX",
+            "summary": "การเปิดตัวเทคโนโลยีแผ่นขัดทรายขั้นสูงที่ออกแบบมาเพื่อเพิ่มประสิทธิภาพการกินเนื้อวัสดุและการผสมผิวชิ้นงาน",
+            "why": "เน้นย้ำถึงนวัตกรรมต่อเนื่องในกลุ่มแผ่นขัดเคลือบที่ช่วยเพิ่มอายุการใช้งานและความเร็วในการตัดสำหรับงานแปรรูปโลหะ",
+            "action": "ประเมินกลุ่มผลิตภัณฑ์แผ่นขัดเปลี่ยนเร็วประสิทธิภาพสูงเพื่อพิจารณานำมาทำตลาดให้กับลูกค้ากลุ่มงานโลหะ"
           }
         },
         {
           "id": "20261229-w2",
-          "tag": "auto",
+          "tag": "steel",
           "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-11-06",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX2ltODhEWmdwajV4a29aUXNVbmN6WjI1bUhaVjZvRFY2Nk56LWM0dVI2djBuRU1vc2pRYThNM0x2cUxqVWF4bnFXNHZrYXk1d3l2OFlKWHo0RUFrTk9mS3pvVzBiYWJ4Mm9lNk1DZmZ6WDBKeXVncjFWLVdnZ3NULWJYWVI2T256YXE0b2tiVl9mLVgzbmo4S2p3SEF3UmdZVnNETmlhY0J3M3ZUSklZMkIwWXpvTWJhcl9ldUhrTXV4OWxabURWa2lnaHpCNWJBVElRRDZCMWE3Xy00N0pzWlNtNmJOcmM?oc=5",
-          "title": "Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
-          "summary": "Automotive and advanced manufacturers are emphasizing manufacturing flexibility and AI integration to maintain competitiveness amid shifting global conditions.",
-          "why": "Smart factories require higher precision and automated surface finishing tools, directly impacting industrial tool specifications.",
-          "action": "Monitor how manufacturing flexibility affects automated deburring and grinding requirements in customer factories.",
+          "source": "Thomasnet",
+          "date": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUUszVnM3ak1DVTVvUmdHMDlBbDF1ZjY0VkRRUG0wNUlBVkQtdEpJQ3BfVkxONk40cVZWT0hDQTF4RmlWNGIxQ003SEwzYXh6bENCSWtVMUdramU5aDd5WHRVa25lZEFZOVdNZFFsOFRXbkhYWF9yeldvMzdZdzBEOVl4VVRGdG43TFE2M2N5eExSRHRrS1ZFZVpmSGc5OS04cXd0Tw?oc=5",
+          "title": "Top 10 Machine Tool Spindles Manufacturers and Suppliers: 2026 Comparison Guide",
+          "summary": "A comparative overview of leading global manufacturers and suppliers of machine tool spindles as of late 2026.",
+          "why": "Machine tool spindles drive grinding, milling, and heavy machining operations where precision abrasives are consumed.",
+          "action": "Monitor machine tool component trends to align abrasive product specs with modern spindle capabilities.",
           "th": {
-            "title": "แนวโน้มโรงงานอัจฉริยะและบทเรียนสำหรับปี 2027: ความยืดหยุ่น ปัญญาประดิษฐ์ และความสามารถในการแข่งขันระดับโลก",
-            "summary": "อุตสาหกรรมยานยนต์และผู้ผลิตขั้นสูงให้ความสำคัญกับความยืดหยุ่นในการผลิตและการผสานรวม AI เพื่อรักษาความสามารถท่ามกลางภาวะโลกที่เปลี่ยนไป",
-            "why": "โรงงานอัจฉริยะต้องการเครื่องมือที่มีความแม่นยำสูงและเครื่องมือขัดผิวอัตโนมัติ ซึ่งส่งผลโดยตรงต่อสเปกของเครื่องมืออุตสาหกรรม",
-            "action": "ติดตามว่าความยืดหยุ่นในการผลิตส่งผลอย่างไรต่อความต้องการเครื่องมือลบคมและขัดผิวอัตโนมัติในโรงงานลูกค้า"
+            "title": "10 อันดับผู้ผลิตและซัพพลายเออร์สปินเดิลเครื่องมือกล: คู่มือเปรียบเทียบปี 2026",
+            "summary": "ภาพรวมเปรียบเทียบผู้ผลิตและซัพพลายเออร์ชั้นนำระดับโลกของสปินเดิลเครื่องมือกล ณ ปลายปี 2026",
+            "why": "สปินเดิลเครื่องมือกลเป็นหัวใจสำคัญของงานเจียร งานกัด และงานขึ้นรูปโลหะหนัก ซึ่งเป็นจุดที่มีการใช้กระดาษทรายและหินเจียร",
+            "action": "ติดตามแนวโน้มชิ้นส่วนเครื่องมือกลเพื่อให้สอดคล้องกับคุณสมบัติผลิตภัณฑ์วัสดุขัดที่ใช้กับสปินเดิลสมัยใหม่"
           }
         },
         {
           "id": "20261229-w3",
           "tag": "steel",
           "rating": "amber",
-          "source": "S&P Global",
-          "date": "2026-01-12",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2dWZXlTOFZfOHJFLXpFNlJrbExESXByZC1xMjZWUmdKWHI2MXdYemRLcVpjc0psLVRDZkVWb3ZkczVSeVBqZTNGYmkyTjZ2V3kzdk85WlNra3ZzVTFTT0JRbmVZNzByVWF2RHpXUHVsNEoycFJfVzRCYXVWYkN4cm1VN3IzcmN2d3RaaHVER1d6dE1BVkx3Q19uSWhFUVdpekZHWWNWV3IzVDNuQVl5RjZHcWhRa1ltLVZvUWk2bHg5S3Z1bkZONVNaR3F4Zw?oc=5",
-          "title": "Global steel industry battles surplus supply, protectionism",
-          "summary": "The worldwide steel sector faces ongoing oversupply challenges and shifting trade protectionist policies, altering regional manufacturing costs.",
-          "why": "Steel production volume and regional metal pricing directly dictate local metalworking activity and abrasive consumption levels.",
-          "action": "Keep an eye on metal fabrication activity shifts as steel supply dynamics influence local workshop budgets.",
+          "source": "The American Action Forum",
+          "date": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWJGdlVBWU54VE1ZdVlmTTFTRkV5SEl5YXhVSTI3UmdLMkxZYVZKTGZMcEtnaF95Slh2OVZEcXkyQUtYVnFCSVlVTTBya1dfWktUOWNDeVJ0Y1ZiLXlYMXBZVngwZm5PUjlseG9rQTljakd2bVM3QUswbHNLWC1Hb1lWd1R4X24yZnVYTjR4bjJmQXc4Y25MVkJ0Q2ZjcnZx?oc=5",
+          "title": "President Trump’s Steel and Aluminum Tariffs: 1.0 vs. 2.0",
+          "summary": "Analysis of the evolving policy impacts and trade shifts resulting from renewed steel and aluminum tariff structures.",
+          "why": "Tariffs directly impact regional steel production, sourcing costs, and local metal fabrication activity globally.",
+          "action": "Watch for shifts in metal fabrication output regions as trade policies redirect steel supply chains.",
           "th": {
-            "title": "อุตสาหกรรมเหล็กโลกเผชิญปัญหาส่วนเกินการผลิตและการกีดกันทางการค้า",
-            "summary": "ภาคอุตสาหกรรมเหล็กทั่วโลกกำลังเผชิญกับความท้าทายเรื่องอุปทานล้นตลาดและนโยบายกีดกันทางการค้าที่เปลี่ยนไป ซึ่งส่งผลต่อต้นทุนการผลิตในแต่ละภูมิภาค",
-            "why": "ปริมาณการผลิตเหล็กและราคาทลในภูมิภาคเป็นตัวกำหนดกิจกรรมงานโลหะและระดับการใช้วัสดุขัดถูในท้องถิ่นโดยตรง",
-            "action": "คอยสังเกตการเปลี่ยนแปลงของกิจกรรมการขึ้นรูปโลหะ เนื่องจากพลวัตของอุปทานเหล็กส่งผลต่อต้นทุนและงบประมาณของร้านค้าในท้องถิ่น"
+            "title": "ภาษีนำเข้าเหล็กและอลูมิเนียมของประธานาธิบดีทรัมป์: 1.0 เทียบกับ 2.0",
+            "summary": "การวิเคราะห์ผลกระทบด้านนโยบายและการเปลี่ยนแปลงทางการค้าที่เกิดจากโครงสร้างภาษีเหล็กและอลูมิเนียมชุดใหม่",
+            "why": "มาตรการภาษีส่งผลโดยตรงต่อการผลิตเหล็กในภูมิภาค ต้นทุนการจัดซื้อ และกิจกรรมการแปรรูปโลหะทั่วโลก",
+            "action": "จับตาการเปลี่ยนแปลงของภูมิภาคการผลิตโลหะ เนื่องจากนโยบายการค้าส่งผลให้ห่วงโซ่อุปทานเหล็กเปลี่ยนทิศทาง"
           }
         }
       ]
