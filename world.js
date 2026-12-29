@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-29",
-      "summary": "Today's intelligence briefing highlights 3 fresh global signals focusing on nano-ceramic surface coatings, metal finishing supplier benchmarks, and smart factory trends shaping industrial manufacturing.",
+      "summary": "Today's briefing features new market forecasts for coated abrasives and manufacturing insights on smart factory automation and steel trade pressures, signaling a focus on precision and efficiency.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข่าวกรองประจำวันนี้คัดเลือก 3 สัญญาณสำคัญระดับโลกที่เกี่ยวข้องกับเทคโนโลยีเคลือบผิวนาโนเซรามิก การจัดอันดับผู้ให้บริการขัดแต่งผิวโลหะ และแนวโน้มโรงงานอัจฉริยะในภาคการผลิตอุตสาหกรรม"
+        "summary": "สรุปข่าววันนี้ประกอบด้วยการคาดการณ์ตลาดวัสดุขัดถูแบบเคลือบ ข้อมูลเชิงลึกด้านระบบอัตโนมัติในโรงงานอัจฉริยะ และแรงกดดันด้านการค้าเหล็ก ซึ่งบ่งชี้ถึงความสำคัญของความแม่นยำและประสิทธิภาพ"
       },
       "items": [
         {
           "id": "20261229-w1",
-          "tag": "coating",
+          "tag": "abrasive",
           "rating": "green",
-          "source": "FactMR",
-          "date": "2026-03-24",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rcXJ4MUphbkZBcG45alo1UTFVT05na1kxQllsZVhHVE9wM2dKc2w0S1ExZnZXaEUxN3c4ZFk5bHlrdlJDZXJmbkRUbU5uRmNnY2taX0VncDBmTVY0NFJCUGg5Z1pEYjBWY2hPWkh3LWw?oc=5",
-          "title": "Nano Ceramic Coatings Market | Global Market Analysis Report - 2036",
-          "summary": "The global demand for nano ceramic coatings is expanding through 2036, driven by high-performance surface protection needs in industrial and automotive sectors.",
-          "why": "Advanced surface coatings often require high-precision surface preparation and ultra-fine abrasive sanding before and after application.",
-          "action": "Monitor growth in nano ceramic applications to identify upcoming requirements for finer abrasive grit sizes.",
+          "source": "Future Market Insights",
+          "date": "2026-11-06",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Rakt6cUVkZDY4QlpEOTdzQlVzbEtBSUxDVFNtRDlVNnpHbno0WWJMWHRuWUpkSGJiMTZfWmd4VG03MTFuZWh4V3ZxN2VJaVMxVDFpcDRjRnotVUxFT05PREwwdVE5Z1hTMzN0aUlB?oc=5",
+          "title": "Abrasive Market Size, Share, Trends 2036",
+          "summary": "A comprehensive long-term outlook evaluating growth drivers, material advancements, and regional shifts in the global abrasives market through 2036.",
+          "why": "Long-term market projections help us align our product portfolio and inventory planning with growing segments.",
+          "action": "Review long-term demand forecasts to identify high-growth abrasive categories for future sourcing.",
           "th": {
-            "title": "ตลาดสารเคลือบนาโนเซรามิก | รายงานวิเคราะห์ตลาดโลกถึงปี 2036",
-            "summary": "ความต้องการสารเคลือบนาโนเซรามิกทั่วโลกกำลังขยายตัวจนถึงปี 2036 ซึ่งขับเคลื่อนโดยความต้องการการปกป้องพื้นผิวประสิทธิภาพสูงในภาคอุตสาหกรรมและยานยนต์",
-            "why": "สารเคลือบพื้นผิวขั้นสูงมักต้องการการเตรียมพื้นผิวที่มีความแม่นยำสูงและการขัดด้วยกระดาษทรายเบอร์ละเอียดพิเศษทั้งก่อนและหลังการเคลือบ",
-            "action": "ติดตามการเติบโตของการใช้งานนาโนเซรามิกเพื่อระบุความต้องการกระดาษทรายเบอร์ละเอียดที่อาจเพิ่มขึ้นในอนาคต"
+            "title": "ขนาด ส่วนแบ่ง และแนวโน้มตลาดวัสดุขัดถู ปี 2036",
+            "summary": "มุมมองระยะยาวที่ประเมินปัจจัยขับเคลื่อนการเติบโต การพัฒนาวัสดุ และการเปลี่ยนแปลงระดับภูมิภาคในตลาดวัสดุขัดถูโลกจนถึงปี 2036",
+            "why": "การคาดการณ์ตลาดระยะยาวช่วยให้เราปรับกลุ่มผลิตภัณฑ์และการวางแผนสินค้าคงคลังให้สอดคล้องกับกลุ่มที่กำลังเติบโต",
+            "action": "ทบทวนการคาดการณ์อุปสงค์ระยะยาวเพื่อระบุกลุ่มวัสดุขัดถูที่มีอัตราการเติบโตสูงสำหรับการจัดซื้อในอนาคต"
           }
         },
         {
           "id": "20261229-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Milwaukee Journal Sentinel",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZWIxOEMyNHJXd3hoVDVmcjQ1emNoQnZyQ1ZKVUtGa0N3ZVJlYURkWlctUU5yUWJyT0ktMmFqY1pQUjZkOWxVbWVYYnc5dmVVb3JTclFSeUdRNmlEajNIek44OWo3Z0RoV3RtS2JZeGdXUWZvYUFiSWZ5UFhIMHBXYmJMaUZidmJFaFF2VWhtT1VCTVMyTGVNY0FtLV9yQWJsUGt4OVZ3QVlQeEJRRXpyeUdSdjJfWmdtVVJnam5HVUxrSmxBWnpB?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A new competitive analysis compares ten leading global suppliers of metal surface finishing solutions, highlighting strategies in industrial abrasive technology.",
-          "why": "Knowing how top global players position their surface finishing products helps MK benchmark local B2B offerings against international standards.",
-          "action": "Review the product portfolios of top global finishing suppliers to identify potential gaps in our local Thai distribution catalog.",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-11-06",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX2ltODhEWmdwajV4a29aUXNVbmN6WjI1bUhaVjZvRFY2Nk56LWM0dVI2djBuRU1vc2pRYThNM0x2cUxqVWF4bnFXNHZrYXk1d3l2OFlKWHo0RUFrTk9mS3pvVzBiYWJ4Mm9lNk1DZmZ6WDBKeXVncjFWLVdnZ3NULWJYWVI2T256YXE0b2tiVl9mLVgzbmo4S2p3SEF3UmdZVnNETmlhY0J3M3ZUSklZMkIwWXpvTWJhcl9ldUhrTXV4OWxabURWa2lnaHpCNWJBVElRRDZCMWE3Xy00N0pzWlNtNmJOcmM?oc=5",
+          "title": "Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
+          "summary": "Automotive and advanced manufacturers are emphasizing manufacturing flexibility and AI integration to maintain competitiveness amid shifting global conditions.",
+          "why": "Smart factories require higher precision and automated surface finishing tools, directly impacting industrial tool specifications.",
+          "action": "Monitor how manufacturing flexibility affects automated deburring and grinding requirements in customer factories.",
           "th": {
-            "title": "ผู้ให้บริการขัดแต่งผิวโลหะ: การเปรียบเทียบจัดอันดับ 10 ผู้เล่นระดับโลก",
-            "summary": "การวิเคราะห์การแข่งขันครั้งใหม่เปรียบเทียบผู้ให้บริการโซลูชันการขัดแต่งผิวโลหะชั้นนำ 10 รายทั่วโลก โดยเน้นกลยุทธ์ด้านเทคโนโลยีวัสดุขัดอุตสาหกรรม",
-            "why": "การเรียนรู้วิธีการวางตำแหน่งผลิตภัณฑ์ขัดผิวของผู้นำระดับโลกช่วยให้ MK สามารถเทียบเคียงผลิตภัณฑ์ B2B ในประเทศให้ทัดเทียมมาตรฐานสากลได้",
-            "action": "ตรวจสอบกลุ่มผลิตภัณฑ์ของผู้ให้บริการขัดผิวระดับโลกเพื่อหาช่องว่างที่อาจเกิดขึ้นในแคตตาล็อกการจัดจำหน่ายในประเทศไทย"
+            "title": "แนวโน้มโรงงานอัจฉริยะและบทเรียนสำหรับปี 2027: ความยืดหยุ่น ปัญญาประดิษฐ์ และความสามารถในการแข่งขันระดับโลก",
+            "summary": "อุตสาหกรรมยานยนต์และผู้ผลิตขั้นสูงให้ความสำคัญกับความยืดหยุ่นในการผลิตและการผสานรวม AI เพื่อรักษาความสามารถท่ามกลางภาวะโลกที่เปลี่ยนไป",
+            "why": "โรงงานอัจฉริยะต้องการเครื่องมือที่มีความแม่นยำสูงและเครื่องมือขัดผิวอัตโนมัติ ซึ่งส่งผลโดยตรงต่อสเปกของเครื่องมืออุตสาหกรรม",
+            "action": "ติดตามว่าความยืดหยุ่นในการผลิตส่งผลอย่างไรต่อความต้องการเครื่องมือลบคมและขัดผิวอัตโนมัติในโรงงานลูกค้า"
           }
         },
         {
           "id": "20261229-w3",
-          "tag": "auto",
+          "tag": "steel",
           "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
-          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
-          "summary": "Automotive manufacturers are adjusting their smart factory automation strategies for 2027, balancing robotic integration with human-led manufacturing processes.",
-          "why": "Shifts in automotive manufacturing automation directly impact factory floor tooling, automated deburring systems, and abrasive consumption patterns.",
-          "action": "Anticipate balanced demand for both robotic abrasive heads and manual sanding tools as factories refine their automation roadmaps.",
+          "source": "S&P Global",
+          "date": "2026-01-12",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2dWZXlTOFZfOHJFLXpFNlJrbExESXByZC1xMjZWUmdKWHI2MXdYemRLcVpjc0psLVRDZkVWb3ZkczVSeVBqZTNGYmkyTjZ2V3kzdk85WlNra3ZzVTFTT0JRbmVZNzByVWF2RHpXUHVsNEoycFJfVzRCYXVWYkN4cm1VN3IzcmN2d3RaaHVER1d6dE1BVkx3Q19uSWhFUVdpekZHWWNWV3IzVDNuQVl5RjZHcWhRa1ltLVZvUWk2bHg5S3Z1bkZONVNaR3F4Zw?oc=5",
+          "title": "Global steel industry battles surplus supply, protectionism",
+          "summary": "The worldwide steel sector faces ongoing oversupply challenges and shifting trade protectionist policies, altering regional manufacturing costs.",
+          "why": "Steel production volume and regional metal pricing directly dictate local metalworking activity and abrasive consumption levels.",
+          "action": "Keep an eye on metal fabrication activity shifts as steel supply dynamics influence local workshop budgets.",
           "th": {
-            "title": "กลົນจักรกลมนุษย์: ความทะเยอทะยานด้านโรงงานอัจฉริยะของยานยนต์เผชิญหน้ากับความเป็นจริงในปี 2027",
-            "summary": "ผู้ผลิตยานยนต์กำลังปรับกลยุทธ์ระบบอัตโนมัติในโรงงานอัจฉริยะสำหรับปี 2027 โดยสร้างความสมดุลระหว่างการผสานรวมหุ่นยนต์และกระบวนการผลิตที่ควบคุมโดยมนุษย์",
-            "why": "การเปลี่ยนแปลงในระบบอัตโนมัติของการผลิตยานยนต์ส่งผลโดยตรงต่อเครื่องมือในโรงงาน ระบบลบคมอัตโนมัติ และรูปแบบการใช้วัสดุขัด",
-            "action": "คาดการณ์ความต้องการที่สมดุลทั้งหัวขัดอัตโนมัติสำหรับหุ่นยนต์และอุปกรณ์ขัดแบบมือถือ ขณะที่โรงงานต่างๆ ปรับปรุงแผนงานระบบอัตโนมัติ"
+            "title": "อุตสาหกรรมเหล็กโลกเผชิญปัญหาส่วนเกินการผลิตและการกีดกันทางการค้า",
+            "summary": "ภาคอุตสาหกรรมเหล็กทั่วโลกกำลังเผชิญกับความท้าทายเรื่องอุปทานล้นตลาดและนโยบายกีดกันทางการค้าที่เปลี่ยนไป ซึ่งส่งผลต่อต้นทุนการผลิตในแต่ละภูมิภาค",
+            "why": "ปริมาณการผลิตเหล็กและราคาทลในภูมิภาคเป็นตัวกำหนดกิจกรรมงานโลหะและระดับการใช้วัสดุขัดถูในท้องถิ่นโดยตรง",
+            "action": "คอยสังเกตการเปลี่ยนแปลงของกิจกรรมการขึ้นรูปโลหะ เนื่องจากพลวัตของอุปทานเหล็กส่งผลต่อต้นทุนและงบประมาณของร้านค้าในท้องถิ่น"
           }
         }
       ]
