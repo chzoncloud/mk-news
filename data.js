@@ -2,6 +2,107 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-29",
+      "summary": "Today's fresh updates center on major investment commitments from Japanese automakers and domestic scrap metal policy reforms, both providing solid medium-term support for industrial grinding and surface finishing demand.",
+      "directCount": 2,
+      "th": {
+        "summary": "ข่าวใหม่วันนี้เน้นไปที่แผนลงทุนระยะยาวของ 6 ค่ายรถยนต์ญี่ปุ่นและการปฏิรูปกลไกราคาเศษโลหะในประเทศ ซึ่งส่งผลบวกโดยตรงต่อความต้องการใช้วัสดุขัดและเตรียมผิวโลหะในระยะกลาง"
+      },
+      "items": [
+        {
+          "id": "20261229-1",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Forbes Thailand",
+          "date": "2026-11-22",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTy1UUGJ0Z0ZFQzc2bmxFcmtJUnRFUnFXeFptaTE0Z3VJTmgyWjl0c19DNWF2bXZZbkozMENZQWZzNmJEdXRadk1YVkRCRnJtZnE3bmNNUnJTV3lhaGktcHhZelZHazJkazV5YndvTzVSMHI3ZW1ucmowR3JMQnczSVlUUDQ0ME40OWFSM0ZNM3lDUnBNRmEzdi1kdmNYZmlTLXc?oc=5",
+          "title": "Six Japanese Automakers Commit 134 Billion Baht Investment in Thailand Over 5 Years",
+          "summary": "Six Japanese carmakers announced plans to invest 134 billion baht over the next five years to upgrade Thai assembly plants and expand local supply chains.",
+          "why": "This is our primary target customer base, ensuring sustained factory production runs, tooling maintenance, and steady demand for MK grinding discs and polishing belts.",
+          "action": "Prioritize direct sales visits and annual abrasive supply agreements with Tier-1 Japanese stamping and component suppliers.",
+          "th": {
+            "title": "6 ค่ายรถญี่ปุ่นประกาศลงทุนในไทย 1.34 แสนล้านบาทใน 5 ปี ขานรับโครงสร้างภาษีใหม่",
+            "summary": "ค่ายรถยนต์ญี่ปุ่น 6 รายยืนยันเดินหน้าลงทุนในไทยรวม 1.34 แสนล้านบาทตลอด 5 ปีข้างหน้า เพื่อยกระดับสายการผลิตและเชื่อมโยงซัพพลายเชนในประเทศ",
+            "why": "โรงงานกลุ่มทุนญี่ปุ่นคือลูกค้าหลักของ MK การขยายกำลังผลิตและปรับปรุงไลน์ประกอบจะกระตุ้นยอดใช้วัสดุขัดเจียรและผ้าทรายสายพานอย่างต่อเนื่อง",
+            "action": "เร่งส่งทีมขายเข้าพบโรงงานชิ้นส่วนยานยนต์ Tier-1 สัญชาติญี่ปุ่นเพื่อทำสัญญาจัดส่งวัสดุขัดเจียรประจำปีล่วงหน้า"
+          }
+        },
+        {
+          "id": "20261229-2",
+          "tag": "auto",
+          "rating": "green",
+          "source": "LINE TODAY",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LTmQxcF9LZTV6bVVGMTJYVHRIX3BCMnpSTGJBLTd5Y1c2dEg4ODM0SF9QbVNqYkpnUmt1eEQ2VjFUNkpNSndydFl3d2tnTjljYUMxTWZ3?oc=5",
+          "title": "80% of Thai Auto Parts Suppliers Have Potential to Enter Global EV Supply Chain",
+          "summary": "The Ministry of Industry reported that 80% of Thai automotive parts manufacturers can adapt their operations to supply precision components for electric vehicles.",
+          "why": "Transitioning to EV parts requires tighter tolerances and high-finish deburring on aluminum, motor housings, and battery enclosures where our abrasives excel.",
+          "action": "Introduce non-woven polishing wheels and fine-grit sanding solutions tailored specifically for aluminum EV component finishing.",
+          "th": {
+            "title": "ชิ้นส่วนรถยนต์ไทย 80% พร้อมต่อยอดสู่ซัพพลายเชน EV โลก",
+            "summary": "กระทรวงอุตสาหกรรมระบุว่าผู้ผลิตชิ้นส่วนยานยนต์ไทยกว่า 80% มีศักยภาพพร้อมปรับตัวเพื่อป้อนชิ้นส่วนความแม่นยำสูงเข้าสู่อุตสาหกรรมยานยนต์ไฟฟ้า",
+            "why": "การผลิตชิ้นส่วน EV ต้องอาศัยงานลบครีบคมและขัดเตรียมผิวอะลูมิเนียมความละเอียดสูง ซึ่งเป็นโอกาสขายสินค้ากลุ่มจานขัดละเอียดและสก็อตช์ไบรต์ของ MK",
+            "action": "นำเสนอสินค้ากลุ่มล้อขัดใยสังเคราะห์และกระดาษทรายเบอร์ละเอียดสำหรับงานขัดขึ้นรูปชิ้นส่วนอะลูมิเนียม EV โดยเฉพาะ"
+          }
+        },
+        {
+          "id": "20261229-3",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Brand Inside",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3dLU1pEMDZvRXhxME5FbFY5Mkg5anlSaUxzdUJ0Z3RHWjhTN2ZvMHY2N1p4V1VmZjhvdWZUU0hvbXo5b0lyQ0Y4Qlk0UWp1TUdqbjVXLWwyZ19VNVlRRGg2RVVONDhoNG9wdGZUa2JMZDFKa1hhTHJFR05ETFhvTjBRMjgxQml0aW94UkNfd0lqWWxx?oc=5",
+          "title": "Toyota Urges Thai Government to Protect Domestic Manufacturing Over CBU Imports",
+          "summary": "Toyota called on policymakers to safeguard investments of local assembly plants rather than prioritizing duty incentives for imported completely built-up (CBU) vehicles.",
+          "why": "Protecting local vehicle assembly directly safeguards domestic stamping, bodywork, and welding lines from premature downsizing.",
+          "action": "Track government trade measures closely while strengthening ties with domestic assembly plants loyal to local parts ecosystems.",
+          "th": {
+            "title": "โตโยต้าสะท้อนเสียงถึงรัฐบาล อย่ามัวเปิดรับรถนำเข้าทั้งคันจนกระทบฐานผลิตในประเทศ",
+            "summary": "โตโยต้าเรียกร้องให้ภาครัฐให้ความสำคัญกับค่ายรถที่ลงทุนสร้างโรงงานและซัพพลายเชนในไทย มากกว่าการสนับสนุนการนำเข้ารถยนต์สำเร็จรูปทั้งคัน",
+            "why": "การปกป้องโรงงานประกอบในประเทศช่วยรักษาปริมาณงานปั๊มขึ้นรูป งานเชื่อม และงานเตรียมผิวตัวถัง ไม่ให้หดตัวตามกระแสการนำเข้ารถสำเร็จรูป",
+            "action": "ติดตามทิศทางมาตรการภาษีรถยนต์นำเข้าอย่างใกล้ชิด และรักษาความสัมพันธ์อันดีกับกลุ่มโรงงานผู้ผลิตที่เน้นฐานประกอบในประเทศ"
+          }
+        },
+        {
+          "id": "20261229-4",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "thansettakij",
+          "date": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tNkFkSk5uVjRScFNoTE00UUsyOXN6TGhCVFZwb3hxRi1vN3I1X1dLcmhQckstNEd6OWV4LUVxYWJ4aC1UQmxCZWwyWmZZMDZEZng1b3pn?oc=5",
+          "title": "FTI to Establish Transparent Scrap Metal Pricing Mechanism to Boost Domestic Recycling",
+          "summary": "The Federation of Thai Industries plans to create a standardized scrap metal pricing benchmark to reduce raw material import dependence and support local recycling.",
+          "why": "A more predictable scrap metal market stabilizes foundry and secondary steel plant operations, maintaining demand for heavy cutting and snagging discs.",
+          "action": "Promote heavy-duty cutoff wheels and zirconia grinding discs to registered scrap processors and metal casting foundries.",
+          "th": {
+            "title": "ส.อ.ท. เตรียมผุดกลไกราคาเศษโลหะโปร่งใส กระตุ้นการรีไซเคิลและลดนำเข้าวัตถุดิบ",
+            "summary": "สภาอุตสาหกรรมแห่งประเทศไทยเตรียมกำหนดราคาอ้างอิงเศษโลหะให้โปร่งใส เพื่อสนับสนุนอุตสาหกรรมหลอมรีไซเคิลในประเทศและลดภาระการพึ่งพานำเข้า",
+            "why": "เสถียรภาพของตลาดเศษโลหะช่วยให้โรงหล่อและโรงรีดเหล็กวางแผนการผลิตได้ดีขึ้น ส่งผลให้มีความต้องการหินเจียรหนาและใบตัดโลหะสม่ำเสมอ",
+            "action": "นำเสนอผลิตภัณฑ์ใบตัดขนาดใหญ่และจานทรายเซอร์โคเนียสำหรับงานตัดแต่งแท่งโลหะและโรงงานหลอมรีไซเคิล"
+          }
+        },
+        {
+          "id": "20261229-5",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "bangkokbiznews",
+          "date": "2026-12-08",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54aURraFlyVDBKMUpOandSdDhkVGlMQTlZbnNfNFp5QWxmUkk2WW9IMVh4bjVqOThaS21mMHh1QUxMajBXVnU5Qm1CdHpoV3NETEdEVk9Gc21zUVFL?oc=5",
+          "title": "Thailand Imports 4.1M Tons of Scrap Metal Annually as FTI Urges Strict Quality Screening",
+          "summary": "Thailand currently imports 4.1 million tons of steel and aluminum scrap per year, prompting industry calls for tighter customs controls to block substandard toxic waste.",
+          "why": "Stricter border inspections favor compliant, standardized metal recyclers who invest in proper machinery and standardized abrasive consumables.",
+          "action": "Screen existing metal and foundry clients to ensure compliance and focus credit terms on licensed, high-standard manufacturers.",
+          "th": {
+            "title": "ไทยนำเข้าเศษเหล็ก-อะลูมิเนียม 4.1 ล้านตันต่อปี ส.อ.ท. หนุนรัฐคุมเข้มสกัดขยะอันตราย",
+            "summary": "ประเทศไทยมีการนำเข้าเศษเหล็กและอะลูมิเนียมสูงถึง 4.1 ล้านตันต่อปี ทำให้ ส.อ.ท. เร่งผลักดันให้รัฐคัดกรองมาตรฐานเข้มงวดเพื่อสกัดการลักลอบนำเข้ากากขยะพิษ",
+            "why": "การคุมเข้มนำเข้าจะช่วยคัดกรองให้เหลือเฉพาะโรงหลอมที่ได้มาตรฐาน ซึ่งเป็นกลุ่มลูกค้าที่มีกำลังซื้อและเลือกใช้วัสดุขัดเจียรคุณภาพสูง",
+            "action": "ตรวจสอบสถานะโรงงานหลอมโลหะในพอร์ตลูกค้าเพื่อเน้นขยายเครดิตเทอมให้กับโรงงานที่ได้รับใบอนุญาตถูกต้องตามมาตรฐานสิ่งแวดล้อม"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-28",
       "summary": "Today has limited new headlines. The primary highlight is the government's reassurance of automotive investments coupled with an aggressive 50% local parts mandate, alongside ongoing enforcement against illegal metal smelters and export pushes in furniture manufacturing.",
       "directCount": 1,
@@ -953,90 +1054,7 @@ window.NEWS_ARCHIVE = {
         }
       ],
       "terms": {}
-    },
-    {
-      "date": "2026-12-14",
-      "summary": "Today's fresh news flow is relatively light, highlighted by the FTI urging a 33-35% tariff on imported EVs to protect domestic assembly lines, alongside milestone progress on the U-Tapao MRO hub. Sustained domestic vehicle and component manufacturing directly preserves factory demand for MK abrasives.",
-      "directCount": 1,
-      "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยมีประเด็นเด่นคือ ส.อ.ท. เสนอเก็บภาษี EV นำเข้า 33-35% เพื่อปกป้องฐานการผลิตยานยนต์ในประเทศ ควบคู่กับความคืบหน้าสัญญา MRO อู่ตะเภา ซึ่งการรักษาฐานการผลิตรถยนต์ในไทยช่วยพยุงยอดการใช้วัสดุขัดของ MK ได้โดยตรง"
-      },
-      "items": [
-        {
-          "id": "20261214-1",
-          "tag": "auto",
-          "rating": "green",
-          "source": "LINE TODAY",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRU0VZb2dGb1B5WlFMSUNDazZtbVctRHlKM0dUcmFuTF8wTmh3N2w2ZEFabzc2c2xfcEhoVkpaTEkwb3RRVXk0bDZqcE5QdUZ2MERXOS1VQ2Y0NGc3N3hVNW1paHFWQ2dBWlhVQldpal9uZGdTeDBaSHF6WjB2Zw?oc=5",
-          "title": "FTI Proposes 33-35% Import Tariff on EVs to Safeguard Domestic Auto Assembly Plants",
-          "summary": "The Federation of Thai Industries is lobbying for 33-35% import tariffs on foreign EVs to prevent market dumping and encourage automakers to invest in local production lines. The measure aims to reassure established Japanese and multinational auto manufacturers maintaining assembly operations in Thailand.",
-          "why": "Keeping vehicle assembly and Tier-1 body/part manufacturing inside Thailand directly protects our core market for grinding wheels, flap discs, and surface finishing belts.",
-          "action": "Maintain close technical and inventory support for Japanese OEM parts makers, offering specialized flap wheels and non-woven abrasives for body-in-white prep.",
-          "th": {
-            "title": "ส.อ.ท. หนุนเก็บภาษี EV นำเข้า 33-35% หวังปกป้องโรงงานประกอบรถยนต์ในประเทศ",
-            "summary": "สภาอุตสาหกรรมแห่งประเทศไทยผลักดันการจัดเก็บภาษีนำเข้ารถยนต์ไฟฟ้า 33-35% เพื่อสกัดการทุ่มตลาด และกระตุ้นให้ค่ายรถยนต์เร่งลงทุนเปิดไลน์ผลิตในไทย สร้างความเชื่อมั่นให้แก่ค่ายรถยนต์ดั้งเดิม",
-            "why": "การปกป้องฐานการผลิตและประกอบชิ้นส่วนยานยนต์ในประเทศ ช่วยรักษายอดการใช้งานจานทราย สายพานขัด และหินเจียรของ MK ในกลุ่มโรงงาน Tier-1",
-            "action": "รักษาความสัมพันธ์และสต็อกสินค้าสำหรับโรงงานชิ้นส่วนยานยนต์ญี่ปุ่น พร้อมนำเสนอผ้าทรายและล้อขัดใยสังเคราะห์สำหรับงานเตรียมผิวก่อนพ่นสี"
-          }
-        },
-        {
-          "id": "20261214-2",
-          "tag": "aero",
-          "rating": "amber",
-          "source": "ผู้จัดการออนไลน์",
-          "date": "2026-10-06",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIazdnNjc2TVdpRWNOSTNQS2tlaWFWdl9KbE5OaEdlLWlZX0RaWERWWjhJV1l0MjdTejNaSHVhOEMwSThnWmtFaUJMWVAydHIxVkFKTktiQ0pXb09KVVRLWg?oc=5",
-          "title": "EECO and Thai Airways Formalize 10-Billion-Baht U-Tapao Aviation MRO Center",
-          "summary": "The EEC Office and Thai Airways signed an official contract for the 10-billion-baht U-Tapao MRO hub, scheduling groundbreaking for 2027 with full operations by 2030. The heavy maintenance facility expects to generate 4,000 to 6,000 million baht in annual regional servicing revenue.",
-          "why": "Aircraft overhaul operations require high-precision, aerospace-certified abrasives for engine turbine blade deburring, landing gear repairs, and structural airframe sanding.",
-          "action": "Begin screening aerospace-grade abrasive suppliers and review FAA/EASA-compliant material certifications to prepare for vendor registrations with Thai MRO entities.",
-          "th": {
-            "title": "อีอีซี จับมือ การบินไทย เซ็นสัญญาตั้งศูนย์ซ่อม MRO อู่ตะเภา 10,000 ล้านบาท",
-            "summary": "สกพอ. และการบินไทยลงนามสัญญาพัฒนาศูนย์ซ่อมบำรุงอากาศยานอู่ตะเภา วงเงิน 10,000 ล้านบาท เตรียมลงเสาเข็มปี 2570 และเปิดบริการปี 2573 ตั้งเป้าทำรายได้ซ่อมบำรุงระดับภูมิภาคปีละ 4-6 พันล้านบาท",
-            "why": "ศูนย์ซ่อมอากาศยานหนักจำเป็นต้องใช้วัสดุขัดความแม่นยำสูงมาตรฐานการบิน สำหรับงานลบครีบใบพัด งานซ่อมชุดล้อ และงานขัดลำตัวเครื่องบิน",
-            "action": "เริ่มคัดกรองพันธมิตรผู้ผลิตวัสดุขัดเกรดการบิน และเตรียมเอกสารรับรองมาตรฐานสากลเพื่อพร้อมยื่นขึ้นทะเบียนซัพพลายเออร์กับหน่วยงาน Thai MRO"
-          }
-        },
-        {
-          "id": "20261214-3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "เดลินิวส์",
-          "date": "2026-09-25",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4a1pPNWdwN2tnQnhGMnNoaUpZYnJJbzhLaHNWWkJQNFF6YllrakFyWDlXOC1KTFRtU01OWmdxRmRQOXVoQUNCaXNDQjF3VERtMXdr?oc=5",
-          "title": "Steel Industry Alliances Urge Ministry to Implement Stringent Standards on Imported Rebar",
-          "summary": "A coalition of 10 domestic steel associations petitioned the Ministry of Industry to enforce strict TISI standards and regulate imported steel rebar that harms domestic mills. The push aims to level the playing field and protect compliant domestic electric arc furnace (EAF) manufacturers.",
-          "why": "If compliant domestic steel rolling mills and fabrication workshops recover market share, local demand for heavy-duty cut-off wheels and weld-seam grinding discs will rise.",
-          "action": "Promote cost-effective cut-off wheels and coarse grinding discs to structural steel fabricators actively bidding on domestic infrastructure projects.",
-          "th": {
-            "title": "10 สมาคมเหล็กจี้กระทรวงอุตสาหกรรมคุมเข้ม มอก. เหล็กเส้น สกัดสินค้านำเข้าไม่ได้มาตรฐาน",
-            "summary": "สมาคมผู้ผลิตเหล็ก 10 สมาคมร่วมยื่นหนังสือถึงกระทรวงอุตสาหกรรม ให้เร่งบังคับใช้ มอก. เข้มงวดกับเหล็กเส้นนำเข้า เพื่อปกป้องโรงงานเหล็กเตาอาร์กไฟฟ้า (EAF) ในประเทศที่ได้มาตรฐาน",
-            "why": "หากโรงงานรีดเหล็กและโรงงานแปรรูปโครงสร้างเหล็กในประเทศฟื้นตัว ยอดการใช้ใบตัดขนาดใหญ่และใบเจียรลบรอยเชื่อมจะกลับมาเพิ่มขึ้น",
-            "action": "ทำโปรโมชันใบตัดเหล็กและหินเจียรขนาด 4-7 นิ้วที่เน้นความคุ้มค่าเจาะกลุ่มโรงงานแปรรูปเหล็กโครงสร้าง"
-          }
-        },
-        {
-          "id": "20261214-4",
-          "tag": "furniture",
-          "rating": "amber",
-          "source": "Thansettakij",
-          "date": "2026-07-12",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTbVhNaVNKdGxyaVdOOEpkRmV6YnRxaEVaMk1FdFdsTUNFLXZBZFR2YVBCS09LSGxzX3BtMG14VEZjVVRVZnhxMURPWXlxdUhPak5hay1R?oc=5",
-          "title": "Thai Wood Products Industry Targets Global Supply Chains to Drive High-Value Exports",
-          "summary": "The Thai timber and wood processing sector is accelerating partnerships with international design and retail chains to boost value-added exports of solid wood products and furniture. The initiative focuses on sustainable, precision-finished timber components over raw timber sales.",
-          "why": "Shifting toward high-value, smooth-finished wooden furniture increases plant consumption of wide sanding belts, orbital sanding discs, and fine-grit finishing paper.",
-          "action": "Target medium-to-large wood furniture factories with MK wide sanding paper belts and hook-and-loop orbital discs designed for hardwood finishing.",
-          "th": {
-            "title": "อุตสาหกรรมไม้ไทยเร่งเครื่องเชื่อมเครือข่ายโลก ดันมูลค่าส่งออกเฟอร์นิเจอร์แปรรูป",
-            "summary": "กลุ่มอุตสาหกรรมไม้และแปรรูปของไทยจับมือพันธมิตรค้าปลีกและดีไซน์ระดับสากล หวังผลักดันการส่งออกผลิตภัณฑ์ไม้แปรรูปและเฟอร์นิเจอร์มูลค่าสูง แทนการส่งออกไม้แปรรูปขั้นต้น",
-            "why": "การเน้นงานเฟอร์นิเจอร์ไม้เนื้อแข็งคุณภาพสูงช่วยกระตุ้นการใช้กระดาษทรายสายพานหน้ากว้าง และกระดาษทรายกลมสำหรับงานขัดเรียบขัดเงา",
-            "action": "เจาะกลุ่มโรงงานผลิตเฟอร์นิเจอร์ไม้ส่งออกด้วยสายพานผ้าทรายหน้ากว้างและจานขัดหลังสักหลาดเกรดงานไม้คุณภาพสูง"
-          }
-        }
-      ],
-      "terms": {}
     }
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 };
