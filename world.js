@@ -4,28 +4,28 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-30",
-      "summary": "Today's briefing highlights global shifts in coating technologies, automotive manufacturing smart factory realities, and steel market dynamics impacting surface preparation.",
+      "summary": "Today's briefing features 3 selected stories focusing on global EV race dynamics, automotive manufacturing smart factory reality checks, and global steel industry surplus and protectionism challenges.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปสถานการณ์โลกวันนี้เน้นการเปลี่ยนแปลงของเทคโนโลยีเคลือบผิว ความเป็นจริงของโรงงานอัจฉริยะในอุตสาหกรรมยานยนต์ และพลวัตของตลาดเหล็กที่ส่งผลต่อการเตรียมพื้นผิว"
+        "summary": "สรุปข่าววันนี้คัดเลือก 3 ข่าวสำคัญที่เน้นพลวัตการแข่งขัน EV โลก ความเป็นจริงของโรงงานอัจฉริยะในการผลิตยานยนต์ และความท้าทายเรื่องอุปทานส่วนเกินและการกีดกันทางการค้าในอุตสาหกรรมเหล็กโลก"
       },
       "items": [
         {
           "id": "20261230-w1",
-          "tag": "coating",
+          "tag": "auto",
           "rating": "amber",
-          "source": "Market Research Future",
-          "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mQXlKYm5yUnd6MU5FZmhTNGIycUJ4LVdkbk94akhRWTFXb3FUWExBelR6Z2tNaUNHSC1qWHpZekk3YnZpN2ppdWhrRjRDbWkxY2t5a2YtVW5wdnExamF2TzRkaUVpMGdyV0J4Q3haenc5YnJ5TFJqRzA0NXh5Mk0?oc=5",
-          "title": "Coating Equipment Market Size, Share, Growth Report 2035",
-          "summary": "The global coating equipment market is projected for steady long-term growth through 2035, driven by industrial advancements and surface treatment demands.",
-          "why": "Growth in coating equipment directly correlates with increased demand for surface preparation, pre-coating sanding, and finishing abrasives.",
-          "action": "Monitor coating equipment adoption rates to anticipate upcoming surface preparation standards.",
+          "source": "Automotive News",
+          "date": "2026-10-27",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNUJfVkZHR05MSjFfSVpWeWRYbTJydDU4dW85TFNpWENDc1hOVk9MY1RzZzk1Q2lOTk9Vd1pZa2lLZmtsMEdxSFpBbnNIdk4wcFNfUHlpaUU3Q25UUUdqOG91Y3RTeW5Pc2hIdDluQW40SEUtbnZ1MmJyZ3VJOVVsbDNHRldrQQ?oc=5",
+          "title": "How the U.S. is becoming an outlier in the global EV race",
+          "summary": "An analysis of how the U.S. automotive market is diverging from global trends in electric vehicle adoption and manufacturing strategies.",
+          "why": "Shifts in EV production footprints directly impact where automotive tier suppliers invest in new machining, deburring, and surface prep tooling.",
+          "action": "Monitor U.S. and regional EV manufacturing shifts to anticipate changes in export demand for metal components.",
           "th": {
-            "title": "ขนาดตลาดอุปกรณ์เคลือบผิว ส่วนแบ่ง และรายงานการเติบโต ปี 2035",
-            "summary": "ตลาดอุปกรณ์เคลือบผิวทั่วโลกมีแนวโน้มเติบโตอย่างมั่นคงในระยะยาวจนถึงปี 2035 ขับเคลื่อนโดยความก้าวหน้าทางอุตสาหกรรมและความต้องการการบำบัดพื้นผิว",
-            "why": "การเติบโตของอุปกรณ์เคลือบผิวเชื่อมโยงโดยตรงกับความต้องการที่เพิ่มขึ้นสำหรับกระบวนการเตรียมพื้นผิว การขัดก่อนเคลือบ และวัสดุขัดเงา",
-            "action": "ติดตามอัตราการใช้งานอุปกรณ์เคลือบผิวเพื่อคาดการณ์มาตรฐานการเตรียมพื้นผิวใหม่ๆ"
+            "title": "สหรัฐฯ กำลังกลายเป็นประเทศนอกกลุ่มในกระแสการแข่งขัน EV โลกอย่างไร",
+            "summary": "วิเคราะห์การปรับตัวของตลาดรถยนต์สหรัฐฯ ที่มีความแตกต่างจากแนวโน้มโลกในด้านการยอมรับรถยนต์ไฟฟ้าและกลยุทธ์การผลิต",
+            "why": "การเปลี่ยนแปลงของฐานการผลิต EV ส่งผลโดยตรงต่อพื้นที่ที่ซัพพลายเออร์ยานยนต์ลงทุนในเครื่องจักร การลบคม และเครื่องมือเตรียมพื้นผิว",
+            "action": "ติดตามการเปลี่ยนแปลงการผลิต EV ในสหรัฐฯ และภูมิภาคเพื่อคาดการณ์ความต้องการส่งออกชิ้นส่วนโลหะที่เปลี่ยนไป"
           }
         },
         {
@@ -33,35 +33,35 @@ window.WORLD_ARCHIVE = {
           "tag": "auto",
           "rating": "amber",
           "source": "Automotive Manufacturing Solutions",
-          "date": "2026-11-06",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX2ltODhEWmdwajV4a29aUXNVbmN6WjI1bUhaVjZvRFY2Nk56LWM0dVI2djBuRU1vc2pRYThNM0x2cUxqVWF4bnFXNHZrYXk1d3l2OFlKWHo0RUFrTk9mS3pvVzBiYWJ4Mm9lNk1DZmZ6WDBKeXVncjFWLVdnZ3NULWJYWVI2T256YXE0b2tiVl9mLVgzbmo4S2p3SEF3UmdZVnNETmlhY0J3M3ZUSklZMkIwWXpvTWJhcl9ldUhrTXV4OWxabURWa2lnaHpCNWJBVElRRDZCMWE3Xy00N0pzWlNtNmJOcmM?oc=5",
-          "title": "Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
-          "summary": "Automotive manufacturers are prioritizing factory flexibility, AI integration, and global competitiveness to navigate production shifts.",
-          "why": "Automotive plants upgrading to flexible smart factories require automated, high-precision abrasive and deburring solutions.",
-          "action": "Align product offerings with automated robotic sanding and deburring applications for smart factories.",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
+          "summary": "Automotive manufacturers are facing practical limitations and adjusting their high-flying smart factory and automation ambitions as they head into 2027.",
+          "why": "Understanding plant-floor realities helps us align our abrasive product recommendations with actual factory automation and manual finishing needs.",
+          "action": "Engage automotive clients on practical efficiency gains rather than complex unproven automation projects.",
           "th": {
-            "title": "เทรนด์โรงงานอัจฉริยะและบทเรียนสำหรับปี 2027: ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
-            "summary": "ผู้ผลิตยานยนต์ให้ความสำคัญกับความยืดหยุ่นของโรงงาน การบูรณาการ AI และความสามารถในการแข่งขันระดับโลกเพื่อรับมือกับการเปลี่ยนแปลงการผลิต",
-            "why": "โรงงานยานยนต์ที่อัปเกรดเป็นโรงงานอัจฉริยะแบบยืดหยุ่นต้องการโซลูชันกระดาษทรายและงานลบคมที่มีความแม่นยำสูงและเป็นอัตโนมัติ",
-            "action": "ปรับกลุ่มผลิตภัณฑ์ให้สอดคล้องกับงานขัดและลบคมด้วยระบบอัตโนมัติ/หุ่นยนต์สำหรับโรงงานอัจฉริยะ"
+            "title": "กลົນอุบายของมนุษย์: ความทะเยอทะยานด้านโรงงานอัจฉริยะของยานยนต์เผชิญหน้ากับความเป็นจริงสำหรับปี 2027",
+            "summary": "ผู้ผลิตยานยนต์กำลังเผชิญกับข้อจำกัดทางปฏิบัติและปรับเปลี่ยนเป้าหมายโรงงานอัจฉริยะและระบบอัตโนมัติเข้าสู่ปี 2027",
+            "why": "การเข้าใจความเป็นจริงหน้างานช่วยให้เรานำเสนอผลิตภัณฑ์กระดาษทรายให้สอดคล้องกับความต้องการจริงทั้งระบบอัตโนมัติและงานขัดมือ",
+            "action": "มุ่งเน้นนำเสนอลูกค้ากลุ่มยานยนต์ในเรื่องความคุ้มค่าเชิงปฏิบัติมากกว่าโครงการอัตโนมัติที่ซับซ้อนเกินไป"
           }
         },
         {
           "id": "20261230-w3",
           "tag": "steel",
           "rating": "amber",
-          "source": "World Economic Forum",
-          "date": "2026-04-21",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3hudkhpWE9BVTdWSk5BQWV2SWpBNHZxOUFfY2Rxcy0weW4tc2c2UFE1blAwFjVvYzRFcE9TdW1iVTdfYXBSVGk0UER5ZDVFQkZybG51bEY2QmhYemE3anRJbERYRW9KUkZHcHZ2eHZCMTRSMWlYMklYTDNPdzZGYzZZOFQtblNBMktoS2RNSndvX1dDRlZQSlBUT1pVdE1FN0ozOFZibUxlaHFGT1FjNUpZWEEyZGFrMTJUTXhPNA?oc=5",
-          "title": "How the Iran war is disrupting India's steel production amid fuel shortages and rising costs",
-          "summary": "Geopolitical conflicts and fuel shortages are causing production disruptions and cost pressures in major steel-producing regions like India.",
-          "why": "Steel production fluctuations directly impact regional metal fabrication activity and the demand for heavy-duty grinding abrasives.",
-          "action": "Monitor regional steel supply chains to adjust stock levels of metal-working abrasives accordingly.",
+          "source": "S&P Global",
+          "date": "2026-01-12",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2dWZXlTOFZfOHJFLXpFNlJrbExESXByZC1xMjZWUmdKWHI2MXdYemRLcVpjc0psLVRDZkVWb3ZkczVSeVBqZTNGYmkyTjZ2V3kzdk85WlNra3ZzVTFTT0JRbmVZNzByVWF2RHpXUHVsNEoycFJfVzRCYXVWYkN4cm1VN3IzcmN2d3RaaHVER1d6dE1BVkx3Q19uSWhFUVdpekZHWWNWV3IzVDNuQVl5RjZHcWhRa1ltLVZvUWk2bHg5S3Z1bkZONVNaR3F4Zw?oc=5",
+          "title": "Global steel industry battles surplus supply, protectionism",
+          "summary": "The global steel market continues to struggle with oversupply issues while navigating rising international trade protectionism and tariffs.",
+          "why": "Steel production volume and mill utilization directly dictate domestic metal fabrication activity and the baseline consumption of grinding consumables.",
+          "action": "Keep an eye on local metal service center inventory levels and steel import pressures affecting local fabricators.",
           "th": {
-            "title": "สงครามอิหร่านส่งผลกระทบต่อการผลิตเหล็กของอินเดียท่ามกลางปัญหาขาดแคลนเชื้อเพลิงและต้นทุนที่พุ่งสูง",
-            "summary": "ความขัดแย้งทางภูมิรัฐศาสตร์และการขาดแคลนเชื้อเพลิงกำลังสร้างความปั่นป่วนในการผลิตและกดดันต้นทุนในภูมิภาคผู้ผลิตเหล็กรายใหญ่อย่างอินเดีย",
-            "why": "ความผันผวนของการผลิตเหล็กส่งผลโดยตรงต่อกิจกรรมการแปรรูปโลหะในภูมิภาคและความต้องการใช้วัสดุขัดเหล็กงานหนัก",
-            "action": "ติดตามห่วงโซ่อุปทานเหล็กในภูมิภาคเพื่อปรับระดับสินค้าคงคลังของกลุ่มสินค้างานโลหะให้เหมาะสม"
+            "title": "อุตสาหกรรมเหล็กโลกต่อสู้กับอุปทานส่วนเกินและการกีดกันทางการค้า",
+            "summary": "ตลาดเหล็กโลกยังคงเผชิญกับปัญหาส่วนเกินการผลิต ท่ามกลางมาตรการกีดกันทางการค้าและภาษีระหว่างประเทศที่สูงขึ้น",
+            "why": "ปริมาณการผลิตเหล็กและอัตราการใช้กำลังการผลิตส่งผลโดยตรงต่อกิจกรรมการแปรรูปโลหะในประเทศและการใช้วัสดุสิ้นเปลืองในการขัด",
+            "action": "คอยสังเกตระดับสินค้าคงคลังของศูนย์บริการเหล็กและแรงกดดันจากการนำเข้าเหล็กที่มีผลต่อผู้ผลิตโลหะในท้องถิ่น"
           }
         }
       ]
