@@ -4,82 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-30",
-      "summary": "Today's briefing highlights global shifts in metal surface finishing, automotive smart factories, and the growing abrasives market trend toward 2036, helping MK stay ahead in industrial supplies.",
+      "summary": "Today's briefing highlights global shifts in coating technologies, automotive manufacturing smart factory realities, and steel market dynamics impacting surface preparation.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปสถานการณ์ประจำวันนี้เน้นการเปลี่ยนแปลงระดับโลกในด้านการตกแต่งผิวโลหะ โรงงานอัจฉริยะในอุตสาหกรรมยานยนต์ และแนวโน้มตลาดวัสดุขัดถูที่เติบโตถึงปี 2036 เพื่อช่วยให้ MK ก้าวล้ำในธุรกิจอุตสาหกรรม"
+        "summary": "สรุปสถานการณ์โลกวันนี้เน้นการเปลี่ยนแปลงของเทคโนโลยีเคลือบผิว ความเป็นจริงของโรงงานอัจฉริยะในอุตสาหกรรมยานยนต์ และพลวัตของตลาดเหล็กที่ส่งผลต่อการเตรียมพื้นผิว"
       },
       "items": [
         {
           "id": "20261230-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Future Market Insights",
-          "date": "2026-11-06",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Rakt6cUVkZDY4QlpEOTdzQlVzbEtBSUxDVFNtRDlVNnpHbno0WWJMWHRuWUpkSGJiMTZfWmd4VG03MTFuZWh4V3ZxN2VJaVMxVDFpcDRjRnotVUxFT05PREwwdVE5Z1hTMzN0aUlB?oc=5",
-          "title": "Abrasive Market Size, Share, Trends 2036",
-          "summary": "A comprehensive market analysis projects steady long-term expansion for the global abrasives sector through 2036, driven by rising manufacturing demands.",
-          "why": "It confirms that long-term global demand for grinding and sanding products remains strong, justifying forward inventory planning.",
-          "action": "Align our 5-year product sourcing strategy with projected high-growth industrial segments.",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "Market Research Future",
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mQXlKYm5yUnd6MU5FZmhTNGIycUJ4LVdkbk94akhRWTFXb3FUWExBelR6Z2tNaUNHSC1qWHpZekk3YnZpN2ppdWhrRjRDbWkxY2t5a2YtVW5wdnExamF2TzRkaUVpMGdyV0J4Q3haenc5YnJ5TFJqRzA0NXh5Mk0?oc=5",
+          "title": "Coating Equipment Market Size, Share, Growth Report 2035",
+          "summary": "The global coating equipment market is projected for steady long-term growth through 2035, driven by industrial advancements and surface treatment demands.",
+          "why": "Growth in coating equipment directly correlates with increased demand for surface preparation, pre-coating sanding, and finishing abrasives.",
+          "action": "Monitor coating equipment adoption rates to anticipate upcoming surface preparation standards.",
           "th": {
-            "title": "ขนาด ส่วนแบ่ง และแนวโน้มตลาดวัสดุขัดถู ปี 2036",
-            "summary": "การวิเคราะห์ตลาดคาดการณ์ว่าอุตสาหกรรมวัสดุขัดถูทั่วโลกจะเติบโตอย่างมั่นคงในระยะยาวจนถึงปี 2036 โดยได้รับแรงหนุนจากความต้องการด้านการผลิตที่เพิ่มขึ้น",
-            "why": "ยืนยันว่าความต้องการผลิตภัณฑ์ขัดและกระดาษทรายทั่วโลกในระยะยาวยังคงแข็งแกร่ง ซึ่งสนับสนุนการวางแผนสต็อกสินค้าล่วงหน้า",
-            "action": "ปรับกลยุทธ์การจัดหาสินค้าในระยะ 5 ปี ให้สอดคล้องกับกลุ่มอุตสาหกรรมที่มีการเติบโตสูง"
+            "title": "ขนาดตลาดอุปกรณ์เคลือบผิว ส่วนแบ่ง และรายงานการเติบโต ปี 2035",
+            "summary": "ตลาดอุปกรณ์เคลือบผิวทั่วโลกมีแนวโน้มเติบโตอย่างมั่นคงในระยะยาวจนถึงปี 2035 ขับเคลื่อนโดยความก้าวหน้าทางอุตสาหกรรมและความต้องการการบำบัดพื้นผิว",
+            "why": "การเติบโตของอุปกรณ์เคลือบผิวเชื่อมโยงโดยตรงกับความต้องการที่เพิ่มขึ้นสำหรับกระบวนการเตรียมพื้นผิว การขัดก่อนเคลือบ และวัสดุขัดเงา",
+            "action": "ติดตามอัตราการใช้งานอุปกรณ์เคลือบผิวเพื่อคาดการณ์มาตรฐานการเตรียมพื้นผิวใหม่ๆ"
           }
         },
         {
           "id": "20261230-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Milwaukee Journal Sentinel",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZWIxOEMyNHJXd3hoVDVmcjQ1emNoQnZyQ1ZKVUtGa0N3ZVJlYURkWlctUU5yUWJyT0ktMmFqY1pQUjZkOWxVbWVYYnc5dmVVb3JTclFSeUdRNmlEajNIek44OWo3Z0RoV3RtS2JZeGdXUWZvYUFiSWZ5UFhIMHBXYmJMaUZidmJFaFF2VWhtT1VCTVMyTGVNY0FtLV9yQWJsUGt4OVZ3QVlQeEJRRXpyeUdSdjJfWmdtVVJnam5HVUxrSmxBWnpB?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A new competitive analysis ranks top global metal surface finishing suppliers, highlighting benchmark standards in precision and quality.",
-          "why": "Benchmarking top international surface finishing players helps us identify service gaps and product quality levels expected by industrial clients.",
-          "action": "Study top-ranked finishing suppliers to benchmark our technical specifications and customer service standards.",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-11-06",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX2ltODhEWmdwajV4a29aUXNVbmN6WjI1bUhaVjZvRFY2Nk56LWM0dVI2djBuRU1vc2pRYThNM0x2cUxqVWF4bnFXNHZrYXk1d3l2OFlKWHo0RUFrTk9mS3pvVzBiYWJ4Mm9lNk1DZmZ6WDBKeXVncjFWLVdnZ3NULWJYWVI2T256YXE0b2tiVl9mLVgzbmo4S2p3SEF3UmdZVnNETmlhY0J3M3ZUSklZMkIwWXpvTWJhcl9ldUhrTXV4OWxabURWa2lnaHpCNWJBVElRRDZCMWE3Xy00N0pzWlNtNmJOcmM?oc=5",
+          "title": "Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
+          "summary": "Automotive manufacturers are prioritizing factory flexibility, AI integration, and global competitiveness to navigate production shifts.",
+          "why": "Automotive plants upgrading to flexible smart factories require automated, high-precision abrasive and deburring solutions.",
+          "action": "Align product offerings with automated robotic sanding and deburring applications for smart factories.",
           "th": {
-            "title": "ซัพพลายเออร์บริการตกแต่งผิวโลหะ: การจัดอันดับเปรียบเทียบ 10 ผู้เล่นระดับโลก",
-            "summary": "การวิเคราะห์การแข่งขันครั้งใหม่จัดอันดับซัพพลายเออร์ด้านการตกแต่งผิวโลหะชั้นนำระดับโลก โดยเน้นย้ำมาตรฐานความเป็นเลิศด้านความแม่นยำและคุณภาพ",
-            "why": "การเทียบเคียงกับผู้เล่นระดับโลกช่วยให้เรามองเห็นช่องว่างในการบริการและระดับคุณภาพสินค้าที่ลูกค้าอุตสาหกรรมคาดหวัง",
-            "action": "ศึกษาซัพพลายเออร์ชั้นนำเพื่อใช้เป็นเกณฑ์มาตรฐานสำหรับคุณสมบัติทางเทคนิคและมาตรฐานการบริการลูกค้าของเรา"
+            "title": "เทรนด์โรงงานอัจฉริยะและบทเรียนสำหรับปี 2027: ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
+            "summary": "ผู้ผลิตยานยนต์ให้ความสำคัญกับความยืดหยุ่นของโรงงาน การบูรณาการ AI และความสามารถในการแข่งขันระดับโลกเพื่อรับมือกับการเปลี่ยนแปลงการผลิต",
+            "why": "โรงงานยานยนต์ที่อัปเกรดเป็นโรงงานอัจฉริยะแบบยืดหยุ่นต้องการโซลูชันกระดาษทรายและงานลบคมที่มีความแม่นยำสูงและเป็นอัตโนมัติ",
+            "action": "ปรับกลุ่มผลิตภัณฑ์ให้สอดคล้องกับงานขัดและลบคมด้วยระบบอัตโนมัติ/หุ่นยนต์สำหรับโรงงานอัจฉริยะ"
           }
         },
         {
           "id": "20261230-w3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
-          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
-          "summary": "Automotive manufacturers are recalibrating smart factory goals for 2027, balancing automation ambitions with practical operational realities.",
-          "why": "Slower or more pragmatic smart factory rollouts mean automotive plants will focus heavily on optimizing existing machining and deburring processes.",
-          "action": "Target automotive tier suppliers with precision deburring and sanding solutions that optimize current production lines.",
-          "th": {
-            "title": "ความทะเยอทะยานของโรงงานอัจฉริยะในอุตสาหกรรมยานยนต์เผชิญความเป็นจริงในปี 2027",
-            "summary": "ผู้ผลิตรถยนต์กำลังปรับเป้าหมายโรงงานอัจฉริยะสำหรับปี 2027 โดยสร้างความสมดุลระหว่างความต้องการระบบอัตโนมัติและความเป็นจริงในการปฏิบัติงาน",
-            "why": "การเปลี่ยนผ่านสู่โรงงานอัจฉริยะที่ใช้ความระมัดระวังมากขึ้นหมายความว่าโรงงานยานยนต์จะเน้นการปรับปรุงกระบวนการตัดแต่งและขัดผิวที่มีอยู่ให้มีประสิทธิภาพสูงสุด",
-            "action": "มุ่งเน้นเสนอโซลูชันการขัดและลบคมที่มีความแม่นยำสูงให้แก่กลุ่มผู้ผลิตชิ้นส่วนยานยนต์เพื่อช่วยเพิ่มประสิทธิภาพสายการผลิตปัจจุบัน"
-          }
-        },
-        {
-          "id": "20261230-w4",
           "tag": "steel",
           "rating": "amber",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Recent economic and industrial data indicates a shift in American manufacturing toward lower overall steel consumption, influenced by alternative materials and efficiency.",
-          "why": "Changes in steel consumption volume directly affect metal fabrication workflows and the types of surface preparation required.",
-          "action": "Monitor how material substitution impacts local and global demand for metal grinding and finishing consumables.",
+          "source": "World Economic Forum",
+          "date": "2026-04-21",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3hudkhpWE9BVTdWSk5BQWV2SWpBNHZxOUFfY2Rxcy0weW4tc2c2UFE1blAwFjVvYzRFcE9TdW1iVTdfYXBSVGk0UER5ZDVFQkZybG51bEY2QmhYemE3anRJbERYRW9KUkZHcHZ2eHZCMTRSMWlYMklYTDNPdzZGYzZZOFQtblNBMktoS2RNSndvX1dDRlZQSlBUT1pVdE1FN0ozOFZibUxlaHFGT1FjNUpZWEEyZGFrMTJUTXhPNA?oc=5",
+          "title": "How the Iran war is disrupting India's steel production amid fuel shortages and rising costs",
+          "summary": "Geopolitical conflicts and fuel shortages are causing production disruptions and cost pressures in major steel-producing regions like India.",
+          "why": "Steel production fluctuations directly impact regional metal fabrication activity and the demand for heavy-duty grinding abrasives.",
+          "action": "Monitor regional steel supply chains to adjust stock levels of metal-working abrasives accordingly.",
           "th": {
-            "title": "อุตสาหกรรมอเมริกันใช้เหล็กน้อยลง",
-            "summary": "ข้อมูลเศรษฐกิจและอุตสาหกรรมล่าสุดบ่งชี้ว่าภาคการผลิตของสหรัฐฯ มีการใช้เหล็กโดยรวมลดลง ซึ่งได้รับอิทธิพลจากการใช้วัสดุทางเลือกและประสิทธิภาพที่สูงขึ้น",
-            "why": "การเปลี่ยนแปลงปริมาณการใช้เหล็กส่งผลโดยตรงต่อกระบวนการผลิตโลหะและความต้องการผลิตภัณฑ์เตรียมพื้นผิว",
-            "action": "ติดตามว่าการใช้วัสดุอื่นทดแทนส่งผลอย่างไรต่อความต้องการใช้วัสดุสิ้นเปลืองสำหรับการขัดและตกแต่งโลหะทั้งในระดับlocalและ global"
+            "title": "สงครามอิหร่านส่งผลกระทบต่อการผลิตเหล็กของอินเดียท่ามกลางปัญหาขาดแคลนเชื้อเพลิงและต้นทุนที่พุ่งสูง",
+            "summary": "ความขัดแย้งทางภูมิรัฐศาสตร์และการขาดแคลนเชื้อเพลิงกำลังสร้างความปั่นป่วนในการผลิตและกดดันต้นทุนในภูมิภาคผู้ผลิตเหล็กรายใหญ่อย่างอินเดีย",
+            "why": "ความผันผวนของการผลิตเหล็กส่งผลโดยตรงต่อกิจกรรมการแปรรูปโลหะในภูมิภาคและความต้องการใช้วัสดุขัดเหล็กงานหนัก",
+            "action": "ติดตามห่วงโซ่อุปทานเหล็กในภูมิภาคเพื่อปรับระดับสินค้าคงคลังของกลุ่มสินค้างานโลหะให้เหมาะสม"
           }
         }
       ]
