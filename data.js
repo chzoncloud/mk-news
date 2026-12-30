@@ -2,6 +2,71 @@
 window.NEWS_ARCHIVE = {
   "days": [
     {
+      "date": "2026-12-30",
+      "summary": "News flow is limited today. Key developments focus on US restrictions on Chinese vehicle technology impacting global auto chains, environmental crackdowns on local metal smelters, and technological upgrading in the woodworking export sector.",
+      "directCount": 0,
+      "th": {
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก ประเด็นเด่นอยู่ที่มาตรการสหรัฐฯ สกัดเทคโนโลยียานยนต์จีนที่ส่งแรงกระเพื่อมถึงห่วงโซ่ยานยนต์ในไทย การตรวจเข้มมลพิษโรงงานหลอมโลหะ และการยกระดับเครื่องจักรแปรรูปไม้และเฟอร์นิเจอร์ส่งออก"
+      },
+      "items": [
+        {
+          "id": "20261230-1",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "thansettakij",
+          "date": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NUWlIdGdfQTFQcGVHdlY2VWtNWVAwYzZRbVVNUGEyaHVQOFc0MHY4MnhmMlJSUFZJZjM3WnlZQ0ppeEFLWXY4ZjZvMnpyWVV0aFZmb0g0cm9nUElkaVQ1ZDRwNHBTWVowRmN2bzdR?oc=5",
+          "title": "US Curbs on Chinese Connected Vehicles Rattle Global EV Landscape and Thai Production Hub",
+          "summary": "The US push to restrict Chinese connected vehicle technology over a 15-year horizon creates major friction for global EV supply chains, challenging Thailand's production base and Japanese carmakers.",
+          "why": "Trade tensions may alter production strategies and output allocations between Japanese and Chinese assemblers in Thailand, affecting metal finishing abrasive demand.",
+          "action": "Track production volume shifts across core Japanese automotive clients and strengthen ties with hybrid and ICE parts fabricators.",
+          "th": {
+            "title": "สหรัฐฯ สกัดรถยนต์จีน 15 ปี เขย่าสมรภูมิ EV โลก กระทบฐานการผลิตไทยและค่ายญี่ปุ่น",
+            "summary": "มาตรการสหรัฐฯ ในการสกัดกั้นเทคโนโลยียานยนต์เชื่อมต่อของจีนระยะยาว 15 ปี สร้างแรงกดดันต่อห่วงโซ่อุปทาน EV ทั่วโลก ส่งผลกระทบต่อทิศทางฐานผลิตในไทยและค่ายรถญี่ปุ่น",
+            "why": "ความตึงเครียดทางการค้าอาจทำให้ค่ายรถยนต์ปรับแผนการผลิตและยอดผลิตชิ้นส่วนโลหะในไทย ซึ่งกระทบต่อปริมาณการใช้วัสดุขัดเจียรผิวโลหะ",
+            "action": "ติดตามแนวโน้มการปรับสายการผลิตของลูกค้าโรงงานญี่ปุ่น และเน้นเจาะกลุ่มชิ้นส่วนไฮบริดและสันดาปที่ยังคงมีคำสั่งซื้อสม่ำเสมอ"
+          }
+        },
+        {
+          "id": "20261230-2",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Policy Watch",
+          "date": "2026-11-10",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VWmVLbmlkZW1CRGdoLWM0OWZSaUJlU1RzT2hMR2pOYk55V3JLemhRTWlmU1pqU1l0SThEX0dLMGowSHhEd21GSVdLUDZmR2tUMjIxZkw2ZmNNVGxpdEltNEF0ZC0xVm1w?oc=5",
+          "title": "Prachinburi Industrial Pollution Crisis Sparks Stricter Scrutiny on Metal Smelting Operations",
+          "summary": "Public backlash and investigations over toxic red dust from illegal smelting and recycling plants in Prachinburi have heightened regulatory pressure on metal processing facilities.",
+          "why": "Stricter environmental inspections may weed out substandard operators, redirecting metal processing demand toward standardized, compliant factories.",
+          "action": "Focus sales efforts on certified, compliant metal fabrication plants and foundries that maintain steady operational standards.",
+          "th": {
+            "title": "วิกฤตฝุ่นแดงและมลพิษปราจีนบุรี ดันภาครัฐยกระดับตรวจสอบโรงหลอมโลหะเข้มงวด",
+            "summary": "ปัญหาฝุ่นแดงและกากอุตสาหกรรมอันตรายในปราจีนบุรีผลักดันให้หน่วยงานกำกับดูแลเข้าตรวจสอบและคุมเข้มโรงงานหลอมและแปรรูปโลหะผิดกฎหมายอย่างจริงจัง",
+            "why": "การปราบปรามโรงงานที่ไม่ได้มาตรฐานอาจลดกำลังผลิตนอกระบบ และผลักดันให้ยอดแปรรูปโลหะกลับมาสู่โรงงานมาตรฐานที่ปฏิบัติตามกฎหมาย",
+            "action": "เน้นขยายตลาดสู่วงการแปรรูปโลหะและโรงหล่อที่ได้มาตรฐานอุตสาหกรรมและมีระบบสิ่งแวดล้อมถูกต้องเพื่อรักษาฐานลูกค้าที่มีเสถียรภาพ"
+          }
+        },
+        {
+          "id": "20261230-3",
+          "tag": "furniture",
+          "rating": "amber",
+          "source": "เดลินิวส์",
+          "date": "2026-09-03",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQOG53VVJYRkd4MUZabFczX0FkeTVGTGNFYmZGUUxkTnJ6VjNmeklDTUZEYXlVRkpjS1gzeUxQczJHMXJRS3c1dEdWSk14eVVqczJN?oc=5",
+          "title": "TIWF 2026 Gears Up to Elevate Woodworking and Export Furniture Manufacturing",
+          "summary": "Organizers of TIWF 2026 have finalized preparations to present advanced woodworking machinery and processing solutions to boost ASEAN furniture manufacturing competitiveness.",
+          "why": "Machinery upgrades and higher finishing standards in the export furniture sector stimulate ongoing demand for wide sanding belts and fine-grit abrasives.",
+          "action": "Engage machinery dealers and prominent furniture manufacturers to showcase MK sanding belt solutions tailored for automated woodworking equipment.",
+          "th": {
+            "title": "TIWF 2026 ประกาศความพร้อม จัดงานใหญ่ยกระดับอุตสาหกรรมไม้และเฟอร์นิเจอร์ภูมิภาค",
+            "summary": "ผู้จัดงาน TIWF 2026 เดินหน้าเตรียมเวทีแสดงนวัตกรรมเครื่องจักรและเทคโนโลยีแปรรูปไม้ เพื่อเสริมขีดความสามารถการแข่งขันของโรงงานเฟอร์นิเจอร์ในระดับอาเซียน",
+            "why": "การปรับปรุงเทคโนโลยีการผลิตเพื่อส่งออกช่วยเพิ่มความต้องการใช้งานกระดาษทรายสายพานหน้ากว้างและวัสดุขัดผิวละเอียดสำหรับงานไม้คุณภาพสูง",
+            "action": "ประสานงานกับตัวแทนจำหน่ายเครื่องจักรและโรงงานเฟอร์นิเจอร์รายใหญ่เพื่อนำเสนอโซลูชันสายพานขัดและกระดาษทรายสำหรับเครื่องจักรระบบอุตสาหกรรม"
+          }
+        }
+      ],
+      "terms": {}
+    },
+    {
       "date": "2026-12-29",
       "summary": "Today's fresh updates center on major investment commitments from Japanese automakers and domestic scrap metal policy reforms, both providing solid medium-term support for industrial grinding and surface finishing demand.",
       "directCount": 2,
@@ -989,72 +1054,7 @@ window.NEWS_ARCHIVE = {
         }
       ],
       "terms": {}
-    },
-    {
-      "date": "2026-12-16",
-      "summary": "There is limited fresh news today; key developments focus on proposed automotive stimulus policies and stricter scrap metal import regulations. Both movements aim to protect local manufacturing capacity, sustaining industrial abrasive demand across automotive and metalworking plants.",
-      "directCount": 1,
-      "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยประเด็นสำคัญเน้นไปที่ข้อเสนอมาตรการกระตุ้นการผลิตยานยนต์ในประเทศและการคุมเข้มการนำเข้าเศษโลหะ ซึ่งช่วยปกป้องฐานการผลิตในไทยและรักษาความต้องการใช้วัสดุขัดในโรงงานยานยนต์และโลหะการ"
-      },
-      "items": [
-        {
-          "id": "20261216-1",
-          "tag": "auto",
-          "rating": "green",
-          "source": "สำนักข่าวอินโฟเควสท์",
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0eFc3Y1VNeFhidUdYMHZJZ291TGpBdWZLYlJaTWhoM2tZX20tT2VYaFhmLXJHa2IxVzFYekhFX3ZTeVlXUjVaM0paTmFadnZm?oc=5",
-          "title": "FTI Eyes EV Tariffs and Proposed Trade-in Scheme to Stimulate Auto Production",
-          "summary": "The Federation of Thai Industries noted that imposing tariffs on imported EVs and launching a vehicle trade-in program will spur investment in local high-tech parts. The scheme intends to rejuvenate domestic car manufacturing by replacing older vehicles with locally assembled units.",
-          "why": "A revitalized domestic assembly market directly drives metal stamping, welding, and deburring activity, creating immediate demand for MK sanding belts and grinding discs.",
-          "action": "Connect with tier-1 auto parts suppliers preparing for trade-in production runs and present MK's flap discs and surface conditioning solutions.",
-          "th": {
-            "title": "ส.อ.ท. ชี้ขึ้นภาษี EV นำเข้าและโครงการรถเก่าแลกรถใหม่ช่วยปลุกการผลิตชิ้นส่วนในประเทศ",
-            "summary": "ส.อ.ท. ระบุว่าการเก็บภาษี EV นำเข้าควบคู่โครงการ 'รถเก่าแลกรถใหม่' จะช่วยดึงดูดการลงทุนชิ้นส่วนไฮเทคและฟื้นฟูตลาดรถยนต์ในประเทศ โดยกระตุ้นการผลิตรถยนต์ที่ประกอบในไทย",
-            "why": "การเร่งยอดผลิตรถยนต์ในประเทศส่งผลให้โรงงานขึ้นรูปโลหะ งานเชื่อม และลบครีบชิ้นส่วนทำงานเพิ่มขึ้น เพิ่มความต้องการใช้วัสดุขัดและสายพานผ้าทรายของ MK โดยตรง",
-            "action": "เร่งเข้าพบซัพพลายเออร์ชิ้นส่วนยานยนต์ Tier-1 เพื่อนำเสนอจานทรายซ้อนและวัสดุเตรียมผิวก่อนทำสีเพื่อรองรับยอดผลิตใหม่"
-          }
-        },
-        {
-          "id": "20261216-2",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Brand Inside",
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3dLU1pEMDZvRXhxME5FbFY5Mkg5anlSaUxzdUJ0Z3RHWjhTN2ZvMHY2N1p4V1VmZjhvdWZUU0hvbXo5b0lyQ0Y4Qlk0UWp1TUdqbjVXLWwyZ19VNVlRRGg2RVVONDhoNG9wdGZUa2JMZDFKa1hhTHJFR05ETFhvTjBRMjgxQml0aW94UkNfd0lqWWxx?oc=5",
-          "title": "Toyota Urges Thai Government to Protect Domestic Auto Manufacturing Ecosystem",
-          "summary": "Toyota has appealed to the government to prioritize long-term domestic investors over incentivizing fully assembled vehicle imports. The automaker warned that unchecked imports jeopardize local component suppliers and hundreds of thousands of manufacturing jobs.",
-          "why": "As Japanese carmakers and their supply chains represent MK's core target clientele, policy measures that protect local assembly directly safeguard our baseline consumable sales.",
-          "action": "Strengthen relationships with Japanese tier-1 and tier-2 purchasing managers by proposing cost-down abrasive audit programs to enhance their factory efficiency.",
-          "th": {
-            "title": "โตโยต้าเตือนรัฐบาลอย่าเน้นอุ้มรถนำเข้า วอนปกป้องห่วงโซ่การผลิตในไทย",
-            "summary": "โตโยต้าเรียกร้องให้รัฐบาลให้ความสำคัญกับค่ายรถที่ลงทุนสร้างฐานผลิตในไทยมากกว่าการสนับสนุนรถนำเข้าสำเร็จรูป เพื่อปกป้องซัพพลายเชนและแรงงานยานยนต์ในประเทศ",
-            "why": "โรงงานญี่ปุ่นและห่วงโซ่อุปทานคือลูกค้าอุดมคติของ MK การที่ค่ายรถเรียกร้องปกป้องฐานผลิตในไทยจะช่วยรักษาปริมาณการใช้วัสดุขัดไม่ให้หดตัว",
-            "action": "เข้าพบฝ่ายจัดซื้อโรงงานชิ้นส่วนยานยนต์ญี่ปุ่นเพื่อนำเสนอบริการตรวจสอบประสิทธิภาพวัสดุขัด (Cost-Down Audit) ช่วยลูกค้าลดต้นทุนการผลิต"
-          }
-        },
-        {
-          "id": "20261216-3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "bangkokbiznews",
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54aURraFlyVDBKMUpOandSdDhkVGlMQTlZbnNfNFp5QWxmUkk2WW9IMVh4bjVqOThaS21mMHh1QUxMajBXVnU5Qm1CdHpoV3NETEdEVk9Gc21zUVFL?oc=5",
-          "title": "FTI Backs Stricter Quality Controls on 4.1 Million Tons of Scrap Metal Imports",
-          "summary": "Thailand currently imports 4.1 million tons of steel and aluminum scrap per year, leading the FTI to demand rigorous controls against hazardous residues. Tighter screening will benefit compliant domestic smelters and metal recyclers adhering to industrial environmental standards.",
-          "why": "Standardizing metal processing weeds out irregular operators and strengthens legitimate metal casting and secondary smelting facilities that rely on high-grade grinding tools.",
-          "action": "Identify compliant secondary aluminum and steel processing plants to market MK's heavy-duty grinding wheels and cutoff discs.",
-          "th": {
-            "title": "ส.อ.ท. หนุนรัฐคุมเข้มนำเข้าเศษเหล็ก-อะลูมิเนียม 4.1 ล้านตัน สกัดขยะพิษ",
-            "summary": "ไทยนำเข้าเศษเหล็กและอะลูมิเนียมสูงถึง 4.1 ล้านตันต่อปี ส่งผลให้ ส.อ.ท. เรียกร้องให้รัฐตรวจเข้มสกัดกั้นสิ่งปนเปื้อนพิษ เพื่อสนับสนุนโรงหลอมและรีไซเคิลโลหะที่ได้มาตรฐาน",
-            "why": "การจัดระเบียบอุตสาหกรรมโลหะช่วยดันโรงหลอมและโรงแปรรูปที่ได้มาตรฐานให้เติบโต ซึ่งกลุ่มนี้เป็นผู้ใช้วัสดุขัด เจียร และตัดเกรดพรีเมียมอย่างสม่ำเสมอ",
-            "action": "เจาะกลุ่มโรงหลอมและโรงแปรรูปอะลูมิเนียม/เหล็กมาตรฐาน เพื่อนำเสนอใบเจียรหนาและใบตัดเกรดอุตสาหกรรมหนักของ MK"
-          }
-        }
-      ],
-      "terms": {}
     }
   ],
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 };
