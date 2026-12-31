@@ -1,7 +1,89 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "days": [
+    {
+      "date": "2026-12-31",
+      "summary": "Today's briefing highlights global shifts in metal surface finishing, structural changes in China's automotive sector, and technological advancements in the coatings market that directly impact abrasive applications.",
+      "directCount": 4,
+      "th": {
+        "summary": "สรุปข่าววันนี้เน้นการเปลี่ยนแปลงระดับโลกในด้านการขัดตกแต่งผิวโลหะ การปรับโครงสร้างในอุตสาหกรรมยานยนต์ของจีน และความก้าวหน้าทางเทคโนโลยีในตลาดสีและสารเคลือบที่มีผลต่อการใช้งานวัสดุขัด"
+      },
+      "items": [
+        {
+          "id": "20261231-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Detroit Free Press",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "A comprehensive global ranking compares ten major players in metal surface finishing, highlighting competitive landscapes and technological capabilities.",
+          "why": "Understanding how global surface finishing leaders position themselves helps MK benchmark our abrasive solutions against international standards.",
+          "action": "Review the ranked finishing technologies to identify potential gaps in our product portfolio.",
+          "th": {
+            "title": "ซัพพลายเออร์การตกแต่งผิวโลหะ: การเปรียบเทียบผู้เล่นระดับโลก 10 ราย",
+            "summary": "การจัดอันดับระดับโลกเปรียบเทียบผู้เล่นหลัก 10 รายในด้านการตกแต่งผิวโลหะ พร้อมเน้นย้ำภูมิทัศน์การแข่งขันและความสามารถทางเทคโนโลยี",
+            "why": "การทำความเข้าใจวิธีที่ผู้นำระดับโลกวางตำแหน่งตัวเองช่วยให้ MK เปรียบเทียบโซลูชันงานขัดของเรากับมาตรฐานสากล",
+            "action": "ทบทวนเทคโนโลยีการขัดตกแต่งที่ได้รับการจัดอันดับเพื่อหาช่องว่างในกลุ่มผลิตภัณฑ์ของเรา"
+          }
+        },
+        {
+          "id": "20261231-w2",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMExMd0h3VTZZUGVhTmVoNENZT0RDYkZhOFlTUzZUd3RmT0RNRGJKVjlQVTBmRnkwa21iZEl6ZlNJYmIzVTJjQzU1eGhrcTFPOHhNQWRlSWVWaDlwR2FIVTZmSWJlQk00ZmNRUE5oc1owOGtPSzM2QzNCY0R4YXJNdjdwWExHVzNDM1JXSGRpMnNTdHQ1QXdnWlk2MFlFc21GRXd5QjVVYVItalFMN2hjZmZqZi1nd2I5aVBhYlRhbTQ?oc=5",
+          "title": "China's car industry consolidation begins: who will survive?",
+          "summary": "China's automotive sector is undergoing heavy consolidation, forcing manufacturers to streamline production lines and optimize supply chain costs.",
+          "why": "Consolidation in China's huge auto manufacturing base will alter demand patterns for OEM parts, deburring, and surface prep abrasives.",
+          "action": "Monitor Chinese Tier-1 automotive supply chain shifts for new abrasive export or local sourcing opportunities.",
+          "th": {
+            "title": "การควบรวมกิจการในอุตสาหกรรมรถยนต์ของจีนเริ่มต้นขึ้น: ใครจะอยู่รอด?",
+            "summary": "ภาคยานยนต์ของจีนกำลังประสบกับการควบรวมกิจการครั้งใหญ่ บังคับให้ผู้ผลิตต้องปรับปรุงสายการผลิตและต้นทุนห่วงโซ่อุปทานให้เหมาะสม",
+            "why": "การควบรวมกิจการในฐานการผลิตรถยนต์ขนาดใหญ่ของจีนจะเปลี่ยนรูปแบบความต้องการชิ้นส่วน OEM และกระบวนการเตรียมผิว",
+            "action": "ติดตามการเปลี่ยนแปลงของห่วงโซ่อุปทานยานยนต์ระดับ Tier-1 ของจีนเพื่อหาโอกาสในการส่งออกหรือจัดหาวัสดุขัดในท้องถิ่น"
+          }
+        },
+        {
+          "id": "20261231-w3",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "Fortune Business Insights",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10TVNUVVlScmhhc1JDQ2FXMUJVUnk4Y1l0NEdHQW93bkZpVUhoSC1Ia01lYk5YRjMzanJCTklyak14NkdXSU1BeWZ6ZE5odnRtZ0NXTmUyLWV4VXRzRHd1cEJHSHplc25GV25TVkNXeXV3YW5EWXNiU3BRUQ?oc=5",
+          "title": "Coating Additives Market Size, Share & Growth Report, 2034",
+          "summary": "The global coating additives market report highlights steady growth projections through 2034, driven by high-performance industrial coatings.",
+          "why": "Advanced surface coatings often require rigorous pre-sanding and micro-finishing to ensure proper adhesion in metal and wood fabrication.",
+          "action": "Keep track of high-performance coating trends as they dictate stricter surface preparation requirements for our customers.",
+          "th": {
+            "title": "รายงานขนาด ส่วนแบ่ง และการเติบโตของตลาดสารเติมแต่งสีเคลือบ ปี 2034",
+            "summary": "รายงานตลาดสารเติมแต่งสีเคลือบระดับโลกเน้นย้ำคาดการณ์การเติบโตอย่างต่อเนื่องจนถึงปี 2034 ขับเคลื่อนโดยสีเคลือบอุตสาหกรรมประสิทธิภาพสูง",
+            "why": "สารเคลือบพื้นผิวขั้นสูงมักต้องผ่านการขัดเตรียมผิวและขัดตกแต่งอย่างเข้มงวดเพื่อให้ยึดเกาะได้ดีในงานโลหะและไม้",
+            "action": "ติดตามแนวโน้มสารเคลือบประสิทธิภาพสูงเนื่องจากเป็นตัวกำหนดข้อกำหนดการเตรียมผิวที่เข้มงวดขึ้นสำหรับลูกค้าของเรา"
+          }
+        },
+        {
+          "id": "20261231-w4",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Dialogue Earth",
+          "date": "2026-08-05",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUJSRFExZ0s1ZG85bGJFWGt1ZG55cC1mM0pXVTY3Y2RvU1M1SkJmc3JTOVBtaEJwTC1pMUZYanI1eWdXeHRNTVppYjVRWkF0ODE3VHBWY3BzelhQcEtpanNQQkJkRVN3dVp4MjhMZzBYU0VoTC1fNkVVdjNSRkR2N3NGZ3MzZG11aGJfemFONm9jd1NaMGpTb1FEdklERVVBcUcwUjBIQ21QV01TZEVBcmZDdkRQQllZMkE?oc=5",
+          "title": "Analysis: Hopes for greener steel face reality of South Africa’s deindustrialisation",
+          "summary": "The transition toward green steel production faces operational hurdles and deindustrialization challenges in key emerging markets.",
+          "why": "Changes in steel manufacturing processes and regional production hubs directly affect grinding wheel and abrasive belt consumption in heavy metal industries.",
+          "action": "Anticipate localized shifts in heavy steel processing demand and adjust our industrial abrasive inventory accordingly.",
+          "th": {
+            "title": "วิเคราะห์: ความหวังเรื่องเหล็กสีเขียวต้องเผชิญความเป็นจริงของการสูญเสียอุตสาหกรรมในแอฟริกาใต้",
+            "summary": "การเปลี่ยนผ่านสู่การผลิตเหล็กสีเขียวต้องเผชิญกับอุปสรรคในการดำเนินงานและความท้าทายในการลดอุตสาหกรรมในตลาดเกิดใหม่ที่สำคัญ",
+            "why": "การเปลี่ยนแปลงในกระบวนการผลิตเหล็กและศูนย์กลางการผลิตระดับภูมิภาคส่งผลโดยตรงต่อการใช้วิ้นชักขัดและสายพานขัดในอุตสาหกรรมโลหะหนัก",
+            "action": "คาดการณ์การเปลี่ยนแปลงเฉพาะที่ในความต้องการแปรรูปเหล็กหนักและปรับสต็อกสินค้าวัสดุขัดอุตสาหกรรมให้สอดคล้องกัน"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "summary": "Today's briefing features 3 selected stories focusing on global EV race dynamics, automotive manufacturing smart factory reality checks, and global steel industry surplus and protectionism challenges.",
@@ -812,70 +894,6 @@ window.WORLD_ARCHIVE = {
             "summary": "วิเคราะห์การควบรวมตลาดที่กำลังดำเนินอยู่ท่ามกลางผู้ผลิตรถยนต์ของจีนและผลกระทบต่อความสามารถในการแข่งขันระดับโลก",
             "why": "ความเปลี่ยนแปลงในตลาดรถยนต์จีนส่งผลโดยตรงต่อปริมาณการผลิตชิ้นส่วนยานยนต์ Tier-1 และความต้องการใช้วัสดุขัดผิว",
             "action": "ประเมินว่าการปรับโครงสร้างห่วงโซ่อุปทานยานยนต์จีนส่งผลต่อความต้องการชิ้นส่วนการผลิตในภูมิภาคอย่างไร"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "summary": "Today's briefing highlights shifts in metal surface finishing suppliers, evolving steel and aluminum trade policies, and diamond tool segmentation for hard materials, offering direct operational insights for MK's B2B abrasive lines.",
-      "directCount": 3,
-      "th": {
-        "summary": "สรุปทิศทางโลกวันนี้เน้นการแข่งขันของซัพพลายเออร์งานขัดผิวโลหะ นโยบายการค้าราคาเหล็กและอลูมิเนียม และตลาดเครื่องมือเพชรสำหรับวัสดุแข็ง ซึ่งเป็นข้อมูลสำคัญสำหรับธุรกิจวัสดุขัดของ MK"
-      },
-      "items": [
-        {
-          "id": "20261217-w1",
-          "tag": "steel",
-          "rating": "green",
-          "source": "Detroit Free Press",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A comprehensive ranking compares ten global metal surface finishing suppliers, mapping competitive strengths across key industrial sectors.",
-          "why": "Helps MK understand what global benchmark standards look like for surface finishing quality and competitor positioning.",
-          "action": "Review our product positioning against top international finishing suppliers.",
-          "th": {
-            "title": "การจัดอันดับซัพพลายเออร์งานตกแต่งพื้นผิวโลหะระดับโลก 10 อันดับแรก",
-            "summary": "บทความเปรียบเทียบและจัดอันดับซัพพลายเออร์งานตกแต่งพื้นผิวโลหะชั้นนำ 10 รายทั่วโลก เพื่อดูจุดแข็งในภาคอุตสาหกรรม",
-            "why": "ช่วยให้ MK เข้าใจมาตรฐานระดับโลกในด้านคุณภาพงานขัดและตำแหน่งทางการตลาดของคู่แข่ง",
-            "action": "ทบทวนตำแหน่งผลิตภัณฑ์ของเราเทียบกับซัพพลายเออร์ระดับสากล"
-          }
-        },
-        {
-          "id": "20261217-w2",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Ventura County Star",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLWhKMW1SYUpwbnlCR1dDVjJXRnB3bWtqaTJtbmM0VGpsbVBEZ0Qzc0MwVml0NkFRamdybER1Ukd1LTl0akwxT1JaR20zNVZIUzhReVhheW52TGxpRVZzbThhU1g1TXdKd294STAzVHBHV0pmd1hwYno0LDZtYTBOMGR3SGg1b1RxYV9IV3JtM1JpcHdKTzlxTFdUakxCdDFTbWFYaFp0RWZRdzFyaHYzOElKZkJ3X3o3LThLRw?oc=5",
-          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
-          "summary": "An industry ranking highlights top suppliers of diamond flap discs tailored for demanding hard materials like stone, glass, and ceramics.",
-          "why": "Highlights growth in specialized diamond abrasives for non-metal and hard surface grinding applications.",
-          "action": "Evaluate potential demand for diamond abrasive lines in specialized industrial segments.",
-          "th": {
-            "title": "10 อันดับซัพพลายเออร์แผ่นเจียรเพชร (Diamond Flap Disc) สำหรับหิน กระจก และเซรามิก",
-            "summary": "รายงานจัดอันดับซัพพลายเออร์ชั้นนำของแผ่นเจียรเพชรที่ออกแบบมาสำหรับวัสดุแข็ง เช่น หิน กระจก และเซรามิก",
-            "why": "สะท้อนการเติบโตของกลุ่มสินค้าวัสดุขัดเพชรเฉพาะทางสำหรับงานพื้นผิวแข็งที่ไม่ใช่โลหะ",
-            "action": "ประเมินโอกาสทำตลาดสินค้ากลุ่มแผ่นเจียรเพชรในกลุ่มอุตสาหกรรมเฉพาะทาง"
-          }
-        },
-        {
-          "id": "20261217-w3",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Reuters",
-          "date": "2026-04-02",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzdNYWRYM3hzTlpYRzJnQTBxYXBwbXlJdUthcER3X0pHWFBiTW5FQjVoS3lmWWZia19tZ2V0TzJ1SG5sZEdvejlMTnBDX0R1eUNpdHhma1ZtdlJWWFpJcWR1aTFsNUdETUo1UDZfR0R6RHpjX2pMOVRXNkJ3SHdIdG1xdWlnYktSWDZ1VDJvR1htTmlnczgyZlRONjBzQkhXY0tzSndnTUNXLTN4VEoxNA?oc=5",
-          "title": "Trump cuts US duty rates on steel, aluminum and copper derivative products",
-          "summary": "Recent trade adjustments show lowered U.S. duty rates on specific steel, aluminum, and copper derivative items, impacting global metals trade flow.",
-          "why": "Metal import tariff changes directly influence raw material costs and manufacturing output for our B2B metalworking customers.",
-          "action": "Monitor how steel and metal price adjustments affect local fabrication activity.",
-          "th": {
-            "title": "สหรัฐฯ ปรับลดอัตราภาษีนำเข้าผลิตภัณฑ์เหล็ก อลูมิเนียม และทองแดง",
-            "summary": "การปรับนโยบายการค้าล่าสุดเผยให้เห็นการลดภาษีนำเข้าสำหรับสินค้าแปรรูปจากเหล็ก อลูมิเนียม และทองแดง ซึ่งส่งผลต่อการไหลเวียนของโลหะโลก",
-            "why": "การเปลี่ยนแปลงภาษีโลหะส่งผลโดยตรงต่อต้นทุนวัตถุดิบและปริมาณการผลิตของลูกค้ากลุ่มแปรรูปโลหะ B2B ของเรา",
-            "action": "ติดตามผลกระทบจากความผันผวนของราคาเหล็กและโลหะที่มีต่อกิจกรรมการผลิตในประเทศ"
           }
         }
       ]
