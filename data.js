@@ -3,100 +3,64 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-31",
-      "summary": "Today's updates focus on policy moves to protect domestic manufacturing, led by EVAT's push for a 35% EV import tax to preserve the local auto supply chain alongside FTI's 2027 car production target of 1.55 million units. Overall, new news volume is moderate as the year closes, but protectionist measures bode well for domestic metal fabrication demand.",
+      "summary": "Today has limited new developments as major automotive tariff and steel scrap updates have been heavily covered. However, the formalized EEC-Thai Airways MRO agreement and domestic EV parts sourcing policies highlight solid medium-to-long term abrasives demand in aerospace maintenance and local automotive component fabrication.",
       "directCount": 1,
       "th": {
-        "summary": "ภาพรวมข่าววันนี้เน้นไปที่มาตรการหนุนการผลิตในประเทศ นำโดยสมาคม EVAT ที่ผลักดันขึ้นภาษีนำเข้า EV 35% เพื่อปกป้องซัพพลายเชนชิ้นส่วนไทย และ ส.อ.ท. ตั้งเป้าผลิตรถปี 2570 ที่ 1.55 ล้านคัน วันนี้มีข่าวใหม่ไม่มากนักในช่วงสิ้นปี แต่ทิศทางการปกป้องฐานผลิตในประเทศเป็นสัญญาณบวกต่อความต้องการวัสดุขัดโลหะ"
+        "summary": "วันนี้มีข่าวใหม่ไม่มาก เนื่องจากประเด็นภาษีรถยนต์และเศษเหล็กถูกรายงานไปหมดแล้วในรอบสัปดาห์ อย่างไรก็ดี การเซ็นสัญญาศูนย์ซ่อม MRO อู่ตะเภาระหว่าง EEC กับการบินไทย และนโยบายหนุนชิ้นส่วน EV ท้องถิ่น ยังคงเป็นสัญญาณบวกระยะกลางถึงยาวต่อความต้องการวัสดุขัดในกลุ่มซ่อมบำรุงอากาศยานและชิ้นส่วนยานยนต์"
       },
       "items": [
         {
           "id": "20261231-1",
-          "tag": "auto",
+          "tag": "aero",
           "rating": "green",
-          "source": "Facebook",
-          "date": "2026-11-03",
-          "url": "https://news.google.com/rss/articles/CBMi1gZBVV95cUxOZ2FUaWM4dnNKV2E1bmQyYjJVOXExbW1ELTRaLXlHMjlhOHA0UGJMeHhjSTZGVHJsTHFjMUhkNnR2d290ZmpyNXlKNVoxN1ZVV1owYWtTQ1RMcmtSdGt3QVhMU3BsY3NITmNvRHBZVXpPTF9OSlVYUHBLcUxaekdDUVdVelVwb05udWtfQUdKX2JseEJESjh4dGxaZjFfNklEbElDS1BXY3ljQS00c3VjOXRDVFh5aG5Lb3NyZWxhQUNLQTEyMTlRRVNFcjZnY2RaTzV5cVlGTFlBVE9sLTVFaDdCeHlyVTY4dExTd0ljQS1OdERySFQyZzZLZVh3NUNNLTRVWWFDSFh2UjFaTmU2ekc3MEpGU3k2YUUtQnNTLThoLVFIZE91N2pJYmE3NElrWXJIc3NZNVNSTHNVYlo4WERVc2s2Vk4yd2M4cDF4MUlHVTVaZk5UMzBZRGRqMkVQbThJVEFmeDR0eVhhQVJDT2JqakJuZl8yOVp0ZHctalp0dWljZzZNSlJUTTNLRDJDNmlsdWU5Qi1mTWk4V1k5NlQzc1hXUFBkNFNQRzlETnR6a0Z2OVlUdjJCZG1QLWFsUEx3NXAxZXIwdGw0ZXN2Z3JaTlpvc1Zzakp5R1JFNnR0amhyWTNhRUQ2UC0yVS1Uc3hMVVcxYzJhYW5VZk53Z0pfOFBXZEJ3Yll4elE1cmVqRzgxSXdKSlJuUmdRZlVyME45TExuMUZSdkl5WUJCQXRCNXlxS0dMODBmSEdwcVh2bm5VbkY1Y2RuWEZEWkl2dG93emNlRERTTGVJRFhXNUFSc1Z6TjRVc0dleWhnSjlmeDQ3QWpzMUl3d1AxN1RaaVNQSXpYZmFMNkZWZzNwQlpZRDRhQWEybjZVZGphVXZZYVZGdTNWQlY2VVAwYzBEUDNoNEVqTnBYeWJQWnYyN0h5eHBaX2c0Zjk0MjhURTU1X0RTdTYyMnZFTnpKQXMyQXBUcURZbzhITW8wWjNjMmZrR3kyZ3owQXV3LWRWQk5EclhucDd1VFF5dUUyNlRSbHVORngyV0Rjd19ZTGhKVm1wWVRsdGVtX1hvVDh5ZWxEWWQzUEgxbzF6cFpnNF9ka2xUdUdiRWFnSnZWUEJuMUFCWkQtQQ?oc=5",
-          "title": "EVAT Endorses 35% Import Tariff on EVs and REEVs to Safeguard Local Parts Makers",
-          "summary": "EVAT and 9 industrial associations strongly support the cabinet's move to raise import excise taxes to 35% on BEVs and REEVs starting January 2027. The measure is designed to curb complete-built-up (CBU) imports and force foreign automakers to localize parts production in Thailand.",
-          "why": "Higher tariffs on finished imports force automakers to produce locally, directly securing stamping, welding, and surface grinding operations across Tier-1 and Tier-2 auto parts factories.",
-          "action": "Target Tier-1 and Tier-2 automotive metal stamping and chassis suppliers with heavy-duty flap discs and grinding belts tailored for EV structural parts.",
+          "source": "ผู้จัดการออนไลน์",
+          "date": "2026-10-06",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIazdnNjc2TVdpRWNOSTNQS2tlaWFWdl9KbE5OaEdlLWlZX0RaWERWWjhJV1l0MjdTejNaSHVhOEMwSThnWmtFaUJMWVAydHIxVkFKTktiQ0pXb09KVVRLWg?oc=5",
+          "title": "EEC and Thai Airways Formalize 10-Billion-Baht U-Tapao MRO Hub Agreement",
+          "summary": "EEC and Thai Airways have signed an agreement to develop a 10-billion-baht MRO hub at U-Tapao, breaking ground in 2027 and opening in 2030 to generate 4-6 billion baht annually.",
+          "why": "Directly supports MK's strategic initiative to supply specialized aviation-grade abrasives for airframe maintenance and engine turbine blade finishing.",
+          "action": "Initiate pre-qualification contacts with Thai Airways Technical teams to understand certified abrasive specifications prior to the 2027 construction phase.",
           "th": {
-            "title": "EVAT หนุน ครม. ขึ้นภาษี EV และ REEV นำเข้า 35% หวังปกป้องห่วงโซ่ชิ้นส่วนยานยนต์ในประเทศ",
-            "summary": "สมาคมยานยนต์ไฟฟ้าไทยและ 9 สมาคมพันธมิตรหนุนมติ ครม. ปรับขึ้นภาษีสรรพสามิต EV และ REEV นำเข้าเป็น 35% มีผล 1 มกราคม 2570 เพื่อสกัดการนำเข้ารถสำเร็จรูปและบีบให้เกิดการลงทุนผลิตชิ้นส่วนในประเทศ",
-            "why": "การสกัดสินค้านำเข้าช่วยปกป้องโรงงานผลิตชิ้นส่วนโลหะและโครงสร้างยานยนต์ในไทย ส่งผลให้การใช้งานจานทรายขัด ลบครีบ และขัดรอยเชื่อมยังคงคึกคัก",
-            "action": "เร่งเข้าพบผู้ผลิตชิ้นส่วนยานยนต์ Tier-1 และ Tier-2 เพื่อนำเสนอจานทรายซ้อนและสายพานขัดเกรดอุตสาหกรรมสำหรับงานเชื่อมชิ้นส่วนโครงสร้าง"
+            "title": "เซ็นแล้ว! EEC - การบินไทย ลุยลงทุนศูนย์ซ่อม MRO อู่ตะเภา 1 หมื่นล้านบาท",
+            "summary": "EEC และการบินไทยลงนามสัญญาพัฒนาศูนย์ซ่อมอากาศยาน MRO อู่ตะเภา มูลค่า 10,000 ล้านบาท คาดเริ่มก่อสร้างปี 2570 และเปิดบริการปี 2573 ตั้งเป้ารายได้ปีละ 4,000-6,000 ล้านบาท",
+            "why": "ตรงกับแผนขยายธุรกิจของ MK ในตลาดวัสดุขัดเกรดการบินสำหรับงานบำรุงรักษาโครงสร้างเครื่องบินและใบพัดเครื่องยนต์",
+            "action": "เริ่มประสานงานกับฝ่ายช่างการบินไทยเพื่อศึกษาข้อกำหนดและมาตรฐานวัสดุขัดที่ได้รับการรับรองก่อนเริ่มโครงการในปี 2570"
           }
         },
         {
           "id": "20261231-2",
           "tag": "auto",
           "rating": "amber",
-          "source": "bangkokbiznews",
-          "date": "2026-12-23",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mZEZ2X19WQUhLV09EcWwtS1J2UlY3MGpZSVVaQUNNb00yemd6eDBZZlQzVjA0d0NkM2pBSER4dENMeHMxdGZOTmwyeW1PZjhpaFBKZUoweFB3MUlt?oc=5",
-          "title": "FTI Aims for 1.55 Million Vehicle Output by 2027 Amid Loan and NVES Export Headwinds",
-          "summary": "The Federation of Thai Industries targets domestic vehicle production of 1.55 million units by 2027. However, the target faces risks from strict auto-loan approvals domestically and Australia's New Vehicle Efficiency Standard (NVES) affecting pickup exports.",
-          "why": "Auto assembly volumes set the baseline for abrasive consumption in body-in-white prep and robotic weld grinding across assembly lines.",
-          "action": "Monitor OEM production scheduling and pivot abrasive sales efforts toward hybrid models and export-compliant vehicle production lines.",
+          "source": "Thaigov",
+          "date": "2026-09-10",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5bFRUbGJXWjBiUmNESkNibm82SDFOYUN3bmgzNTNXdXAzY1EzNGNYWXBqUlQxRDdwM05CeHhLbk1hQkhQZVRVT0VlaE93QQ?oc=5",
+          "title": "National EV Board Approves Tax Restructuring to Mandate Local Parts Usage",
+          "summary": "The National EV Board endorsed restructured excise taxes on electric vehicles to promote domestic manufacturing and mandate the use of locally produced auto parts.",
+          "why": "Mandatory local content rules force tier-1 and tier-2 auto parts factories to stamp, cut, and deburr more metal components inside Thailand.",
+          "action": "Target tier-2 metal stamping and machining suppliers gearing up local parts production for EV assemblers.",
           "th": {
-            "title": "ส.อ.ท. ตั้งเป้าผลิตรถปี 70 แตะ 1.55 ล้านคัน แต่ห่วงหนี้ครัวเรือนและเกณฑ์ NVES ออสเตรเลียฉุดยอด",
-            "summary": "ส.อ.ท. วางเป้าหมายการผลิตรถยนต์ปี 2570 ไว้ที่ 1.55 ล้านคัน แต่แสดงความกังวลต่อความเข้มงวดในการปล่อยสินเชื่อเช่าซื้อในประเทศ และมาตรฐานมลพิษ NVES ของออสเตรเลียที่อาจกระทบการส่งออกรถกระบะ",
-            "why": "ยอดการผลิตรถยนต์เป็นตัวกำหนดปริมาณการใช้วัสดุขัดเตรียมผิวก่อนพ่นสีและงานขัดรอยเชื่อมในสายการประกอบหลัก",
-            "action": "ติดตามกำลังการผลิตของโรงประกอบรถยนต์อย่างใกล้ชิด และกระจายความเสี่ยงไปยังกลุ่มโรงงานผลิตรถยนต์ไฮบริดและไลน์ส่งออกที่ไม่ติดปัญหาข้อกำหนดใหม่"
+            "title": "บอร์ดอีวีเห็นชอบโครงสร้างภาษีใหม่ หนุนผลิตและใช้ชิ้นส่วนในประเทศ ดันไทยฐานผลิตโลก",
+            "summary": "บอร์ดอีวีมีมติเห็นชอบการปรับโครงสร้างภาษีสรรพสามิตรถยนต์ไฟฟ้า เพื่อกระตุ้นการผลิตในประเทศและสนับสนุนการใช้ชิ้นส่วนที่ผลิตภายในไทยอย่างจริงจัง",
+            "why": "เกณฑ์บังคับใช้ชิ้นส่วนในประเทศจะกระตุ้นให้โรงงานปั๊มขึ้นรูปและกลึงโลหะผลิตชิ้นงานเพิ่มขึ้น ทำให้มีความต้องการวัสดุขัดแต่งผิวมากขึ้น",
+            "action": "เร่งเจาะกลุ่มโรงงานปั๊มโลหะและกลึงชิ้นส่วน Tier-2 ที่กำลังเตรียมรับคำสั่งซื้อชิ้นส่วน EV ภายในประเทศ"
           }
         },
         {
           "id": "20261231-3",
-          "tag": "auto",
+          "tag": "furniture",
           "rating": "amber",
-          "source": "Thai PBS",
-          "date": "2026-11-22",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UYnRiY0FyMWtsaHVMLUFKRnRBcmhyWVlKQXVqa0NRS3B4eGZVYTN0T0J0aDdoRGxQV0FmeFZHMXM4Q2psV1l2VmhfV2ZIRC10clg2eHBFNm4?oc=5",
-          "title": "Japanese and Chinese Automakers Reaffirm Continuing Manufacturing Investments in Thailand",
-          "summary": "Both Japanese and Chinese car manufacturers have confirmed ongoing capital investments to maintain Thailand as a core regional production base, while urging the government to accelerate EV charging network development.",
-          "why": "Continued presence of both Japanese incumbents and expanding Chinese players guarantees stable long-term tooling and surface finishing consumable demand.",
-          "action": "Maintain strong account coverage across Japanese joint-venture plants while prospecting newer Chinese OEM assembly plants in the Eastern Economic Corridor.",
+          "source": "posttoday",
+          "date": "2026-02-20",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxXzVZOHRNaDlMYzJBM2F6S1FPc0Vkcy1Sc2JWRnl1VklJY2ZCSEpsOUJ0RG13b0I1cHBpXzBUOUhlSHdpdV9uV1cyZGJHT2pNaF83cw?oc=5",
+          "title": "ASEAN Furniture Industry Expands with Four Key Nations Dominating 90% of Exports",
+          "summary": "The ASEAN furniture industry is expanding continuously, with Thailand and three neighboring countries commanding 90% of regional furniture exports.",
+          "why": "Steady production volume across export-focused wooden furniture manufacturers maintains stable demand for wide sanding belts and disc abrasives.",
+          "action": "Promote wide sanding belts and fine finishing sandpaper bundles directly to wooden furniture factories exporting from Thailand.",
           "th": {
-            "title": "ค่ายรถยนต์ญี่ปุ่นและจีนยืนยันลงทุนไทยต่อเนื่อง พร้อมวอนรัฐเร่งขยายสถานีชาร์จ",
-            "summary": "ผู้ผลิตรถยนต์ทั้งค่ายญี่ปุ่นและจีนยืนยันเดินหน้าแผนลงทุนในไทยอย่างต่อเนื่องเพื่อรักษาบทบาทฐานผลิตหลักในภูมิภาค พร้อมเสนอแนะให้ภาครัฐเร่งขยายโครงสร้างพื้นฐานสถานีชาร์จ",
-            "why": "การลงทุนต่อเนื่องของค่ายรถยนต์ทั้งสองกลุ่มช่วยสร้างความมั่นคงต่ออุปสงค์วัสดุขัดเจียรแต่งผิวโลหะในระยะกลางถึงยาว",
-            "action": "รักษาฐานลูกค้าโรงงานประกอบรถยนต์และชิ้นส่วนของญี่ปุ่น พร้อมเปิดตลาดสู่กลุ่มผู้ผลิตและโรงงานรับจ้างประกอบของค่ายจีนในแถบ EEC"
-          }
-        },
-        {
-          "id": "20261231-4",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "เดลินิวส์",
-          "date": "2026-09-25",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4a1pPNWdwN2tnQnhGMnNoaUpZYnJJbzhLaHNWWkJQNFF6YllrakFyWDlXOC1KTFRtU01OWmdxRmRQOXVoQUNCaXNDQjF3VERtMXdr?oc=5",
-          "title": "Ten Steel Associations Urge Ministry to Enforce Stricter Standards Against Cheap Imports",
-          "summary": "A coalition of ten domestic steel associations met the Ministry of Industry to push for mandatory TISI standards on steel rebar and curb surging flows of cheap foreign steel products into Thailand.",
-          "why": "Stronger domestic steel manufacturing protection prevents plant shutdowns and maintains cutting, grinding, and chamfering abrasive usage in Thai steel processing facilities.",
-          "action": "Audit inventory of cutting wheels and heavy grinding discs to ensure competitive pricing for local rebar cutting and metal fabricating shops.",
-          "th": {
-            "title": "10 สมาคมเหล็กเข้าพบกระทรวงอุตสาหกรรม จี้บังคับใช้ มอก. คุมเข้มสกัดเหล็กเส้นนำเข้า",
-            "summary": "กลุ่ม 10 สมาคมผู้ผลิตเหล็กในประเทศเข้าพบกระทรวงอุตสาหกรรม เรียกร้องให้ออกและบังคับใช้มาตรฐาน มอก. สำหรับเหล็กเส้นอย่างเข้มงวด เพื่อสกัดการไหลทะลักของเหล็กราคาถูกจากต่างประเทศ",
-            "why": "การปกป้องอุตสาหกรรมเหล็กในประเทศช่วยรักษาโรงงานแปรรูปเหล็กไม่ให้ปิดตัว ซึ่งส่งผลต่อการใช้ใบตัดและหินเจียรในงานตัดและลบเหลี่ยมเหล็กเส้น",
-            "action": "ตรวจสอบสต็อกใบตัดเหล็กและแผ่นเจียรขนาดใหญ่ พร้อมจัดแพ็กเกจราคาพิเศษเจาะกลุ่มโรงงานแปรรูปเหล็กเส้นและงานโครงสร้างโลหะ"
-          }
-        },
-        {
-          "id": "20261231-5",
-          "tag": "aero",
-          "rating": "amber",
-          "source": "thansettakij",
-          "date": "2026-08-01",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbG91NDM0Z1ZuZmRPYUc4dlRzSXYwVXRnb1l5dGZyZUJLSDZqUXhOSnVzSXVQeTdRME04Y1c5TVB5SC0wOENDcm9VeDhaT3Fha0ZocE90aEgzNXpNOGVmYklR?oc=5",
-          "title": "Thai Airways Invests Over 100 Billion Baht to Expand Fleet to 150 Aircraft",
-          "summary": "Thai Airways has committed more than 100 billion baht to scale its active fleet to 150 aircraft, aiming to recapture global market share and support long-term regional aviation expansion.",
-          "why": "Fleet expansion necessitates expanded airframe and component overhaul cycles, driving steady future demand for aviation-grade surface abrasives, non-woven pads, and fine finishing discs.",
-          "action": "Accelerate technical compliance checks and preparation for aerospace-grade fine abrasive supplies targeting airline maintenance facilities at Don Mueang and Suvarnabhumi.",
-          "th": {
-            "title": "การบินไทยทุ่มแสนล้าน ขยายฝูงบินแตะ 150 ลำ ทวงคืนตำแหน่งสายการบินระดับโลก",
-            "summary": "การบินไทยทุ่มงบกว่าแสนล้านบาทขยายฝูงบินเป็น 150 ลำ เพื่อรองรับการเติบโตและเสริมความแข็งแกร่งของเครือข่ายการบินระดับสากล",
-            "why": "การขยายฝูงบินขนาดใหญ่จะตามมาด้วยรอบการซ่อมบำรุงโครงสร้างลำตัวและชิ้นส่วนอากาศยาน ซึ่งต้องการวัสดุขัดผิวละเอียดและใยสังเคราะห์เกรดการบินจำนวนมาก",
-            "action": "เร่งศึกษาและจัดเตรียมมาตรฐานสเปกสินค้ากลุ่มกระดาษทรายขัดละเอียดและแผ่นใยขัดเกรดการบิน เพื่อเจาะฝ่ายช่างอากาศยานที่ดอนเมืองและสุวรรณภูมิ"
+            "title": "อุตสาหกรรมเฟอร์นิเจอร์อาเซียนขยายตัว 4 ชาติหลักครองส่วนแบ่งส่งออก 90%",
+            "summary": "อุตสาหกรรมเฟอร์นิเจอร์ในภูมิภาคอาเซียนขยายตัวต่อเนื่อง โดย 4 ประเทศหลักรวมถึงไทยครองสัดส่วนการส่งออกกว่า 90% ของทั้งภูมิภาค",
+            "why": "ปริมาณการผลิตเฟอร์นิเจอร์ไม้ส่งออกที่มั่นคงช่วยพยุงยอดขายกระดาษทรายสายพานหน้ากว้างและจานขัดงานไม้ของ MK",
+            "action": "จัดแพ็กเกจสินค้าสายพานขัดไม้หน้ากว้างและกระดาษทรายขัดละเอียดเสนอต่อโรงงานผลิตเฟอร์นิเจอร์ไม้ส่งออก"
           }
         }
       ],
