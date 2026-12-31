@@ -4,82 +4,82 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2026-12-31",
-      "summary": "Today's global intelligence briefing highlights emerging trends in advanced coatings, global steel and aluminum tariff shifts, and specialized surface finishing tools, signaling shifting demand patterns for industrial abrasives.",
-      "directCount": 4,
+      "summary": "Today's global trend briefing highlights new market growth reports across coating additives, spray paints, and evolving automotive OEM coatings, signaling steady surface preparation demand into 2034.",
+      "directCount": 3,
       "th": {
-        "summary": "สรุปข่าวกรองแนวโน้มโลกประจำวัน เน้นการพัฒนาสารเคลือบขั้นสูง การเปลี่ยนแปลงภาษีศุลกากรเหล็กและอลูมิเนียมระดับโลก และเครื่องมือเตรียมพื้นผิวเฉพาะทาง ซึ่งบ่งชี้ถึงทิศทางความต้องการวัสดุขัดกระดาษทรายที่กำลังเปลี่ยนไป"
+        "summary": "สรุปแนวโน้มโลกประจำวันนี้เน้นรายงานการเติบโตของตลาดสารเติมแต่งสารเคลือบ สีสเปรย์ และการเคลือบ OEM ยานยนต์ ซึ่งบ่งชี้ถึงความต้องการในการเตรียมพื้นผิวที่ยังคงเติบโตต่อเนื่องถึงปี 2034"
       },
       "items": [
         {
           "id": "20261231-w1",
           "tag": "coating",
           "rating": "green",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "The European coatings industry is focusing on next-generation innovations driven by sustainability and digital integration.",
-          "why": "New coating formulations and application standards change how surfaces are prepped, directly impacting sanding and finishing requirements.",
-          "action": "Monitor sustainable coating trends to anticipate changes in substrate preparation specs.",
+          "source": "Fortune Business Insights",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10TVNUVVlScmhhc1JDQ2FXMUJVUnk4Y1l0NEdHQW93bkZpVUhoSC1Ia01lYk5YRjMzanJCTklyak14NkdXSU1BeWZ6ZE5odnRtZ0NXTmUyLWV4VXRzRHd1cEJHSHplc25GV25TVkNXeXV3YW5EWXNiU3BRUQ?oc=5",
+          "title": "Coating Additives Market Size, Share & Growth Report, 2034",
+          "summary": "A new forecast details the long-term expansion of the coating additives market through 2034, reflecting continuous chemical and surface treatment innovations.",
+          "why": "Growth in specialized coatings often correlates with higher demand for precision surface preparation and finishing abrasives.",
+          "action": "Monitor specialty chemical trends that require advanced sanding and polishing media.",
           "th": {
-            "title": "กำหนดอนาคตยุคใหม่ของสารเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
-            "summary": "อุตสาหกรรมสารเคลือบของยุโรปกำลังมุ่งเน้นไปที่นวัตกรรมรุ่นใหม่ที่ขับเคลื่อนด้วยความยั่งยืนและการบูรณาการดิจิทัล",
-            "why": "สูตรสารเคลือบและมาตรฐานการใช้งานแบบใหม่เปลี่ยนวิธีเตรียมพื้นผิว ซึ่งส่งผลโดยตรงต่อข้อกำหนดในการขัดและการตกแต่งชิ้นงาน",
-            "action": "ติดตามแนวโน้มสารเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมเพื่อคาดการณ์การเปลี่ยนแปลงของข้อกำหนดการเตรียมพื้นผิว"
+            "title": "รายงานขนาด ส่วนแบ่ง และการเติบโตของตลาดสารเติมแต่งสารเคลือบ ปี 2034",
+            "summary": "การคาดการณ์ใหม่แสดงการเติบโตระยะยาวของตลาดสารเติมแต่งสารเคลือบถึงปี 2034 สะท้อนถึงนวัตกรรมด้านเคมีและการบำบัดพื้นผิว",
+            "why": "การเติบโตของสารเคลือบพิเศษมักสอดคล้องกับความต้องการที่สูงขึ้นสำหรับกระบวนการเตรียมพื้นผิวและวัสดุขัดที่แม่นยำ",
+            "action": "ติดตามแนวโน้มสารเคมีพิเศษที่ต้องใช้กระบวนการขัดและขัดเงาขั้นสูง"
           }
         },
         {
           "id": "20261231-w2",
-          "tag": "steel",
+          "tag": "coating",
           "rating": "amber",
-          "source": "The American Action Forum",
-          "date": "2026-10-28",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcWJGdlVBWU54VE1ZdVlmTTFTRkV5SEl5YXhVSTI3UmdLMkxZYVZKTGZMcEtnaF95Slh2OVZEcXkyQUtYVnFCSVlVTTBya1dfWktUOWNDeVJ0Y1ZiLXlYMXBZVngwZm5PUjlseG9rQTljakd2bVM3QUswbHNLWC1Hb1lWd1R4X24yZnVYTjR4bjJmQXc4Y25MVkJ0Q2ZjcnZx?oc=5",
-          "title": "President Trump’s Steel and Aluminum Tariffs: 1.0 vs. 2.0",
-          "summary": "An analysis of the structural shifts and market impacts resulting from ongoing U.S. steel and aluminum tariff policies.",
-          "why": "Metal tariffs reshape global steel trade routes, altering production volumes and steel processing demand across different regions.",
-          "action": "Keep an eye on regional metal fabrication output shifts to manage industrial abrasive inventory.",
+          "source": "Grand View Research",
+          "date": "2026-10-21",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVFFmNzdYeUVNNDNtN3ZwWmZGWDVHVzJZRzBKaUxZWGZvS1d3cWNZRW5NV2ItT19Pb00ya28wdWJCTUUtSGZLNWZuWU9aUm5rMFM2MWlzWXZicFg1aW1ibDVNeUhwQTFkNlNiQlZNUHVqbTdUeXVLUFJTZVZZck5LOG5ScXg?oc=5",
+          "title": "Spray Paints Market Size, Share & Trends Report 2026-2033",
+          "summary": "The global spray paints market report outlines emerging application trends and growth segments from 2026 to 2033.",
+          "why": "Surface preparation, priming, and post-painting sanding remain crucial steps in industries utilizing spray paints.",
+          "action": "Keep an eye on industrial painting workflows where sanding disks are consumed for coating adhesion.",
           "th": {
-            "title": "ภาษีศุลกากรเหล็กและอลูมิเนียมของประธานาธิบดีทรัมป์: 1.0 เทียบกับ 2.0",
-            "summary": "การวิเคราะห์การเปลี่ยนแปลงเชิงโครงสร้างและผลกระทบต่อตลาดจากนโยบายภาษีเหล็กและอลูมิเนียมของสหรัฐฯ",
-            "why": "ภาษีโลหะส่งผลต่อเส้นทางการค้าเหล็กทั่วโลก เปลี่ยนแปลงปริมาณการผลิตและความต้องการแปรรูปเหล็กในแต่ละภูมิภาค",
-            "action": "จับตาการเปลี่ยนแปลงของผลผลิตการผลิตโลหะในภูมิภาคเพื่อจัดการสินค้าคงคลังกลุ่มวัสดุขัดอุตสาหกรรม"
+            "title": "รายงานขนาด ส่วนแบ่ง และแนวโน้มตลาดสี스เปรย์ ปี 2026-2033",
+            "summary": "รายงานตลาดสีสเปรย์ระดับโลกแสดงแนวโน้มการใช้งานและกลุ่มที่เติบโตตั้งแต่ปี 2026 ถึง 2033",
+            "why": "การเตรียมพื้นผิว การรองพื้น และการขัดหลังพ่นสียังคงเป็นขั้นตอนสำคัญในอุตสาหกรรมที่ใช้สีสเปรย์",
+            "action": "จับตาดูขั้นตอนการพ่นสีอุตสาหกรรมที่มีการใช้กระดาษทรายเพื่อเพิ่มการยึดเกาะของสารเคลือบ"
           }
         },
         {
           "id": "20261231-w3",
-          "tag": "steel",
+          "tag": "auto",
           "rating": "green",
-          "source": "Reuters",
-          "date": "2026-04-02",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSzdNYWRYM3hzTlpYRzJnQTBxYXBwbXlJdUthcER3X0pHWFBiTW5FQjVoS3lmWWZia19tZ2V0TzJ1SG5sZEdvejlMTnBDX0R1eUNpdHhma1ZtdlJWWFpJcWR1aTFsNUdETUo1UDZfR0R6RHpjX2pMOVRXNkJ3SHdIdG1xdWlnYktSWDZ1VDJvR1htTmlnczgyZlRONjBzQkhXY0tzSndnTUNXLTN4VEoxNA?oc=5",
-          "title": "Trump cuts US duty rates on steel, aluminum and copper derivative products",
-          "summary": "The U.S. government has reduced duty rates on specific steel, aluminum, and copper derivative products.",
-          "why": "Lower derivative duties can stimulate manufacturing activity and processing of metal parts, boosting demand for deburring and grinding tools.",
-          "action": "Expect potential volume increases in metal component manufacturing and finishing.",
+          "source": "Fortune Business Insights",
+          "date": "2026-12-07",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVdNTzBnRmtOczRTLVVDNGxVT0VMUm04Z1lHMURHN2FBSTlJZkNIeU1VM2sxUXZxU2NSZnlVdm5JcGNSSEd0c285bzg1RmhpR3ZndDZBSXFFQWdIaWlOd1U2Sk9RbXJjQW45bjJuUi01NFZmSXd3cElrdnJSOXQ3RVlQOA?oc=5",
+          "title": "Automotive OEM Coatings Market Size, Industry Report, 2034",
+          "summary": "An in-depth assessment of the automotive OEM coatings sector highlights long-term demand drivers out to 2034.",
+          "why": "Automotive manufacturing relies heavily on flawless body surface grinding, deburring, and paint prep abrasives.",
+          "action": "Maintain close ties with automotive tier suppliers needing consistent finishing performance.",
           "th": {
-            "title": "ทรัมป์ปรับลดอัตราภาษีศุลกากรของสหรัฐฯ สำหรับผลิตภัณฑ์แปรรูปเหล็ก อลูมิเนียม และทองแดง",
-            "summary": "รัฐบาลสหรัฐฯ ได้ลดอัตราภาษีสำหรับผลิตภัณฑ์แปรรูปจากเหล็ก อลูมิเนียม และทองแดงบางประเภท",
-            "why": "ภาษีผลิตภัณฑ์แปรรูปที่ต่ำลงสามารถกระตุ้นกิจกรรมการผลิตและการแปรรูปชิ้นส่วนโลหะ ซึ่งช่วยเพิ่มความต้องการเครื่องมือลบคมและขัดแต่ง",
-            "action": "คาดการณ์ปริมาณการผลิตและการตกแต่งชิ้นส่วนโลหะที่มีแนวโน้มเพิ่มขึ้น"
+            "title": "รายงานขนาดและอุตสาหกรรมการเคลือบ OEM ยานยนต์ ปี 2034",
+            "summary": "การประเมินเชิงลึกของภาคส่วนสารเคลือบ OEM ยานยนต์เน้นย้ำปัจจัยขับเคลื่อนความต้องการระยะยาวถึงปี 2034",
+            "why": "การผลิตยานยนต์พึ่งพากระบวนการขัดผิวตัวถัง การลบคม และวัสดุขัดเตรียมผิวก่อนพ่นสีเป็นอย่างมาก",
+            "action": "รักษาความสัมพันธ์ใกล้ชิดกับซัพพลายเออร์ยานยนต์ที่ต้องการประสิทธิภาพการขัดที่สม่ำเสมอ"
           }
         },
         {
           "id": "20261231-w4",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Detroit Free Press",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A comparative market review ranking ten major global suppliers specializing in metal surface finishing solutions.",
-          "why": "Competitive benchmarking among global finishing leaders reveals shifts in abrasive technologies and customer expectations.",
-          "action": "Study competitor positioning in surface finishing to refine MK's product differentiation strategy.",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Statista",
+          "date": "2026-11-26",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91ZzV2Q2l5TGtPMXlqUGk1WkJiZWdGX3l0Y0xQY09tY0RDZ280aFlBd1picUl6cS1TRk5vQkthTHRaSGlKOU9tSkxBa3djT2o0dHdFUlYtNjdWX0dlcFIzM0R3?oc=5",
+          "title": "Topic: Steel industry worldwide",
+          "summary": "Recent global data updates outline production shifts and market conditions across the worldwide steel industry.",
+          "why": "Steel production volumes directly dictate regional demand for heavy-duty grinding wheels, belts, and metalworking abrasives.",
+          "action": "Track local steel fabrication activity to anticipate shifts in metal grinding product demand.",
           "th": {
-            "title": "ซัพพลายเออร์ระบบตกแต่งผิวโลหะ: การจัดอันดับเปรียบเทียบผู้เล่นระดับโลก 10 ราย",
-            "summary": "การทบทวนตลาดเชิงเปรียบเทียบที่จัดอันดับซัพพลายเออร์ระดับโลกรายใหญ่ 10 รายที่เชี่ยวชาญด้านโซลูชันการตกแต่งผิวโลหะ",
-            "why": "การเทียบเคียงคู่แข่งในกลุ่มผู้นำด้านการตกแต่งผิวช่วยเผยให้เห็นการเปลี่ยนแปลงของเทคโนโลยีวัสดุขัดและความคาดหวังของลูกค้า",
-            "action": "ศึกษาตำแหน่งทางการตลาดของคู่แข่งในการตกแต่งผิวเพื่อปรับปรุงกลยุทธ์ความแตกต่างของผลิตภัณฑ์ MK"
+            "title": "หัวข้อ: อุตสาหกรรมเหล็กทั่วโลก",
+            "summary": "ข้อมูลอัปเดตระดับโลกสรุปการเปลี่ยนแปลงการผลิตและสภาพตลาดในอุตสาหกรรมเหล็กทั่วโลก",
+            "why": "ปริมาณการผลิตเหล็กเป็นตัวกำหนดความต้องการใช้งานล้อเจียร สายพานขัด และวัสดุกรัดโลหะในภูมิภาค",
+            "action": "ติดตามกิจกรรมการแปรรูปเหล็กในท้องถิ่นเพื่อคาดการณ์การเปลี่ยนแปลงความต้องการผลิตภัณฑ์ขัดโลหะ"
           }
         }
       ]
