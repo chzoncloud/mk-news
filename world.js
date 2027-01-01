@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2027-01-01",
-      "summary": "Today's briefing focuses on emerging manufacturing and surface finishing trends, highlighting global shifts in coatings innovation, steel market dynamics, and automotive production realities.",
+      "summary": "Today's briefing focuses on global abrasive market expansions through 2036, surface finishing supplier dynamics in China and globally, and international metal market forecasts. We selected 3 highly relevant market insights.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข่าวสารประจำวันนี้เน้นไปที่แนวโน้มการผลิตและการปรับปรุงพื้นผิวใหม่ๆ รวมถึงความเคลื่อนไหวในอุตสาหกรรมสีเคลือบ ตลาดเหล็ก และความเป็นจริงในการผลิตยานยนต์ทั่วโลก"
+        "summary": "สรุปข้อมูลประจำวันนี้เน้นไปที่การเติบโตของตลาดวัสดุขัดถูระดับโลกถึงปี 2036 การแข่งขันของซัพพลายเออร์งานขัดผิวโลหะในจีนและระดับสากล รวมถึงแนวโน้มตลาดโลหะโลก โดยคัดเลือก 3 ข่าวสารสำคัญที่เกี่ยวข้องกับธุรกิจโดยตรง"
       },
       "items": [
         {
           "id": "20270101-w1",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "The coatings industry is focusing on advanced sustainability, digital integration, and next-generation innovation to redefine surface performance.",
-          "why": "Surface coatings and abrasive preparation go hand in hand; shifts in coating technology often demand new pre-treatment and sanding techniques.",
-          "action": "Monitor how new eco-friendly coatings alter surface preparation requirements for metal and wood.",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Future Market Insights",
+          "date": "2026-11-06",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Rakt6cUVkZDY4QlpEOTdzQlVzbEtBSUxDVFNtRDlVNnpHbno0WWJMWHRuWUpkSGJiMTZfWmd4VG03MTFuZWh4V3ZxN2VJaVMxVDFpcDRjRnotVUxFT05PREwwdVE5Z1hTMzN0aUlB?oc=5",
+          "title": "Abrasive Market Size, Share, Trends 2036",
+          "summary": "Future Market Insights released a long-term growth report mapping out the global abrasive market trends and valuation projections extending toward 2036.",
+          "why": "Helps us align our long-term inventory and sales strategy with macro growth sectors in the global abrasives market over the next decade.",
+          "action": "Review long-term procurement lines to capitalize on projected industrial growth.",
           "th": {
-            "title": "กำหนดอนาคตแห่งยุคสีเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
-            "summary": "อุตสาหกรรมสีเคลือบมุ่งเน้นไปที่ความยั่งยืน การบูรณาการดิจิทัล และนวัตกรรมรุ่นใหม่เพื่อยกระดับประสิทธิภาพพื้นผิว",
-            "why": "การเคลือบผิวและการเตรียมพื้นผิวด้วยกระดาษทรายต้องสอดคล้องกัน การเปลี่ยนแปลงของเทคโนโลยีสีมักต้องการเทคนิคการเตรียมและขัดผิวแบบใหม่",
-            "action": "ติดตามว่าสีเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมแบบใหม่ส่งผลต่อความต้องการเตรียมพื้นผิวสำหรับโลหะและไม้อย่างไร"
+            "title": "ขนาด ส่วนแบ่ง และแนวโน้มตลาดวัสดุขัดถูถึงปี 2036",
+            "summary": "Future Market Insights เผยแพร่รายงานการเติบโตระยะยาวที่วิเคราะห์แนวโน้มตลาดวัสดุขัดถูทั่วโลกและการคาดการณ์มูลค่าล่วงหน้าถึงปี 2036",
+            "why": "ช่วยให้เราสามารถปรับกลยุทธ์สินค้าคงคลังและการขายระยะยาวให้สอดคล้องกับภาคส่วนที่มีการเติบโตสูงในตลาดวัสดุขัดถูโลกในช่วงทศวรรษหน้า",
+            "action": "ทบทวนแผนการจัดซื้อระยะยาวเพื่อรองรับการเติบโตทางอุตสาหกรรมที่คาดการณ์ไว้"
           }
         },
         {
           "id": "20270101-w2",
-          "tag": "steel",
-          "rating": "amber",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Recent data indicates a structural shift in American manufacturing, showing lower overall steel consumption rates.",
-          "why": "As a primary market for industrial abrasives is metal fabrication and steel finishing, a drop in steel usage can signal a shift in regional abrasive demand.",
-          "action": "Keep an eye on global metal consumption trends to adjust inventory for heavy industry abrasives.",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "Milwaukee Journal Sentinel",
+          "date": "2026-11-16",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR2RVSUZ4MWoyNjFVbzN5a1ZpeWlyUHhvZDgtUHRGTkJPSU1nTzJlWEJUblRlUkpNUFIydEdFM1VzVUxqTUw3eGJBajJQd0ZlcjFPUzd2bk9yX0ItZmpQeU85TWl2UGhNUFhyTHM3WkduZEE4cXAwMWV3WkZBdkpBSjkzWDJYZklYc3ZpRkR5azc3OHFDS1ljdDJHSl91alllX29IcUlSaTN1ZTdYcG9FNGdrdEpEVm5fdE9Ocm03TTHRClVoTkR2Vw?oc=5",
+          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
+          "summary": "A comprehensive comparative ranking highlights the leading metal surface finishing and processing solution providers operating within China.",
+          "why": "China remains a dominant manufacturing hub for metal parts; understanding top finishing suppliers gives us insight into global competitive benchmarks and product standards.",
+          "action": "Analyze Chinese finishing technology standards to benchmark against our product offerings.",
           "th": {
-            "title": "อุตสาหกรรมอเมริกันใช้เหล็กลดลง",
-            "summary": "ข้อมูลล่าสุดบ่งชี้ถึงการเปลี่ยนแปลงเชิงโครงสร้างในภาคการผลิตของสหรัฐฯ โดยอัตราการบริโภคเหล็กโดยรวมลดลง",
-            "why": "เนื่องจากตลาดหลักของกระดาษทรายอุตสาหกรรมคือการขึ้นรูปโลหะและการขัดแต่งเหล็ก การใช้เหล็กที่ลดลงอาจส่งผลต่อความต้องการใช้วัสดุขัด",
-            "action": "จับตาดูแนวโน้มการบริโภคโลหะทั่วโลกเพื่อปรับสต็อกสินค้ากลุ่มอุตสาหกรรมหนักให้สอดคล้องกัน"
+            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะชั้นนำในจีน: การจัดอันดับเปรียบเทียบ",
+            "summary": "การจัดอันดับเปรียบเทียบเชิงลึกระบุถึงผู้ให้บริการโซลูชันการตกแต่งและประมวลผลผิวโลหะชั้นนำที่ดำเนินกิจการในประเทศจีน",
+            "why": "ประเทศจีนยังคงเป็นฐานการผลิตชิ้นส่วนโลหะสำคัญ การทำความเข้าใจซัพพลายเออร์งานขัดผิวชั้นนำช่วยให้เราเห็นเกณฑ์มาตรฐานการแข่งขันและมาตรฐานผลิตภัณฑ์ระดับโลก",
+            "action": "วิเคราะห์มาตรฐานเทคโนโลยีการตกแต่งผิวของจีนเพื่อเทียบเคียงกับผลิตภัณฑ์ที่เราจัดจำหน่าย"
           }
         },
         {
           "id": "20270101-w3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
-          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
-          "summary": "Automotive manufacturers are scaling back or re-evaluating aggressive smart factory automation timelines, balancing tech goals with operational realities.",
-          "why": "Automotive production lines are major consumers of automated sanding, deburring, and surface finishing tools.",
-          "action": "Expect a mix of manual and semi-automated finishing solutions to remain dominant in automotive plants rather than full lights-out automation.",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Spherical Insights",
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxObG5oVE0tdVV4Rm0xdk1GSmM0bjBCNVFwU3BsR2pwRnVRcXl5MFJhUUZyYlZvS3diOWhFeE9oVWdJWl9MMXVPNVJ2X3NDaFlDa0JMSWplOHNDajkyMF93aV83SnEtdzFCbWZ3b3RTUDhRN1Q3MG9pZFZueFRKMm5hclMxSDk5Z0JUUGd2Z1RjYmRSRGpHVmt6b0pET0VSR2pxYnJuQVNVcnoyVm9lYmF6WXdNenU3ZmRxeFd3eUsyNi0tMjRSdVdkZnZ2ZnNIM2txYlhKTXdHN2V4NDRfZ0RaOVdVY1dUTzAtVWRoSlY2NkhKcGFvcDB3SnJ0UnoySTQ1N1d3cUdVcTZxMlB2T1NLcFhJQVpERUxE?oc=5",
+          "title": "Global Metals Market Size, Forecast Report to 2035",
+          "summary": "A broad industry forecast details the expected valuation growth and demand dynamics across the global metals market through 2035.",
+          "why": "Metals market volume directly dictates the baseline demand for industrial grinding, deburring, and surface preparation abrasives.",
+          "action": "Monitor metal processing output trends to forecast regional demand shifts for heavy-duty grinding supplies.",
           "th": {
-            "title": "กลไกมนุษย์: ความทะเยอทะยานด้านโรงงานอัจฉริยะของยานยนต์เผชิญหน้ากับความเป็นจริงในปี 2027",
-            "summary": "ผู้ผลิตรถยนต์กำลังปรับลดหรือประเมินกรอบเวลาในการทำระบบอัตโนมัติในโรงงานอัจฉริยะใหม่ โดยสร้างความสมดุลระหว่างเป้าหมายทางเทคโนโลยีกับความเป็นจริงในการปฏิบัติงาน",
-            "why": "สายการผลิตรถยนต์เป็นผู้บริโภครายใหญ่ของเครื่องมือขัด ลบคม และตกแต่งผิวแบบอัตโนมัติ",
-            "action": "คาดว่าโซลูชันการขัดแบบใช้แรงงานคนและกึ่งอัตโนมัติจะยังคงครองตลาดในโรงงานยานยนต์ มากกว่าระบบอัตโนมัติเต็มรูปแบบ"
+            "title": "ขนาดตลาดโลหะโลก รายงานคาดการณ์ถึงปี 2035",
+            "summary": "รายงานคาดการณ์อุตสาหกรรมในภาพรวมระบุถึงการเติบโตของมูลค่าและพลวัตความต้องการทั่วตลาดโลหะโลกจนถึงปี 2035",
+            "why": "ปริมาณตลาดโลหะส่งผลโดยตรงต่อความต้องการพื้นฐานสำหรับวัสดุขัด หรบ (deburring) และเตรียมพื้นผิวในภาคอุตสาหกรรม",
+            "action": "ติดตามแนวโน้มผลผลิตการแปรรูปโลหะเพื่อคาดการณ์การเปลี่ยนแปลงความต้องการวัสดุขัดงานหนักในภูมิภาค"
           }
         }
       ]
