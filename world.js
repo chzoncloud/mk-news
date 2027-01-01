@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2027-01-01",
-      "summary": "Today's intelligence briefing highlights global market trends in metal surface finishing, diamond abrasives for hard materials, and evolving manufacturing technologies.",
+      "summary": "Today's briefing focuses on emerging manufacturing and surface finishing trends, highlighting global shifts in coatings innovation, steel market dynamics, and automotive production realities.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข้อมูลข่าวกรองประจำวันนี้เน้นย้ำเทรนด์ตลาดโลกเกี่ยวกับการขัดแต่งผิวโลหะ วัสดุขัดเพชรสำหรับวัสดุแข็ง และเทคโนโลยีการผลิตที่กำลังพัฒนา"
+        "summary": "สรุปข่าวสารประจำวันนี้เน้นไปที่แนวโน้มการผลิตและการปรับปรุงพื้นผิวใหม่ๆ รวมถึงความเคลื่อนไหวในอุตสาหกรรมสีเคลือบ ตลาดเหล็ก และความเป็นจริงในการผลิตยานยนต์ทั่วโลก"
       },
       "items": [
         {
           "id": "20270101-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "St. Cloud Times",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVkZDZUU5UnpGT01qaXktZzhENndJS2RubmZwMnhqVmRVeDF0ai1UcHNqc0N5V3ZpZzZib19qbG15NVFUcWMzWlJEVzVFajFoQjM5WEp4TkpwMm11RjRRcE8zbHhtLUZVbnVjYjRIYVNYQkYxbTJ1YXBUaTNlcUZRTVNEZDZNa0lhTllwT2hmOGhlQ2xnWjk5MUpxVlJYdHdnTTBPei1Vd1RYYVZNelM3TTAycy1OSy0xZ21qMU9B?oc=5",
-          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
-          "summary": "A ranking of top global suppliers for diamond flap discs, highlighting strong market demand for high-performance abrasives targeting hard materials like stone, glass, and ceramics.",
-          "why": "Diamond abrasives represent high-value segments. Monitoring top suppliers helps us benchmark our own product quality and sourcing strategies for specialized grinding tools.",
-          "action": "Evaluate our product lineup for hard materials and explore higher-grade diamond abrasive sourcing.",
+          "tag": "coating",
+          "rating": "amber",
+          "source": "European Coatings",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
+          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
+          "summary": "The coatings industry is focusing on advanced sustainability, digital integration, and next-generation innovation to redefine surface performance.",
+          "why": "Surface coatings and abrasive preparation go hand in hand; shifts in coating technology often demand new pre-treatment and sanding techniques.",
+          "action": "Monitor how new eco-friendly coatings alter surface preparation requirements for metal and wood.",
           "th": {
-            "title": "10 อันดับซัพพลายเออร์แผ่นเจียรเพชร (Diamond Flap Disc) ชั้นนำสำหรับหิน แก้ว และเซรามิก",
-            "summary": "การจัดอันดับซัพพลายเออร์ระดับโลกของแผ่นเจียรเพชร สะท้อนถึงความต้องการของตลาดที่สูงสำหรับวัสดุขัดประสิทธิภาพสูงที่ใช้กับวัสดุแข็ง",
-            "why": "วัสดุขัดเพชรเป็นสินค้ากลุ่มที่มีมูลค่าสูง การศึกษาซัพพลายเออร์ชั้นนำช่วยให้เราเปรียบเทียบคุณภาพสินค้าและกลยุทธ์การจัดซื้อเครื่องมือเจียรเฉพาะทางได้",
-            "action": "ประเมินกลุ่มผลิตภัณฑ์สำหรับวัสดุแข็งของเราและศึกษาแหล่งจัดหาวัสดุขัดเพชรเกรดสูงขึ้น"
+            "title": "กำหนดอนาคตแห่งยุคสีเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
+            "summary": "อุตสาหกรรมสีเคลือบมุ่งเน้นไปที่ความยั่งยืน การบูรณาการดิจิทัล และนวัตกรรมรุ่นใหม่เพื่อยกระดับประสิทธิภาพพื้นผิว",
+            "why": "การเคลือบผิวและการเตรียมพื้นผิวด้วยกระดาษทรายต้องสอดคล้องกัน การเปลี่ยนแปลงของเทคโนโลยีสีมักต้องการเทคนิคการเตรียมและขัดผิวแบบใหม่",
+            "action": "ติดตามว่าสีเคลือบที่เป็นมิตรต่อสิ่งแวดล้อมแบบใหม่ส่งผลต่อความต้องการเตรียมพื้นผิวสำหรับโลหะและไม้อย่างไร"
           }
         },
         {
           "id": "20270101-w2",
           "tag": "steel",
-          "rating": "green",
-          "source": "Milwaukee Journal Sentinel",
-          "date": "2026-11-16",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR2RVSUZ4MWoyNjFVbzN5a1ZpeWlyUHhvZDgtUHRGTkJPSU1nTzJlWEJUblRlUkpNUFIydEdFM1VzVUxqTUw3eGJBajJQd0ZlcjFPUzd2bk9yX0ItZmpQeU85TWl2UGhNUFhyTHM3WkduZEE4cXAwMWV3WkZBdkpBSjkzWDJYZklYc3ZpRkR5azc3OHFDS1ljdDJHSl91alllX29IcUlSaTN1ZTdYcG9FNGdrdEpEVm5fdE9Ocm03TDRjbFVoTkR2Vw?oc=5",
-          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
-          "summary": "An analysis and comparison of the top five metal surface finishing and abrasive solution providers based in China.",
-          "why": "China remains a dominant manufacturing and supply hub for abrasives and finishing technology. Keeping an eye on their competitive landscape reveals pricing and technology pressures.",
-          "action": "Analyze Chinese manufacturing trends in surface finishing to stay competitive in pricing and product innovation.",
+          "rating": "amber",
+          "source": "Progressive Policy Institute",
+          "date": "2026-09-23",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
+          "title": "American Industry Is Using Less Steel",
+          "summary": "Recent data indicates a structural shift in American manufacturing, showing lower overall steel consumption rates.",
+          "why": "As a primary market for industrial abrasives is metal fabrication and steel finishing, a drop in steel usage can signal a shift in regional abrasive demand.",
+          "action": "Keep an eye on global metal consumption trends to adjust inventory for heavy industry abrasives.",
           "th": {
-            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะในจีน: เปรียบเทียบการจัดอันดับ",
-            "summary": "การวิเคราะห์และเปรียบเทียบผู้ให้บริการโซลูชันการตกแต่งผิวโลหะและวัสดุขัด 5 อันดับแรกในประเทศจีน",
-            "why": "จีนยังคงเป็นศูนย์กลางการผลิตและอุปทานหลักสำหรับวัสดุขัดและเทคโนโลยีการแต่งผิว การติดตามความเคลื่อนไหวช่วยให้เราทราบถึงแรงกดดันด้านราคาและเทคโนโลยี",
-            "action": "วิเคราะห์แนวโน้มการผลิตด้านการตกแต่งผิวของจีนเพื่อรักษาความสามารถในการแข่งขันด้านราคาและนวัตกรรม"
+            "title": "อุตสาหกรรมอเมริกันใช้เหล็กลดลง",
+            "summary": "ข้อมูลล่าสุดบ่งชี้ถึงการเปลี่ยนแปลงเชิงโครงสร้างในภาคการผลิตของสหรัฐฯ โดยอัตราการบริโภคเหล็กโดยรวมลดลง",
+            "why": "เนื่องจากตลาดหลักของกระดาษทรายอุตสาหกรรมคือการขึ้นรูปโลหะและการขัดแต่งเหล็ก การใช้เหล็กที่ลดลงอาจส่งผลต่อความต้องการใช้วัสดุขัด",
+            "action": "จับตาดูแนวโน้มการบริโภคโลหะทั่วโลกเพื่อปรับสต็อกสินค้ากลุ่มอุตสาหกรรมหนักให้สอดคล้องกัน"
           }
         },
         {
           "id": "20270101-w3",
-          "tag": "steel",
-          "rating": "green",
-          "source": "Detroit Free Press",
-          "date": "2026-11-24",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
-          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
-          "summary": "A comprehensive comparison of ten leading global suppliers specializing in metal surface finishing technologies and products.",
-          "why": "Understanding what global surface finishing leaders offer helps us identify emerging industry standards and customer expectations in metalworking.",
-          "action": "Benchmark our product offerings against global leaders to identify potential gaps in our B2B catalog.",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
+          "summary": "Automotive manufacturers are scaling back or re-evaluating aggressive smart factory automation timelines, balancing tech goals with operational realities.",
+          "why": "Automotive production lines are major consumers of automated sanding, deburring, and surface finishing tools.",
+          "action": "Expect a mix of manual and semi-automated finishing solutions to remain dominant in automotive plants rather than full lights-out automation.",
           "th": {
-            "title": "ซัพพลายเออร์การตกแต่งผิวโลหะ: เปรียบเทียบการจัดอันดับ 10 ผู้เล่นระดับโลก",
-            "summary": "การเปรียบเทียบเชิงลึกของ 10 ซัพพลายเออร์ระดับโลกที่เชี่ยวชาญด้านเทคโนโลยีและผลิตภัณฑ์ตกแต่งผิวโลหะ",
-            "why": "การเข้าใจสิ่งที่ผู้นำระดับโลกด้านการตกแต่งผิวเสนอ ช่วยให้เราทราบถึงมาตรฐานอุตสาหกรรมและสิ่งที่ลูกค้าในอุตสาหกรรมโลหะคาดหวัง",
-            "action": "เปรียบเทียบผลิตภัณฑ์ของเรากับผู้นำระดับโลกเพื่อค้นหาช่องว่างที่ควรเติมเต็มในแคตตาล็อก B2B ของเรา"
+            "title": "กลไกมนุษย์: ความทะเยอทะยานด้านโรงงานอัจฉริยะของยานยนต์เผชิญหน้ากับความเป็นจริงในปี 2027",
+            "summary": "ผู้ผลิตรถยนต์กำลังปรับลดหรือประเมินกรอบเวลาในการทำระบบอัตโนมัติในโรงงานอัจฉริยะใหม่ โดยสร้างความสมดุลระหว่างเป้าหมายทางเทคโนโลยีกับความเป็นจริงในการปฏิบัติงาน",
+            "why": "สายการผลิตรถยนต์เป็นผู้บริโภครายใหญ่ของเครื่องมือขัด ลบคม และตกแต่งผิวแบบอัตโนมัติ",
+            "action": "คาดว่าโซลูชันการขัดแบบใช้แรงงานคนและกึ่งอัตโนมัติจะยังคงครองตลาดในโรงงานยานยนต์ มากกว่าระบบอัตโนมัติเต็มรูปแบบ"
           }
         }
       ]
