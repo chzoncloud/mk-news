@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "days": [
+    {
+      "date": "2027-01-01",
+      "summary": "Today's intelligence briefing highlights global market trends in metal surface finishing, diamond abrasives for hard materials, and evolving manufacturing technologies.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปข้อมูลข่าวกรองประจำวันนี้เน้นย้ำเทรนด์ตลาดโลกเกี่ยวกับการขัดแต่งผิวโลหะ วัสดุขัดเพชรสำหรับวัสดุแข็ง และเทคโนโลยีการผลิตที่กำลังพัฒนา"
+      },
+      "items": [
+        {
+          "id": "20270101-w1",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "St. Cloud Times",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVkZDZUU5UnpGT01qaXktZzhENndJS2RubmZwMnhqVmRVeDF0ai1UcHNqc0N5V3ZpZzZib19qbG15NVFUcWMzWlJEVzVFajFoQjM5WEp4TkpwMm11RjRRcE8zbHhtLUZVbnVjYjRIYVNYQkYxbTJ1YXBUaTNlcUZRTVNEZDZNa0lhTllwT2hmOGhlQ2xnWjk5MUpxVlJYdHdnTTBPei1Vd1RYYVZNelM3TTAycy1OSy0xZ21qMU9B?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "A ranking of top global suppliers for diamond flap discs, highlighting strong market demand for high-performance abrasives targeting hard materials like stone, glass, and ceramics.",
+          "why": "Diamond abrasives represent high-value segments. Monitoring top suppliers helps us benchmark our own product quality and sourcing strategies for specialized grinding tools.",
+          "action": "Evaluate our product lineup for hard materials and explore higher-grade diamond abrasive sourcing.",
+          "th": {
+            "title": "10 อันดับซัพพลายเออร์แผ่นเจียรเพชร (Diamond Flap Disc) ชั้นนำสำหรับหิน แก้ว และเซรามิก",
+            "summary": "การจัดอันดับซัพพลายเออร์ระดับโลกของแผ่นเจียรเพชร สะท้อนถึงความต้องการของตลาดที่สูงสำหรับวัสดุขัดประสิทธิภาพสูงที่ใช้กับวัสดุแข็ง",
+            "why": "วัสดุขัดเพชรเป็นสินค้ากลุ่มที่มีมูลค่าสูง การศึกษาซัพพลายเออร์ชั้นนำช่วยให้เราเปรียบเทียบคุณภาพสินค้าและกลยุทธ์การจัดซื้อเครื่องมือเจียรเฉพาะทางได้",
+            "action": "ประเมินกลุ่มผลิตภัณฑ์สำหรับวัสดุแข็งของเราและศึกษาแหล่งจัดหาวัสดุขัดเพชรเกรดสูงขึ้น"
+          }
+        },
+        {
+          "id": "20270101-w2",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Milwaukee Journal Sentinel",
+          "date": "2026-11-16",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR2RVSUZ4MWoyNjFVbzN5a1ZpeWlyUHhvZDgtUHRGTkJPSU1nTzJlWEJUblRlUkpNUFIydEdFM1VzVUxqTUw3eGJBajJQd0ZlcjFPUzd2bk9yX0ItZmpQeU85TWl2UGhNUFhyTHM3WkduZEE4cXAwMWV3WkZBdkpBSjkzWDJYZklYc3ZpRkR5azc3OHFDS1ljdDJHSl91alllX29IcUlSaTN1ZTdYcG9FNGdrdEpEVm5fdE9Ocm03TDRjbFVoTkR2Vw?oc=5",
+          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
+          "summary": "An analysis and comparison of the top five metal surface finishing and abrasive solution providers based in China.",
+          "why": "China remains a dominant manufacturing and supply hub for abrasives and finishing technology. Keeping an eye on their competitive landscape reveals pricing and technology pressures.",
+          "action": "Analyze Chinese manufacturing trends in surface finishing to stay competitive in pricing and product innovation.",
+          "th": {
+            "title": "5 อันดับซัพพลายเออร์โซลูชันการตกแต่งผิวโลหะในจีน: เปรียบเทียบการจัดอันดับ",
+            "summary": "การวิเคราะห์และเปรียบเทียบผู้ให้บริการโซลูชันการตกแต่งผิวโลหะและวัสดุขัด 5 อันดับแรกในประเทศจีน",
+            "why": "จีนยังคงเป็นศูนย์กลางการผลิตและอุปทานหลักสำหรับวัสดุขัดและเทคโนโลยีการแต่งผิว การติดตามความเคลื่อนไหวช่วยให้เราทราบถึงแรงกดดันด้านราคาและเทคโนโลยี",
+            "action": "วิเคราะห์แนวโน้มการผลิตด้านการตกแต่งผิวของจีนเพื่อรักษาความสามารถในการแข่งขันด้านราคาและนวัตกรรม"
+          }
+        },
+        {
+          "id": "20270101-w3",
+          "tag": "steel",
+          "rating": "green",
+          "source": "Detroit Free Press",
+          "date": "2026-11-24",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1JSl9IWG1ZcTVDRW1JakZpSkJuWHN0N1JZdy1pZ2dLaFJyVjIxckdjSGxYRU8wcGZnZzlUYkRmX3l2c3ZtckdfcDR3WmFicnUzdVpVbWtpQjR1NEk3OS1WbC1GTUR2MDBscVJhYS0yamdkajZ1MmRRNmVFNURwREZCeEUzNEt2MUZiVmZScnV2UlBFQ3NCUFFta2t4QndIMnh0TzE4Y2hFb1R5c0U3c0xrSWZqVjNVcnVPTmNUbmdqZ2c?oc=5",
+          "title": "Metal Surface Finishing Suppliers: A Ranked Comparison of Ten Global Players",
+          "summary": "A comprehensive comparison of ten leading global suppliers specializing in metal surface finishing technologies and products.",
+          "why": "Understanding what global surface finishing leaders offer helps us identify emerging industry standards and customer expectations in metalworking.",
+          "action": "Benchmark our product offerings against global leaders to identify potential gaps in our B2B catalog.",
+          "th": {
+            "title": "ซัพพลายเออร์การตกแต่งผิวโลหะ: เปรียบเทียบการจัดอันดับ 10 ผู้เล่นระดับโลก",
+            "summary": "การเปรียบเทียบเชิงลึกของ 10 ซัพพลายเออร์ระดับโลกที่เชี่ยวชาญด้านเทคโนโลยีและผลิตภัณฑ์ตกแต่งผิวโลหะ",
+            "why": "การเข้าใจสิ่งที่ผู้นำระดับโลกด้านการตกแต่งผิวเสนอ ช่วยให้เราทราบถึงมาตรฐานอุตสาหกรรมและสิ่งที่ลูกค้าในอุตสาหกรรมโลหะคาดหวัง",
+            "action": "เปรียบเทียบผลิตภัณฑ์ของเรากับผู้นำระดับโลกเพื่อค้นหาช่องว่างที่ควรเติมเต็มในแคตตาล็อก B2B ของเรา"
+          }
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "summary": "Today's global trend briefing highlights new market growth reports across coating additives, spray paints, and evolving automotive OEM coatings, signaling steady surface preparation demand into 2034.",
@@ -830,70 +894,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ผู้นำอุตสาหกรรมหารือถึงวิธีที่นวัตกรรม มาตรฐานความยั่งยืนสีเขียว และเครื่องมือดิจิทัลกำลังนิยามอนาคตของสีเคลือบอุตสาหกรรมใหม่",
             "why": "งานเคลือบพื้นผิวขั้นสูงมักต้องอาศัยการเตรียมพื้นผิวและวัสดุกระดาษทรายที่จำเพาะ เพื่อให้มั่นใจเรื่องการยึดเกาะและคุณภาพผิวงานที่ดีเยี่ยม",
             "action": "ติดตามเทคนิคการเตรียมพื้นผิวที่เป็นมิตรต่อสิ่งแวดล้อมซึ่งกำลังเป็นที่ต้องการของสายการเคลือบระดับไฮเอนด์"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "summary": "Today's briefing features 3 selected stories focusing on global EV battery manufacturing trends, Chinese automotive consolidation, and regional growth forecasts for bonded abrasives, helping you track shifts in metalwork demand.",
-      "directCount": 1,
-      "th": {
-        "summary": "สรุปข้อมูลประจำวันคัดเลือกข่าวสำคัญ 3 เรื่องที่เน้นแนวโน้มการผลิตแบตเตอรี่ EV ระดับโลก การควบรวมกิจการยานยนต์ของจีน และการคาดการณ์ตลาดวัสดุขัดถูแบบมีกาวประสาน ช่วยให้คุณติดตามความต้องการในงานโลหะได้ดีขึ้น"
-      },
-      "items": [
-        {
-          "id": "20261218-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "IndexBox",
-          "date": "2026-12-11",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVnIwb2lIM0t0WUFDZXFUc1VmN2JDdVpwTTRrOEV2M29RWTdIVS1SYTNxMGtQWWpJSXV2ai1IeTdBQUdtTk43akdURWgzdk5ZQXZGSFFONmNrV2NxZy1oRjNnTDlCcGFlQ1RsYnhOTFlBc0tkXzFxWDQxTHFLVVN6WmdRUDFoWTRyMXBrTktOYU5ob0tfRmlJd3RaZXptWGhlc2NPZnJ4a1FfWlk?oc=5",
-          "title": "Bonded Abrasives Market in Australia: Size, Trends and Forecast to 2035",
-          "summary": "A comprehensive market size and growth forecast report analyzing bonded abrasives demand in Australia through 2035.",
-          "why": "Provides regional growth indicators for grinding wheels and heavy-duty bonded abrasive products used in metal fabrication.",
-          "action": "Monitor long-term demand projections for bonded products in heavy industrial sectors.",
-          "th": {
-            "title": "ตลาดวัสดุขัดถูแบบมีกาวประสานในออสเตรเลีย: ขนาด แนวโน้ม และการคาดการณ์ถึงปี 2035",
-            "summary": "รายงานการวิเคราะห์ขนาดตลาดและการเติบโตของความต้องการวัสดุขัดถูแบบมีกาวประสานในออสเตรเลียจนถึงปี 2035",
-            "why": "ให้ตัวชี้วัดการเติบโตระดับภูมิภาคสำหรับล้อเจียรและผลิตภัณฑ์วัสดุขัดถูแบบมีกาวประสานงานหนักที่ใช้ในอุตสาหกรรมแปรรูปโลหะ",
-            "action": "ติดตามแนวโน้มความต้องการระยะยาวสำหรับผลิตภัณฑ์กลุ่มงานหนักในภาคอุตสาหกรรม"
-          }
-        },
-        {
-          "id": "20261218-w2",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "IEA - International Energy Agency",
-          "date": "2026-05-20",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmhMdjBTMHNNQVA3WnI0QWx2dnlrZDVLUklVdE1XNmsxeEVPZ2tUN0pVUkstbzBOYXZsbFVjcVhpWk8wUXlvRGhUcVR4alN2TmQyQ1Y0SnVhMUVoeEtna2V2R0ZSdGVoR2hTQVZBaFdqdG5INHdoVzUzNW93TkxfNVUxVQ?oc=5",
-          "title": "Electric vehicle batteries - Global EV Outlook 2026",
-          "summary": "An in-depth IEA report detailing the global supply chains, manufacturing capacities, and material trends for EV batteries.",
-          "why": "EV battery casing and structural components require precise metal surface prep, deburring, and welding cleanup.",
-          "action": "Keep an eye on EV battery structural design changes that impact metal finishing requirements.",
-          "th": {
-            "title": "แบตเตอรี่รถยนต์ไฟฟ้า - แนวโน้มยานยนต์ไฟฟ้าโลกปี 2026",
-            "summary": "รายงานเชิงลึกจาก IEA ที่ระบุถึงห่วงโซ่อุปทานระดับโลก กำลังการผลิต และแนวโน้มวัสดุสำหรับแบตเตอรี่ EV",
-            "why": "โครงสร้างและเปลือกหุ้มแบตเตอรี่ EV ต้องผ่านกระบวนการเตรียมผิวโลหะ การลบคม และการทำความสะอาดแนวเชื่อมที่แม่นยำ",
-            "action": "จับตาดูการเปลี่ยนแปลงการออกแบบโครงสร้างแบตเตอรี่ EV ที่ส่งผลต่อความต้องการงานขัดผิวโลหะ"
-          }
-        },
-        {
-          "id": "20261218-w3",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-10-28",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMExMd0h3VTZZUGVhTmVoNENZT0RDYkZhOFlTUzZUd3RmT0RNRGJKVjlQVTBmRnkwa21iZEl6ZlNJYmIzVTjjQzU1eGhrcTFPOHhNQWRlSWVWaDlwR2FIVGZmSWJlQk00ZmNRUE5oc1owOGtPSzM2QzNCY0R4YXJNdjdwWExHVzNDM1JXSGRpMnNTdHQ1QXdnWlk2MFlFc21GRXd5QjVVYVItalFMN2hjZmZqZi1nd2I5aVBhYlRhbTQ?oc=5",
-          "title": "China's car industry consolidation begins: who will survive?",
-          "summary": "Analysis of the ongoing market consolidation among Chinese automotive manufacturers and what it means for global competitiveness.",
-          "why": "Automotive market shifts in China directly influence regional tier-1 component manufacturing output and surface finishing supply needs.",
-          "action": "Evaluate how Chinese automotive supply chain realignments affect regional manufacturing parts demand.",
-          "th": {
-            "title": "การเริ่มต้นควบรวมอุตสาหกรรมยานยนต์ของจีน: ใครจะอยู่รอด?",
-            "summary": "วิเคราะห์การควบรวมตลาดที่กำลังดำเนินอยู่ท่ามกลางผู้ผลิตรถยนต์ของจีนและผลกระทบต่อความสามารถในการแข่งขันระดับโลก",
-            "why": "ความเปลี่ยนแปลงในตลาดรถยนต์จีนส่งผลโดยตรงต่อปริมาณการผลิตชิ้นส่วนยานยนต์ Tier-1 และความต้องการใช้วัสดุขัดผิว",
-            "action": "ประเมินว่าการปรับโครงสร้างห่วงโซ่อุปทานยานยนต์จีนส่งผลต่อความต้องการชิ้นส่วนการผลิตในภูมิภาคอย่างไร"
           }
         }
       ]
