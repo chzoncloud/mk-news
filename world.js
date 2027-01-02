@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2027-01-02",
-      "summary": "Today's briefing focuses on emerging surface finishing and diamond abrasive technologies for hard materials, alongside metal recycling and regional steel price forecasts.",
-      "directCount": 3,
+      "summary": "Today's global intelligence briefing highlights emerging trends in advanced coatings, manufacturing shift toward smart automation and flexibility, and evolving metal casting markets that directly impact surface preparation and finishing demands.",
+      "directCount": 4,
       "th": {
-        "summary": "สรุปข่าววันนี้เน้นเทคโนโลยีการตกแต่งพื้นผิวและวัสดุขัดเพชรสำหรับวัสดุแข็ง พร้อมกับแนวโน้มการรีไซเคิลโลหะและการคาดการณ์ราคาเหล็กระดับภูมิภาค"
+        "summary": "รายงานสรุปข่าวกรองระดับโลกประจำวันนี้เน้นย้ำแนวโน้มใหม่ในด้านสารเคลือบขั้นสูง การเปลี่ยนผ่านของภาคการผลิตไปสู่ระบบอัตโนมัติอัจฉริยะและความยืดหยุ่น ตลอดจนตลาดการหล่อโลหะที่กำลังเติบโต ซึ่งส่งผลกระทบโดยตรงต่อความต้องการในการเตรียมพื้นผิวและการขัดแต่งสำเร็จ"
       },
       "items": [
         {
           "id": "20270102-w1",
-          "tag": "abrasive",
+          "tag": "coating",
           "rating": "green",
-          "source": "The Detroit News",
-          "date": "2026-11-23",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
-          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
-          "summary": "A comprehensive ranking and analysis of top global suppliers providing diamond flap discs tailored for demanding applications on stone, glass, and ceramic surfaces.",
-          "why": "As demand for specialized hard-surface fabrication grows, diamond-based abrasives represent a high-margin product category beyond traditional metal sanding.",
-          "action": "Evaluate high-performance diamond flap discs and superabrasive tooling for niche industrial sectors.",
+          "source": "European Coatings",
+          "date": "2026-09-09",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
+          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
+          "summary": "Industry leaders discuss how innovation, digital tools, and sustainability are transforming the future of industrial coatings and surface technologies.",
+          "why": "Advanced coatings often require specialized surface preparation, pretreatment, and intermediate sanding processes to ensure proper adhesion.",
+          "action": "Monitor digital and sustainable coating trends to anticipate new substrate preparation requirements for our abrasive products.",
           "th": {
-            "title": "10 อันดับผู้จัดจำหน่ายจานทรายเพชร (Diamond Flap Disc) สำหรับหิน กระจก และเซรามิก",
-            "summary": "การจัดอันดับและวิเคราะห์ผู้ผลิตชั้นนำระดับโลกที่จัดหาจานทรายเพชรสำหรับงานแปรรูปพื้นผิวหิน กระจก และเซรามิก",
-            "why": "ความต้องการแปรรูปวัสดุแข็งที่เพิ่มขึ้น ทำให้ผลิตภัณฑ์กลุ่มเพชรสังเคราะห์เป็นสินค้าที่มีมูลค่าสูง นอกเหนือจากการขัดโลหะทั่วไป",
-            "action": "ศึกษาและประเมินตลาดจานทรายเพชรประสิทธิภาพสูงสำหรับกลุ่มอุตสาหกรรมเฉพาะทาง"
+            "title": "กำหนดอนาคตใหม่แห่งงานเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
+            "summary": "ผู้นำในอุตสาหกรรมหารือถึงวิธีที่นวัตกรรม เครื่องมือดิจิทัล และความยั่งยืนกำลังเปลี่ยนแปลงอนาคตของสารเคลือบอุตสาหกรรมและเทคโนโลยีพื้นผิว",
+            "why": "สารเคลือบขั้นสูงมักต้องอาศัยการเตรียมพื้นผิว การปรับสภาพล่วงหน้า และกระบวนการขัดระหว่างขั้นตอนที่จำเพาะ เพื่อให้มั่นใจได้ว่าการยึดเกาะจะสมบูรณ์แบบ",
+            "action": "ติดตามแนวโน้มสารเคลือบดิจิทัลและสารเคลือบเชิงนิเวศเพื่อคาดการณ์ความต้องการเตรียมพื้นผิวรูปแบบใหม่สำหรับผลิตภัณฑ์กระดาษทรายและวัสดุขัดของเรา"
           }
         },
         {
           "id": "20270102-w2",
-          "tag": "steel",
+          "tag": "auto",
           "rating": "amber",
-          "source": "Grand View Research",
-          "date": "2026-09-29",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMC00RkhoN25JazIxa29xajF1Ni1saG9BMnE4QnBjeExYOU02QnpHNFhTZUUxcTFpRk05Zk1Kb01TeXJHRVpuZkN4ZkpEbVU1MXJhbldhNW53bnVSdk5IY3dtdGttS284Ny0xVHg5eXhNUG5qVUd4ZzBkcUo4RklHYXd6cThYcERyOWc?oc=5",
-          "title": "Steel Price Forecast 2026-2027: Regional Outlook for HRC, Rebar & Plate",
-          "summary": "Market research report detailing regional price forecasts for hot-rolled coils (HRC), rebar, and steel plates through 2027.",
-          "why": "Steel input costs directly influence manufacturing activity, fabrication budgets, and the overall volume of surface grinding work.",
-          "action": "Monitor steel pricing trends to anticipate customer production volumes and cost sensitivity.",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-11-06",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOX2ltODhEWmdwajV4a29aUXNVbmN6WjI1bUhaVjZvRFY2Nk56LWM0dVI2djBuRU1vc2pRYThNM0x2cUxqVWF4bnFXNHZrYXk1d3l2OFlKWHo0RUFrTk9mS3pvVzBiYWJ4Mm9lNk1DZmZ6WDBKeXVncjFWLVdnZ3NULWJYWVI2T256YXE0b2tiVl9mLVgzbmo4S2p3SEF3UmdZVnNETmlhY0J3M3ZUSklZMkIwWXpvTWJhcl9ldUhrTXV4OWxabURWa2lnaHpCNWJBVElRRDZCMWE3Xy00N0pzWlNtNmJOcmM?oc=5",
+          "title": "Smart factory trends and lessons for 2027: Flexibility, AI and global competitiveness",
+          "summary": "Automotive and heavy manufacturing plants are prioritizing flexibility and AI-driven automation to navigate shifting global production demands.",
+          "why": "Smart factories require precision robotic deburring, automated grinding cells, and consistent surface finishing tools integrated into production lines.",
+          "action": "Explore partnerships or stocking strategies for robotic-compatible abrasive discs and automated deburring wheels.",
           "th": {
-            "title": "การคาดการณ์ราคาเหล็กปี 2026-2027: แนวโน้มราคารวมเหล็กแผ่นรีดร้อน (HRC) เหล็กเส้น และเหล็กเพลท",
-            "summary": "รายงานวิจัยตลาดที่รายละเอียดการคาดการณ์ราคาเหล็กแผ่นรีดร้อน (HRC) เหล็กเส้น และเหล็กเพลทในระดับภูมิภาคถึงปี 2027",
-            "why": "ต้นทุนเหล็กส่งผลโดยตรงต่อกิจกรรมการผลิต งบประมาณการขึ้นรูป และปริมาณงานขัดเตรียมผิวโลหะโดยรวม",
-            "action": "ติดตามแนวโน้มราคาเหล็กเพื่อคาดการณ์ปริมาณการผลิตของลูกค้าและความอ่อนไหวต่อต้นทุน"
+            "title": "เทรนด์โรงงานอัจฉริยะและบทเรียนสำหรับปี 2027: ความยืดหยุ่น AI และความสามารถในการแข่งขันระดับโลก",
+            "summary": "โรงงานยานยนต์และอุตสาหกรรมหนักกำลังให้ความสำคัญกับความยืดหยุ่นและระบบอัตโนมัติที่ขับเคลื่อนด้วย AI เพื่อรับมือกับความต้องการผลิตทั่วโลกที่เปลี่ยนแปลงไป",
+            "why": "โรงงานอัจฉริยะต้องการเครื่องมือลบคมด้วยหุ่นยนต์ที่มีความแม่นยำ เซลล์การขัดอัตโนมัติ และอุปกรณ์ตกแต่งผิวที่มีความสม่ำเสมอซึ่งบูรณาการเข้ากับสายการผลิต",
+            "action": "สำรวจพันธมิตรหรือกลยุทธ์การจัดเก็บสินค้าสำหรับแผ่นขัดที่รองรับระบบหุ่นยนต์และล้อลบคมอัตโนมัติ"
           }
         },
         {
           "id": "20270102-w3",
           "tag": "steel",
-          "rating": "amber",
+          "rating": "green",
           "source": "Fortune Business Insights",
           "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92cGoxdE1hdU1yLU5SOWdZVkp2OFp3VVRVY0pTUTdYR1VMRGtTQld5emF1LWxTV1VvZ0NOT0ZBLWJoNkxJVlVVV0hyd0RDdWlXNW13SDAtbjdtMVYzVC0tdURJeWg2SzBTM3BLQmh5aVliYVQ4eWNidg?oc=5",
-          "title": "Metal Recycling Market Size, Share | Growth Forecast [2034]",
-          "summary": "Global growth projections highlight expanding capacity in the metal recycling sector over the next decade.",
-          "why": "Recycled metal processing often requires aggressive heavy-duty grinding, torch-cut clean-up, and specialized deburring solutions.",
-          "action": "Identify abrasive requirements specific to scrap metal processing and recycling yards.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kYlp3TXBwdU5JVl9Gc0pFd3lJSFpjSUhLeEFGOVZVS19BbHBoTFNGb1BFOC1UNEN4c1o0c2xjdTFZYXhVdGRVb0dIeXZqakt1bTJkQy10SC0wRlh0RVVBZHZaWDFYbDk3cHdUbXBsYnRyYTlFVEE?oc=5",
+          "title": "Metal Casting Market Growth Analysis & Industry Forecast, 2034",
+          "summary": "The global metal casting market continues to expand steadily, driven by industrial machinery, automotive components, and structural metal applications.",
+          "why": "Metal castings (iron, steel, aluminum) require extensive surface cleaning, gate/riser removal, smoothing, and finishing using heavy-duty abrasives.",
+          "action": "Ensure robust inventory of snagging wheels, grinding stones, and heavy-duty coated abrasives tailored for foundries and casting finishing shops.",
           "th": {
-            "title": "ขนาด ส่วนแบ่ง และการเติบโตของตลาดรีไซเคิลโลหะ [2034]",
-            "summary": "การคาดการณ์การเติบโตระดับโลกที่ชี้ให้เห็นถึงกำลังการผลิตที่ขยายตัวในภาคการรีไซเคิลโลหะตลอดทศวรรษหน้า",
-            "why": "กระบวนการแปรรูปโลหะรีไซเคิลมักต้องใช้งานขัดหยาบ งานทำความสะอาดรอยตัด และโซลูชันลบคมที่ทนทานสูง",
-            "action": "ระบุความต้องการวัสดุขัดเฉพาะทางสำหรับอุตสาหกรรมแปรรูปเศษโลหะและโรงงานรีไซเคิล"
+            "title": "การวิเคราะห์การเติบโตของตลาดการหล่อโลหะและการคาดการณ์อุตสาหกรรมถึงปี 2034",
+            "summary": "ตลาดการหล่อโลหะทั่วโลกยังคงขยายตัวอย่างต่อเนื่อง ขับเคลื่อนโดยเครื่องจักรอุตสาหกรรม ชิ้นส่วนยานยนต์ และงานโครงสร้างโลหะ",
+            "why": "ชิ้นงานหล่อโลหะ (เหล็กหล่อ เหล็กกล้า อลูมิเนียม) จำเป็นต้องผ่านกระบวนการทำความสะอาดพื้นผิว การตัดแต่งรอยต่อ การขัดเรียบ และเก็บงานโดยใช้วัสดุขัดสำหรับงานหนัก",
+            "action": "รักษาระดับสินค้าคงคลังของล้อเจียรหิน (snagging wheels) หินเจียร และกระดาษทรายสำหรับงานหนักที่ออกแบบมาสำหรับโรงหล่อและร้านเก็บงานหล่อโดยเฉพาะ"
           }
         }
       ]
