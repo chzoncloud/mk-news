@@ -1,7 +1,71 @@
 /* auto-generated ทุกเช้าโดย GitHub Actions — ข่าวเทรนด์โลก เก็บย้อนหลัง 14 วัน อย่าแก้มือ */
 window.WORLD_ARCHIVE = {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "days": [
+    {
+      "date": "2027-01-02",
+      "summary": "Today's global intelligence highlights key manufacturing and automotive industry recalibrations for 2027, focusing on smart factory realities, industrial consolidation in China, and regional steel and auto component dynamics.",
+      "directCount": 3,
+      "th": {
+        "summary": "สรุปข่าวกรองระดับโลกประจำวันนี้เน้นการปรับทิศทางของอุตสาหกรรมการผลิตและยานยนต์ในปี 2027 โดยมุ่งไปที่ความเป็นจริงของโรงงานอัจฉริยะ การควบรวมกิจการในจีน และพลวัตของเหล็กและชิ้นส่วนยานยนต์ในภูมิภาค"
+      },
+      "items": [
+        {
+          "id": "20270102-w1",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
+          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
+          "summary": "Automotive manufacturers are facing a reality check regarding smart factory ambitions, balancing advanced automation with practical operational constraints.",
+          "why": "Shifts in automotive production technology affect how tier suppliers schedule retooling, surface finishing, and component deburring.",
+          "action": "Monitor how automotive clients pace their automation investments to align abrasive tooling supply accordingly.",
+          "th": {
+            "title": "ความทะเยอทะยานเรื่องสมาร์ทแฟคทอรี่ของอุตสาหกรรมยานยนต์ต้องเผชิญกับความเป็นจริงในปี 2027",
+            "summary": "ผู้ผลิตยานยนต์กำลังเผชิญกับความจริงเกี่ยวกับเป้าหมายโรงงานอัจฉริยะ โดยต้องสร้างความสมดุลระหว่างระบบอัตโนมัติขั้นสูงกับข้อจำกัดทางปฏิบัติในการดำเนินงาน",
+            "why": "การเปลี่ยนแปลงในเทคโนโลยีการผลิตยานยนต์ส่งผลต่อวิธีที่ซัพพลายเออร์วางแผนการปรับเปลี่ยนเครื่องมือ การขัดแต่งผิว และการลบคมชิ้นส่วน",
+            "action": "ติดตามว่าลูกค้ากลุ่มยานยนต์ชะลอหรือเร่งการลงทุนด้านระบบอัตโนมัติอย่างไร เพื่อปรับการจัดหาเครื่องมือขัดให้สอดคล้องกัน"
+          }
+        },
+        {
+          "id": "20270102-w2",
+          "tag": "auto",
+          "rating": "amber",
+          "source": "Automotive Manufacturing Solutions",
+          "date": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMExMd0h3VTZZUGVhTmVoNENZT0RDYkZhOFlTUzZUd3RmT0RNRGJKVjlQVTBmRnkwa21iZEl6ZlNJYmIzVTjjQzU1eGhrcTFPOHhNQWRlSWVWaDlwR2FIVGZmSWJlQk00ZmNRUE5oc1owOGtPSzM2QzNCY0R4YXJNdjdwWExHVzNDM1JXSGRpMnNTdHQ1QXdnWlk2MFlFc21GRXd5QjVVYVItalFMN2hjZmZqZi1nd2I5aVBhYlRhbTQ?oc=5",
+          "title": "China's car industry consolidation begins: who will survive?",
+          "summary": "China's vast automotive sector is undergoing aggressive consolidation as overcapacity and price competition weed out weaker players.",
+          "why": "Consolidation among Chinese auto manufacturers impacts supply chain relationships and demands for high-efficiency metal finishing tools.",
+          "action": "Track which surviving manufacturing groups expand export volumes, creating demand for quality B2B abrasive solutions.",
+          "th": {
+            "title": "การควบรวมกิจการในอุตสาหกรรมรถยนต์ของจีนเริ่มต้นขึ้น: ใครจะอยู่รอด?",
+            "summary": "ภาคยานยนต์ขนาดใหญ่ของจีนกำลังเผชิญกับการควบรวมกิจการอย่างรุนแรง เนื่องจากกำลังการผลิตส่วนเกินและการแข่งขันด้านราคาคัดกรองผู้เล่นที่อ่อนแออกไป",
+            "why": "การควบรวมกิจการในกลุ่มผู้ผลิตรถยนต์จีนส่งผลกระทบต่อความสัมพันธ์ในห่วงโซ่อุปทานและความต้องการเครื่องมือตกแต่งผิวโลหะที่มีประสิทธิภาพสูง",
+            "action": "ติดตามว่ากลุ่มผู้ผลิตรายใดที่อยู่รอดและขยายปริมาณการส่งออก ซึ่งจะสร้างความต้องการโซลูชันวัสดุขัด B2B คุณภาพ"
+          }
+        },
+        {
+          "id": "20270102-w3",
+          "tag": "steel",
+          "rating": "amber",
+          "source": "Progressive Policy Institute",
+          "date": "2026-09-23",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTENTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
+          "title": "American Industry Is Using Less Steel",
+          "summary": "Recent economic reports indicate a structural shift in American industry toward lower steel consumption intensity.",
+          "why": "Lower steel usage in key manufacturing markets can alter the volume demand for heavy industrial grinding and metal prep abrasives.",
+          "action": "Diversify product marketing focus toward high-value finishing niches rather than relying solely on raw steel volume growth.",
+          "th": {
+            "title": "อุตสาหกรรมอเมริกันกำลังใช้เหล็กน้อยลง",
+            "summary": "รายงานเศรษฐกิจล่าสุดระบุถึงการเปลี่ยนแปลงเชิงโครงสร้างในอุตสาหกรรมอเมริกันไปสู่ความเข้มข้นในการบริโภคเหล็กที่ลดลง",
+            "why": "การใช้เหล็กที่ลดลงในตลาดการผลิตหลักอาจเปลี่ยนปริมาณความต้องการวัสดุขัดงานอุตสาหกรรมหนักและการเตรียมผิวโลหะ",
+            "action": "กระจายความมุ่งเน้นทางการตลาดของผลิตภัณฑ์ไปยังกลุ่มงานตกแต่งผิวที่มีมูลค่าสูง แทนที่จะพึ่งพาการเติบโตของปริมาณเหล็กดิบเพียงอย่างเดียว"
+          }
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "summary": "Today's briefing focuses on global abrasive market expansions through 2036, surface finishing supplier dynamics in China and globally, and international metal market forecasts. We selected 3 highly relevant market insights.",
@@ -830,70 +894,6 @@ window.WORLD_ARCHIVE = {
             "summary": "ภาคอุตสาหกรรมเหล็กทั่วโลกยังคงเผชิญกับความท้าทายจากภาวะอุปทานส่วนเกินและมาตรการปกป้องทางการค้าที่เพิ่มขึ้นในหลายภูมิภาค",
             "why": "ปริมาณการผลิตเหล็กและอัตราการเดินเครื่องของโรงงานส่งผลโดยตรงต่อความต้องการใบตัดและใบเจียรโลหะในตลาด",
             "action": "ติดตามปริมาณการผลิตของโรงงานเหล็กในประเทศอย่างใกล้ชิดเพื่อปรับระดับสต็อกสินค้ากลุ่มอุตสาหกรรมให้สอดคล้องกัน"
-          }
-        }
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "summary": "Today's briefing highlights global shifts in metal surface finishing, steel industry headwinds with surplus supply and protectionism, and new technological trajectories in industrial coatings and smart manufacturing.",
-      "directCount": 2,
-      "th": {
-        "summary": "สรุปทิศทางโลกวันนี้เน้นการเปลี่ยนแปลงของการตกแต่งพื้นผิวโลหะ อุตสาหกรรมเหล็กที่เผชิญภาวะล้นตลาดและมาตรการกีดกันทางการค้า รวมถึงเทคโนโลยีใหม่ๆ ในอุตสาหกรรมสีเคลือบและการผลิตอัจฉริยะ"
-      },
-      "items": [
-        {
-          "id": "20261219-w1",
-          "tag": "abrasive",
-          "rating": "green",
-          "source": "Lansing State Journal",
-          "date": "2026-11-17",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUl9lTmo2TkJ0TDhtQ1pVZllJTGwzYlp1UzZzVHpDb1dKU0RKX3lFNjlLdVpwaWcyNTlQdE1NWDI1bGNuVnRJMF83d2wteXU5RllXWHdWbDRYdzhjODFNU0p6UHd2Wm84ZGF5NE5VZmYyZ3J0UF9mRkxlV3hfbTVQWTRydnZyMHZublBnMVJGcUxyMl9id1RsMjlCNkdUSXNBQS1BN05FM2g1Z1ZrTFIzbHhkVjJvcnQ5VlZkYUgzRWQ2VF9OU19sZGt6bkhfQkNWdWZwRTF4dlQ?oc=5",
-          "title": "Top 5 Metal Surface Finishing Solutions Suppliers in China: Ranked Comparison",
-          "summary": "A comprehensive analysis ranking top metal surface finishing solution suppliers in China, providing insight into competitive regional capabilities.",
-          "why": "Understanding Chinese surface finishing competitors helps us benchmark product quality and supply chain dynamics in our sector.",
-          "action": "Review competitor offerings and pricing benchmarks from key Asian finishing suppliers.",
-          "th": {
-            "title": "5 อันดับซัพพลายเออร์โซリューションการตกแต่งพื้นผิวโลหะในจีน: การจัดอันดับและเปรียบเทียบ",
-            "summary": "การวิเคราะห์และจัดอันดับซัพพลายเออร์โซリューションการตกแต่งพื้นผิวโลหะชั้นนำในจีน เพื่อให้เห็นภาพความสามารถในการแข่งขันระดับภูมิภาค",
-            "why": "การทำความเข้าใจคู่แข่งด้านการตกแต่งพื้นผิวจากจีนช่วยให้เราเปรียบเทียบคุณภาพสินค้าและพลวัตของห่วงโซ่อุปทานในตลาดได้ดียิ่งขึ้น",
-            "action": "ตรวจสอบข้อเสนอและเกณฑ์ราคาของซัพพลายเออร์งานขัดและตกแต่งพื้นผิวหลักจากเอเชีย"
-          }
-        },
-        {
-          "id": "20261219-w2",
-          "tag": "steel",
-          "rating": "green",
-          "source": "S&P Global",
-          "date": "2026-01-12",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2dWZXlTOFZfOHJFLXpFNlJrbExESXByZC1xMjZWUmdKWHI2MXdYemRLcVpjc0psLVRDZkVWb3ZkczVSeVBqZTNGYmkyTjZ2V3kzdk85WlNra3ZzVTFTT0JRbmVZNzByVWF2RHpXUHVsNEoycFJfVzRCYXVWYkN4cm1VN3IzcmN2d3RaaHVER1d6dE1BVkx3Q19uSWhFUVdpekZHWWNWV3IzVDNuQVl5RjZHcWhRa1ltLVZvUWk2bHg5S3Z1bkZONVNaR3F4Zw?oc=5",
-          "title": "Global steel industry battles surplus supply, protectionism",
-          "summary": "The global steel sector faces persistent surplus supply issues alongside rising protectionist trade policies across major markets.",
-          "why": "Steel production volumes directly dictate local metal fabrication activity and the baseline demand for industrial grinding and deburring products.",
-          "action": "Monitor local steel mill utilization rates to anticipate shifts in abrasive consumable demand.",
-          "th": {
-            "title": "อุตสาหกรรมเหล็กโลกเผชิญศึกหนักจากภาวะล้นตลาดและลัทธิคุ้มครองทางการค้า",
-            "summary": "ภาคอุตสาหกรรมเหล็กทั่วโลกกำลังเผชิญกับปัญหาส่วนเกินกำลังการผลิตและนโยบายการค้ากีดกันที่เพิ่มขึ้นในตลาดหลัก",
-            "why": "ปริมาณการผลิตเหล็กส่งผลโดยตรงต่อกิจกรรมการแปรรูปโลหะในท้องถิ่น และเป็นตัวกำหนดความต้องการพื้นฐานสำหรับผลิตภัณฑ์เจียรและลบคม",
-            "action": "ติดตามอัตราการใช้กำลังการผลิตของโรงงานเหล็กในประเทศเพื่อคาดการณ์การเปลี่ยนแปลงความต้องการวัสดุสิ้นเปลืองในงานขัด"
-          }
-        },
-        {
-          "id": "20261219-w3",
-          "tag": "coating",
-          "rating": "amber",
-          "source": "European Coatings",
-          "date": "2026-09-09",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNTg4eEZpVTNoaWNxY09TTHc5ZUhTazRxTkktYlZGOFhPeDctTXB4bm1TUW14MlhvSXI4b3dYdVRlVmNuRG9oMHBibXB5VTBKU0FQUEhNakZQRFd6Y3ZYcFB6dnplOVFiY292SEJvazh0X1h1V0J5Wm9XVmQ1ajFBcFBvbVRzdDlwdTdPb09hMkRvT0tCQlQtMHIzODUtSGhoQzdTSGFfaVlrMjhmejRxaUExQzIySm5oZ3Z3RmdyX1k?oc=5",
-          "title": "Shaping the next era of coatings: Innovation, sustainability and the power of digital",
-          "summary": "Industry leaders discuss how innovation, green sustainability standards, and digital tools are redefining the future of industrial coatings.",
-          "why": "Advanced surface coatings often require specialized pre-treatment and sanding media to ensure superior adhesion and finish quality.",
-          "action": "Keep an eye on eco-friendly surface preparation techniques demanded by high-end coating lines.",
-          "th": {
-            "title": "กำหนดอนาคตยุคใหม่ของสีเคลือบ: นวัตกรรม ความยั่งยืน และพลังแห่งดิจิทัล",
-            "summary": "ผู้นำอุตสาหกรรมหารือถึงวิธีที่นวัตกรรม มาตรฐานความยั่งยืนสีเขียว และเครื่องมือดิจิทัลกำลังนิยามอนาคตของสีเคลือบอุตสาหกรรมใหม่",
-            "why": "งานเคลือบพื้นผิวขั้นสูงมักต้องอาศัยการเตรียมพื้นผิวและวัสดุกระดาษทรายที่จำเพาะ เพื่อให้มั่นใจเรื่องการยึดเกาะและคุณภาพผิวงานที่ดีเยี่ยม",
-            "action": "ติดตามเทคนิคการเตรียมพื้นผิวที่เป็นมิตรต่อสิ่งแวดล้อมซึ่งกำลังเป็นที่ต้องการของสายการเคลือบระดับไฮเอนด์"
           }
         }
       ]
