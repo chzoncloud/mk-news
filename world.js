@@ -4,64 +4,64 @@ window.WORLD_ARCHIVE = {
   "days": [
     {
       "date": "2027-01-02",
-      "summary": "Today's global intelligence highlights key manufacturing and automotive industry recalibrations for 2027, focusing on smart factory realities, industrial consolidation in China, and regional steel and auto component dynamics.",
+      "summary": "Today's briefing focuses on emerging surface finishing and diamond abrasive technologies for hard materials, alongside metal recycling and regional steel price forecasts.",
       "directCount": 3,
       "th": {
-        "summary": "สรุปข่าวกรองระดับโลกประจำวันนี้เน้นการปรับทิศทางของอุตสาหกรรมการผลิตและยานยนต์ในปี 2027 โดยมุ่งไปที่ความเป็นจริงของโรงงานอัจฉริยะ การควบรวมกิจการในจีน และพลวัตของเหล็กและชิ้นส่วนยานยนต์ในภูมิภาค"
+        "summary": "สรุปข่าววันนี้เน้นเทคโนโลยีการตกแต่งพื้นผิวและวัสดุขัดเพชรสำหรับวัสดุแข็ง พร้อมกับแนวโน้มการรีไซเคิลโลหะและการคาดการณ์ราคาเหล็กระดับภูมิภาค"
       },
       "items": [
         {
           "id": "20270102-w1",
-          "tag": "auto",
-          "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-12-17",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ0lreU1CWVFKdTl4bnc5R0cxQS0wQy1BQjFiOFRPRTBqLUxSeWJkTnFiRFdPem52VHF3eXZXajVvREJkSUdCTEI5VU93OGx1U0V1MEI1SW56QmMta0tWang5U2RKNkN4X1VxY0c1S2FTUDBLTUNpemxRVHFPZkFEZzZvX3NHY0hoWUQ4NVVvZ2luZUtFZGFQWFZaX2NmWlBNSmlKN3JobkI0RDF6TThzNC1ETVpubDhnTmdQYzRhdU1QYTBLbkx4RDNBNkpLUjVnUDNPT3lMdDE0Wl9jZ0hoOVBMakU?oc=5",
-          "title": "Human Machinations: Automotive's smart factory ambitions face a reality check for 2027",
-          "summary": "Automotive manufacturers are facing a reality check regarding smart factory ambitions, balancing advanced automation with practical operational constraints.",
-          "why": "Shifts in automotive production technology affect how tier suppliers schedule retooling, surface finishing, and component deburring.",
-          "action": "Monitor how automotive clients pace their automation investments to align abrasive tooling supply accordingly.",
+          "tag": "abrasive",
+          "rating": "green",
+          "source": "The Detroit News",
+          "date": "2026-11-23",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWtDaTdXWW5lT1djUkx0dno1bTl6eXhuZzJZRjR3YUZ4VmlybEE4ZVc2ai1FdjNDdDdJbDhMaWtHYlJBUlotMkVKOXhrVnBWZHhGLWZaOEJITWNNYjRaVmhNdEgtQmRnVlNHRUJUNkVtMmliT1JIUHZiT0NSVmhSak84dWliQXpORHJKOHRXWEtWWWlKTEtwQkxhTlVFc1lLcUc4X1pHZXlYUC1NakRHNmZUR1p6Z3J5ZEgzU1Q4NnBfOTg?oc=5",
+          "title": "Top 10 Diamond Flap Disc Suppliers Ranked for Stone, Glass and Ceramic",
+          "summary": "A comprehensive ranking and analysis of top global suppliers providing diamond flap discs tailored for demanding applications on stone, glass, and ceramic surfaces.",
+          "why": "As demand for specialized hard-surface fabrication grows, diamond-based abrasives represent a high-margin product category beyond traditional metal sanding.",
+          "action": "Evaluate high-performance diamond flap discs and superabrasive tooling for niche industrial sectors.",
           "th": {
-            "title": "ความทะเยอทะยานเรื่องสมาร์ทแฟคทอรี่ของอุตสาหกรรมยานยนต์ต้องเผชิญกับความเป็นจริงในปี 2027",
-            "summary": "ผู้ผลิตยานยนต์กำลังเผชิญกับความจริงเกี่ยวกับเป้าหมายโรงงานอัจฉริยะ โดยต้องสร้างความสมดุลระหว่างระบบอัตโนมัติขั้นสูงกับข้อจำกัดทางปฏิบัติในการดำเนินงาน",
-            "why": "การเปลี่ยนแปลงในเทคโนโลยีการผลิตยานยนต์ส่งผลต่อวิธีที่ซัพพลายเออร์วางแผนการปรับเปลี่ยนเครื่องมือ การขัดแต่งผิว และการลบคมชิ้นส่วน",
-            "action": "ติดตามว่าลูกค้ากลุ่มยานยนต์ชะลอหรือเร่งการลงทุนด้านระบบอัตโนมัติอย่างไร เพื่อปรับการจัดหาเครื่องมือขัดให้สอดคล้องกัน"
+            "title": "10 อันดับผู้จัดจำหน่ายจานทรายเพชร (Diamond Flap Disc) สำหรับหิน กระจก และเซรามิก",
+            "summary": "การจัดอันดับและวิเคราะห์ผู้ผลิตชั้นนำระดับโลกที่จัดหาจานทรายเพชรสำหรับงานแปรรูปพื้นผิวหิน กระจก และเซรามิก",
+            "why": "ความต้องการแปรรูปวัสดุแข็งที่เพิ่มขึ้น ทำให้ผลิตภัณฑ์กลุ่มเพชรสังเคราะห์เป็นสินค้าที่มีมูลค่าสูง นอกเหนือจากการขัดโลหะทั่วไป",
+            "action": "ศึกษาและประเมินตลาดจานทรายเพชรประสิทธิภาพสูงสำหรับกลุ่มอุตสาหกรรมเฉพาะทาง"
           }
         },
         {
           "id": "20270102-w2",
-          "tag": "auto",
+          "tag": "steel",
           "rating": "amber",
-          "source": "Automotive Manufacturing Solutions",
-          "date": "2026-10-28",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMExMd0h3VTZZUGVhTmVoNENZT0RDYkZhOFlTUzZUd3RmT0RNRGJKVjlQVTBmRnkwa21iZEl6ZlNJYmIzVTjjQzU1eGhrcTFPOHhNQWRlSWVWaDlwR2FIVGZmSWJlQk00ZmNRUE5oc1owOGtPSzM2QzNCY0R4YXJNdjdwWExHVzNDM1JXSGRpMnNTdHQ1QXdnWlk2MFlFc21GRXd5QjVVYVItalFMN2hjZmZqZi1nd2I5aVBhYlRhbTQ?oc=5",
-          "title": "China's car industry consolidation begins: who will survive?",
-          "summary": "China's vast automotive sector is undergoing aggressive consolidation as overcapacity and price competition weed out weaker players.",
-          "why": "Consolidation among Chinese auto manufacturers impacts supply chain relationships and demands for high-efficiency metal finishing tools.",
-          "action": "Track which surviving manufacturing groups expand export volumes, creating demand for quality B2B abrasive solutions.",
+          "source": "Grand View Research",
+          "date": "2026-09-29",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMC00RkhoN25JazIxa29xajF1Ni1saG9BMnE4QnBjeExYOU02QnpHNFhTZUUxcTFpRk05Zk1Kb01TeXJHRVpuZkN4ZkpEbVU1MXJhbldhNW53bnVSdk5IY3dtdGttS284Ny0xVHg5eXhNUG5qVUd4ZzBkcUo4RklHYXd6cThYcERyOWc?oc=5",
+          "title": "Steel Price Forecast 2026-2027: Regional Outlook for HRC, Rebar & Plate",
+          "summary": "Market research report detailing regional price forecasts for hot-rolled coils (HRC), rebar, and steel plates through 2027.",
+          "why": "Steel input costs directly influence manufacturing activity, fabrication budgets, and the overall volume of surface grinding work.",
+          "action": "Monitor steel pricing trends to anticipate customer production volumes and cost sensitivity.",
           "th": {
-            "title": "การควบรวมกิจการในอุตสาหกรรมรถยนต์ของจีนเริ่มต้นขึ้น: ใครจะอยู่รอด?",
-            "summary": "ภาคยานยนต์ขนาดใหญ่ของจีนกำลังเผชิญกับการควบรวมกิจการอย่างรุนแรง เนื่องจากกำลังการผลิตส่วนเกินและการแข่งขันด้านราคาคัดกรองผู้เล่นที่อ่อนแออกไป",
-            "why": "การควบรวมกิจการในกลุ่มผู้ผลิตรถยนต์จีนส่งผลกระทบต่อความสัมพันธ์ในห่วงโซ่อุปทานและความต้องการเครื่องมือตกแต่งผิวโลหะที่มีประสิทธิภาพสูง",
-            "action": "ติดตามว่ากลุ่มผู้ผลิตรายใดที่อยู่รอดและขยายปริมาณการส่งออก ซึ่งจะสร้างความต้องการโซลูชันวัสดุขัด B2B คุณภาพ"
+            "title": "การคาดการณ์ราคาเหล็กปี 2026-2027: แนวโน้มราคารวมเหล็กแผ่นรีดร้อน (HRC) เหล็กเส้น และเหล็กเพลท",
+            "summary": "รายงานวิจัยตลาดที่รายละเอียดการคาดการณ์ราคาเหล็กแผ่นรีดร้อน (HRC) เหล็กเส้น และเหล็กเพลทในระดับภูมิภาคถึงปี 2027",
+            "why": "ต้นทุนเหล็กส่งผลโดยตรงต่อกิจกรรมการผลิต งบประมาณการขึ้นรูป และปริมาณงานขัดเตรียมผิวโลหะโดยรวม",
+            "action": "ติดตามแนวโน้มราคาเหล็กเพื่อคาดการณ์ปริมาณการผลิตของลูกค้าและความอ่อนไหวต่อต้นทุน"
           }
         },
         {
           "id": "20270102-w3",
           "tag": "steel",
           "rating": "amber",
-          "source": "Progressive Policy Institute",
-          "date": "2026-09-23",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTENTeHd1akw0WFVaUWFucjdlRWp1cFBVQjRiRi1rWFd2WlNVRkQzanJJMmpMV3BBM0QxVEF5N2FZcmFMSFNxQ3M1VTQ5c1VJYjhJRVRQQVM3M2tac1FFMGdSSlZ4eTdQdzNINFB1MDR0a09haWhpNkFIVV9aWlA?oc=5",
-          "title": "American Industry Is Using Less Steel",
-          "summary": "Recent economic reports indicate a structural shift in American industry toward lower steel consumption intensity.",
-          "why": "Lower steel usage in key manufacturing markets can alter the volume demand for heavy industrial grinding and metal prep abrasives.",
-          "action": "Diversify product marketing focus toward high-value finishing niches rather than relying solely on raw steel volume growth.",
+          "source": "Fortune Business Insights",
+          "date": "2026-12-14",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92cGoxdE1hdU1yLU5SOWdZVkp2OFp3VVRVY0pTUTdYR1VMRGtTQld5emF1LWxTV1VvZ0NOT0ZBLWJoNkxJVlVVV0hyd0RDdWlXNW13SDAtbjdtMVYzVC0tdURJeWg2SzBTM3BLQmh5aVliYVQ4eWNidg?oc=5",
+          "title": "Metal Recycling Market Size, Share | Growth Forecast [2034]",
+          "summary": "Global growth projections highlight expanding capacity in the metal recycling sector over the next decade.",
+          "why": "Recycled metal processing often requires aggressive heavy-duty grinding, torch-cut clean-up, and specialized deburring solutions.",
+          "action": "Identify abrasive requirements specific to scrap metal processing and recycling yards.",
           "th": {
-            "title": "อุตสาหกรรมอเมริกันกำลังใช้เหล็กน้อยลง",
-            "summary": "รายงานเศรษฐกิจล่าสุดระบุถึงการเปลี่ยนแปลงเชิงโครงสร้างในอุตสาหกรรมอเมริกันไปสู่ความเข้มข้นในการบริโภคเหล็กที่ลดลง",
-            "why": "การใช้เหล็กที่ลดลงในตลาดการผลิตหลักอาจเปลี่ยนปริมาณความต้องการวัสดุขัดงานอุตสาหกรรมหนักและการเตรียมผิวโลหะ",
-            "action": "กระจายความมุ่งเน้นทางการตลาดของผลิตภัณฑ์ไปยังกลุ่มงานตกแต่งผิวที่มีมูลค่าสูง แทนที่จะพึ่งพาการเติบโตของปริมาณเหล็กดิบเพียงอย่างเดียว"
+            "title": "ขนาด ส่วนแบ่ง และการเติบโตของตลาดรีไซเคิลโลหะ [2034]",
+            "summary": "การคาดการณ์การเติบโตระดับโลกที่ชี้ให้เห็นถึงกำลังการผลิตที่ขยายตัวในภาคการรีไซเคิลโลหะตลอดทศวรรษหน้า",
+            "why": "กระบวนการแปรรูปโลหะรีไซเคิลมักต้องใช้งานขัดหยาบ งานทำความสะอาดรอยตัด และโซลูชันลบคมที่ทนทานสูง",
+            "action": "ระบุความต้องการวัสดุขัดเฉพาะทางสำหรับอุตสาหกรรมแปรรูปเศษโลหะและโรงงานรีไซเคิล"
           }
         }
       ]
