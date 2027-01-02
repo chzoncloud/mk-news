@@ -3,82 +3,82 @@ window.NEWS_ARCHIVE = {
   "days": [
     {
       "date": "2027-01-02",
-      "summary": "Today's fresh news volume is relatively light, highlighted by FTI setting a 2027 automotive production target of 1.55 million units alongside emerging opportunities across Thai aviation MRO supply chains.",
-      "directCount": 0,
+      "summary": "Relatively few new industry headlines surfaced today at the start of the year; however, government commitments to a 50% domestic auto parts mandate and large airline fleet expansions continue to reinforce long-term abrasive demand in Thailand.",
+      "directCount": 1,
       "th": {
-        "summary": "วันนี้มีข่าวใหม่ไม่มาก โดยมีประเด็นเด่นคือ ส.อ.ท. ตั้งเป้าผลิตรถยนต์ปี 2570 ที่ 1.55 ล้านคัน ควบคู่ไปกับโอกาสใหม่ๆ ในห่วงโซ่อุปทานศูนย์ซ่อมบำรุงอากาศยาน (MRO) ของไทย"
+        "summary": "วันนี้มีข่าวใหม่ไม่มากนักในช่วงเริ่มต้นปีใหม่ อย่างไรก็ดี นโยบายผลักดันการใช้ชิ้นส่วนยานยนต์ในประเทศเกิน 50% และการขยายฝูงบินพาณิชย์ยังคงส่งสัญญาณบวกต่อความต้องการวัสดุขัดในระยะยาว"
       },
       "items": [
         {
           "id": "20270102-1",
           "tag": "auto",
           "rating": "amber",
-          "source": "bangkokbiznews",
-          "date": "2026-12-23",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mZEZ2X19WQUhLV09EcWwtS1J2UlY3MGpZSVVaQUNNb00yemd6eDBZZlQzVjA0d0NkM2pBSER4dENMeHMxdGZOTmwyeW1PZjhpaFBKZUoweFB3MUlt?oc=5",
-          "title": "FTI Targets 1.55 Million Vehicle Output in 2027 Amid Credit and Emission Rule Headwinds",
-          "summary": "The Federation of Thai Industries sets a 2027 car manufacturing target of 1.55 million units, balancing domestic demand against strict auto loan approvals and Australia's new NVES emission standards.",
-          "why": "A baseline of 1.55 million vehicles ensures steady abrasive consumption for body grinding and weld prep, though export headwinds could pinch tier-1 auto parts suppliers.",
-          "action": "Lock in annual abrasive supply agreements with Tier-1 and Tier-2 automotive press and stamping plants early in Q1.",
+          "source": "ผู้จัดการออนไลน์",
+          "date": "2027-01-01",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ob0hWUU5sMEVqTXlTaFhyV1dPd2t1QzBoVk4yV045TF9SNlUtem5QYnNiUm16dHJxNERZVWF2QmJPTEpoQUtCU092cTk4c2NLcTZQMDI1V3hta0xGSmowVA?oc=5",
+          "title": "Top 10 Thai Automotive Milestones of 2026: EV Import Tariffs Rise to 35% as Japanese Makers Invest 100 Billion Baht",
+          "summary": "Key developments include a 35% import tariff on overseas EVs, an 80,000-baht vehicle trade-in incentive, and sustained long-term capital expenditure by Japanese carmakers in Thailand.",
+          "why": "Higher imported EV tariffs and vehicle trade-in subsidies safeguard domestic assembly lines, stabilizing demand for surface preparation and deburring abrasives among local part makers.",
+          "action": "Track tier 1 Japanese stamping and weld-assembly plants benefiting from trade-in incentives to offer MK flap discs and sanding belts.",
           "th": {
-            "title": "ส.อ.ท. ลุยเป้าผลิตรถยนต์ปี 70 แตะ 1.55 ล้านคัน จับตาสินเชื่อตึงตัวและเกณฑ์ NVES ออสเตรเลีย",
-            "summary": "ส.อ.ท. ตั้งเป้าการผลิตรถยนต์ในปี 2570 ไว้ที่ 1.55 ล้านคัน ท่ามกลางความท้าทายจากความเข้มงวดของสินเชื่อในประเทศและเกณฑ์มาตรฐานไอเสียใหม่ NVES ของออสเตรเลีย",
-            "why": "เป้าหมายการผลิต 1.55 ล้านคันช่วยการันตีความต้องการใช้วัสดุขัดเจียรแต่งผิวตัวถังและรอยเชื่อมอย่างต่อเนื่อง แม้ต้องระวังผลกระทบต่อซัพพลายเออร์ชิ้นส่วนส่งออก",
-            "action": "เร่งเจรจาต่อสัญญาและล็อกโควตาจำหน่ายวัสดุขัดรายปีกับกลุ่มโรงงานปั๊มขึ้นรูปและประกอบชิ้นส่วน Tier-1/Tier-2 ตั้งแต่ต้นไตรมาส 1"
+            "title": "10 ข่าวใหญ่ยานยนต์ไทยปี 2569: ภาษีนำเข้า EV ขยับเป็น 35% พร้อมค่ายญี่ปุ่นทุ่มแสนล้าน",
+            "summary": "ประเด็นสำคัญครอบคลุมการปรับภาษีนำเข้า EV เป็น 35% โครงการรถเก่าแลกใหม่ลด 8 หมื่นบาท และการลงทุนต่อเนื่องนับแสนล้านของค่ายรถญี่ปุ่นในไทย",
+            "why": "กำแพงภาษีรถนำเข้าและการกระตุ้นการเปลี่ยนรถช่วยหนุนสายการผลิตในประเทศ รักษาเสถียรภาพความต้องการวัสดุขัดเจียรและเตรียมผิวก่อนพ่นสี",
+            "action": "ติดตามโรงงานปั๊มขึ้นรูปและประกอบตัวถังของซัพพลายเออร์ญี่ปุ่นที่ได้อานิสงส์ เพื่อนำเสนอจานทรายซ้อนและสายพานผ้าทราย MK"
           }
         },
         {
           "id": "20270102-2",
-          "tag": "aero",
-          "rating": "amber",
-          "source": "bangkokbiznews",
-          "date": "2026-12-06",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CM0tOZnVNRDhFUlBUMzBvMW84bXZ2VXlYTklMLWN4ajFrNUtPQ1JFbEhFUER6blNkUzZid2NuZ1hpVXVCeG9QN3R6VEFxazJHRXlEN1BCOEhCTUhOcnBsZDVR?oc=5",
-          "title": "Key Thai Industrial Players Eye Growth in Expanding Aircraft MRO Ecosystem",
-          "summary": "Six prominent Thai companies and subcontractors are positioned to capture growing maintenance, repair, and overhaul (MRO) contracts as Thailand scales regional aviation support facilities.",
-          "why": "Aircraft maintenance requires specialized high-precision surface finishing and deburring abrasives, representing a high-margin expansion target for MK.",
-          "action": "Map out sub-contractors and precision machining partners linked to these MRO operators to introduce aerospace-grade abrasive lines.",
+          "tag": "auto",
+          "rating": "green",
+          "source": "Facebook",
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMihwhBVV95cUxOZm45dnI4RFowR25VM05fRkplN0tHUW43bjFBQ0g3cWFqVWJLWklsV2tGUDI4eldGSkZTQzVBaE5GTFYxZTc5eWtVQTF5OVc3UU1IZEk0TFJiN1ZMaEw1OGdwWFAyTElycWJjTV8tODE5SE10S0pBWHVMTkE2VWpBdlhJQnh1dnVFQXBYQ2FGZEJIR2tqN2hQckRUNjNPcVhhY3RYZV9GdzRSRHI3MS1zMEQ0SUpseVRQWndxaS1IU2U4NFZmU1NuT0VZaURsTkl4S2g1aFFGTU5RSHN1R3Vfdk9FTGQ0RF9UMnBRZW82X2RyYld5ajVxYjZlaDBYNUpMZEEyUS1nLXdMaUZtaVFXTnJmQS1CNVNfUS1PM3F6d21LNHItS09WRDZ3TXR4UEI1NmdlWVNJbkZJNUVPWnZsWnJLYVNlXzRaaXZfVmhNb1lUejBGNS1IT1J0dUNycnhWVDJkZGJ0QVBoSVp0UE9rd09iSWdWZm5yZ0pKMU5POUhab0JWYncyNjlFT0I4X0FWMW5yMEp2X3BPWGFaeElZTUhvS0MyTnEyZDZjR1paUE5VM0lqNGpvWUZUS0Z1TmNHTkJKSnVrTlhiRzRaZDFKM00wSzZRTFZOVVI1akNlQnRwbGZlaEZybXZKdXhRQU82N0w1dkU5VU4yeThTQVdjYmI0bTZEaGtJd2xQSmJXOWwzVFZ5NE44YlEtY3AzQzhDeDVPMUpRTlFRT0tiV3MxS19sRlNCZVladVhndXA3QlpEV245ZkM4aW05blU2V1M4UVZSTjR1bUlyN2E1dnlxbDV3OXVwZ1V5WUhOT3RXMHEydmFya1hzZzltd2U4aUFZSThIQWFXRUl4VDNPNWtaaVdFTmNNTm9VNTJwT3pmRGlva3pHWDFfQ0VRTlFRNE5BOWtEbjF6NlNpcDVuVkF6Vm9WSFQ3QTdDeHNBSElXS0E1Z0R4VDZCTFVaMVQ0RlFoNlJnSXlNQkN1Tnp5T0w5aXNhVXFWN1hvT3Nhazk1dGZnYTN4UmtVZDdKaVN3aFJyQlNRZ1Q0amxJRFVEWGhaYnAxajFrcGJENGNUVkNUdVFJQXdVQnFYc3hpaXhwZk50M2hYUUxrdXpaZzJETlRMN3RJSkFuT05CNmFsNl8xcElOSWVxZ1BvbXhtR0NqX1ZEYTZPVmtrbkFHaFI1QnBZRFllM0RTczlxcGpHN2ZEa1l3dVRZWEgwU2tuT1hhTXl0QlpfcGxpc3FpSTZaeFM2NkJKN3JqNjBvLTg5ZkF2eTBDNE9QVXBCNXc2WXhrSjJOMXZJT2dwWWk1ZjkwOFA2UFVlMWhaMmF3bVNySmp4Q3FGRk5DU2swY2kyeE9Ld3VTZmM5em5oNA?oc=5",
+          "title": "Thai PM Reaffirms Global Carmakers Expanding Operations with 50% Domestic Parts Mandate",
+          "summary": "Prime Minister Anutin confirmed automakers such as Ford are expanding factory footprints while the government strictly enforces over 50% domestic parts content requirements.",
+          "why": "A higher local content mandate forces OEMs and suppliers to machine and finish parts locally, directly generating higher consumption of grinding wheels and deburring belts.",
+          "action": "Approach Tier 1 and Tier 2 machining and fabrication plants expanding production lines to satisfy local content ratios.",
           "th": {
-            "title": "เปิดกลุ่มธุรกิจและหุ้นไทยเชื่อมโยง MRO ชิงโอกาสเติบโตในอุตสาหกรรมซ่อมบำรุงเครื่องบิน",
-            "summary": "เจาะลึก 6 กลุ่มธุรกิจและผู้รับเหมาช่วงชั้นนำของไทยที่มีศักยภาพเชื่อมโยงอุตสาหกรรม MRO รับโอกาสการเติบโตของศูนย์ซ่อมบำรุงอากาศยานในประเทศ",
-            "why": "งานซ่อมบำรุงเครื่องบินต้องใช้วัสดุขัดผิวละเอียดและลบครีบคมมาตรฐานการบิน ซึ่งเป็นเซกเมนต์มาร์จิ้นสูงที่ MK สนใจขยายตลาด",
-            "action": "ทำฐานข้อมูลโรงงานซับคอนแทรคท์และงานกลึง-กัดชิ้นส่วนอากาศยานของกลุ่มบริษัทเหล่านี้ เพื่อนำเสนอตัวอย่างวัสดุขัดเกรด Aerospace"
+            "title": "นายกฯ อนุทิน ยันค่ายรถโลกปักหมุดลงทุนเพิ่ม พร้อมดันเกณฑ์ใช้ชิ้นส่วนในประเทศเกิน 50%",
+            "summary": "นายกฯ ยืนยันค่ายรถระดับโลกอย่างฟอร์ดเดินหน้าขยายโรงงาน พร้อมผลักดันเงื่อนไขการใช้ชิ้นส่วนในประเทศให้เกินร้อยละ 50 ผ่านสิทธิประโยชน์บีโอไอ",
+            "why": "เกณฑ์บังคับใช้ชิ้นส่วนในประเทศเกิน 50% จะกระตุ้นให้เกิดการขึ้นรูปและตัดแต่งผิวชิ้นส่วนโลหะในไทยมากขึ้น ส่งผลบวกโดยตรงต่อยอดใช้วัสดุขัดลบครีบและเจียร",
+            "action": "เร่งเจาะกลุ่มโรงงานผลิตชิ้นส่วนยานยนต์ Tier 1 และ Tier 2 ที่ต้องขยายกำลังผลิตตามข้อกำหนด Local Content"
           }
         },
         {
           "id": "20270102-3",
-          "tag": "steel",
+          "tag": "aero",
           "rating": "amber",
-          "source": "เดลินิวส์",
-          "date": "2026-09-25",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4a1pPNWdwN2tnQnhGMnNoaUpZYnJJbzhLaHNWWkJQNFF6YllrakFyWDlXOC1KTFRtU01OWmdxRmRQOXVoQUNCaXNDQjF3VERtMXdr?oc=5",
-          "title": "10 Steel Associations Petition Ministry for Mandatory Standards Against Cheap Imports",
-          "summary": "Ten local steel associations have urged the Ministry of Industry to enforce strict TISI standards on reinforcing rebar to combat an influx of cheap imported steel damaging domestic mills.",
-          "why": "Protecting compliant domestic steel mills supports local metal fabrication and cutting operations that rely heavily on heavy-duty grinding wheels and sanding belts.",
-          "action": "Maintain credit vigilance on smaller domestic steel rolling mills while targeting compliant steel fabricators requiring heavy snagging and grinding discs.",
+          "source": "thansettakij",
+          "date": "2026-08-01",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbG91NDM0Z1ZuZmRPYUc4dlRzSXYwVXRnb1l5dGZyZUJLSDZqUXhOSnVzSXVQeTdRME04Y1c5TVB5SC0wOENDcm9VeDhaT3Fha0ZocE90aEgzNXpNOGVmYklR?oc=5",
+          "title": "Thai Airways Invests 100 Billion Baht to Expand Fleet to 150 Aircraft",
+          "summary": "Thai Airways is driving a massive fleet renewal program toward 150 commercial aircraft, positioning itself for long-term growth and technical engineering expansion.",
+          "why": "A significantly larger operational fleet translates to recurring maintenance, repair, and overhaul (MRO) workloads, increasing long-term demand for aerospace surface finishing abrasives.",
+          "action": "Study aviation quality compliance standards to prepare MK non-woven and micro-abrasive lines for future aircraft MRO tenders.",
           "th": {
-            "title": "10 สมาคมเหล็กจี้กระทรวงอุตสาหกรรมเร่งออก มอก. สกัดเหล็กเส้นนำเข้าราคาถูก",
-            "summary": "10 สมาคมผู้ผลิตเหล็กเข้าพบกระทรวงอุตสาหกรรมเพื่อผลักดันการบังคับใช้มาตรฐาน มอก. เหล็กเส้นอย่างเข้มงวด รับมือวิกฤตเหล็กนำเข้าราคาถูกถล่มตลาดโรงงานไทย",
-            "why": "การปกป้องโรงงานเหล็กในประเทศช่วยรักษาปริมาณงานแปรรูปโลหะและการตัดแต่งโครงสร้างเหล็ก ซึ่งเป็นผู้ใช้จานขัดเจียรและสายพานขัดหลัก",
-            "action": "เฝ้าระวังความเสี่ยงด้านเครดิตเทอมของโรงรีดเหล็กขนาดเล็ก พร้อมรุกกลุ่มโรงงานโครงสร้างเหล็กที่ได้มาตรฐานซึ่งยังมีความต้องการใช้ใบเจียรหนาต่อเนื่อง"
+            "title": "การบินไทยทุ่มแสนล้านจัดทัพขยายฝูงบินสู่ 150 ลำ",
+            "summary": "การบินไทยเดินหน้าแผนขยายฝูงบินสู่ 150 ลำ เพื่อรองรับการเติบโตของเที่ยวบินและเสริมแกร่งศักยภาพด้านวิศวกรรมการบินระยะยาว",
+            "why": "จำนวนฝูงบินที่เพิ่มขึ้นนำไปสู่งานซ่อมบำรุงโครงสร้างอากาศยาน ขัดเงา และเก็บผิวใบพัดเครื่องยนต์ ซึ่งเพิ่มโอกาสการใช้วัสดุขัดเฉพาะทางในอนาคต",
+            "action": "ศึกษาข้อกำหนดและมาตรฐานสากลสำหรับวัสดุขัดเกรดการบิน เพื่อเตรียมความพร้อมสำหรับกลุ่มสินค้าใยสังเคราะห์และผ้าทรายความละเอียดสูง"
           }
         },
         {
           "id": "20270102-4",
-          "tag": "furniture",
+          "tag": "steel",
           "rating": "amber",
-          "source": "kasikornbank.com",
-          "date": "2025-10-09",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR0I3LUFaeENxbzdDQVF4UDdVMFlmRWp4Y3BBdFZ6OGFQeUdZZ3Y5dHA5Q2ZxRXJIaTUtLVNVY29QM3RuSk1RMmpaeXhucHEwLWRiMFlsbkJRNEtYY3RWSDZNNXRBUXdfb0hDV0IzR1pkRW5ERC1xSkQtN21WZTVveUNtdURRYmN3QjQxUDRHS2g1dDNkSGdRVVJGU2tBNGJ3WDREcGh1N2VrdnN6MExB?oc=5",
-          "title": "Kasikorn Research Cautions Thai Furniture Exports May Face Contraction Following Tariff Shifts",
-          "summary": "Thai wooden furniture exports are projected to contract 4.5% due to inventory build-ups abroad and evolving US tariff barriers impacting key manufacturing exporters.",
-          "why": "Export contractions among wood furniture makers could slow sanding belt and orbital sanding disc consumption in local woodworking plants.",
-          "action": "Balance export furniture risks by driving DIY woodfinishing abrasive products through online B2C channels (Shopee and TikTok).",
+          "source": "เดลินิวส์",
+          "date": "2026-05-21",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3cWgyMzlsVU90VjFUWTJ4czV4U2ZIZi1QbnBzeUR5ZzNHQ21jTzR6RmVpaDFDVVF2ODVsTlFmYVZLbUlCdGhEUXExQTdSbng0U29n?oc=5",
+          "title": "Thai Steel Associations Call for Urgent Action Against Substandard Induction Furnace Imports",
+          "summary": "Domestic steel associations urged the Ministry of Industry to tighten compulsory TISI standards and curb cheap, substandard steel produced via induction furnace processes.",
+          "why": "Regulatory crackdowns against substandard mills safeguard quality-certified domestic fabricators that continuously utilize heavy grinding discs and surface finishing tools.",
+          "action": "Target marketing efforts on certified structural steel fabricators and EAF mills that maintain steady abrasive tool consumption.",
           "th": {
-            "title": "ศูนย์วิจัยกสิกรไทยเตือนส่งออกเฟอร์นิเจอร์ไทยอาจหดตัว 4.5% หลังการปรับกำแพงภาษี",
-            "summary": "คาดการณ์ยอดส่งออกเฟอร์นิเจอร์ไม้ของไทยอาจหดตัว 4.5% จากการชะลอคำสั่งซื้อในสหรัฐฯ และการปรับเปลี่ยนนโยบายภาษีนำเข้าของคู่ค้าหลัก",
-            "why": "การชะลอตัวของโรงงานเฟอร์นิเจอร์ส่งออกจะส่งผลกระทบโดยตรงต่อยอดสั่งซื้อสายพานขัดไม้และกระดาษทรายกลมขัดไม้",
-            "action": "กระจายความเสี่ยงโดยเร่งโปรโมตชุดกระดาษทรายและอุปกรณ์ขัดงานไม้สำหรับช่างฝีมือและ DIY ผ่านช่องทาง Shopee และ TikTok ให้มากขึ้น"
+            "title": "ผู้ผลิตเหล็กไทยวอนกระทรวงอุตฯ เร่งสกัดเหล็กเตา IF ด้อยคุณภาพทะลักตลาด",
+            "summary": "กลุ่มอุตสาหกรรมเหล็กร้องภาครัฐคุมเข้มมาตรฐาน มอก. และเร่งแก้ไขปัญหาเหล็กด้อยคุณภาพจากเตา Induction Furnace (IF) ที่กระทบผู้ผลิตมาตรฐานในประเทศ",
+            "why": "การกวาดล้างโรงงานเหล็กไร้มาตรฐานช่วยปกป้องโรงงานแปรรูปเหล็กมาตรฐานที่มีการตัด ขัด เจียร และเตรียมผิวโครงสร้างโลหะอย่างต่อเนื่อง",
+            "action": "มุ่งเน้นการขายใบเจียรหนาและใบตัดไปยังโรงงานแปรรูปโครงสร้างเหล็กมาตรฐานกลุ่ม EAF ที่มีกำลังซื้อสม่ำเสมอ"
           }
         }
       ],
